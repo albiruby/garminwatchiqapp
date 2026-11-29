@@ -1,0 +1,146 @@
+[
+  {
+    "device": "instinct3amoled45mm",
+    "exit": 0,
+    "bytes": 314076,
+    "warnings": [
+      "WARNING: instinct3amoled45mm: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'instinct3amoled45mm' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "marq2",
+    "exit": 0,
+    "bytes": 305228,
+    "warnings": [
+      "WARNING: marq2: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'marq2' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr70",
+    "exit": 0,
+    "bytes": 309100,
+    "warnings": []
+  },
+  {
+    "device": "fr170",
+    "exit": 0,
+    "bytes": 304460,
+    "warnings": []
+  },
+  {
+    "device": "vivoactive6",
+    "exit": 0,
+    "bytes": 304460,
+    "warnings": []
+  },
+  {
+    "device": "vivoactive5",
+    "exit": 0,
+    "bytes": 312684,
+    "warnings": [
+      "WARNING: vivoactive5: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'vivoactive5' (56x56). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "marq2aviator",
+    "exit": 0,
+    "bytes": 305228,
+    "warnings": [
+      "WARNING: marq2aviator: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'marq2aviator' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "epix2pro42mm",
+    "exit": 0,
+    "bytes": 305228,
+    "warnings": [
+      "WARNING: epix2pro42mm: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'epix2pro42mm' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr170m",
+    "exit": 0,
+    "bytes": 304460,
+    "warnings": []
+  },
+  {
+    "device": "instinctcrossoveramoled",
+    "exit": 0,
+    "bytes": 301196,
+    "warnings": [
+      "WARNING: instinctcrossoveramoled: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'instinctcrossoveramoled' (38x38). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "venu3s",
+    "exit": 0,
+    "bytes": 308748,
+    "warnings": [
+      "WARNING: venu3s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'venu3s' (70x70). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr57042mm",
+    "exit": 0,
+    "bytes": 304460,
+    "warnings": []
+  },
+  {
+    "device": "venu441mm",
+    "exit": 0,
+    "bytes": 304460,
+    "warnings": []
+  },
+  {
+    "device": "fr165",
+    "exit": 0,
+    "bytes": 309100,
+    "warnings": []
+  },
+  {
+    "device": "fr165m",
+    "exit": 0,
+    "bytes": 309100,
+    "warnings": []
+  },
+  {
+    "device": "fr255s",
+    "exit": 0,
+    "bytes": 304876,
+    "warnings": [
+      "WARNING: fr255s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr255s' (40x40). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr255",
+    "exit": 0,
+    "bytes": 304876,
+    "warnings": [
+      "WARNING: fr255: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr255' (40x40). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr265s",
+    "exit": 0,
+    "bytes": 305228,
+    "warnings": [
+      "WARNING: fr265s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr265s' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "fr265",
+    "exit": 0,
+    "bytes": 305228,
+    "warnings": [
+      "WARNING: fr265: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr265' (60x60). The image will be scaled to the target size."
+    ]
+  },
+  {
+    "device": "venu3",
+    "exit": 0,
+    "bytes": 308748,
+    "warnings": [
+      "WARNING: venu3: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'venu3' (70x70). The image will be scaled to the target size."
+    ]
+  }
+]

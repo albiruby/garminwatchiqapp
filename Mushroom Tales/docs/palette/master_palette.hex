@@ -1,0 +1,23 @@
+# MUSHROOM TALES Night Forest palette
+# token hex role contrast-against-BG
+BG       172722 deep forest background 1.00:1
+PANEL    1E3329 raised list and card backing 1.16:1
+PANEL2   243D31 second panel step 1.32:1
+CREAM    FCF4C5 primary text 13.99:1
+MUTED    A9C39A secondary text 8.12:1
+LOCKED   7C9A6B disabled and locked 4.96:1
+CORAL    FA5D52 action and selected row 5.00:1
+GOLD     FFC83D value, price, secondary action 10.06:1
+AQUA     50D8C8 progress and discovery 8.89:1
+GREEN    58D753 success and ON 8.34:1
+VIOLET   A6439E rare accent 2.90:1
+OUTLINE  0B1A12 panels and sprite outline 1.15:1
+SHADOW   0A1710 drop shadow 1.18:1
+MOSS     72E23E sunlit garden grass 9.38:1
+MOSS_D   3E8E2A shaded garden grass 3.78:1
+PATH     C8E39A garden path 11.05:1
+WATER    4FA8E8 pond water 6.00:1
+STONE    8A9A8C stone and arch 5.25:1
+BARK     8A5A3A stump and wood 2.67:1
+NIGHT    1A2230 night sky shift 1.03:1
+LIGHT    FFF8DD sparkle and highlight 14.61:1

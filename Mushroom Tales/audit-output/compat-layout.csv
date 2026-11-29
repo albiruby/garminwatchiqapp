@@ -1,0 +1,7 @@
+screen,failing_rects,failing_count,total_rects
+390x390,,0,26
+360x360,forest-ep;forest-scene;dock-dex;dock-menu;dock-dex2;dock-menu2;menu;card;onboard;onboard-btn;encounter-cta;dex-detail;dex-prev;dex-view;dex-next,15,26
+416x416,card,1,26
+454x454,card,1,26
+260x260,forest-ep;forest-scene;dock-dex;dock-find;dock-menu;dock-dex2;dock-find2;dock-menu2;menu;card;onboard;onboard-btn;close;encounter-cta;bush-r;pick-l;pick-r;dex-grid;dex-detail;dex-prev;dex-view;dex-next;dex-btn-a;dex-btn-b,24,26
+218x218,forest-ep;forest-scene;dock-dex;dock-find;dock-menu;dock-dex2;dock-find2;dock-menu2;menu;card;onboard;onboard-btn;close;encounter-cta;bush-r;pick-l;pick-r;dex-grid;dex-detail;dex-prev;dex-view;dex-next;dex-btn-a;dex-btn-b,24,26

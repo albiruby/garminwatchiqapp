@@ -1,0 +1,12 @@
+# Connect IQ build output
+bin/
+gen/
+*.prg
+*.prg.debug.xml
+*.iq
+*.debug.xml
+*.mir
+*.mbc
+*.mcgen
+preview.prg
+run-out.txt

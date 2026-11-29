@@ -1,0 +1,21 @@
+device,exit,bytes,warnings,errors,sec,tail
+instinct3amoled45mm,0,314076,1,0,4.6,BUILD SUCCESSFUL | WARNING: instinct3amoled45mm: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'instinct3amoled45mm' (60x60). The image will be scaled to the target size.
+marq2,0,305228,1,0,4.6,BUILD SUCCESSFUL | WARNING: marq2: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'marq2' (60x60). The image will be scaled to the target size.
+fr70,0,309100,0,0,4.5,BUILD SUCCESSFUL
+fr170,0,304460,0,0,4.4,BUILD SUCCESSFUL
+vivoactive6,0,304460,0,0,4.5,BUILD SUCCESSFUL
+vivoactive5,0,312684,1,0,4.4,BUILD SUCCESSFUL | WARNING: vivoactive5: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'vivoactive5' (56x56). The image will be scaled to the target size.
+marq2aviator,0,305228,1,0,4.5,BUILD SUCCESSFUL | WARNING: marq2aviator: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'marq2aviator' (60x60). The image will be scaled to the target size.
+epix2pro42mm,0,305228,1,0,4.6,BUILD SUCCESSFUL | WARNING: epix2pro42mm: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'epix2pro42mm' (60x60). The image will be scaled to the target size.
+fr170m,0,304460,0,0,4.5,BUILD SUCCESSFUL
+instinctcrossoveramoled,0,301196,1,0,4.5,BUILD SUCCESSFUL | WARNING: instinctcrossoveramoled: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'instinctcrossoveramoled' (38x38). The image will be scaled to the target size.
+venu3s,0,308748,1,0,4.6,BUILD SUCCESSFUL | WARNING: venu3s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'venu3s' (70x70). The image will be scaled to the target size.
+fr57042mm,0,304460,0,0,4.3,BUILD SUCCESSFUL
+venu441mm,0,304460,0,0,4.4,BUILD SUCCESSFUL
+fr165,0,309100,0,0,4.4,BUILD SUCCESSFUL
+fr165m,0,309100,0,0,4.4,BUILD SUCCESSFUL
+fr255s,0,304876,1,0,4.5,BUILD SUCCESSFUL | WARNING: fr255s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr255s' (40x40). The image will be scaled to the target size.
+fr255,0,304876,1,0,4.4,BUILD SUCCESSFUL | WARNING: fr255: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr255' (40x40). The image will be scaled to the target size.
+fr265s,0,305228,1,0,4.6,BUILD SUCCESSFUL | WARNING: fr265s: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr265s' (60x60). The image will be scaled to the target size.
+fr265,0,305228,1,0,4.5,BUILD SUCCESSFUL | WARNING: fr265: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'fr265' (60x60). The image will be scaled to the target size.
+venu3,0,308748,1,0,4.5,BUILD SUCCESSFUL | WARNING: venu3: The launcher icon (54x54) isn't compatible with the specified launcher icon size of the device 'venu3' (70x70). The image will be scaled to the target size.
