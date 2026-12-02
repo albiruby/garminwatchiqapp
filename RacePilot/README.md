@@ -1,4 +1,4 @@
-﻿# RacePilot
+# RacePilot
 
 Premium race-pacing data field untuk Garmin Connect IQ, target awal **Forerunner 165** (390Ã—390 AMOLED). Menampilkan lap pace, distance/time, projected finish, dan need pace.
 
@@ -36,4 +36,3 @@ Unit test ada di `sources/UnitTestRunner.mc`.
 ## Status
 
 Versi v2.2.1 menambahkan setting **Auto Pause (RacePilot)** agar freeze projection saat berhenti bisa dimatikan. Perbaikan v2.2.0 tetap ada: projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Package: `build/RacePilot-v2.2.1.iq`. Runtime unit test 23/23 PASS; hardware test dan store upload masih pending.
-

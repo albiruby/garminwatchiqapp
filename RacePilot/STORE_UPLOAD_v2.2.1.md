@@ -1,4 +1,4 @@
-﻿# RacePilot v2.2.1 - Store Upload Notes
+# RacePilot v2.2.1 - Store Upload Notes
 
 Paket: `build/RacePilot-v2.2.1.iq`
 
@@ -44,5 +44,3 @@ Fungsi: mematikan `STATE_PAUSED` internal RacePilot. Pause dari timer activity G
 - [ ] Isi What's New EN/ID
 - [ ] Screenshot store tidak perlu diubah kecuali ada perubahan visual
 - [ ] Submit review
-
-
