@@ -1,20 +1,20 @@
-# RacePilot
+﻿# RacePilot
 
-Premium race-pacing data field untuk Garmin Connect IQ, target awal **Forerunner 165** (390×390 AMOLED). Menampilkan lap pace, distance/time, projected finish, dan need pace.
+Premium race-pacing data field untuk Garmin Connect IQ, target awal **Forerunner 165** (390Ã—390 AMOLED). Menampilkan lap pace, distance/time, projected finish, dan need pace.
 
 ## Isi folder
 
-- `sources/` — engine dan logika inti (GPS, track, treadmill, state machine, confidence, prediction, layout, rendering)
-- `resources/` — strings, settings, drawables, fit contributions
-- `manifest.xml`, `monkey.jungle` — konfigurasi project Connect IQ
-- `ARCHITECTURE.md` — peta modul dan alur data
-- `ROADMAP.md`, `HARDWARE_TEST_CHECKLIST.md` — status dan rencana pengujian
-- `STORE_METADATA_DRAFT.md`, `STORE_UPLOAD_v2.2.0.md` — material publikasi store
-- `Asset Developer Portal/` — aset Developer Portal (cover, hero, screen images)
-- `SS Multi Device - CIQ Simulator/` — screenshot simulator lintas perangkat
-- `SS Redesign UI/` — HUD/redesign terbaru (hero, store shots v2.2.0, multi-device)
-- `LogoRacePilot.png` — aset branding
-- `buildandsim.bat`, `RunSimulator.bat`, `start.bat` — helper build/simulator Windows
+- `sources/` â€” engine dan logika inti (GPS, track, treadmill, state machine, confidence, prediction, layout, rendering)
+- `resources/` â€” strings, settings, drawables, fit contributions
+- `manifest.xml`, `monkey.jungle` â€” konfigurasi project Connect IQ
+- `ARCHITECTURE.md` â€” peta modul dan alur data
+- `ROADMAP.md`, `HARDWARE_TEST_CHECKLIST.md` â€” status dan rencana pengujian
+- `STORE_METADATA_DRAFT.md`, `STORE_UPLOAD_v2.2.0.md` â€” material publikasi store
+- `Asset Developer Portal/` â€” aset Developer Portal (cover, hero, screen images)
+- `SS Multi Device - CIQ Simulator/` â€” screenshot simulator lintas perangkat
+- `SS Redesign UI/` â€” HUD/redesign terbaru (hero, store shots v2.2.0, multi-device)
+- `LogoRacePilot.png` â€” aset branding
+- `buildandsim.bat`, `RunSimulator.bat`, `start.bat` â€” helper build/simulator Windows
 
 ## Galeri
 
@@ -35,4 +35,5 @@ Unit test ada di `sources/UnitTestRunner.mc`.
 
 ## Status
 
-Versi v2.2.1 menambahkan setting **Auto Pause (RacePilot)** agar freeze projection saat berhenti bisa dimatikan. Perbaikan v2.2.0 tetap ada: projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Package: `build/RacePilot-v2.2.1.iq`. Runtime test dan store upload masih pending.
+Versi v2.2.1 menambahkan setting **Auto Pause (RacePilot)** agar freeze projection saat berhenti bisa dimatikan. Perbaikan v2.2.0 tetap ada: projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Package: `build/RacePilot-v2.2.1.iq`. Runtime unit test 23/23 PASS; hardware test dan store upload masih pending.
+

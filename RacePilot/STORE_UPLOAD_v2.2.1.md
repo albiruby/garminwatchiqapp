@@ -36,11 +36,13 @@ Fungsi: mematikan `STATE_PAUSED` internal RacePilot. Pause dari timer activity G
 
 ## Upload checklist
 
-- [ ] Build `RacePilot-v2.2.1.iq`
+- [x] Build `RacePilot-v2.2.1.iq`
+- [x] Unit test 23/23 PASS
 - [ ] Test di FR165 fisik
 - [ ] Pastikan versi store sebelumnya 2.2.0
 - [ ] Upload package
 - [ ] Isi What's New EN/ID
 - [ ] Screenshot store tidak perlu diubah kecuali ada perubahan visual
 - [ ] Submit review
+
 

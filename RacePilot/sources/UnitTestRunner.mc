@@ -94,6 +94,7 @@ class UnitTestRunner {
     (:test)
     public static function testTreadmillUnit(logger as Test.Logger) as Boolean {
         var e = makeEngine(12, 5000, 30, 3, 400);
+        e.applyDisplaySettings(1, true, 0, 0, 0); // force metric; simulator may be imperial
         var snap = e.updateFromValues(3.0f, 1000.0f, 333000, Activity.TIMER_STATE_ON, null, null, null, 172, Activity.SUB_SPORT_TREADMILL);
         Test.assertMessage(snap.paceUnitStr.equals("/km"), "Treadmill unit must be /km, got " + snap.paceUnitStr);
         return true;
