@@ -1,0 +1,21 @@
+<strings>
+    <string id="AppName">Mushroom Tales</string>
+    <string id="MenuTitle">MENU</string>
+    <string id="DexTitle">MYCODEX</string>
+    <string id="QuestsTitle">MISI</string>
+    <string id="StoreTitle">TOKO</string>
+    <string id="BiomesTitle">BIOME</string>
+    <string id="SettingsTitle">SETELAN</string>
+    <string id="TaleComplete">TAMAT!</string>
+    <string id="BtnDex">DEX</string>
+    <string id="BtnMenu">MENU</string>
+    <string id="BtnBack">KEMBALI</string>
+    <string id="BtnPlant">TANAM</string>
+    <string id="BtnWater">SIRAM</string>
+    <string id="BtnHarvest">PANEN</string>
+    <string id="BtnUnlock">BUKA</string>
+    <string id="BtnBuy">BELI</string>
+    <string id="BtnUse">PAKAI</string>
+    <string id="BtnClaim">KLAIM</string>
+    <string id="BtnOk">OK</string>
+</strings>

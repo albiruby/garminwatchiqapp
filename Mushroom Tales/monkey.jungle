@@ -1,4 +1,10 @@
 project.manifest = manifest.xml
 
-# Unit tests live in test/ and are only compiled with --unit-test (:test annotation).
-base.sourcePath = source;test
+base.sourcePath = source
+base.resourcePath = resources
+
+# Indonesian resources are prepared for a later localized release but are not
+# wired to the UI yet, so v1.0.0 ships English only.
+
+# Unit tests are only compiled with --unit-test; do not exclude them here or
+# the test build would silently contain zero tests.

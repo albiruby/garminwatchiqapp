@@ -1,3 +1,0 @@
-project.manifest = manifest-compat.xml
-
-base.sourcePath = source;test

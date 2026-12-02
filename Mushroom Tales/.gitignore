@@ -8,5 +8,4 @@ gen/
 *.mir
 *.mbc
 *.mcgen
-preview.prg
-run-out.txt
+*.log

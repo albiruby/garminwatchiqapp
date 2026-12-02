@@ -10,6 +10,7 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`WatchCraft/`](WatchCraft/) | **WatchCraft** | Studio watch face + data field (web + Connect IQ) |
 | [`Batik Watchface/`](Batik%20Watchface/) | **NUSANTARA** | Batik watch faces: Kawung, Megamendung, Parang |
 | [`Fish Tank App/`](Fish%20Tank%20App/) | **FISH TANK** | Pocket aquarium device app: lari jadi koin untuk akuarium |
+| [`Mushroom Tales/`](Mushroom%20Tales/) | **MUSHROOM TALES** | 2x2 Zen Garden mushroom app: 60 spesies, 25 quest, 12 jam AMOLED |
 
 > `API-Key-Data-Fetch/` dan `WorkoutMCP/` tetap ada di lokal tapi tidak ikut repo ini.
 

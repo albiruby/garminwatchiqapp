@@ -1,5 +1,6 @@
 <fonts>
-    <font id="PixS" filename="pixs.fnt" antialias="false"/>
-    <font id="PixM" filename="pixm.fnt" antialias="false"/>
-    <font id="PixL" filename="pixl.fnt" antialias="false"/>
+    <font id="PixelifyXs" filename="pixelify_xs.fnt" />
+    <font id="PixelifySm" filename="pixelify_sm.fnt" />
+    <font id="PixelifyMd" filename="pixelify_md.fnt" />
+    <font id="PixelifyLg" filename="pixelify_lg.fnt" />
 </fonts>

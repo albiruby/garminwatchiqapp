@@ -1,3 +1,21 @@
 <strings>
     <string id="AppName">Mushroom Tales</string>
+    <string id="MenuTitle">MENU</string>
+    <string id="DexTitle">MYCODEX</string>
+    <string id="QuestsTitle">QUESTS</string>
+    <string id="StoreTitle">STORE</string>
+    <string id="BiomesTitle">BIOMES</string>
+    <string id="SettingsTitle">SETTINGS</string>
+    <string id="TaleComplete">TALE COMPLETE!</string>
+    <string id="BtnDex">DEX</string>
+    <string id="BtnMenu">MENU</string>
+    <string id="BtnBack">BACK</string>
+    <string id="BtnPlant">PLANT</string>
+    <string id="BtnWater">WATER</string>
+    <string id="BtnHarvest">HARVEST</string>
+    <string id="BtnUnlock">UNLOCK</string>
+    <string id="BtnBuy">BUY</string>
+    <string id="BtnUse">USE</string>
+    <string id="BtnClaim">CLAIM</string>
+    <string id="BtnOk">OK</string>
 </strings>

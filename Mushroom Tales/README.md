@@ -1,66 +1,69 @@
-# MUSHROOM TALES
+# MUSHROOM TALES — v1.0.0 (2x2 Zen Garden Edition)
 
-A cozy pixel-art mushroom collection game for round Garmin watches.
-Walk, run, or simply live: daily movement becomes Expedition Points, tickets
-become mushroom discoveries, and a small night garden grows around you.
+A cozy, beatable 4-bit retro pixel-art mushroom care & collection game for **Garmin Forerunner 165 / 165m** and modern round AMOLED Garmin watches.
 
-The v1.1 release keeps the **Watch-First** redesign: a dark forest, seven
-surfaces, one currency, and no level/quest/lab clutter. It runs on 60 round
-profiles from 218 x 218 MIP to 466 x 466 AMOLED.
+Plant spores in your 2x2 greenhouse pots, water them or walk/run to help them bloom, harvest 60 unique fantasy mushrooms across 5 biomes, complete 25 one-time quests, and reach **TALE COMPLETE!**.
 
-- **Platform:** Garmin Connect IQ, Monkey C, `watch-app`
-- **Devices:** 60 round profiles, 218-466 px; see [`docs/MULTI-DEVICE.md`](docs/MULTI-DEVICE.md)
-- **Style:** Night Forest pixel art, hard-edged pixel UI, generated 32x32 run sprites
-- **Offline:** no GPS, no network, no account
-- **Status:** v1.1.0, simulator verified on 218/240/260/280/360/390/416/454/466, physical device pass pending
+## Highlights
+- **Platform:** Garmin Connect IQ (`watch-app`, Monkey C, `minApiLevel="4.2.0"`).
+- **100% Offline & Privacy-First:** No GPS, no network, no account, zero intrusive manifest permissions.
+- **2x2 Zen Garden Layout:** Responsive circular safe-zone engine (`Layout.mc`) with both **touchscreen** and **physical button** navigation.
+- **Retro 4-Bit Pixel Art:** 60 quantized 32x32 transparent sprites, procedural greenhouse backdrop & text-free `(:glance)` mini-diorama (`< 8 KB` RAM), and custom Pixelify-style BMFonts.
+- **Localization:** English (`eng`) for v1.0.0. Indonesian string resources are prepared but not wired to the UI yet.
 
-## Start here
-
-| Document | Purpose |
-|---|---|
-| [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) | Pitch, pillars, scope, risks |
-| [`docs/CONTENT-BIBLE.md`](docs/CONTENT-BIBLE.md) | 60 species, biomes, lore and item canon |
-| [`docs/STYLE-BIBLE.md`](docs/STYLE-BIBLE.md) | Night Forest palette, layout, pixel rules, UI |
-| [`docs/GAME-README.md`](docs/GAME-README.md) | How to play, controls, build, file layout |
-| [`docs/RELEASE-CHECKLIST.md`](docs/RELEASE-CHECKLIST.md) | Store and device checklist |
-| [`docs/FINAL-REPORT.md`](docs/FINAL-REPORT.md) | Build, test and delivery report |
-| [`docs/MULTI-DEVICE.md`](docs/MULTI-DEVICE.md) | Device matrix, scaling rules and small-screen caches |
-| [`docs/UI-UX-AUDIT.md`](docs/UI-UX-AUDIT.md) | First UI/UX and layout audit with edge-state evidence |
-| [`docs/UI-UX-REAUDIT.md`](docs/UI-UX-REAUDIT.md) | Re-audit and repair pass with the UI/UX God workflow |
-
-## Build
-
-```powershell
-.\tools\build.ps1                 # every device in manifest.xml
-.\tools\build.ps1 -Only fr165     # one or more devices
-.\tools\build.ps1 -Test           # 22 unit tests on fr165
-.\tools\package.ps1               # signed .iq for every product
-.\tools\capture.ps1 -Device fr265s
+## Project Structure
+```text
+mushroom-tales-v1.0.0/
+  manifest.xml                  # Connect IQ manifest (12 round AMOLED targets)
+  monkey.jungle                 # Build & localization config
+  source/
+    MushroomTalesApp.mc         # AppBase lifecycle + Glance entry
+    core/                       # GameState, ActivityEngine, SaveManager (CRC + backup)
+    data/                       # SpeciesData (60 species), GameConfig (balancing & 25 quests)
+    glance/                     # GardenGlanceView (procedural text-free diorama)
+    render/                     # SpriteLoader (lazy RAM-safe bitmap cache)
+    ui/                         # Theme, Layout, PixelWidgets + all 9 views & delegates
+    tests/                      # Toybox.Test unit tests (6 core tests)
+  resources/
+    drawables/                  # 60 quantized 4-bit PNG sprites + 60x60 & 80x80 launcher icons
+    fonts/                      # 4 Pixelify BMFont sizes (.fnt + .png)
+    strings/                    # English strings
+  localization/ind/strings/     # Indonesian draft strings (not wired yet)
+  fonts/OFL.txt                 # Pixelify Sans license
+  store/                        # Ready-to-upload Connect IQ Store kit (512x512, 1440x720, 9x 390x390)
+  tools/                        # build.ps1 (Windows) & build.sh (macOS/Linux)
 ```
 
-## Quick facts
+## Build, Test & Export (.iq)
 
-- 7 surfaces: Forest, Encounter, Field Note, MycoDex, Gear & Decor, Biomes, Settings;
-  menu and specimen detail are overlays
-- 5 biomes, 60 species (50 launch, 10 hidden), 12 species per biome
-- 2 encounter types (Quick Find, Pick 1 of 3) plus an 8% Rare modifier
-- Coins are the only currency; no XP, levels, quests, achievements or Spore Lab
-- 4 gear items, 20 auto-placed garden decorations
-- 10 current screenshots in `docs/screens/`
-- 60 buildable device profiles, 0 build warnings, 22 unit tests
+### Windows (PowerShell)
+```powershell
+# Compile every product in manifest.xml
+.\tools\build.ps1 -All
 
-## Sprites
+# Compile one device
+.\tools\build.ps1 -Device fr165
 
-Mushroom art is generated, not sliced from runtime PNGs. `tools/gen-sprites.py`
-reads the 128x128 masters, takes a clean 32x32 nearest-neighbour sample, snaps
-the pixels to one shared 64-colour palette, normalises the baseline and writes
-`source/data/SpriteRuns.mc`. The renderer scales the same run data at 2x, 3x and
-4x, so the game needs no per-species bitmap resources. The Pick 1 of 3 bushes
-are generated the same way in `source/render/BushRuns.mc`. Panels, buttons,
-chips and cards use pixel chamfers, and the garden uses stepped pixel ellipses.
-No anti-aliased rounded primitives are shipped.
+# Build the unit-test PRG (and run it if the simulator is already open)
+.\tools\build.ps1 -Device fr165 -Test
+
+# Export signed .iq package for Garmin Connect IQ Store
+.\tools\build.ps1 -ExportIq
+```
+
+If Windows blocks the script, run PowerShell with `-ExecutionPolicy Bypass`.
+The default signing key is `%USERPROFILE%\.Garmin\ConnectIQ\developer_key.der`.
+
+### macOS / Linux
+```bash
+bash tools/build.sh fr165
+bash tools/build.sh fr165 --test
+bash tools/build.sh fr165 --export
+```
 
 ## Credits
+Font: Pixelify Sans by Stefie Justprince, SIL Open Font License 1.1
+(see [`fonts/OFL.txt`](fonts/OFL.txt)).
 
-Font: Pixelify Sans by Stefie Justprince, SIL Open Font License 1.1.
-All mushrooms are fictional. Never use this game to identify, pick or eat a real mushroom.
+## Disclaimer
+All 60 mushrooms are purely fictional fantasy species. Never use this game to identify, forage, or eat real mushrooms.
