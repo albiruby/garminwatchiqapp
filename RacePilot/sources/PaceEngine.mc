@@ -158,6 +158,10 @@ class PaceEngine {
         }
     }
 
+    public function setAutoPause(enabled as Boolean) as Void {
+        mStateMachine.setAutoPauseEnabled(enabled);
+    }
+
     public function onTimerLap(rawDistM as Float, elapsedSec as Float) as Void {
         mTrackEngine.onHardwareLap(rawDistM, elapsedSec);
         mTreadmillEngine.onHardwareLap(rawDistM, elapsedSec);

@@ -25,6 +25,7 @@ class RunStateMachine {
     // Auto-pause: require distance stagnation to avoid false positive on GPS speed dropout
     private var mStagnantTicks as Number = 0;
     private var mPrevTickDistM as Float = -1.0f;
+    private var mAutoPauseEnabled as Boolean = true;
 
     private const FINISHING_ZONE_RATIO as Float = 0.95f;
     private const FINISHING_ZONE_MAX_M as Float = 200.0f;
@@ -45,6 +46,14 @@ class RunStateMachine {
         mLastDistanceM = 0.0f;
         mStagnantTicks = 0;
         mPrevTickDistM = -1.0f;
+    }
+
+    public function setAutoPauseEnabled(enabled as Boolean) as Void {
+        mAutoPauseEnabled = enabled;
+        if (!enabled) {
+            mStagnantTicks = 0;
+            mPrevTickDistM = -1.0f;
+        }
     }
 
     public function getState() as RPState {
@@ -111,7 +120,7 @@ class RunStateMachine {
             return mState;
         }
 
-        if (effectiveDistM > 30.0f && currentSpeedMps < AUTO_PAUSE_SPEED_MPS) {
+        if (mAutoPauseEnabled && effectiveDistM > 30.0f && currentSpeedMps < AUTO_PAUSE_SPEED_MPS) {
             // Require distance stagnation before declaring auto-pause.
             // Prevents false pause when GPS speed momentarily drops to 0
             // but distance is still increasing.

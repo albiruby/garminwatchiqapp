@@ -6,6 +6,7 @@
     <property id="TreadmillCalib" type="number">100</property>
     <property id="TrackLapLen" type="number">400</property>
     <property id="PaceSmoothing" type="number">50</property>
+    <property id="AutoPause" type="boolean">true</property>
     <property id="DebugMode" type="boolean">false</property>
     <property id="Units" type="number">0</property>
     <property id="Alerts" type="boolean">true</property>

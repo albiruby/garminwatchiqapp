@@ -35,4 +35,4 @@ Unit test ada di `sources/UnitTestRunner.mc`.
 
 ## Status
 
-Versi v2.2.0 memiliki perbaikan projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Store assets sudah disiapkan.
+Versi v2.2.1 menambahkan setting **Auto Pause (RacePilot)** agar freeze projection saat berhenti bisa dimatikan. Perbaikan v2.2.0 tetap ada: projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Package: `build/RacePilot-v2.2.1.iq`. Runtime test dan store upload masih pending.

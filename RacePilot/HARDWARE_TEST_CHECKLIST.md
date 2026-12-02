@@ -1,4 +1,4 @@
-# RacePilot v2.1.0 — Hardware Test Checklist (FR165)
+# RacePilot v2.2.1 - Hardware Test Checklist (FR165)
 
 > **Tujuan:** Validasi runtime di jam fisik sebelum submit Connect IQ Store.
 > Simulator tidak bisa memvalidasi sensor GPS/speed asli, jadi checklist ini wajib.
@@ -131,6 +131,20 @@
 | V3 | Semua label tidak terpotong bezel | `LAP PACE`, `NEED PACE` utuh | | ☐ |
 | V4 | Header treadmill/track tidak kepotong | Utuh | | ☐ |
 | V5 | Cek unit `/km` vs `/400m` konsisten | Sesuai mode | | ☐ |
+
+---
+
+## 8. Auto Pause (v2.2.1)
+
+| Test | Langkah | Expected | Actual | Pass? |
+|------|---------|----------|--------|-------|
+| AP1 | Buka Settings RacePilot | `Auto Pause (RacePilot)` muncul, default ON | | |
+| AP2 | Activity auto pause OFF, RacePilot auto pause OFF, berhenti 10 detik | Tidak muncul `AUTO PAUSE`, proyeksi tidak freeze | | |
+| AP3 | RacePilot auto pause ON, berhenti 10 detik | Muncul `AUTO PAUSE` setelah sekitar 3 detik | | |
+| AP4 | Setelah AP3, mulai bergerak lagi | Kembali ke `RACING`, proyeksi jalan | | |
+| AP5 | Activity auto pause ON | Muncul `PAUSED`, terlepas dari setting RacePilot | | |
+| AP6 | Ubah toggle saat aktivitas berjalan | Setting sync, tidak ada state pause lama | | |
+| AP7 | Outdoor, Track, Treadmill | Perilaku AP2/AP3 sama | | |
 
 ---
 

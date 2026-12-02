@@ -1,8 +1,8 @@
-# RacePilot — Roadmap
+# RacePilot â€” Roadmap
 
 > Dokumen ini melacak rencana update RacePilot agar tidak terlupa.
-> **Versi terakhir:** v2.1.0 (multi-device, 71 device)
-> **Status rilis:** Re-release sebagai app BARU (App ID `01d6a798-591e-4be2-bfdf-5469e2dc9651`), pending review Garmin (±3 hari).
+> **Versi terakhir:** v2.2.1 (multi-device, 71 device)
+> **Status rilis:** v2.2.1 auto-pause patch, package siap; hardware test dan store upload pending.
 
 ---
 
@@ -18,70 +18,89 @@
 
 ---
 
-## v2.2 — "Polish & Fundamentals"  *(dikerjakan 15 Nov 2026 — diverifikasi simulator + 15 unit test)*
+## v2.2 â€” "Polish & Fundamentals"  *(dikerjakan 15 Nov 2026 â€” diverifikasi simulator + 15 unit test)*
 
 > Tanpa permission baru kecuali FitContributor (deklarasi manifest). Risiko rendah, dampak user besar.
 
 | Fitur | Value | Status |
 |-------|-------|--------|
-| Metric/Imperial units | Setting Units: Auto/Metric/Imperial; pace & dist otomatis | ✅ |
-| Pilihan layout Standard / Focus | Setting LayoutMode; Focus = pace besar + dist/time sebaris | ✅ |
-| Theme + warna aksen | Setting Theme (Dark/HighContrast) + Accent (5 warna) | ✅ |
-| Alerts getar off-target | Vibrate saat behind >5 detik, throttle 30 detik, bisa dimatikan | ✅ |
-| FIT custom fields (projFinish, aheadBehind, needPace) | Direkam per detik, bisa dianalisa di Garmin Connect | ✅ |
-| Debug overlay lengkap (engine + GPS quality + conf/rej/lock) | Strip bawah, kode pendek, auto-resize dari tinggi font | ✅ |
+| Metric/Imperial units | Setting Units: Auto/Metric/Imperial; pace & dist otomatis | âœ… |
+| Pilihan layout Standard / Focus | Setting LayoutMode; Focus = pace besar + dist/time sebaris | âœ… |
+| Theme + warna aksen | Setting Theme (Dark/HighContrast) + Accent (5 warna) | âœ… |
+| Alerts getar off-target | Vibrate saat behind >5 detik, throttle 30 detik, bisa dimatikan | âœ… |
+| FIT custom fields (projFinish, aheadBehind, needPace) | Direkam per detik, bisa dianalisa di Garmin Connect | âœ… |
+| Debug overlay lengkap (engine + GPS quality + conf/rej/lock) | Strip bawah, kode pendek, auto-resize dari tinggi font | âœ… |
 
-**Effort:** rendah–sedang
+**Effort:** rendahâ€“sedang
 
 ---
 
-## v2.3 — "Accuracy Upgrade"
+## v2.2.1 - "Auto Pause Toggle"  (2 Dec 2026)
+
+> Patch dari review user: auto pause internal RacePilot tidak bisa dimatikan dan berbeda dari auto pause activity Garmin.
+
+| Item | Status |
+|---|---|
+| Setting `Auto Pause (RacePilot)` default on | Implemented |
+| Plumbing setting ke `RunStateMachine` | Implemented |
+| Watch timer pause tetap `MANUAL_PAUSED` | Implemented |
+| Unit test on/off/manual | Added, compile OK |
+| Package `build/RacePilot-v2.2.1.iq` | Built, 85 PRG |
+| Runtime unit test | Pending, simulator busy |
+| Hardware test | Pending |
+| Store upload | Pending |
+
+Catatan: setting ini hanya mematikan stop detection internal RacePilot. Auto pause activity Garmin tetap berlaku.
+
+---
+
+## v2.3 â€” "Accuracy Upgrade"
 
 | Fitur | Catatan | Status |
 |-------|---------|--------|
-| GAP (Minetti cost model) | Pace disesuaikan tanjakan/turunan (butuh barometer) | ⬜ |
-| Late-race fade model | Proyeksi menyesuaikan kelelahan (marathon) | ⬜ |
-| Negative / Positive split strategy | Target pace per segmen | ⬜ |
-| Interval/workout awareness | `getCurrentWorkoutStep()` → auto target per step | ⬜ |
-| Lane-aware track length (lane 1–8) | Lap efektif lebih akurat | ⬜ |
-| Auto-calibrate treadmill | Kalibrasi otomatis dari beberapa run | ⬜ |
-| typecheck 3 + unit test expansion | Kualitas kode | ⬜ |
+| GAP (Minetti cost model) | Pace disesuaikan tanjakan/turunan (butuh barometer) | â¬œ |
+| Late-race fade model | Proyeksi menyesuaikan kelelahan (marathon) | â¬œ |
+| Negative / Positive split strategy | Target pace per segmen | â¬œ |
+| Interval/workout awareness | `getCurrentWorkoutStep()` â†’ auto target per step | â¬œ |
+| Lane-aware track length (lane 1â€“8) | Lap efektif lebih akurat | â¬œ |
+| Auto-calibrate treadmill | Kalibrasi otomatis dari beberapa run | â¬œ |
+| typecheck 3 + unit test expansion | Kualitas kode | â¬œ |
 
 **Effort:** sedang
 
 ---
 
-## v2.4 — "Expansion"
+## v2.4 â€” "Expansion"
 
 | Fitur | Permission/Catatan | Status |
 |-------|--------------------|--------|
-| Cycling/Edge power pacing | `info.currentPower` (butuh power meter) | ⬜ |
-| HR-based suggestion / cardiac drift | `UserProfile` ✅ sudah ada | ⬜ |
-| Touch page cycling | Device touch (tombol fisik terbatas) | ⬜ |
-| Localization (ID/DE/FR/ES/JP) | Resource strings | ⬜ |
-| Instinct 1-bit support (32KB/monokrom) | Optimasi memori berat (opsional) | ⬜ |
+| Cycling/Edge power pacing | `info.currentPower` (butuh power meter) | â¬œ |
+| HR-based suggestion / cardiac drift | `UserProfile` âœ… sudah ada | â¬œ |
+| Touch page cycling | Device touch (tombol fisik terbatas) | â¬œ |
+| Localization (ID/DE/FR/ES/JP) | Resource strings | â¬œ |
+| Instinct 1-bit support (32KB/monokrom) | Optimasi memori berat (opsional) | â¬œ |
 
-**Effort:** sedang–besar
+**Effort:** sedangâ€“besar
 
 ---
 
-## v3.0 — "Platform / Big Bets"
+## v3.0 â€” "Platform / Big Bets"
 
 | Fitur | Catatan | Status |
 |-------|---------|--------|
-| Weather-adjusted pacing | Permission **Weather** + HP tersambung | ⬜ |
-| Course-aware strategy | Investigasi API course (kemungkinan terbatas di data field) | ⬜ |
-| Companion glance/widget | Tipe app **terpisah** (app kedua) | ⬜ |
-| Optional cloud analytics | Butuh `Communications` + privacy policy | ⬜ |
-| Advanced telemetry dashboard | Tuning berbasis data lapangan | ⬜ |
+| Weather-adjusted pacing | Permission **Weather** + HP tersambung | â¬œ |
+| Course-aware strategy | Investigasi API course (kemungkinan terbatas di data field) | â¬œ |
+| Companion glance/widget | Tipe app **terpisah** (app kedua) | â¬œ |
+| Optional cloud analytics | Butuh `Communications` + privacy policy | â¬œ |
+| Advanced telemetry dashboard | Tuning berbasis data lapangan | â¬œ |
 
-**Effort:** besar · butuh review Garmin untuk permission/network
+**Effort:** besar Â· butuh review Garmin untuk permission/network
 
 ---
 
 ## R&D / Investigasi (belum masuk versi)
 
-- [ ] Course elevation profile — cek apakah API navigasi bisa diakses data field
+- [ ] Course elevation profile â€” cek apakah API navigasi bisa diakses data field
 - [ ] Multi-source sensor fusion (footpod + GPS) untuk hybrid indoor/outdoor
 - [ ] Fatigue/power model untuk ultra & trail
 - [ ] A/B tuning confidence thresholds via telemetry internal
@@ -92,16 +111,16 @@
 
 ### Tanpa permission tambahan (aman di data field)
 - Units, layout, theme (render)
-- GAP (altitude — butuh hardware barometer, bukan permission)
+- GAP (altitude â€” butuh hardware barometer, bukan permission)
 - Lane-aware, treadmill calib, fade model, split strategy (math)
 - FIT custom fields (`FitContributor`, limit 255 byte/message)
 - Alerts (`Attention` + `DataFieldAlert`)
 - Baca HR (`info.currentHeartRate`)
 
 ### Butuh permission tambahan
-- HR zones / max HR → **UserProfile** (sudah ada)
-- Weather → **Weather** (belum; butuh HP + dukungan device)
-- Network → **Communications** (data field umumnya tidak boleh network)
+- HR zones / max HR â†’ **UserProfile** (sudah ada)
+- Weather â†’ **Weather** (belum; butuh HP + dukungan device)
+- Network â†’ **Communications** (data field umumnya tidak boleh network)
 
 ### Terbatas / tidak ideal di data field
 - Course elevation profile (API navigasi tidak penuh diekspos)
@@ -117,8 +136,8 @@
 
 ## Prinsip Tiap Rilis
 
-1. Tidak merusak yang stabil — regression test terus ditambah (mulai 15).
-2. Permission minimal — tambah hanya bila perlu + alasan jelas.
+1. Tidak merusak yang stabil â€” regression test terus ditambah (mulai 15).
+2. Permission minimal â€” tambah hanya bila perlu + alasan jelas.
 3. Uji multi-device minimal 4 family: AMOLED, MIP, Edge, Instinct.
 4. Store metadata rapi tiap rilis (What's New akurat).
 5. Build: zero warning, `-O2`, package multi-device.
@@ -129,12 +148,12 @@
 
 ```
 v2.1.1 (hotfix bila ada feedback lapangan)
-   └─ bug dari user
+   â””â”€ bug dari user
 
-v2.2  → units, layout, theme, alerts, FIT fields, debug
-v2.3  → GAP, fade model, split strategy, interval, lane, treadmill calib
-v2.4  → cycling power, HR drift, touch pages, i18n, Instinct 1-bit
-v3.0  → weather, glance, cloud (opsional)
+v2.2  â†’ units, layout, theme, alerts, FIT fields, debug
+v2.3  â†’ GAP, fade model, split strategy, interval, lane, treadmill calib
+v2.4  â†’ cycling power, HR drift, touch pages, i18n, Instinct 1-bit
+v3.0  â†’ weather, glance, cloud (opsional)
 ```
 
 ---
@@ -142,7 +161,7 @@ v3.0  → weather, glance, cloud (opsional)
 ## Ide dari Feedback / Referensi (backlog)
 
 - Tambah opsi Track Length 250m & 500m ke Settings Guide (sudah ada di implementasi)
-- Samakan Settings Guide: ganti "Pace Response: Auto" → "Pace Smoothing: 50 (Balanced)"
+- Samakan Settings Guide: ganti "Pace Response: Auto" â†’ "Pace Smoothing: 50 (Balanced)"
 - Debug Mode: tampilkan active engine + GPS quality (sesuai guide)
 - Screenshot store dengan data nyata (simulasi lari), bukan placeholder `0.00`
 

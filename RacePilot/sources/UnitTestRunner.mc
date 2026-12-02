@@ -178,6 +178,47 @@ class UnitTestRunner {
         return true;
     }
 
+    // Auto-pause stays enabled by default and freezes after 3 stagnant ticks
+    (:test)
+    public static function testAutoPauseEnabled(logger as Test.Logger) as Boolean {
+        var e = makeEngine(8, 5000, 25, 1, 400);
+        e.updateFromValues(3.3333f, 100.0f, 30000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        var snap = e.updateFromValues(3.3333f, 100.0f, 31000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 32000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 33000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 34000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        Test.assertMessage(snap.state == STATE_PAUSED, "Enabled auto-pause must enter STATE_PAUSED");
+        Test.assertMessage(snap.freezeProjections, "Enabled auto-pause must freeze projections");
+        return true;
+    }
+
+    // Setting AutoPause off must not enter the internal pause state
+    (:test)
+    public static function testAutoPauseDisabled(logger as Test.Logger) as Boolean {
+        var e = makeEngine(8, 5000, 25, 1, 400);
+        e.setAutoPause(false);
+        e.updateFromValues(3.3333f, 100.0f, 30000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        var snap = e.updateFromValues(3.3333f, 100.0f, 31000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 32000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 33000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        snap = e.updateFromValues(0.0f, 100.0f, 34000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        Test.assertMessage(snap.state != STATE_PAUSED, "Disabled auto-pause must NOT enter STATE_PAUSED");
+        Test.assertMessage(!snap.freezeProjections, "Disabled auto-pause must NOT freeze projections");
+        return true;
+    }
+
+    // Watch timer pause still wins even when RacePilot auto-pause is off
+    (:test)
+    public static function testManualPauseWithAutoPauseDisabled(logger as Test.Logger) as Boolean {
+        var e = makeEngine(8, 5000, 25, 1, 400);
+        e.setAutoPause(false);
+        e.updateFromValues(3.3333f, 100.0f, 30000, Activity.TIMER_STATE_ON, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        var snap = e.updateFromValues(0.0f, 100.0f, 31000, Activity.TIMER_STATE_PAUSED, Position.QUALITY_GOOD, 0.0f, 10.0f, 175, null);
+        Test.assertMessage(snap.state == STATE_MANUAL_PAUSED, "Watch timer pause must still be MANUAL_PAUSED");
+        Test.assertMessage(snap.freezeProjections, "Watch timer pause must still freeze projections");
+        return true;
+    }
+
     // =========================================================================
     // SETTINGS VALIDATION
     // =========================================================================

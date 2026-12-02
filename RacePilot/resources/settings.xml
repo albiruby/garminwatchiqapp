@@ -79,6 +79,9 @@
         <setting propertyKey="@Properties.PaceSmoothing" title="@Strings.SmoothingTitle">
             <settingConfig type="numeric" min="0" max="100"/>
         </setting>
+        <setting propertyKey="@Properties.AutoPause" title="@Strings.AutoPauseTitle">
+            <settingConfig type="boolean"/>
+        </setting>
         <setting propertyKey="@Properties.DebugMode" title="@Strings.DebugTitle">
             <settingConfig type="boolean"/>
         </setting>

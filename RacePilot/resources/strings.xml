@@ -8,6 +8,7 @@
     <string id="CalibTitle">Treadmill Calibration (x100)</string>
     <string id="TrackLenTitle">Track Length</string>
     <string id="SmoothingTitle">Pace Smoothing</string>
+    <string id="AutoPauseTitle">Auto Pause (RacePilot)</string>
     <string id="DebugTitle">Debug Mode</string>
 
     <string id="RunAuto">Auto Detect</string>

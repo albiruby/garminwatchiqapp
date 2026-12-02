@@ -37,6 +37,7 @@ class RacePilotApp extends Application.AppBase {
         var trackLapLen = getSafeNumberProperty("TrackLapLen", 400);
         var paceSmoothing = getSafeNumberProperty("PaceSmoothing", 50);
         var debugMode = getSafeBooleanProperty("DebugMode", false);
+        var autoPause = getSafeBooleanProperty("AutoPause", true);
 
         mEngine.applySettings(
             racePrefs,
@@ -48,6 +49,7 @@ class RacePilotApp extends Application.AppBase {
             paceSmoothing,
             debugMode
         );
+        mEngine.setAutoPause(autoPause);
 
         var units = getSafeNumberProperty("Units", 0);
         var alerts = getSafeBooleanProperty("Alerts", true);
