@@ -3,7 +3,7 @@ REM SDK dibaca dari current-sdk.cfg supaya tidak rusak saat SDK upgrade
 set "SDK="
 set /p SDK=<"%APPDATA%\Garmin\ConnectIQ\current-sdk.cfg"
 if not defined SDK (echo SDK config tidak ditemukan & pause & exit /b 1)
-set PRG=D:\Garmin\RacePilot\build\RacePilot.prg
+set PRG=D:\Garmin\RacePilot\bin\RacePilot.prg
 set DEVICE=fr165
 
 echo Building...
@@ -16,3 +16,4 @@ if errorlevel 1 (
 
 echo Build successful! Loading in simulator...
 "%SDK%\bin\monkeydo.bat" "%PRG%" %DEVICE%
+

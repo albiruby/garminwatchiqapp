@@ -5,7 +5,7 @@ echo  RacePilot - Starting Simulator
 echo ==========================================
 
 set /p SDK=<"%APPDATA%\Garmin\ConnectIQ\current-sdk.cfg"
-set PRG=D:\Garmin\RacePilot\build\RacePilot.prg
+set PRG=D:\Garmin\RacePilot\bin\RacePilot.prg
 set DEVICE=fr165
 
 echo [1/3] Killing old processes...
@@ -27,3 +27,4 @@ echo  RacePilot loaded! Check simulator window.
 echo  Click START (top right) to begin activity.
 echo ==========================================
 pause
+

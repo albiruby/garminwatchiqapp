@@ -1,6 +1,4 @@
-build/
-_backup/
-.playwright-mcp/
+﻿bin/
 *.prg
 *.prg.debug.xml
 *.iq

@@ -1,6 +1,6 @@
-# RacePilot v2.2.2 - Store Upload Notes
+﻿# RacePilot v2.2.2 - Store Upload Notes
 
-Paket: `build/RacePilot-v2.2.2.iq`
+Paket: `bin/RacePilot-v2.2.2.iq`
 
 Gunakan title, description, dan screenshot dari `STORE_UPLOAD_v2.2.0.md`. Ganti package dan What's New.
 
@@ -40,3 +40,4 @@ v2.2.2
 - [ ] Upload package
 - [ ] Isi What's New EN/ID
 - [ ] Submit review
+

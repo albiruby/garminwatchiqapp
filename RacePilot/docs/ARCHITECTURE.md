@@ -1,11 +1,11 @@
-# RacePilot Architecture
+﻿# RacePilot Architecture
 
 ## Overview
 RacePilot is a premium race-pacing data field for Garmin Connect IQ, targeting FR165 (390x390 round AMOLED). It provides 4 real-time metrics: Lap Pace, Distance/Time, Projected Finish, and Need Pace.
 
 ## File Structure
 ```
-sources/
+source/
   PaceEngine.mc        - Unified orchestrator, routes to sub-engines
   GPSEngine.mc         - Outdoor GPS pace with recovery, corner+, grade
   TrackEngine.mc       - Track Run (400m laps, lap blending, prediction)
@@ -88,3 +88,4 @@ Weighted combination:
 - Frame hash comparison (skip unchanged frames)
 - Telemetry only when enabled
 - Debug logger only when debugMode=true
+
