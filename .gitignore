@@ -38,6 +38,9 @@ gen/
 *.prg.debug.xml
 *.iq
 *.debug.xml
+
+# Release bundles whose assets are already committed under docs/store
+*-Store-Images.zip
 *.mir
 *.mcgen
 *.mbc

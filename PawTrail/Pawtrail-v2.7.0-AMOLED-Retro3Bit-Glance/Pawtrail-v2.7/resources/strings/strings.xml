@@ -1,0 +1,108 @@
+<strings>
+    <string id="AppName">Pawtrail</string>
+    <string id="AppSubtitle">Cozy Cat Sanctuary</string>
+
+    <!-- Dock & Main Interactions -->
+    <string id="DockFeed">Feed</string>
+    <string id="DockGroom">Groom</string>
+    <string id="DockPlay">Play</string>
+    <string id="DockMenu">Menu</string>
+
+    <!-- Toasts & Feedback -->
+    <string id="ToastAllGroomed">All groomed!</string>
+    <string id="ToastFurTidy">Fur &amp; room tidy!</string>
+    <string id="ToastBowlPlaced">Bowl placed!</string>
+    <string id="ToastBowlFull">Bowl already out!</string>
+    <string id="ToastNoCoins">Not enough coins!</string>
+    <string id="ToastYarnTossed">Yarn ball tossed!</string>
+    <string id="ToastLaserOn">Laser dot active!</string>
+    <string id="ToastPetPurr">Purr~ Happy cat!</string>
+    <string id="ToastSaved">Progress saved!</string>
+    <string id="ToastBoxOpened">New cat adopted!</string>
+    <string id="ToastBoxBought">Adoption box ready!</string>
+    <string id="ToastBoxFull">All 4 carrier slots full!</string>
+    <string id="ToastEvolved">Cat evolved!</string>
+    <string id="ToastBred">New kitten born!</string>
+    <string id="ToastClaimed">Reward claimed!</string>
+    <string id="ToastEquipped">Applied to room!</string>
+
+    <!-- Play Mode Picker -->
+    <string id="PlayTitle">Play With Cats</string>
+    <string id="PlayYarn">Toss Yarn Ball</string>
+    <string id="PlayYarnSub">Bouncy floor yarn chase</string>
+    <string id="PlayLaser">Red Laser Dot</string>
+    <string id="PlayLaserSub">Erratic floor &amp; wall pounce</string>
+    <string id="PlayStop">Put Toys Away</string>
+    <string id="PlayStopSub">Clear active toys</string>
+
+    <!-- 12 Main Menus -->
+    <string id="MenuHubTitle">Pawtrail Menu</string>
+    <string id="MenuHabitats">1. Habitats (5)</string>
+    <string id="MenuCatDex">2. CatDex (36)</string>
+    <string id="MenuAdopt">3. Adopt &amp; Boxes</string>
+    <string id="MenuMiniGames">4. Mini-Games (3)</string>
+    <string id="MenuBuild">5. Build Mode</string>
+    <string id="MenuQuests">6. Quests</string>
+    <string id="MenuTrophies">7. Trophies (33)</string>
+    <string id="MenuLeague">8. Paw League</string>
+    <string id="MenuEvents">9. Yearly Events</string>
+    <string id="MenuBreed">10. Breed &amp; Evolve</string>
+    <string id="MenuRaceDay">11. Race Day</string>
+    <string id="MenuSettings">12. Activity &amp; Setup</string>
+
+    <!-- Habitats -->
+    <string id="HabLiving">Living Room</string>
+    <string id="HabSunroom">Sunroom</string>
+    <string id="HabAttic">Mystic Attic</string>
+    <string id="HabCabin">Snowy Cabin</string>
+    <string id="HabRooftop">Night Rooftop</string>
+
+    <!-- Food Types -->
+    <string id="FoodKibble">Kibble (Free)</string>
+    <string id="FoodTuna">Tuna (15c)</string>
+    <string id="FoodSalmon">Salmon (35c)</string>
+
+    <!-- Mini-Games -->
+    <string id="GameYarnPop">Yarn Pop</string>
+    <string id="GameYarnPopSub">Tap on target ring!</string>
+    <string id="GameBoxHunt">Box Hunt</string>
+    <string id="GameBoxHuntSub">Find the hiding cat!</string>
+    <string id="GameZoomies">Zoomies Race</string>
+    <string id="GameZoomiesSub">Tap fast to sprint!</string>
+    <string id="GameTapGo">TAP / ENTER</string>
+    <string id="GameScore">Score</string>
+    <string id="GameDone">Finished!</string>
+
+    <!-- Build Mode -->
+    <string id="BuildFurniture">Furniture (16)</string>
+    <string id="BuildThemes">Room Themes (6)</string>
+    <string id="BuildStyles">Art Styles (3)</string>
+
+    <!-- Activity & Glance -->
+    <string id="ActSteps">Steps Today</string>
+    <string id="ActRun">Run (7d)</string>
+    <string id="ActStrength">Strength (7d)</string>
+    <string id="ActSyncNow">Sync Activity Now</string>
+    <string id="GlanceTitle">PAWTRAIL</string>
+    <string id="GlanceHappy">Happy</string>
+    <string id="GlanceFed">Fed</string>
+    <string id="StageKitten">Kitten</string>
+    <string id="StageYoung">Young</string>
+    <string id="StageAdult">Adult</string>
+    <string id="StatusActive">Active</string>
+    <string id="StatusLocked">Locked</string>
+    <string id="StatusReady">READY! Tap to Open</string>
+    <string id="StatusClaim">Claim</string>
+    <string id="StatusClaimed">Claimed</string>
+
+    <!-- v2.8 Events, Holidays & Personal Milestones -->
+    <string id="EvSettingLbl">Seasonal Events</string>
+    <string id="EvModeAll">All Events</string>
+    <string id="EvModeCatOnly">Cat Days Only</string>
+    <string id="EvModeOff">Off</string>
+    <string id="EvNoneTitle">No Major Event Today</string>
+    <string id="EvQuestProg">Event Quest:</string>
+    <string id="EvClaimSub">CLAIM +80c +3cn +1b</string>
+    <string id="ToastEventClaimed">Event reward claimed!</string>
+    <string id="ToastStepGoal">Step Goal Reached! 2x!</string>
+</strings>

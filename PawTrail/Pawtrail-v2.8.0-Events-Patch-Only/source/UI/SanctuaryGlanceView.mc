@@ -1,0 +1,236 @@
+import Toybox.Application.Storage;
+import Toybox.Graphics;
+import Toybox.Lang;
+import Toybox.WatchUi;
+
+// Pawtrail v2.8 Cozy Mini-Diorama Glance View (Pure 16-Bit Pixel Art, Zero Text, Zero Stats)
+// Ultra-low RAM (< 8 KB): adapts window sky tint & subtle sparkle pixel from lightweight Storage summary.
+(:glance)
+class SanctuaryGlanceView extends WatchUi.GlanceView {
+    const OUT = 0x24160E;
+
+    function initialize() {
+        GlanceView.initialize();
+    }
+
+    function onUpdate(dc as Graphics.Dc) as Void {
+        var w = dc.getWidth();
+        var h = dc.getHeight();
+
+        dc.setColor(0x000000, 0x000000);
+        dc.clear();
+
+        // Read lightweight event sky tint saved by main app (no heavy modules loaded in :glance!)
+        var skyTop = 0xFFF3B8;
+        var skyBot = 0xFFE07D;
+        var hasSparkle = false;
+        var raw = Storage.getValue("pawtrail_v2_glance");
+        if (raw != null && (raw instanceof Dictionary)) {
+            var d = raw as Dictionary;
+            var evId = d.get("evId");
+            if (evId != null && (evId instanceof Number) && (evId as Number) > 0 && (evId as Number) < 15) {
+                var sc = d.get("evSky");
+                if (sc != null && (sc instanceof Number)) {
+                    skyTop = sc as Number;
+                    skyBot = sc as Number;
+                }
+                hasSparkle = true;
+            }
+        }
+
+        var b = (h >= 112) ? 3 : 2;
+        var fw = w - (b * 4);
+        var fh = h - (b * 6);
+        if (fh > (b * 34)) { fh = b * 34; }
+        if (fh < (b * 24)) { fh = b * 24; }
+        fw = (fw / b) * b;
+        fh = (fh / b) * b;
+        var fx = b;
+        var fy = ((h - fh) / 2 / b) * b;
+
+        // Outer wooden diorama frame
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(fx + b, fy, fw - (b * 2), fh);
+        dc.fillRectangle(fx, fy + b, fw, fh - (b * 2));
+        dc.setColor(0x8C5830, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(fx + b, fy + b, fw - (b * 2), fh - (b * 2));
+
+        var ix = fx + (b * 2);
+        var iy = fy + (b * 2);
+        var iw = fw - (b * 4);
+        var ih = fh - (b * 4);
+
+        var floorH = (ih / 3 / b) * b;
+        var floorY = iy + ih - floorH;
+
+        dc.setColor(0xE6CCA0, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(ix, iy, iw, ih - floorH);
+        dc.setColor(0xD9B98A, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(ix, floorY - (b * 4), iw, b * 4);
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(ix, floorY - b, iw, b);
+
+        dc.setColor(0x9E683B, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(ix, floorY, iw, floorH);
+        dc.setColor(0x784A26, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(ix, floorY + (b * 3), iw, b);
+        if (floorH >= (b * 7)) {
+            dc.fillRectangle(ix, floorY + (b * 6), iw, b);
+        }
+
+        var cx = ix + ((iw / 2 / b) * b);
+        drawMiniWindow(dc, cx - (b * 7), iy + (b * 2), b * 14, b * 12, b, skyTop, skyBot, hasSparkle);
+        drawMiniRug(dc, cx, floorY + b, b);
+        drawMiniPlant(dc, ix + (b * 8), floorY + (b * 2), b);
+        drawMiniCatTree(dc, ix + iw - (b * 12), floorY + (b * 3), b);
+        drawSleepingOyen(dc, cx - (b * 15), floorY + (b * 4), b);
+        drawSittingTuxedo(dc, cx + (b * 12), floorY + (b * 4), b);
+    }
+
+    private function drawMiniWindow(dc as Graphics.Dc, wx as Number, wy as Number, ww as Number, wh as Number, b as Number, skyTop as Number, skyBot as Number, sparkle as Boolean) as Void {
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(wx - b, wy - b, ww + (b * 2), wh + (b * 2));
+        dc.setColor(0x8C5830, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(wx, wy, ww, wh);
+
+        var gx = wx + b;
+        var gy = wy + b;
+        var gw = ww - (b * 2);
+        var gh = wh - (b * 2);
+        dc.setColor(skyTop, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(gx, gy, gw, gh);
+        dc.setColor(skyBot, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(gx, gy + (gh / 2), gw, gh - (gh / 2));
+
+        if (sparkle) {
+            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
+            dc.fillRectangle(gx + (b * 2), gy + b, b, b);
+            dc.fillRectangle(gx + gw - (b * 3), gy + (b * 2), b, b);
+        }
+
+        dc.setColor(0x8C5830, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(gx + (gw / 2) - (b / 2), gy, b, gh);
+        dc.fillRectangle(gx, gy + (gh / 2) - (b / 2), gw, b);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(wx - (b * 2), wy + wh, ww + (b * 4), b * 2);
+        dc.setColor(0xA86E3E, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(wx - b, wy + wh, ww + (b * 2), b);
+    }
+
+    private function drawMiniRug(dc as Graphics.Dc, cx as Number, ry as Number, b as Number) as Void {
+        var widths = [12, 18, 20, 18, 12];
+        for (var i = 0; i < widths.size(); i++) {
+            var hw = (widths[i] as Number) * b / 2;
+            var py = ry + (i * b);
+            dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+            dc.fillRectangle(cx - hw - b, py, (hw + b) * 2, b);
+            dc.setColor((i == 0 || i == 4) ? 0xE8925A : 0xC95A3A, Graphics.COLOR_TRANSPARENT);
+            dc.fillRectangle(cx - hw, py, hw * 2, b);
+        }
+    }
+
+    private function drawMiniPlant(dc as Graphics.Dc, cx as Number, baseY as Number, b as Number) as Void {
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 4), baseY - (b * 10), b * 8, b * 6);
+        dc.fillRectangle(cx - (b * 2), baseY - (b * 12), b * 4, b * 2);
+        dc.setColor(0x3D8A4E, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 3), baseY - (b * 9), b * 6, b * 5);
+        dc.setColor(0x62B86A, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - b, baseY - (b * 11), b * 2, b * 4);
+        dc.fillRectangle(cx - (b * 3), baseY - (b * 8), b * 2, b * 2);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 3), baseY - (b * 4), b * 6, b * 5);
+        dc.setColor(0xC95B38, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 2), baseY - (b * 3), b * 4, b * 3);
+        dc.setColor(0xE67E53, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 2), baseY - (b * 3), b * 4, b);
+    }
+
+    private function drawMiniCatTree(dc as Graphics.Dc, cx as Number, baseY as Number, b as Number) as Void {
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 6), baseY - b, b * 12, b * 2);
+        dc.setColor(0xB58E5B, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 5), baseY - b, b * 10, b);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 5), baseY - (b * 7), b * 6, b * 6);
+        dc.setColor(0xC79F6B, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 4), baseY - (b * 6), b * 4, b * 4);
+        dc.setColor(0x3B2618, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 3), baseY - (b * 5), b * 2, b * 3);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 3), baseY - (b * 14), b * 3, b * 7);
+        dc.setColor(0xDEC095, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 2), baseY - (b * 13), b, b * 6);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 5), baseY - (b * 16), b * 7, b * 3);
+        dc.setColor(0xD1AA77, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx - (b * 4), baseY - (b * 15), b * 5, b);
+
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx + (b * 2), baseY - (b * 10), b * 3, b * 9);
+        dc.setColor(0xDEC095, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx + (b * 3), baseY - (b * 9), b, b * 8);
+        dc.setColor(OUT, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx + b, baseY - (b * 11), b * 5, b * 2);
+        dc.setColor(0xD1AA77, Graphics.COLOR_TRANSPARENT);
+        dc.fillRectangle(cx + (b * 2), baseY - (b * 10), b * 3, b);
+    }
+
+    private function drawSleepingOyen(dc as Graphics.Dc, footX as Number, footY as Number, b as Number) as Void {
+        var rows = [
+            "......00.00.",
+            "..000001010.",
+            ".01211111110",
+            "011211011140",
+            "013111100440",
+            ".0121114440.",
+            "..00000000.."
+        ];
+        var pal = [OUT, 0xEB8A34, 0xB85D19, 0xFFC067, 0xFFF2DC];
+        drawMiniSprite(dc, rows, pal, footX, footY, b);
+    }
+
+    private function drawSittingTuxedo(dc as Graphics.Dc, footX as Number, footY as Number, b as Number) as Void {
+        var rows = [
+            ".00..00..",
+            ".010010..",
+            "01111110.",
+            "01511510.",
+            "01144110.",
+            ".014410..",
+            ".0144100.",
+            "011441100",
+            "011441110",
+            "01144110.",
+            "04400440.",
+            ".000000.."
+        ];
+        var pal = [OUT, 0x262933, 0x181A22, 0x454B5E, 0xFAFBFD, 0xFFE885];
+        drawMiniSprite(dc, rows, pal, footX, footY, b);
+    }
+
+    private function drawMiniSprite(dc as Graphics.Dc, rows as Array, pal as Array, footX as Number, footY as Number, b as Number) as Void {
+        var rh = rows.size();
+        var rw = (rows[0] as String).length();
+        var leftX = footX - ((rw * b) / 2);
+        var topY = footY - (rh * b);
+
+        for (var r = 0; r < rh; r++) {
+            var chars = (rows[r] as String).toCharArray();
+            for (var c = 0; c < rw; c++) {
+                var ch = chars[c];
+                if (ch == '.') { continue; }
+                var idx = ch.toNumber() - 48;
+                if (idx >= 0 && idx < pal.size()) {
+                    dc.setColor(pal[idx] as Number, Graphics.COLOR_TRANSPARENT);
+                    dc.fillRectangle(leftX + (c * b), topY + (r * b), b, b);
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,108 @@
+<strings>
+    <string id="AppName">Pawtrail</string>
+    <string id="AppSubtitle">Sanctuary Kucing Cozy</string>
+
+    <!-- Dock & Main Interactions -->
+    <string id="DockFeed">Makan</string>
+    <string id="DockGroom">Sisir</string>
+    <string id="DockPlay">Main</string>
+    <string id="DockMenu">Menu</string>
+
+    <!-- Toasts & Feedback -->
+    <string id="ToastAllGroomed">Sudah rapi &amp; bersih!</string>
+    <string id="ToastFurTidy">Bulu &amp; ruangan rapi!</string>
+    <string id="ToastBowlPlaced">Mangkuk ditaruh!</string>
+    <string id="ToastBowlFull">Mangkuk masih ada!</string>
+    <string id="ToastNoCoins">Koin belum cukup!</string>
+    <string id="ToastYarnTossed">Bola benang dilempar!</string>
+    <string id="ToastLaserOn">Laser merah aktif!</string>
+    <string id="ToastPetPurr">Purr~ Kucing senang!</string>
+    <string id="ToastSaved">Progres tersimpan!</string>
+    <string id="ToastBoxOpened">Kucing baru diadopsi!</string>
+    <string id="ToastBoxBought">Kotak adopsi siap!</string>
+    <string id="ToastBoxFull">4 slot kotak penuh!</string>
+    <string id="ToastEvolved">Kucing berevolusi!</string>
+    <string id="ToastBred">Anak kucing lahir!</string>
+    <string id="ToastClaimed">Hadiah diklaim!</string>
+    <string id="ToastEquipped">Dipasang di ruangan!</string>
+
+    <!-- Play Mode Picker -->
+    <string id="PlayTitle">Main Bersama Kucing</string>
+    <string id="PlayYarn">Lempar Bola Benang</string>
+    <string id="PlayYarnSub">Memantul di lantai untuk dikejar</string>
+    <string id="PlayLaser">Titik Laser Merah</string>
+    <string id="PlayLaserSub">Bergerak acak di lantai &amp; dinding</string>
+    <string id="PlayStop">Simpan Mainan</string>
+    <string id="PlayStopSub">Bersihkan mainan aktif</string>
+
+    <!-- 12 Main Menus -->
+    <string id="MenuHubTitle">Menu Pawtrail</string>
+    <string id="MenuHabitats">1. Habitat (5)</string>
+    <string id="MenuCatDex">2. CatDex (36)</string>
+    <string id="MenuAdopt">3. Adopsi &amp; Kotak</string>
+    <string id="MenuMiniGames">4. Mini-Game (3)</string>
+    <string id="MenuBuild">5. Mode Build</string>
+    <string id="MenuQuests">6. Misi Harian</string>
+    <string id="MenuTrophies">7. Trofi (33)</string>
+    <string id="MenuLeague">8. Liga Paw</string>
+    <string id="MenuEvents">9. Event Tahunan</string>
+    <string id="MenuBreed">10. Kawin &amp; Evolusi</string>
+    <string id="MenuRaceDay">11. Hari Lomba</string>
+    <string id="MenuSettings">12. Aktivitas &amp; Atur</string>
+
+    <!-- Habitats -->
+    <string id="HabLiving">Ruang Tamu</string>
+    <string id="HabSunroom">Ruang Matahari</string>
+    <string id="HabAttic">Loteng Mistik</string>
+    <string id="HabCabin">Kabin Salju</string>
+    <string id="HabRooftop">Atap Malam</string>
+
+    <!-- Food Types -->
+    <string id="FoodKibble">Kibble (Gratis)</string>
+    <string id="FoodTuna">Tuna (15c)</string>
+    <string id="FoodSalmon">Salmon (35c)</string>
+
+    <!-- Mini-Games -->
+    <string id="GameYarnPop">Ketuk Benang</string>
+    <string id="GameYarnPopSub">Tap pas di lingkaran!</string>
+    <string id="GameBoxHunt">Cari Kotak</string>
+    <string id="GameBoxHuntSub">Temukan kucing sembunyi!</string>
+    <string id="GameZoomies">Balap Zoomies</string>
+    <string id="GameZoomiesSub">Tap cepat untuk lari!</string>
+    <string id="GameTapGo">TAP / ENTER</string>
+    <string id="GameScore">Skor</string>
+    <string id="GameDone">Selesai!</string>
+
+    <!-- Build Mode -->
+    <string id="BuildFurniture">Perabot (16)</string>
+    <string id="BuildThemes">Tema Ruangan (6)</string>
+    <string id="BuildStyles">Gaya Visual (3)</string>
+
+    <!-- Activity & Glance -->
+    <string id="ActSteps">Langkah Hari Ini</string>
+    <string id="ActRun">Lari (7h)</string>
+    <string id="ActStrength">Strength (7h)</string>
+    <string id="ActSyncNow">Sinkron Aktivitas</string>
+    <string id="GlanceTitle">PAWTRAIL</string>
+    <string id="GlanceHappy">Senang</string>
+    <string id="GlanceFed">Kenyang</string>
+    <string id="StageKitten">Anak</string>
+    <string id="StageYoung">Remaja</string>
+    <string id="StageAdult">Dewasa</string>
+    <string id="StatusActive">Aktif</string>
+    <string id="StatusLocked">Terkunci</string>
+    <string id="StatusReady">SIAP! Tap Buka</string>
+    <string id="StatusClaim">Klaim</string>
+    <string id="StatusClaimed">Diklaim</string>
+
+    <!-- v2.8 Events, Holidays & Personal Milestones -->
+    <string id="EvSettingLbl">Event Musiman</string>
+    <string id="EvModeAll">Semua Event</string>
+    <string id="EvModeCatOnly">Hari Kucing Saja</string>
+    <string id="EvModeOff">Nonaktif</string>
+    <string id="EvNoneTitle">Belum Ada Event Besar</string>
+    <string id="EvQuestProg">Misi Event:</string>
+    <string id="EvClaimSub">KLAIM +80c +3cn +1b</string>
+    <string id="ToastEventClaimed">Hadiah event diklaim!</string>
+    <string id="ToastStepGoal">Target Langkah Tercapai! 2x!</string>
+</strings>

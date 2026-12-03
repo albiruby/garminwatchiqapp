@@ -1,0 +1,17 @@
+Pawtrail v2.8 — Holidays, Cat Days, Astronomy & Personal Milestones (PATCH ONLY)
+Extract directly into your existing Pawtrail-v2.7 project root and replace matching files.
+
+Included files (13):
+- source/Core/EventManager.mc
+- source/Core/GameState.mc
+- source/Core/ActivitySync.mc
+- source/Sanctuary/SanctuaryEngine.mc
+- source/Sanctuary/PlaySystem.mc
+- source/Render/RoomRenderer.mc
+- source/Render/SanctuaryRenderer.mc
+- source/UI/SanctuaryGlanceView.mc
+- source/UI/MainMenuHub.mc
+- source/UI/SubViews.mc
+- source/UI/MiniGamesView.mc
+- resources/strings/strings.xml
+- resources-ind/strings/strings.xml
