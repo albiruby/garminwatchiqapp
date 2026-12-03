@@ -144,7 +144,7 @@ v1.0.0 - Rilis pertama
 ## Images
 | Portal field | File | Size |
 |---|---|---|
-| Hero image | `docs/store/HERO_1440x720.jpg` | 1440x720, 190 KB |
+| Hero image | `docs/store/HERO_1440x720.jpg` | 1440x720, 191 KB, includes support link |
 | Cover image | `docs/store/COVER_500x500.jpg` | 500x500, 45 KB |
 | Screen image 1 | `docs/store/SCREEN_1_pocket-aquarium.jpg` | 1440x900, < 120 KB |
 | Screen image 2 | `docs/store/SCREEN_2_run-to-earn.jpg` | 1440x900, < 120 KB |

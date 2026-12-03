@@ -18,7 +18,7 @@ class EventsScreen extends Screen {
     }
 
     function footer() {
-        return "Repeats every year";
+        return Scale.s < 0.65 ? "Yearly" : "Repeats every year";
     }
 
     function daysText(n) {

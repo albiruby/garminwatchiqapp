@@ -586,7 +586,8 @@ class FishRaceView extends MiniGameView {
     function drawPlay(dc) {
         var e = Globals.engine;
         var you = (pos[0] / LEN * 100).toNumber();
-        hudLine(dc, "You " + you.toString() + "%", boostT > 0 ? "BOOST" : "");
+        var youLabel = Scale.s < 0.99 ? you.toString() + "%" : "You " + you.toString() + "%";
+        hudLine(dc, youLabel, boostT > 0 ? "BOOST" : "");
         // lanes and finish line
         for (var i = 0; i < 4; i++) {
             PixelKit.rect(dc, i == 0 ? 0x14244A : 0x0E1830, 40, LANE_Y[i] - 18, 310, 36);

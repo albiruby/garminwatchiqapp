@@ -2,6 +2,9 @@ import Toybox.Lang;
 import Toybox.WatchUi;
 
 function balanceLine(e) {
+    if (Scale.s < 0.99) {
+        return e.coins.toString() + "c  " + e.pearls.toString() + "p  " + e.keys.toString() + "k";
+    }
     return e.coins.toString() + "c  " + e.pearls.toString() + " pearls  " + e.keys.toString() + " keys";
 }
 
@@ -299,7 +302,7 @@ class InventoryScreen extends Screen {
     }
 
     function footer() {
-        return "Tap an item to use it";
+        return Scale.s < 0.58 ? "Tap to use" : "Tap an item to use it";
     }
 
     function rows() {
@@ -309,7 +312,7 @@ class InventoryScreen extends Screen {
         for (var i = 0; i < e.eggs.size(); i++) {
             var egg = e.eggs[i];
             var sub;
-            if (CollectionSystem.eggReady(egg)) { sub = "READY - tap to hatch"; }
+            if (CollectionSystem.eggReady(egg)) { sub = Scale.s < 0.58 ? "READY" : "READY - tap to hatch"; }
             else {
                 var km = egg[1] > 0 ? egg[1] : 0.0;
                 var hrs = egg[2] > 0 ? (egg[2] + 3599) / 3600 : 0;
@@ -319,10 +322,13 @@ class InventoryScreen extends Screen {
             _map.add([0, i]);
         }
         if (e.eggBag.size() > 0) {
-            out.add(["Egg bag", e.eggBag.size().toString() + " waiting for an incubator", IconKit.EGG, e.eggBag[0][0], null]);
+            var bagSub = Scale.s < 0.58 ? e.eggBag.size().toString() + " waiting"
+                                       : e.eggBag.size().toString() + " waiting for an incubator";
+            out.add(["Egg bag", bagSub, IconKit.EGG, e.eggBag[0][0], null]);
             _map.add([1, 0]);
         }
-        out.add(["Treasure keys", e.keys.toString() + (e.keys > 0 ? " - tap to open a chest" : ""), IconKit.GRID, SpriteData.ICON_KEY, e.keys > 0 ? 0xFFC93C : null]);
+        var keySub = e.keys.toString() + (e.keys > 0 ? (Scale.s < 0.58 ? " - tap to open" : " - tap to open a chest") : "");
+        out.add(["Treasure keys", keySub, IconKit.GRID, SpriteData.ICON_KEY, e.keys > 0 ? 0xFFC93C : null]);
         _map.add([2, 0]);
         out.add(["Pearls", e.pearls.toString(), IconKit.GRID, SpriteData.ICON_PEARL, null]);
         _map.add([1, 0]);
@@ -336,7 +342,9 @@ class InventoryScreen extends Screen {
             out.add([ItemDatabase.FOOD_NAME[i], sub, IconKit.GRID, SpriteData.ICON_FEED, ItemDatabase.FOOD_COLOR[i]]);
             _map.add([3, i]);
         }
-        out.add(["Decorations", e.decor.size().toString() + " owned - tap to build", IconKit.DECOR, 4, null]);
+        var decSub = Scale.s < 0.58 ? e.decor.size().toString() + " owned"
+                                   : e.decor.size().toString() + " owned - tap to build";
+        out.add(["Decorations", decSub, IconKit.DECOR, 4, null]);
         _map.add([4, 0]);
         return out;
     }
@@ -535,11 +543,16 @@ class ActivityScreen extends Screen {
             ["Best 5K", s["b5"] > 0 ? ActivitySystem.fmtTime(s["b5"]) : "--", IconKit.GRID, SpriteData.ICON_STAR, null],
             ["Best 10K", s["b10"] > 0 ? ActivitySystem.fmtTime(s["b10"]) : "--", IconKit.GRID, SpriteData.ICON_STAR, null],
             ["Best step day", Util.thousands(s["steps"]), IconKit.GRID, SpriteData.ICON_STEPS, null],
-            ["Consistency", e.streakWeeks().toString() + " week streak - run bonus x" + (1.0 + 0.1 * (e.streakWeeks() > 5 ? 5 : e.streakWeeks())).format("%.1f"), IconKit.GRID, SpriteData.ICON_STAR, null],
+            ["Consistency", Scale.s < 0.58
+                ? e.streakWeeks().toString() + " wk, x" + (1.0 + 0.1 * (e.streakWeeks() > 5 ? 5 : e.streakWeeks())).format("%.1f")
+                : e.streakWeeks().toString() + " week streak - run bonus x" + (1.0 + 0.1 * (e.streakWeeks() > 5 ? 5 : e.streakWeeks())).format("%.1f"),
+             IconKit.GRID, SpriteData.ICON_STAR, null],
             ["Coins from activity", s["ac"].toString() + "c", IconKit.GRID, SpriteData.ICON_COIN, 0xFFC93C],
-            ["Daily distance credit", s["fkm"] > 0 ? ActivitySystem.fmtKm(s["fkm"]) + " km (50%)" : "Off - runs come from history",
+            ["Daily distance credit", Scale.s < 0.58
+                ? (s["fkm"] > 0 ? "On (50%)" : "Off")
+                : (s["fkm"] > 0 ? ActivitySystem.fmtKm(s["fkm"]) + " km (50%)" : "Off - runs come from history"),
              IconKit.GRID, SpriteData.ICON_STEPS, null],
-            ["How it works", "100 m = 1 coin, max 300/day", IconKit.NONE, null, 0x8EA3C0]
+            ["How it works", Scale.s < 0.58 ? "100 m = 1 coin" : "100 m = 1 coin, max 300/day", IconKit.NONE, null, 0x8EA3C0]
         ];
     }
 }
@@ -560,6 +573,10 @@ class GamesScreen extends Screen {
 
     function sub(game, best) {
         var left = Globals.engine.gamesLeft(game);
+        if (Scale.s < 0.58) {
+            var small = left > 0 ? left.toString() + " left" : "Practice";
+            return game.equals(Mods.spotlight) ? "2x - " + small : small;
+        }
         var s = (left > 0 ? left.toString() + " plays left" : "Practice only") + best;
         return game.equals(Mods.spotlight) ? "2x COINS - " + s : s;
     }
@@ -627,7 +644,7 @@ class LeagueScreen extends Screen {
     }
 
     function footer() {
-        return "Resets every Monday";
+        return "Resets Monday";
     }
 
     function rows() {
@@ -640,7 +657,7 @@ class LeagueScreen extends Screen {
             [LeagueSystem.TIER_NAME[t] + " League", "Rival: your past weeks", IconKit.GRID, SpriteData.ICON_SHIELD, LeagueSystem.TIER_COLOR[t]],
             ["This week", s.toString() + " / " + tgt.toString() + " pts" + (s >= tgt ? " - promotion!" : ""), IconKit.GRID, SpriteData.ICON_STAR, s >= tgt ? 0x5EE36A : null],
             ["Week reward", RewardSystem.summary(LeagueSystem.REWARD_C[t], LeagueSystem.REWARD_P[t], 0), IconKit.GRID, SpriteData.ICON_CHEST, null],
-            ["Points", "10/km, 15/active day, 20 per quest", IconKit.NONE, null, 0x8EA3C0]
+            ["Points", Scale.s < 0.65 ? "10/km, 15/day, 20/q" : "10/km, 15/active day, 20 per quest", IconKit.NONE, null, 0x8EA3C0]
         ];
         var h = lg["h"];
         for (var i = h.size() - 1; i >= 0; i--) {

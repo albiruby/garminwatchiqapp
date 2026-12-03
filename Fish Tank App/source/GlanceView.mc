@@ -1,157 +1,238 @@
-import Toybox.Application;
 import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.WatchUi;
 
-// Glance preview: a tiny porthole into the tank. A slim HUD strip carries the identity
-// and the two numbers that matter (coins, level); the rest of the canvas is the scene.
-// Runs in the glance context, so it reads only the core save and uses the pixel fonts.
+// Glance: a slim pixel-art aquarium strip, drawn with no storage reads and no fonts.
+// The launcher icon on the left is rendered by Garmin OS from the manifest.
 (:glance)
 class FishTankGlanceView extends WatchUi.GlanceView {
-    var _small = null;
+    const COL_BG = 0x000000;
+    const COL_FRAME = 0x6FA8B5;
+    const COL_FRAME_INNER = 0x264D59;
+    const COL_GLINT = 0xD8F8FF;
+
+    const COL_WATER_0 = 0x127A8A;
+    const COL_WATER_1 = 0x0E556B;
+    const COL_WATER_2 = 0x0B344D;
+    const COL_WATER_3 = 0x081E33;
+    const COL_RAY_TOP = 0x1D8F9E;
+    const COL_RAY_MID = 0x166B7F;
+
+    const COL_GRAVEL_BASE = 0x7D4E9E;
+    const COL_GRAVEL_LIGHT = 0x9E6AC4;
+    const COL_GRAVEL_DARK = 0x553270;
+    const COL_PEBBLE = 0x3D2154;
+
+    const COL_WEED_DARK = 0x157A45;
+    const COL_WEED_LIGHT = 0x28B86B;
+
+    const COL_CORAL_DARK = 0x8F359E;
+    const COL_CORAL_LIGHT = 0xCC66DB;
+
+    const COL_ROCK_DARK = 0x4F3B2E;
+    const COL_ROCK_MID = 0x7D614D;
+    const COL_ROCK_LIGHT = 0xA88870;
+
+    const COL_BUBBLE = 0x9EE8FF;
+    const COL_BUBBLE_CORE = 0xFFFFFF;
+
+    const CORAL_OFFSETS = [
+        [4, 1], [5, 1], [3, 2], [4, 2], [5, 2], [6, 2],
+        [2, 3], [4, 3], [6, 3], [7, 3],
+        [1, 4], [2, 4], [4, 4], [5, 4], [7, 4], [8, 4],
+        [0, 5], [3, 5], [5, 5], [8, 5],
+        [2, 6], [6, 6], [7, 6]
+    ];
 
     function initialize() {
         GlanceView.initialize();
     }
 
-    function smallFont() {
-        if (_small == null) { _small = WatchUi.loadResource(Rez.Fonts.PixG); }
-        return _small;
-    }
-
-    function short(n) {
-        if (n < 10000) { return n.toString(); }
-        if (n < 100000) { return (n / 1000).toString() + "." + ((n % 1000) / 100).toString() + "k"; }
-        return (n / 1000).toString() + "k";
-    }
-
-    // Theme tints only the top water band; the rest of the palette stays aquarium-dark.
-    function water(t) {
-        if (t == 0) { return 0x1F7A72; }
-        if (t == 1) { return 0x1F4E9E; }
-        if (t == 2) { return 0x5B3A8E; }
-        if (t == 4) { return 0x2A7FA8; }
-        if (t == 5) { return 0x14284D; }
-        return 0x1F4E9E;
-    }
-
-    function fish(dc, x, y, r, body, tail, stripe) {
-        dc.setColor(tail, Graphics.COLOR_TRANSPARENT);
-        dc.fillPolygon([
-            [x - r + 1, y],
-            [x - r - (r / 2), y - (r / 2)],
-            [x - r - (r / 2), y + (r / 2)]
-        ]);
-        dc.setColor(body, Graphics.COLOR_TRANSPARENT);
-        dc.fillEllipse(x, y, r, (r * 3) / 5);
-        if (stripe != null) {
-            dc.setColor(stripe, Graphics.COLOR_TRANSPARENT);
-            dc.fillRectangle(x - (r / 3), y - (r / 2), (r < 9 ? 1 : 2), r);
-        }
-        dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-        dc.fillCircle(x + (r / 2), y - 2, 1);
-    }
-
-    function plant(dc, x, base, height, color) {
-        dc.setColor(color, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(x, base - height, 3, height);
-        dc.fillRectangle(x - 3, base - height + 5, 3, 2);
-        dc.fillRectangle(x + 3, base - height + 9, 3, 2);
-    }
-
     function onUpdate(dc as Graphics.Dc) as Void {
         var w = dc.getWidth();
         var h = dc.getHeight();
-        var compact = h < 90;
-        var sf = smallFont();
-        var fh = dc.getFontHeight(sf);
-        var strip = fh + 6;
-        // The wide glance rectangle tucks under the round glass at the top and sides.
-        var topInset = w > 240 ? 10 : 0;
-        var insetX = w > 240 ? 18 : 8;
-        var top = topInset + strip;
 
-        var coins = 0;
-        var lv = 1;
-        var theme = 3;
-        var ready = false;
-        var d = Application.Storage.getValue("tank") as Lang.Dictionary;
-        if (d != null) {
-            var v = d["c"];
-            if (v instanceof Number) { coins = v; ready = true; }
-            v = d["l"];
-            if (v instanceof Number) { lv = v; }
-            v = d["th"];
-            if (v instanceof Number) { theme = v; }
-        }
-
-        // Canvas base.
-        dc.setColor(0x081326, Graphics.COLOR_TRANSPARENT);
+        dc.setColor(COL_BG, COL_BG);
         dc.fillRectangle(0, 0, w, h);
 
-        // Scene: three water bands, a sand shelf, plants and two fish.
-        var floor = top + (((h - top) * 72) / 100);
-        var band = (floor - top) / 3;
-        // A 2 px theme accent keeps the water palette calm instead of a bright band.
-        dc.setColor(water(theme), Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, top, w, 2);
-        dc.setColor(0x1B5E6E, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, top + 2, w, band - 2);
-        dc.setColor(0x174C63, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, top + band, w, band);
-        dc.setColor(0x123A52, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, top + band * 2, w, floor - (top + band * 2));
-        dc.setColor(0x6B4A8A, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, floor, w, h - floor);
-        dc.setColor(0x8E6AAE, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, floor, w, 2);
-        dc.setColor(0x4A3266, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, h - 3, w, 3);
+        // Pixel scale: 2 px logical pixels on high-res AMOLED, 1 px on compact MIP.
+        var px = (h >= 68) ? 2 : 1;
 
-        var ph = compact ? 12 : 22;
-        plant(dc, insetX - 1, floor + 2, ph, 0x2FA37A);
-        plant(dc, insetX + 7, floor + 2, ph - 6, 0x1F7A5A);
-        plant(dc, w - (compact ? 48 : 60), floor + 2, ph - 4, 0x8E5AD6);
-        plant(dc, w - (compact ? 40 : 52), floor + 2, ph - 10, 0x5B3A8E);
+        // Slim tank strip, centered vertically; leave a safe right margin for round glass.
+        var tankH = snapToGrid((h * 66) / 100, px);
+        if (tankH < px * 16) {
+            tankH = snapToGrid(h - (px * 4), px);
+        }
+        var tankY = snapToGrid((h - tankH) / 2, px);
+        // Keep the strip inside the round-glass chord on small MIP glances too.
+        var safeInset = snapToGrid((w * 6) / 100, px);
+        if (safeInset < px * 4) {
+            safeInset = px * 4;
+        }
+        var tankX = safeInset;
+        var tankW = snapToGrid(w - (safeInset * 2), px);
 
-        var fr = compact ? 7 : 12;
-        fish(dc, (w * (compact ? 0.54 : 0.60)).toNumber(), (top + floor) / 2, fr, 0xFF8A3C, 0xFF6A2C, 0xFFFFFF);
-        fish(dc, (w * (compact ? 0.68 : 0.70)).toNumber(), top + ((floor - top) / 3), (fr * 2) / 3, 0x7FE7FF, 0x4FB3D1, null);
-        dc.setColor(0xBDEBFF, Graphics.COLOR_TRANSPARENT);
-        dc.fillCircle((w * 0.71).toNumber(), top + ((floor - top) / 4), 1);
-        dc.fillCircle((w * 0.76).toNumber(), top + ((floor - top) / 2), 1);
+        var innerX = tankX + px;
+        var innerY = tankY + px;
+        var innerW = tankW - (px * 2);
+        var innerH = tankH - (px * 2);
+        if (innerW <= px * 8 || innerH <= px * 8) {
+            return;
+        }
 
-        // Slim HUD strip: identity left, coins and level right.
-        dc.setColor(0x081326, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, 0, w, top);
-        dc.setColor(0x2A4A7A, Graphics.COLOR_TRANSPARENT);
-        dc.fillRectangle(0, top - 1, w, 1);
+        var gravelH = snapToGrid((innerH * 22) / 100, px);
+        if (gravelH < px * 3) {
+            gravelH = px * 3;
+        }
+        var gravelY = innerY + innerH - gravelH;
+        var waterH = gravelY - innerY;
 
-        var row = topInset + strip / 2;
-        dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(insetX, row, sf, "FISH TANK", Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
+        drawWaterBands(dc, innerX, innerY, innerW, waterH, px);
+        drawLightRays(dc, innerX, innerY, innerW, waterH, px);
+        drawSeaweed(dc, innerX + (px * 4), gravelY, waterH, px);
+        drawCoralAndRock(dc, innerX + innerW - (px * 18), gravelY, waterH, px);
+        drawGravel(dc, innerX, gravelY, innerW, gravelH, px);
+        drawBubbles(dc, innerX, innerY, innerW, waterH, px);
+        drawTankFrame(dc, tankX, tankY, tankW, tankH, px);
+    }
 
-        // Keep the right side inside the visible chord of the round glass.
-        var right = w - (w > 240 ? 80 : 42);
-        if (ready) {
-            var lvText = "LV" + lv.toString();
-            var coinText = short(coins) + "c";
-            var lvW = dc.getTextWidthInPixels(lvText, sf);
-            var coinW = dc.getTextWidthInPixels(coinText, sf);
-            var lvX = right - lvW;
-            var coinX = lvX - 8 - coinW;
-            dc.setColor(0x7FE7FF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(lvX, row, sf, lvText, Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
-            dc.setColor(0xFFC93C, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(coinX, row, sf, coinText, Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
-        } else {
-            var openText = "OPEN";
-            var ow = dc.getTextWidthInPixels(openText, sf);
-            dc.setColor(0x9FE8FF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(right - ow, row, sf, openText, Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
+    function drawWaterBands(dc, x, y, w, h, px) {
+        var bandH = snapToGrid(h / 4, px);
+        if (bandH < px) {
+            bandH = px;
+        }
+        dc.setColor(COL_WATER_0, COL_WATER_0);
+        dc.fillRectangle(x, y, w, bandH);
+        dc.setColor(COL_WATER_1, COL_WATER_1);
+        dc.fillRectangle(x, y + bandH, w, bandH);
+        dc.setColor(COL_WATER_2, COL_WATER_2);
+        dc.fillRectangle(x, y + (bandH * 2), w, bandH);
+        var y3 = y + (bandH * 3);
+        dc.setColor(COL_WATER_3, COL_WATER_3);
+        dc.fillRectangle(x, y3, w, (y + h) - y3);
+    }
+
+    function drawLightRays(dc, x, y, w, h, px) {
+        var ray1Start = x + snapToGrid((w * 34) / 100, px);
+        var ray2Start = x + snapToGrid((w * 52) / 100, px);
+        var rows = h / px;
+        var halfRows = rows / 2;
+        for (var r = 0; r < rows; r += 1) {
+            var ry = y + (r * px);
+            var shift = r * px;
+            dc.setColor((r < halfRows) ? COL_RAY_TOP : COL_RAY_MID, COL_BG);
+            var rx1 = ray1Start - shift;
+            if (rx1 >= x + px && rx1 + (px * 4) < x + w) {
+                dc.fillRectangle(rx1, ry, px * 4, px);
+            }
+            var rx2 = ray2Start - shift;
+            if (rx2 >= x + px && rx2 + (px * 2) < x + w) {
+                dc.fillRectangle(rx2, ry, px * 2, px);
+            }
         }
     }
+
+    function drawSeaweed(dc, baseX, gravelY, waterH, px) {
+        var maxRows = (waterH / px) - 1;
+        if (maxRows < 5) {
+            return;
+        }
+        drawKelpStalk(dc, baseX, gravelY, (maxRows * 65) / 100, 0, px);
+        drawKelpStalk(dc, baseX + (px * 4), gravelY, (maxRows * 88) / 100, 1, px);
+        drawKelpStalk(dc, baseX + (px * 8), gravelY, (maxRows * 58) / 100, -1, px);
+    }
+
+    function drawKelpStalk(dc, x, gravelY, heightPx, phase, px) {
+        for (var i = 1; i <= heightPx; i += 1) {
+            var sway = (((i + phase) / 2) % 2 == 0) ? 0 : px;
+            var py = gravelY - (i * px);
+            dc.setColor((i % 3 == 0) ? COL_WEED_LIGHT : COL_WEED_DARK, COL_BG);
+            dc.fillRectangle(x + sway, py, px, px);
+            if (i % 4 == 0) {
+                dc.setColor(COL_WEED_LIGHT, COL_BG);
+                dc.fillRectangle(x + sway + px, py, px, px);
+            }
+        }
+    }
+
+    function drawCoralAndRock(dc, baseX, gravelY, waterH, px) {
+        if (waterH < px * 6) {
+            return;
+        }
+        for (var i = 0; i < CORAL_OFFSETS.size(); i += 1) {
+            var pt = CORAL_OFFSETS[i];
+            var cx = baseX + (pt[0] * px);
+            var cy = gravelY - (pt[1] * px);
+            dc.setColor((pt[1] >= 4) ? COL_CORAL_LIGHT : COL_CORAL_DARK, COL_BG);
+            dc.fillRectangle(cx, cy, px, px);
+        }
+        var rx = baseX + (px * 9);
+        dc.setColor(COL_ROCK_DARK, COL_BG);
+        dc.fillRectangle(rx, gravelY - (px * 2), px * 7, px * 2);
+        dc.setColor(COL_ROCK_MID, COL_BG);
+        dc.fillRectangle(rx + px, gravelY - (px * 3), px * 5, px * 2);
+        dc.setColor(COL_ROCK_LIGHT, COL_BG);
+        dc.fillRectangle(rx + (px * 2), gravelY - (px * 3), px * 3, px);
+    }
+
+    function drawGravel(dc, x, y, w, h, px) {
+        dc.setColor(COL_GRAVEL_BASE, COL_GRAVEL_BASE);
+        dc.fillRectangle(x, y, w, h);
+        dc.setColor(COL_GRAVEL_LIGHT, COL_GRAVEL_LIGHT);
+        dc.fillRectangle(x, y, w, px);
+        dc.setColor(COL_GRAVEL_DARK, COL_GRAVEL_DARK);
+        dc.fillRectangle(x, y + h - px, w, px);
+        var cols = w / px;
+        for (var c = 2; c < cols - 2; c += 5) {
+            var gx = x + (c * px);
+            dc.setColor(COL_GRAVEL_DARK, COL_BG);
+            dc.fillRectangle(gx, y + px, px * 2, px);
+            if ((c % 15) == 2 && h >= px * 3) {
+                dc.setColor(COL_PEBBLE, COL_BG);
+                dc.fillRectangle(gx + px, y, px * 3, px);
+            } else if ((c % 10) == 2 && h >= px * 3) {
+                dc.setColor(COL_GRAVEL_LIGHT, COL_BG);
+                dc.fillRectangle(gx + (px * 2), y + (px * 2), px, px);
+            }
+        }
+    }
+
+    function drawBubbles(dc, x, y, w, waterH, px) {
+        var b1x = x + snapToGrid((w * 60) / 100, px);
+        var b1y = y + snapToGrid((waterH * 52) / 100, px);
+        drawSingleBubble(dc, b1x, b1y, px);
+        var b2x = x + snapToGrid((w * 80) / 100, px);
+        var b2y = y + snapToGrid((waterH * 26) / 100, px);
+        drawSingleBubble(dc, b2x, b2y, px);
+        dc.setColor(COL_BUBBLE_CORE, COL_BG);
+        dc.fillRectangle(b1x + (px * 3), b1y + (px * 2), px, px);
+        dc.fillRectangle(b2x - (px * 2), b2y + (px * 2), px, px);
+        dc.fillRectangle(x + snapToGrid((w * 18) / 100, px), y + snapToGrid((waterH * 45) / 100, px), px, px);
+    }
+
+    function drawSingleBubble(dc, x, y, px) {
+        dc.setColor(COL_BUBBLE, COL_BG);
+        dc.fillRectangle(x, y, px * 2, px * 2);
+        dc.setColor(COL_BUBBLE_CORE, COL_BG);
+        dc.fillRectangle(x, y, px, px);
+    }
+
+    function drawTankFrame(dc, x, y, w, h, px) {
+        dc.setColor(COL_FRAME, COL_BG);
+        dc.fillRectangle(x + px, y, w - (px * 2), px);
+        dc.fillRectangle(x + px, y + h - px, w - (px * 2), px);
+        dc.fillRectangle(x, y + px, px, h - (px * 2));
+        dc.fillRectangle(x + w - px, y + px, px, h - (px * 2));
+        dc.setColor(COL_FRAME_INNER, COL_BG);
+        dc.fillRectangle(x + px, y + px, px, px);
+        dc.fillRectangle(x + w - (px * 2), y + px, px, px);
+        dc.fillRectangle(x + px, y + h - (px * 2), px, px);
+        dc.fillRectangle(x + w - (px * 2), y + h - (px * 2), px, px);
+        dc.setColor(COL_GLINT, COL_BG);
+        dc.fillRectangle(x + (px * 2), y + px, px * 2, px);
+    }
+
+    function snapToGrid(value, grid) {
+        return (value / grid) * grid;
+    }
 }
-
-
-

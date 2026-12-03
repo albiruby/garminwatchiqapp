@@ -301,7 +301,7 @@ class DecorPickScreen extends Screen {
     }
 
     function footer() {
-        return "Decor gives joy and habitat synergy";
+        return "Decor adds joy + synergy";
     }
 
     function rows() {
@@ -373,7 +373,8 @@ class ExpeditionView extends WatchUi.View {
         // details of the selected region
         var km = e.stats["km"] / 1000.0;
         var need = ExpeditionSystem.KM[sel];
-        var line2 = sel <= u ? ExpeditionSystem.DESC[sel] : km.format("%.1f") + " / " + need.toString() + " km";
+        var line2 = sel <= u ? (Scale.s < 0.58 ? ExpeditionSystem.DESC_SMALL[sel] : ExpeditionSystem.DESC[sel])
+                             : km.format("%.1f") + " / " + need.toString() + " km";
         // info box where the glass is still wide enough for a full line (228 px)
         var by = (dc.getHeight() * 0.82).toNumber();
         dc.setColor(UIKit.PANEL, Graphics.COLOR_TRANSPARENT);

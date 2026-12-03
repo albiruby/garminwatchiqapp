@@ -29,6 +29,9 @@ class FishTankApp extends Application.AppBase {
     }
 
     function getInitialView() as [WatchUi.Views] or [WatchUi.Views, WatchUi.InputDelegates] {
+        // The glance path returns before onStart calls Scale.init(); this is the full-app
+        // path, so make sure the 390 canvas is always mapped to the real screen.
+        Scale.init();
         if (_eng == null) {
             _eng = new AquariumEngine();
             _eng.load();

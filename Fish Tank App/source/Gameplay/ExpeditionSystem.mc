@@ -8,6 +8,8 @@ module ExpeditionSystem {
     // shown in a 184 px box on the map: keep each under ~22 characters
     const DESC = ["Where tanks begin", "Idols and wrecks", "Ice fish, new theme",
                   "Anglers, new theme", "Home of Leviathan"];
+    const DESC_SMALL = ["Tank start", "Idols & wrecks", "Ice fish + theme",
+                        "Anglers + theme", "Leviathan"];
     const COLOR = [0xFF8BA8, 0x2FD6C0, 0x9FE8FF, 0x4F7BFF, 0x9A7BFF];
 
     function unlocked(eng) {

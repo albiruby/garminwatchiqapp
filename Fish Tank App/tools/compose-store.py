@@ -121,6 +121,9 @@ def hero():
     d.text((x, 372), "and grow your aquarium", font=font(34, 400), fill=LIGHT)
     d.text((x, 446), "36 fish  -  3 art styles  -  6 themes", font=font(22, 600), fill=GOLD)
     d.text((x, 480), "Yearly events  -  quests  -  mini-games", font=font(22, 500), fill=MUTED)
+    d.line([(x, 534), (x + 320, 534)], fill=(42, 74, 122), width=2)
+    d.text((x, 548), "DONATE & SUPPORT", font=font(20, 600), fill=GOLD)
+    d.text((x, 582), "https://sociabuzz.com/rirubyy", font=font(18, 500), fill=LIGHT)
     save_jpg(im, os.path.join(OUT, "HERO_1440x720.jpg"), 1900000)
 
 

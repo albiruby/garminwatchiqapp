@@ -30,6 +30,11 @@ module AquariumHUD {
         PixelKit.drawGridOn(dc, rows, SpriteData.ICON_KEYS, SpriteData.ICON_COLS, x, y, b, false, PANEL);
     }
 
+    // Floating effects must not carry the dock panel behind them.
+    function iconFx(dc, rows, x, y, b) {
+        PixelKit.drawGrid(dc, rows, SpriteData.ICON_KEYS, SpriteData.ICON_COLS, x, y, b, false);
+    }
+
     function text(dc, x, y, font, s, col) {
         dc.setColor(col, Graphics.COLOR_TRANSPARENT);
         dc.drawText(x, y, font, s, CENTER);
@@ -52,8 +57,8 @@ module AquariumHUD {
             var p = eng.parts[i];
             var x = p[0].toNumber();
             var y = p[1].toNumber();
-            if (p[6] == 1) { icon(dc, SpriteData.ICON_HEART, x - 7, y - 6, 2); }
-            else if (p[6] == 2) { icon(dc, SpriteData.ICON_COIN, x - 8, y - 8, 2); }
+            if (p[6] == 1) { iconFx(dc, SpriteData.ICON_HEART, x - 7, y - 6, 2); }
+            else if (p[6] == 2) { iconFx(dc, SpriteData.ICON_COIN, x - 8, y - 8, 2); }
             else { PixelKit.rect(dc, p[5], x - 1, y - 1, 3, 3); }
         }
         for (var i = 0; i < eng.pops.size(); i++) {
@@ -255,26 +260,29 @@ module AquariumHUD {
         var tw = _toastW;
         var w = tw + 28;
         var h = dc.getFontHeight(f) * ls.size() + 10;
-        var x0 = 195 - w / 2;
+        var cx = dc.getWidth() / 2;
+        var x0 = cx - w / 2;
         dc.setColor(PANEL, Graphics.COLOR_TRANSPARENT);
         dc.fillRoundedRectangle(x0, 86, w, h, 12);
         dc.setColor(col, Graphics.COLOR_TRANSPARENT);
         dc.setPenWidth(1);
         dc.drawRoundedRectangle(x0, 86, w, h, 12);
-        UIKit.lines(dc, 195, 91, f, ls, col);
+        UIKit.lines(dc, cx, 91, f, ls, col);
     }
 
     function drawInfo(dc, f) {
         var rar = FishDatabase.RARITY[f.sp];
+        var cx = dc.getWidth() / 2;
+        var x0 = cx - 100;
         dc.setColor(PANEL, Graphics.COLOR_TRANSPARENT);
-        dc.fillRoundedRectangle(95, 80, 200, 72, 14);
+        dc.fillRoundedRectangle(x0, 80, 200, 72, 14);
         dc.setColor(FishDatabase.RARITY_COLOR[rar], Graphics.COLOR_TRANSPARENT);
-        dc.drawRoundedRectangle(95, 80, 200, 72, 14);
-        text(dc, 195, 97, font(0), UIKit.fit(dc, f.name() + (f.syn ? " +" : ""), font(0), 180), FishDatabase.RARITY_COLOR[rar]);
-        text(dc, 195, 118, font(0), UIKit.fit(dc, "LV " + f.level().toString() + " " + f.stageName() + " - " + FishDatabase.PERS_NAME[f.personality()], font(0), 180), DIM);
-        bar(dc, 115, 138, 50, 5, f.sat, 0xFF9F43);
-        bar(dc, 170, 138, 50, 5, f.hap, 0xFF5A7A);
-        bar(dc, 225, 138, 50, 5, f.hp, 0x5EE36A);
+        dc.drawRoundedRectangle(x0, 80, 200, 72, 14);
+        text(dc, cx, 97, font(0), UIKit.fit(dc, f.name() + (f.syn ? " +" : ""), font(0), 180), FishDatabase.RARITY_COLOR[rar]);
+        text(dc, cx, 118, font(0), UIKit.fit(dc, "LV " + f.level().toString() + " " + f.stageName() + " - " + FishDatabase.PERS_NAME[f.personality()], font(0), 180), DIM);
+        bar(dc, cx - 80, 138, 50, 5, f.sat, 0xFF9F43);
+        bar(dc, cx - 25, 138, 50, 5, f.hap, 0xFF5A7A);
+        bar(dc, cx + 30, 138, 50, 5, f.hp, 0x5EE36A);
     }
 
     // `idx` = style or theme shown, `pos`/`n` = its place among the options offered.
@@ -283,29 +291,42 @@ module AquariumHUD {
         var name = isStyle ? CustomizationManager.STYLE_NAME[idx] : ThemeDatabase.NAME[idx];
         var desc = isStyle ? CustomizationManager.STYLE_DESC[idx] : ThemeDatabase.DESC[idx];
         var accent = ThemeDatabase.PAL[eng.theme][9];
+        var w = dc.getWidth();
+        var cx = w / 2;
+        var compact = Scale.s < 0.99;
+        var panelY = compact ? 196 : 250;
+        var panelH = compact ? 122 : 140;
+        var stepY = compact ? 216 : 272;
+        var nameY = compact ? 244 : 302;
+        var descY = compact ? 272 : 330;
+        var dotsY = compact ? 288 : 352;
+        var tapY = compact ? 300 : 374;
 
         if (onboarding) {
+            var titleW = compact ? 140 : 170;
+            var titleY = compact ? 20 : 26;
+            var titleH = compact ? 46 : 56;
             dc.setColor(PANEL, Graphics.COLOR_TRANSPARENT);
-            dc.fillRoundedRectangle(110, 26, 170, 56, 14);
-            text(dc, 195, 44, font(2), "FISH TANK", accent);
-            text(dc, 195, 68, font(0), "Pocket Aquarium", DIM);
+            dc.fillRoundedRectangle(cx - titleW / 2, titleY, titleW, titleH, 14);
+            text(dc, cx, titleY + (compact ? 14 : 18), font(2), "FISH TANK", accent);
+            text(dc, cx, titleY + (compact ? 34 : 42), font(0), "Pocket Aquarium", DIM);
         }
 
-        PixelKit.rect(dc, 0x060B1A, 0, 250, 390, 140);
-        PixelKit.rect(dc, accent, 0, 250, 390, 2);
+        PixelKit.rect(dc, 0x060B1A, 0, panelY, w, panelH);
+        PixelKit.rect(dc, accent, 0, panelY, w, 2);
         var step = isStyle ? "ART STYLE" : "AQUARIUM THEME";
         if (onboarding) { step = (isStyle ? "1/2  " : "2/2  ") + step; }
-        text(dc, 195, 272, font(0), step, accent);
+        text(dc, cx, stepY, font(0), step, accent);
         var nf = UIKit.bestFit(dc, name, [font(2), font(1), font(0)], 236, 1);
-        text(dc, 195, 302, nf[0], nf[1][0], 0xFFFFFF);
-        text(dc, 195, 330, font(0), UIKit.fit(dc, desc, font(0), 280), DIM);
-        text(dc, 46, 302, font(2), "<", accent);
-        text(dc, 344, 302, font(2), ">", accent);
-        var dx = 195 - (n - 1) * 8;
+        text(dc, cx, nameY, nf[0], nf[1][0], 0xFFFFFF);
+        text(dc, cx, descY, font(0), UIKit.fit(dc, desc, font(0), 280), DIM);
+        text(dc, 46, nameY, font(2), "<", accent);
+        text(dc, w - 46, nameY, font(2), ">", accent);
+        var dx = cx - (n - 1) * 8;
         for (var i = 0; i < n; i++) {
-            PixelKit.rect(dc, i == pos ? accent : BORDER, dx + i * 16 - 3, 352, 6, 6);
+            PixelKit.rect(dc, i == pos ? accent : BORDER, dx + i * 16 - 3, dotsY, 6, 6);
         }
-        text(dc, 195, 374, font(0), "TAP TO SELECT", DIM);
+        text(dc, cx, tapY, font(0), "TAP TO SELECT", DIM);
     }
 
     // ---- reward / info cards ----------------------------------------------------------
@@ -381,7 +402,9 @@ module AquariumHUD {
         var iy = y + iconH / 2 + bob;
         var big2 = iconH >= 56;
         if (kind == RewardSystem.IC_FISH) {
-            IconKit.draw(dc, IconKit.FISH, c[:a], cx, iy, big2 ? 3 : 2);
+            // Building a full species sprite can trip the watchdog on small MIP watches.
+            if (Scale.mip) { IconKit.draw(dc, IconKit.GRID, SpriteData.ICON_FISH, cx, iy, big2 ? 3 : 2); }
+            else { IconKit.draw(dc, IconKit.FISH, c[:a], cx, iy, big2 ? 3 : 2); }
         } else if (kind == RewardSystem.IC_EGG) {
             IconKit.draw(dc, IconKit.EGG, c[:a], cx, iy, big2 ? 5 : 4);
         } else if (kind == RewardSystem.IC_DECOR) {
@@ -420,7 +443,7 @@ module AquariumHUD {
             }
         }
         var stars = HabitatSystem.rating(eng);
-        var label = "BUILD  " + stars.format("%.1f") + " stars";
+        var label = Scale.s < 0.99 ? "BUILD " + stars.format("%.1f") : "BUILD  " + stars.format("%.1f") + " stars";
         UIKit.titlePill(dc, label, 0xFFC93C);
         var id = eng.placed[slot];
         var name = id < 0 ? "Empty slot" : ItemDatabase.DECOR_NAME[id];
@@ -428,7 +451,9 @@ module AquariumHUD {
         dc.fillRoundedRectangle(105, 84, 180, 46, 12);
         dc.setColor(BORDER, Graphics.COLOR_TRANSPARENT);
         dc.drawRoundedRectangle(105, 84, 180, 46, 12);
-        text(dc, 195, 98, font(0), UIKit.fit(dc, "Slot " + (slot + 1).toString() + ": " + name, font(0), 166), 0xFFFFFF);
+        var slotLabel = Scale.s < 0.99 ? "S" + (slot + 1).toString() + " " + name
+                                       : "Slot " + (slot + 1).toString() + ": " + name;
+        text(dc, 195, 98, font(0), UIKit.fit(dc, slotLabel, font(0), 166), 0xFFFFFF);
         text(dc, 195, 118, font(0), "TAP TO CHANGE", DIM);
     }
 
@@ -436,8 +461,8 @@ module AquariumHUD {
     // Short headline + a sentence that wraps. The bubble is sized to its text and sits just
     // above the dock, with the arrow on the button it talks about.
     const COACH = ["Tap FEED", "Tap CLEAN", "Go for a run", "Open the MENU"];
-    const COACH2 = ["Drop food - hungry fish swim to it", "Scrub the glass - clean tanks keep fish happy",
-                    "Use your watch's Run app: 100 m = 1 coin", "Shop, quests, events and games"];
+    const COACH2 = ["Drop food for hungry fish", "Scrub the glass for happy fish",
+                    "Run: 100 m = 1 coin", "Shop, quests and games"];
     const COACH_BTN = [0, 1, -1, 2];
     const COACH_MAX_W = 250;
 
@@ -457,17 +482,18 @@ module AquariumHUD {
         var h = 8 + lh + body.size() * (lh - 3) + 8;
         var bottom = BTN_Y - BTN_R - 6 - 18;     // leave room for the arrow above the dock
         var y0 = bottom - h;
-        var x0 = 195 - w / 2;
+        var cx = dc.getWidth() / 2;
+        var x0 = cx - w / 2;
         dc.setColor(PANEL, Graphics.COLOR_TRANSPARENT);
         dc.fillRoundedRectangle(x0, y0, w, h, 14);
         dc.setPenWidth(2);
         dc.setColor(0x7FE7FF, Graphics.COLOR_TRANSPARENT);
         dc.drawRoundedRectangle(x0, y0, w, h, 14);
         dc.setPenWidth(1);
-        var y = UIKit.lines(dc, 195, y0 + 8, f, [COACH[step]], 0x7FE7FF);
+        var y = UIKit.lines(dc, cx, y0 + 8, f, [COACH[step]], 0x7FE7FF);
         for (var i = 0; i < body.size(); i++) {
             var bc = (COACH_BTN[step] < 0 && i == body.size() - 1) ? 0x7FE7FF : DIM;
-            text(dc, 195, y + (lh - 3) / 2 + i * (lh - 3), f, body[i], bc);
+            text(dc, cx, y + (lh - 3) / 2 + i * (lh - 3), f, body[i], bc);
         }
         var b = COACH_BTN[step];
         if (b >= 0) {

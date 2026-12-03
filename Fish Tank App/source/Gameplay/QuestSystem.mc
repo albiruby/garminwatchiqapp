@@ -80,7 +80,10 @@ module QuestSystem {
     function label(type, target) {
         if (type == Q_RUN_KM) { return "Run " + ActivitySystem.fmtKm(target) + " km"; }
         if (type == Q_RUNS) { return "Go for " + target.toString() + " run" + (target > 1 ? "s" : ""); }
-        if (type == Q_STEPS) { return "Walk " + Util.thousands(target) + " steps"; }
+        if (type == Q_STEPS) {
+            return Scale.s < 0.58 ? "Walk " + (target / 1000).toNumber().toString() + "k steps"
+                                  : "Walk " + Util.thousands(target) + " steps";
+        }
         if (type == Q_FEED) { return "Feed your fish " + target.toString() + "x"; }
         if (type == Q_CLEAN) { return "Clean the tank"; }
         if (type == Q_GAME) { return "Play " + target.toString() + " mini-game" + (target > 1 ? "s" : ""); }

@@ -147,7 +147,7 @@ class FishTankView extends WatchUi.View {
         }
         if (mode == Modes.CARD && eng.cards.size() > 0) {
             var c = eng.cards[0];
-            if (c[:i] == RewardSystem.IC_FISH) { IconKit.warm(IconKit.FISH, c[:a]); }
+            if (c[:i] == RewardSystem.IC_FISH && !Scale.mip) { IconKit.warm(IconKit.FISH, c[:a]); }
         }
         WatchUi.requestUpdate();
     }
