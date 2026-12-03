@@ -1,0 +1,103 @@
+<settings>
+    <setting propertyKey="@Properties.aquariumTheme" title="@Strings.SettingThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeClassic</listEntry>
+            <listEntry value="1">@Strings.ThemeBioluminescent</listEntry>
+            <listEntry value="2">@Strings.ThemeTropical</listEntry>
+            <listEntry value="3">@Strings.ThemeAutoDayNight</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.fishSlot1" title="@Strings.SettingFish1Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FishClownfish</listEntry>
+            <listEntry value="1">@Strings.FishBlueTang</listEntry>
+            <listEntry value="2">@Strings.FishYellowTang</listEntry>
+            <listEntry value="3">@Strings.FishGoldfish</listEntry>
+            <listEntry value="4">@Strings.FishJellyfish</listEntry>
+            <listEntry value="5">@Strings.FishNeonTetra</listEntry>
+            <listEntry value="6">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.fishSlot2" title="@Strings.SettingFish2Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FishClownfish</listEntry>
+            <listEntry value="1">@Strings.FishBlueTang</listEntry>
+            <listEntry value="2">@Strings.FishYellowTang</listEntry>
+            <listEntry value="3">@Strings.FishGoldfish</listEntry>
+            <listEntry value="4">@Strings.FishJellyfish</listEntry>
+            <listEntry value="5">@Strings.FishNeonTetra</listEntry>
+            <listEntry value="6">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.fishSlot3" title="@Strings.SettingFish3Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FishClownfish</listEntry>
+            <listEntry value="1">@Strings.FishBlueTang</listEntry>
+            <listEntry value="2">@Strings.FishYellowTang</listEntry>
+            <listEntry value="3">@Strings.FishGoldfish</listEntry>
+            <listEntry value="4">@Strings.FishJellyfish</listEntry>
+            <listEntry value="5">@Strings.FishNeonTetra</listEntry>
+            <listEntry value="6">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.leftOrnament" title="@Strings.SettingLeftOrnamentTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.OrnSeaweed</listEntry>
+            <listEntry value="1">@Strings.OrnTreasure</listEntry>
+            <listEntry value="2">@Strings.OrnGlowGrass</listEntry>
+            <listEntry value="3">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.rightOrnament" title="@Strings.SettingRightOrnamentTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.OrnPurpleCoral</listEntry>
+            <listEntry value="1">@Strings.OrnKelpOrangeCoral</listEntry>
+            <listEntry value="2">@Strings.OrnGlowCoral</listEntry>
+            <listEntry value="3">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.animationMode" title="@Strings.SettingAnimTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.AnimSmooth</listEntry>
+            <listEntry value="1">@Strings.AnimEco</listEntry>
+            <listEntry value="2">@Strings.AnimStatic</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.aodStyle" title="@Strings.SettingAodTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.AodTimeFish</listEntry>
+            <listEntry value="1">@Strings.AodTimeOnly</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.stepReactive" title="@Strings.SettingStepReactiveTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.showSeconds" title="@Strings.SettingShowSecondsTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.bottomMetricsMode" title="@Strings.SettingMetricsTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricsHrStepsBat</listEntry>
+            <listEntry value="1">@Strings.MetricsStepsBatCal</listEntry>
+            <listEntry value="2">@Strings.MetricsHidden</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.seasonalEvents" title="@Strings.SettingSeasonalTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SeasonalAll</listEntry>
+            <listEntry value="1">@Strings.SeasonalOceanOnly</listEntry>
+            <listEntry value="2">@Strings.SeasonalOff</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

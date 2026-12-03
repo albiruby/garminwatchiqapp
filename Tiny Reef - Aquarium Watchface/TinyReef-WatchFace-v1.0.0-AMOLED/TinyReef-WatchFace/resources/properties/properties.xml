@@ -1,0 +1,14 @@
+<properties>
+    <property id="aquariumTheme" type="number">0</property>
+    <property id="fishSlot1" type="number">0</property>
+    <property id="fishSlot2" type="number">1</property>
+    <property id="fishSlot3" type="number">6</property>
+    <property id="leftOrnament" type="number">0</property>
+    <property id="rightOrnament" type="number">0</property>
+    <property id="animationMode" type="number">1</property>
+    <property id="aodStyle" type="number">0</property>
+    <property id="stepReactive" type="boolean">true</property>
+    <property id="showSeconds" type="boolean">true</property>
+    <property id="bottomMetricsMode" type="number">0</property>
+    <property id="seasonalEvents" type="number">0</property>
+</properties>

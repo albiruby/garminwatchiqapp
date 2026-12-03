@@ -1,0 +1,50 @@
+<strings>
+    <string id="AppName">Tiny Reef</string>
+    <string id="SettingThemeTitle">Aquarium Theme</string>
+    <string id="ThemeClassic">Classic Reef</string>
+    <string id="ThemeBioluminescent">Bioluminescent Night</string>
+    <string id="ThemeTropical">Tropical Lagoon</string>
+    <string id="ThemeAutoDayNight">Auto Day / Night</string>
+
+    <string id="SettingFish1Title">Fish Slot 1</string>
+    <string id="SettingFish2Title">Fish Slot 2</string>
+    <string id="SettingFish3Title">Fish Slot 3 (Optional)</string>
+    <string id="FishClownfish">Clownfish</string>
+    <string id="FishBlueTang">Blue Fish</string>
+    <string id="FishYellowTang">Yellow Tang</string>
+    <string id="FishGoldfish">Goldfish</string>
+    <string id="FishJellyfish">Neon Jellyfish</string>
+    <string id="FishNeonTetra">Neon Tetra</string>
+    <string id="OptionNone">None</string>
+
+    <string id="SettingLeftOrnamentTitle">Left Ornament</string>
+    <string id="SettingRightOrnamentTitle">Right Ornament</string>
+    <string id="OrnSeaweed">Green Seaweed</string>
+    <string id="OrnTreasure">Sunken Treasure Chest</string>
+    <string id="OrnGlowGrass">Glowing Seagrass</string>
+    <string id="OrnPurpleCoral">Purple Coral &amp; Rock</string>
+    <string id="OrnKelpOrangeCoral">Kelp &amp; Orange Coral</string>
+    <string id="OrnGlowCoral">Glowing Coral &amp; Crystal</string>
+
+    <string id="SettingAnimTitle">Animation &amp; Battery Mode</string>
+    <string id="AnimSmooth">Smooth (4 FPS burst on wake)</string>
+    <string id="AnimEco">Eco (1 FPS, no timer)</string>
+    <string id="AnimStatic">Static (updates every minute)</string>
+
+    <string id="SettingAodTitle">AMOLED Always-On Style</string>
+    <string id="AodTimeFish">Outline Time + Mini Fish</string>
+    <string id="AodTimeOnly">Outline Time Only</string>
+
+    <string id="SettingStepReactiveTitle">Step-Reactive Reef (5 Stages)</string>
+    <string id="SettingShowSecondsTitle">Show Seconds (High Power)</string>
+
+    <string id="SettingMetricsTitle">Bottom Metrics Bar</string>
+    <string id="MetricsHrStepsBat">HR / Steps / Battery</string>
+    <string id="MetricsStepsBatCal">Steps / Battery / Calories</string>
+    <string id="MetricsHidden">Hidden (Pure Aquarium)</string>
+
+    <string id="SettingSeasonalTitle">Seasonal &amp; Ocean Events</string>
+    <string id="SeasonalAll">All Events</string>
+    <string id="SeasonalOceanOnly">Ocean &amp; Full Moon Only</string>
+    <string id="SeasonalOff">Off</string>
+</strings>

@@ -1,0 +1,50 @@
+<strings>
+    <string id="AppName">Tiny Reef</string>
+    <string id="SettingThemeTitle">Tema Akuarium</string>
+    <string id="ThemeClassic">Classic Reef</string>
+    <string id="ThemeBioluminescent">Bioluminescent Night</string>
+    <string id="ThemeTropical">Tropical Lagoon</string>
+    <string id="ThemeAutoDayNight">Otomatis Siang / Malam</string>
+
+    <string id="SettingFish1Title">Slot Ikan 1</string>
+    <string id="SettingFish2Title">Slot Ikan 2</string>
+    <string id="SettingFish3Title">Slot Ikan 3 (Opsional)</string>
+    <string id="FishClownfish">Clownfish</string>
+    <string id="FishBlueTang">Ikan Biru</string>
+    <string id="FishYellowTang">Yellow Tang</string>
+    <string id="FishGoldfish">Goldfish</string>
+    <string id="FishJellyfish">Ubur-Ubur Neon</string>
+    <string id="FishNeonTetra">Neon Tetra</string>
+    <string id="OptionNone">Kosong</string>
+
+    <string id="SettingLeftOrnamentTitle">Ornamen Kiri</string>
+    <string id="SettingRightOrnamentTitle">Ornamen Kanan</string>
+    <string id="OrnSeaweed">Rumput Laut Hijau</string>
+    <string id="OrnTreasure">Peti Harta Karun</string>
+    <string id="OrnGlowGrass">Rumput Laut Menyala</string>
+    <string id="OrnPurpleCoral">Koral Ungu &amp; Batu</string>
+    <string id="OrnKelpOrangeCoral">Kelp &amp; Koral Oranye</string>
+    <string id="OrnGlowCoral">Koral &amp; Kristal Menyala</string>
+
+    <string id="SettingAnimTitle">Mode Animasi &amp; Baterai</string>
+    <string id="AnimSmooth">Halus (4 FPS singkat saat bangun)</string>
+    <string id="AnimEco">Hemat (1 FPS, tanpa timer)</string>
+    <string id="AnimStatic">Statis (update tiap menit)</string>
+
+    <string id="SettingAodTitle">Gaya Always-On AMOLED</string>
+    <string id="AodTimeFish">Jam Outline + Ikan Mini</string>
+    <string id="AodTimeOnly">Jam Outline Saja</string>
+
+    <string id="SettingStepReactiveTitle">Akuarium Dinamis Langkah (5 Tahap)</string>
+    <string id="SettingShowSecondsTitle">Tampilkan Detik (Saat Aktif)</string>
+
+    <string id="SettingMetricsTitle">Baris Metrik Bawah</string>
+    <string id="MetricsHrStepsBat">Detak Jantung / Langkah / Baterai</string>
+    <string id="MetricsStepsBatCal">Langkah / Baterai / Kalori</string>
+    <string id="MetricsHidden">Sembunyikan (Akuarium Penuh)</string>
+
+    <string id="SettingSeasonalTitle">Event Musiman &amp; Hari Laut</string>
+    <string id="SeasonalAll">Semua Event</string>
+    <string id="SeasonalOceanOnly">Hari Laut &amp; Purnama Saja</string>
+    <string id="SeasonalOff">Nonaktif</string>
+</strings>
