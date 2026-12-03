@@ -10,20 +10,22 @@ RacePilot menampilkan lap pace, distance/time, projected finish, dan need pace. 
 - `test/` - unit test `UnitTestRunner.mc`, hanya aktif saat build `-t`.
 - `resources/` - strings, settings, drawables, fit contributions.
 - `bin/` - package dan build artifact. Release lama ada di `bin/_archive/`.
-- `docs/` - architecture, roadmap, checklist hardware, store copy, screenshot, dan referensi visual.
-  - `docs/store/` - store listing, upload notes, metadata, aset portal.
-  - `docs/screens/v2.2.2/` - screenshot versi aktif.
-  - `docs/reference/` - referensi UI dan visual.
-  - `docs/branding/` - logo.
+- `docs/` - architecture, roadmap, checklist hardware, store copy, dan dokumentasi.
+  - `docs/images/` - semua gambar dokumentasi. Tidak ada folder versi.
+    - `docs/images/screens/` - screenshot aplikasi dan multi-device.
+    - `docs/images/store/` - hero, cover, dan screenshot untuk upload store.
+    - `docs/images/reference/` - referensi UI dan visual.
+    - `docs/images/logo-racepilot.png` - logo aplikasi.
+  - `docs/store/` - store listing, upload notes, metadata, dan settings portal.
 - `tools/` - helper build, simulator, dan capture.
 
 ## Galeri
 
-![RacePilot v2.2.2](<docs/screens/v2.2.2/hero/hero.jpg>)
+![RacePilot v2.2.2](<docs/images/store/hero.jpg>)
 
-| ![Projected finish](<docs/screens/v2.2.2/store/01_projected_finish.jpg>) | ![Ahead / behind](<docs/screens/v2.2.2/store/02_ahead_behind.jpg>) | ![Grid](<docs/screens/v2.2.2/store/03_grid.jpg>) |
+| ![Projected finish](<docs/images/store/01_projected_finish.jpg>) | ![Ahead / behind](<docs/images/store/02_ahead_behind.jpg>) | ![Grid](<docs/images/store/03_grid.jpg>) |
 |---|---|---|
-| ![AMOLED](<docs/screens/v2.2.2/store/04_amoled.jpg>) | ![Edge](<docs/screens/v2.2.2/store/05_edge.jpg>) | ![Forerunner 165](<docs/screens/v2.2.2/fr165_standard_hud.png>) |
+| ![AMOLED](<docs/images/store/04_amoled.jpg>) | ![Edge](<docs/images/store/05_edge.jpg>) | ![Forerunner 165](<docs/images/screens/fr165_standard_hud.png>) |
 
 ## Build
 
@@ -37,7 +39,7 @@ Helper Windows:
 - `tools\buildandsim.bat` - build FR165 lalu buka simulator.
 - `tools\RunSimulator.bat` - jalankan simulator dengan `bin\RacePilot.prg`.
 - `tools\start.bat` - start simulator dan load app.
-- `tools\capture_devices.ps1` - capture screenshot multi-device ke `docs/screens/v2.2.2/multi-device`.
+- `tools\capture_devices.ps1` - capture screenshot multi-device ke `docs/images/screens`.
 
 ## Test
 

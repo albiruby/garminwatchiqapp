@@ -1,7 +1,7 @@
 # RacePilot v2.2.0 Ã¢â‚¬â€ Teks Upload Store
 
 Paket: `bin/_archive/RacePilot-v2.2.0.iq`
-Screen images: `docs/screens/v2.2.2/store/` (5 file JPG, 600Ãƒâ€”800, semua < 150 KB)
+Screen images: `docs/images/store/` (5 file JPG, 600Ãƒâ€”800, semua < 150 KB)
 
 ---
 

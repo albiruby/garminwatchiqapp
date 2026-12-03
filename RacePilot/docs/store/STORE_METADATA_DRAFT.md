@@ -96,7 +96,7 @@ tempo runs, and interval sessions on the track.
 
 ## 5. Screenshots
 
-Siap pakai (dipotong dari simulator, < 150 KB): folder `docs/screens/v2.2.2/store/`.
+Siap pakai (dipotong dari simulator, < 150 KB): folder `docs/images/store/`.
 
 | # | File | Scene |
 |---|------|-------|
@@ -114,8 +114,8 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 
 | Asset | Spec | Status |
 |-------|------|--------|
-| Hero image | 1440x720, JPG/PNG/GIF, max 2048 KB | `docs/screens/v2.2.2/hero/hero.jpg` (152 KB) |
-| Cover image | 500ÃƒÆ’Ã¢â‚¬â€500, max 300 KB | `docs/store/portal/CoverImageIcons.jpg` |
+| Hero image | 1440x720, JPG/PNG/GIF, max 2048 KB | `docs/images/store/hero.jpg` (152 KB) |
+| Cover image | 500ÃƒÆ’Ã¢â‚¬â€500, max 300 KB | `docs/images/store/cover-500x500.jpg` |
 
 ---
 

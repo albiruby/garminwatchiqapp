@@ -15,7 +15,7 @@ public class WinCap {
 $sdk = "C:\Users\ALBIREO\AppData\Roaming\Garmin\ConnectIQ\Sdks\connectiq-sdk-win-9.3.0-2026-10-20-95888f262"
 $key = "C:\Users\ALBIREO\developer_key.der"
 $jungle = "D:\Garmin\RacePilot\monkey.jungle"
-$outDir = "D:\Garmin\RacePilot\docs\screens\v2.2.2\multi-device"
+$outDir = "D:\Garmin\RacePilot\docs\images\screens"
 
 # device -> resolution label
 $devices = [ordered]@{
