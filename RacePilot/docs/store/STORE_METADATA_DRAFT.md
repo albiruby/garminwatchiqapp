@@ -1,4 +1,4 @@
-# RacePilot v2.2.0 â€” Connect IQ Store Metadata Draft
+# RacePilot v2.2.2 - Connect IQ Store Metadata Draft
 
 > Draft siap pakai untuk Connect IQ Store submission.
 > Isi bagian `<isi>` (support email/URL) sebelum submit.
@@ -13,7 +13,7 @@
 | **Tagline** | Smarter Pace. Stronger Finish. |
 | **Category** | Data Fields |
 | **Sub-category** | Running |
-| **Price** | (gratis / berbayar â€” tentukan) |
+| **Price** | (gratis / berbayar ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â tentukan) |
 | **Version** | 2.2.0 |
 | **Min SDK** | 3.2.0 |
 | **Languages** | English |
@@ -33,78 +33,78 @@ Race pacing data field: live projected finish, ahead/behind, need pace and a pro
 
 ```
 RacePilot answers the one question every runner asks mid-race:
-"Will I hit my target finish time â€” and what pace do I need to run?"
+"Will I hit my target finish time ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â and what pace do I need to run?"
 
 Instead of just showing current pace, RacePilot projects your finish time
 in real time and tells you exactly how far ahead or behind you are.
 
 WHAT YOU SEE
-â€¢ Projected Finish â€” estimated finish time, updated live
-â€¢ Ahead / Behind â€” how much time you're ahead of or behind target
-â€¢ Need Pace â€” the pace you must hold to hit your goal
-â€¢ Lap Pace â€” smoothed, stable pace (no jitter)
-â€¢ Progress ring â€” distance covered toward your race distance
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Projected Finish ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â estimated finish time, updated live
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Ahead / Behind ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â how much time you're ahead of or behind target
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Need Pace ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the pace you must hold to hit your goal
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Lap Pace ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â smoothed, stable pace (no jitter)
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Progress ring ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â distance covered toward your race distance
 
 PICK YOUR LAYOUT
-â€¢ Standard (HUD) â€” projected finish hero with a progress ring
-â€¢ Delta â€” giant +/- time vs target with a color status bar
-â€¢ Grid â€” classic split grid: lap pace, need pace, distance, time
-â€¢ Focus â€” big pace with distance and time in one line
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Standard (HUD) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â projected finish hero with a progress ring
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Delta ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â giant +/- time vs target with a color status bar
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Grid ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â classic split grid: lap pace, need pace, distance, time
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Focus ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â big pace with distance and time in one line
 
 THREE RUN MODES
-â€¢ Outdoor GPS â€” spike rejection, corner protection, tunnel hold,
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Outdoor GPS ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â spike rejection, corner protection, tunnel hold,
   GPS recovery
-â€¢ Track Run â€” pace per lap (/400m or custom), lap counter,
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Track Run ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â pace per lap (/400m or custom), lap counter,
   lap blending
-â€¢ Treadmill Run â€” 3-phase warmup that fixes early-pace errors,
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Treadmill Run ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 3-phase warmup that fixes early-pace errors,
   single-point calibration (x100)
 
 46 RACE PRESETS
-5K (Sub 18â€“35), 10K (Sub 40â€“70), Half Marathon (Sub 1:20â€“2:30),
-Marathon (Sub 2:30â€“5:00), and Custom distance/time.
+5K (Sub 18ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“35), 10K (Sub 40ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“70), Half Marathon (Sub 1:20ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“2:30),
+Marathon (Sub 2:30ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5:00), and Custom distance/time.
 
 MORE
-â€¢ Metric / Imperial units (auto from watch)
-â€¢ Dark or High Contrast theme, 5 accent colors
-â€¢ Off-target vibration alert (can be turned off)
-â€¢ Projected finish, ahead/behind and need pace recorded to your
-  activity â€” view the charts in Garmin Connect
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Metric / Imperial units (auto from watch)
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Dark or High Contrast theme, 5 accent colors
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Off-target vibration alert (can be turned off)
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Projected finish, ahead/behind and need pace recorded to your
+  activity ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â view the charts in Garmin Connect
 
 WHO IT'S FOR
-Runners chasing a specific goal time â€” PR attempts, race day,
+Runners chasing a specific goal time ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â PR attempts, race day,
 tempo runs, and interval sessions on the track.
 ```
 
 ---
 
-## 4. "What's New" (v2.2.0)
+## 4. "What's New" (v2.2.2)
 
 ```
-â€¢ New UI: Suunto-style HUD with distance progress ring
-â€¢ Two new layouts: Delta (big +/- vs target) and Grid
-â€¢ Metric / Imperial units, Dark / High Contrast theme, 5 accent colors
-â€¢ Projected finish, ahead/behind and need pace charts in Garmin Connect
-â€¢ Fixed: projected finish could stop updating mid-race
-â€¢ Fixed: Auto run type could switch to treadmill when GPS dropped
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ New UI: Suunto-style HUD with distance progress ring
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Two new layouts: Delta (big +/- vs target) and Grid
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Metric / Imperial units, Dark / High Contrast theme, 5 accent colors
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Projected finish, ahead/behind and need pace charts in Garmin Connect
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Fixed: projected finish could stop updating mid-race
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Fixed: Auto run type could switch to treadmill when GPS dropped
   (e.g. tunnels), causing distance jumps
-â€¢ Smarter off-target alert: vibrates when you fall behind, then
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Smarter off-target alert: vibrates when you fall behind, then
   reminds at most every 2 minutes
-â€¢ 20 automated tests, zero code warnings
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ 20 automated tests, zero code warnings
 ```
 
 ---
 
 ## 5. Screenshots
 
-Siap pakai (dipotong dari simulator, < 150 KB): folder `docs/screens/redesign/Store/`.
+Siap pakai (dipotong dari simulator, < 150 KB): folder `docs/screens/v2.2.2/store/`.
 
 | # | File | Scene |
 |---|------|-------|
-| 1 | `store_1_fr165_standard.jpg` | Standard HUD â€” projected 24:09, â–²0:51 ahead |
-| 2 | `store_2_fr165_delta.jpg` | Delta layout â€” +0:51, status bar |
-| 3 | `store_3_fr165_grid.jpg` | Grid layout |
-| 4 | `store_4_edge540.jpg` | Edge 540 (rectangular) |
-| 5 | `store_5_venux1.jpg` | Venu X1 |
+| 1 | `01_projected_finish.jpg` | Standard HUD - projected 24:09, +0:51 ahead |
+| 2 | `02_ahead_behind.jpg` | Delta layout - +0:51, status bar |
+| 3 | `03_grid.jpg` | Grid layout |
+| 4 | `04_amoled.jpg` | AMOLED |
+| 5 | `05_edge.jpg` | Edge |
 
 Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih meyakinkan, bisa diganti screenshot dari lari nyata.
 
@@ -114,8 +114,8 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 
 | Asset | Spec | Status |
 |-------|------|--------|
-| Hero image | 1440Ã—720, JPG/PNG/GIF, max 2048 KB | `docs/screens/redesign/Hero v2.2.0/HeroImage_v2.2.0.jpg` (UI baru, 134 KB) |
-| Cover image | 500Ã—500, max 300 KB | `docs/store/portal/CoverImageIcons.jpg` |
+| Hero image | 1440x720, JPG/PNG/GIF, max 2048 KB | `docs/screens/v2.2.2/hero/hero.jpg` (152 KB) |
+| Cover image | 500ÃƒÆ’Ã¢â‚¬â€500, max 300 KB | `docs/store/portal/CoverImageIcons.jpg` |
 
 ---
 
@@ -131,7 +131,7 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 
 ## 8. Privacy
 
-- Data stays on device â€” **tidak ada pengiriman ke server**.
+- Data stays on device ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â **tidak ada pengiriman ke server**.
 - Tidak mengumpulkan data pribadi.
 - Privacy policy URL: `<isi bila diperlukan oleh store>`
 
@@ -155,7 +155,7 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 - [x] Description + What's New
 - [x] 5 screenshot store
 - [x] FIT contributions (chart di Garmin Connect)
-- [ ] **Hardware test di jam fisik** (docs/HARDWARE_TEST_CHECKLIST.md) â€” wajib, tidak bisa disimulasikan
-- [ ] Hero image versi UI baru (opsional, yang lama masih valid)
+- [ ] **Hardware test di jam fisik** (docs/HARDWARE_TEST_CHECKLIST.md) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â wajib, tidak bisa disimulasikan
+- [x] Hero image v2.2.2 dengan footer donasi
 - [ ] Support email / URL
 - [ ] Privacy policy (jika diminta)

@@ -12,18 +12,18 @@ RacePilot menampilkan lap pace, distance/time, projected finish, dan need pace. 
 - `bin/` - package dan build artifact. Release lama ada di `bin/_archive/`.
 - `docs/` - architecture, roadmap, checklist hardware, store copy, screenshot, dan referensi visual.
   - `docs/store/` - store listing, upload notes, metadata, aset portal.
-  - `docs/screens/` - screenshot redesign dan multi-device.
+  - `docs/screens/v2.2.2/` - screenshot versi aktif.
   - `docs/reference/` - referensi UI dan visual.
   - `docs/branding/` - logo.
 - `tools/` - helper build, simulator, dan capture.
 
 ## Galeri
 
-![RacePilot v2.2.0](<docs/screens/redesign/Hero v2.2.0/HeroImage_v2.2.0.jpg>)
+![RacePilot v2.2.2](<docs/screens/v2.2.2/hero/hero.jpg>)
 
-| ![Projected finish](<docs/screens/redesign/Store v2.2.0/01_projected_finish.jpg>) | ![Ahead / behind](<docs/screens/redesign/Store v2.2.0/02_ahead_behind.jpg>) | ![Grid](<docs/screens/redesign/Store v2.2.0/03_grid.jpg>) |
+| ![Projected finish](<docs/screens/v2.2.2/store/01_projected_finish.jpg>) | ![Ahead / behind](<docs/screens/v2.2.2/store/02_ahead_behind.jpg>) | ![Grid](<docs/screens/v2.2.2/store/03_grid.jpg>) |
 |---|---|---|
-| ![AMOLED](<docs/screens/redesign/Store v2.2.0/04_amoled.jpg>) | ![Edge](<docs/screens/redesign/Store v2.2.0/05_edge.jpg>) | ![Forerunner 165](<docs/screens/multi-device/RacePilot_fr165_390x390.png>) |
+| ![AMOLED](<docs/screens/v2.2.2/store/04_amoled.jpg>) | ![Edge](<docs/screens/v2.2.2/store/05_edge.jpg>) | ![Forerunner 165](<docs/screens/v2.2.2/fr165_standard_hud.png>) |
 
 ## Build
 
@@ -37,7 +37,7 @@ Helper Windows:
 - `tools\buildandsim.bat` - build FR165 lalu buka simulator.
 - `tools\RunSimulator.bat` - jalankan simulator dengan `bin\RacePilot.prg`.
 - `tools\start.bat` - start simulator dan load app.
-- `tools\capture_devices.ps1` - capture screenshot multi-device ke `docs/screens/multi-device`.
+- `tools\capture_devices.ps1` - capture screenshot multi-device ke `docs/screens/v2.2.2/multi-device`.
 
 ## Test
 
