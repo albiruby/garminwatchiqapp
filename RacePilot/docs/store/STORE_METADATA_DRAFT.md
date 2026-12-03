@@ -1,4 +1,4 @@
-﻿# RacePilot v2.2.0 â€” Connect IQ Store Metadata Draft
+# RacePilot v2.2.0 â€” Connect IQ Store Metadata Draft
 
 > Draft siap pakai untuk Connect IQ Store submission.
 > Isi bagian `<isi>` (support email/URL) sebelum submit.
@@ -159,4 +159,3 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 - [ ] Hero image versi UI baru (opsional, yang lama masih valid)
 - [ ] Support email / URL
 - [ ] Privacy policy (jika diminta)
-

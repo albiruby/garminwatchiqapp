@@ -27,4 +27,3 @@ echo  RacePilot loaded! Check simulator window.
 echo  Click START (top right) to begin activity.
 echo ==========================================
 pause
-

@@ -16,4 +16,3 @@ if errorlevel 1 (
 
 echo Build successful! Loading in simulator...
 "%SDK%\bin\monkeydo.bat" "%PRG%" %DEVICE%
-

@@ -1,4 +1,4 @@
-﻿# Capture RacePilot data field across multiple devices in CIQ Simulator
+# Capture RacePilot data field across multiple devices in CIQ Simulator
 Add-Type -AssemblyName System.Drawing
 
 Add-Type -TypeDefinition @"
@@ -76,4 +76,3 @@ foreach ($dev in $devices.Keys) {
 
 taskkill /F /IM simulator.exe 2>$null | Out-Null
 Write-Host "DONE"
-

@@ -1,4 +1,4 @@
-﻿# RacePilot v2.2.2 - Store Upload Notes
+# RacePilot v2.2.2 - Store Upload Notes
 
 Paket: `bin/RacePilot-v2.2.2.iq`
 
@@ -40,4 +40,3 @@ v2.2.2
 - [ ] Upload package
 - [ ] Isi What's New EN/ID
 - [ ] Submit review
-

@@ -11,4 +11,3 @@ timeout /t 3 >nul
 
 echo Loading RacePilot on %DEVICE%...
 "%SDK%\bin\monkeydo.bat" "%PRG%" %DEVICE%
-

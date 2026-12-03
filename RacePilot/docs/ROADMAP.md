@@ -1,4 +1,4 @@
-﻿# RacePilot - Roadmap
+# RacePilot - Roadmap
 
 > Dokumen ini melacak rencana update RacePilot agar tidak terlupa.
 > **Versi terakhir:** v2.2.2 (multi-device, 71 device)
@@ -186,4 +186,3 @@ v3.0  ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬�
 ---
 
 _Last updated: v2.1.0 re-release._
-

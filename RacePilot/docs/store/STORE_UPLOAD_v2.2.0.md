@@ -1,4 +1,4 @@
-﻿# RacePilot v2.2.0 â€” Teks Upload Store
+# RacePilot v2.2.0 â€” Teks Upload Store
 
 Paket: `bin/_archive/RacePilot-v2.2.0.iq`
 Screen images: `docs/screens/redesign/Store v2.2.0/` (5 file JPG, 600Ã—800, semua < 150 KB)
@@ -102,4 +102,3 @@ Note: this version adds the "FIT Contributor" permission so RacePilot can save i
 | 5 | `05_edge.jpg` | WATCHES & EDGE SUPPORT â€” Edge 540 |
 
 Hapus 3 gambar lama, lalu upload 5 gambar ini sesuai urutan.
-
