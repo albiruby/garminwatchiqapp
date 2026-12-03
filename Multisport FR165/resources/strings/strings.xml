@@ -1,0 +1,6 @@
+<strings>
+    <string id="AppName">Aquathlon 165</string>
+    <string id="SettingsTitle">Aquathlon Setup</string>
+    <string id="PauseTitle">Paused</string>
+    <string id="DiscardPrompt">Discard current leg?</string>
+</strings>
