@@ -1,5 +1,7 @@
 # MUSHROOM TALES — v1.0.0 (2x2 Zen Garden Edition)
 
+![Mushroom Tales](store/store_hero_1440x720.png)
+
 A cozy, beatable 4-bit retro pixel-art mushroom care & collection game for **Garmin Forerunner 165 / 165m** and modern round AMOLED Garmin watches.
 
 Plant spores in your 2x2 greenhouse pots, water them or walk/run to help them bloom, harvest 60 unique fantasy mushrooms across 5 biomes, complete 25 one-time quests, and reach **TALE COMPLETE!**.

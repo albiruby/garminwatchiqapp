@@ -1,5 +1,7 @@
 # Aquathlon 165 — UI Polish v2 (FR165 390×390)
 
+![Aquathlon 165 ready screen](<docs/screens/aquathlon-ready.png>)
+
 Perbaikan UI/UX berdasarkan tangkapan layar simulator FR165:
 - **Kalibrasi font FR165:** Mengganti `FONT_NUMBER_HOT` di kotak 3-baris menjadi `FONT_NUMBER_MEDIUM` / `FONT_NUMBER_MILD` agar tidak menabrak garis pembatas atau label.
 - **Auto-sized GPS Badge:** Menggunakan `dc.getTextWidthInPixels()` dan `dc.getFontHeight()` agar titik status GPS dan teks `GPS WAIT / GPS LOCK` punya *padding* rapi tanpa bertumpuk.

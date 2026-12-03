@@ -1,5 +1,7 @@
 # Pawtrail v2.0 — AMOLED-First Cozy Cat Sanctuary (Garmin Connect IQ)
 
+![PawTrail](docs/store/HERO_1440x720.jpg)
+
 Fresh ground-up Monkey C implementation (`minApiLevel="4.2.0"`) designed specifically for modern round **AMOLED** Garmin watches (360–454 px).
 
 ## Highlights

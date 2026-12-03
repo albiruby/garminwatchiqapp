@@ -1,5 +1,7 @@
 # Tiny Reef - Aquarium Watchface (v1.0.0)
 
+![Tiny Reef](docs/previews/01_main_classic_reef.png)
+
 Retro pixel-art aquarium Watch Face for round AMOLED Garmin watches, featuring custom **Pixelify Sans**-style bitmap fonts, `<10%` active-pixel AMOLED Always-On Display (AOD), customizable themes/fish/ornaments via Connect IQ Store Settings, and a 5-stage step-reactive reef progression.
 
 ## Features
