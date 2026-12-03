@@ -35,4 +35,4 @@ Unit test ada di `sources/UnitTestRunner.mc`.
 
 ## Status
 
-Versi v2.2.1 menambahkan setting **Auto Pause (RacePilot)** agar freeze projection saat berhenti bisa dimatikan. Perbaikan v2.2.0 tetap ada: projection lock, AUTO GPS-loss flip, FIT charts, dan alert throttle. Package: `build/RacePilot-v2.2.1.iq`. Runtime unit test 23/23 PASS; hardware test dan store upload masih pending.
+Versi v2.2.2 memperjelas **Behind Target** dengan tiga getaran pendek dan memperbesar teks **Ahead/Behind** serta **FINISHED** di layout Standard. Setting **Auto Pause (RacePilot)** dari v2.2.1 tetap ada. Package: `build/RacePilot-v2.2.2.iq`. Unit test 23/23 PASS di vivoactive6; hardware test dan store upload masih pending.

@@ -688,8 +688,29 @@ class Layout {
     // Ahead/behind with triangle
     // ============================================================
     private function drawAheadBehind(dc as Graphics.Dc, centerX as Number, centerY as Number, snap as RPDisplaySnapshot) as Void {
-        var font = Graphics.FONT_XTINY;
+        var w = dc.getWidth();
+        var h = dc.getHeight();
         var text = formatAheadBehind(snap);
+        var maxW = mProfile.getSafeChordWidthAtY(centerY, w, h) - 6;
+
+        // Prefer the larger status font, then fall back safely for narrow round screens.
+        var font = Graphics.FONT_SMALL;
+        var triSize = (dc.getFontHeight(font) * 0.45f).toNumber();
+        if (triSize < 7) { triSize = 7; }
+        var textW = dc.getTextWidthInPixels(text, font);
+        var gap = 3;
+        if (triSize + gap + textW > maxW) {
+            font = Graphics.FONT_TINY;
+            triSize = (dc.getFontHeight(font) * 0.45f).toNumber();
+            if (triSize < 7) { triSize = 7; }
+            textW = dc.getTextWidthInPixels(text, font);
+        }
+        if (triSize + gap + textW > maxW) {
+            font = Graphics.FONT_XTINY;
+            triSize = (dc.getFontHeight(font) * 0.45f).toNumber();
+            if (triSize < 7) { triSize = 7; }
+            textW = dc.getTextWidthInPixels(text, font);
+        }
 
         if (!snap.hasTarget || snap.projectedFinishSec <= 0.0f) {
             dc.setColor(COLOR_UNIT_GRAY, Graphics.COLOR_TRANSPARENT);
@@ -699,11 +720,7 @@ class Layout {
 
         var isUp = snap.isAhead || snap.isOnTarget;
         var color = isUp ? COLOR_AHEAD_GREEN : COLOR_BEHIND_RED;
-        var textW = dc.getTextWidthInPixels(text, font);
-        var triSize = (dc.getFontHeight(font) * 0.45f).toNumber();
-        if (triSize < 7) { triSize = 7; }
         var tH = triSize / 2;
-        var gap = 3;
         var totalW = triSize + gap + textW;
         var startX = centerX - (totalW / 2);
 

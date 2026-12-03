@@ -103,8 +103,14 @@ class RacePilotView extends WatchUi.DataField {
     private function vibrateAlert() as Void {
         try {
             if (Attention has :vibrate) {
-                var profiles = new [1];
-                profiles[0] = new Attention.VibeProfile(70, 200);
+                // Three short pulses with silence between them. A single 200 ms pulse
+                // was too easy to confuse with the watch's normal lap alert.
+                var profiles = new [5];
+                profiles[0] = new Attention.VibeProfile(80, 90);
+                profiles[1] = new Attention.VibeProfile(0, 80);
+                profiles[2] = new Attention.VibeProfile(80, 90);
+                profiles[3] = new Attention.VibeProfile(0, 80);
+                profiles[4] = new Attention.VibeProfile(80, 90);
                 Attention.vibrate(profiles);
             }
         } catch (ex) {}
