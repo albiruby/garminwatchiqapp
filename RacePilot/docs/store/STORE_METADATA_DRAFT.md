@@ -1,4 +1,4 @@
-# RacePilot v2.2.2 - Connect IQ Store Metadata Draft
+# RacePilot v2.2.3 - Connect IQ Store Metadata Draft
 
 > Draft siap pakai untuk Connect IQ Store submission.
 > Isi bagian `<isi>` (support email/URL) sebelum submit.
@@ -14,10 +14,10 @@
 | **Category** | Data Fields |
 | **Sub-category** | Running |
 | **Price** | (gratis / berbayar ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â tentukan) |
-| **Version** | 2.2.0 |
+| **Version** | 2.2.3 |
 | **Min SDK** | 3.2.0 |
 | **Languages** | English |
-| **Package** | `bin/RacePilot-v2.2.2.iq` |
+| **Package** | `bin/RacePilot-v2.2.3.iq` |
 
 ---
 
@@ -77,19 +77,14 @@ tempo runs, and interval sessions on the track.
 
 ---
 
-## 4. "What's New" (v2.2.2)
+## 4. "What's New" (v2.2.3)
 
 ```
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ New UI: Suunto-style HUD with distance progress ring
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Two new layouts: Delta (big +/- vs target) and Grid
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Metric / Imperial units, Dark / High Contrast theme, 5 accent colors
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Projected finish, ahead/behind and need pace charts in Garmin Connect
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Fixed: projected finish could stop updating mid-race
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Fixed: Auto run type could switch to treadmill when GPS dropped
-  (e.g. tunnels), causing distance jumps
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Smarter off-target alert: vibrates when you fall behind, then
-  reminds at most every 2 minutes
-ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ 20 automated tests, zero code warnings
+v2.2.3
+
+- Behind Target alert now uses three clearly separated short vibrations, making it easier to tell apart from the normal lap alert.
+- Larger Ahead/Behind and FINISHED text in the Standard layout, especially on Vivoactive 6.
+- Auto Pause (RacePilot) from v2.2.1 is still available.
 ```
 
 ---
@@ -149,13 +144,13 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 ## 10. Pre-Submit Checklist
 
 - [x] Build clean (0 code warnings; hanya info icon auto-scale)
-- [x] Store package `bin/RacePilot-v2.2.2.iq` (85 device build)
-- [x] 20 unit test lulus
-- [x] Version bump 2.2.0
+- [x] Store package `bin/RacePilot-v2.2.3.iq` (85 device build)
+- [x] 23 unit test lulus
+- [x] Version bump 2.2.3
 - [x] Description + What's New
 - [x] 5 screenshot store
 - [x] FIT contributions (chart di Garmin Connect)
 - [ ] **Hardware test di jam fisik** (docs/HARDWARE_TEST_CHECKLIST.md) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â wajib, tidak bisa disimulasikan
-- [x] Hero image v2.2.2 dengan footer donasi
+- [x] Hero image dengan footer donasi
 - [ ] Support email / URL
 - [ ] Privacy policy (jika diminta)

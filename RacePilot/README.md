@@ -21,7 +21,7 @@ RacePilot menampilkan lap pace, distance/time, projected finish, dan need pace. 
 
 ## Galeri
 
-![RacePilot v2.2.2](<docs/images/store/hero.jpg>)
+![RacePilot v2.2.3](<docs/images/store/hero.jpg>)
 
 | ![Projected finish](<docs/images/store/01_projected_finish.jpg>) | ![Ahead / behind](<docs/images/store/02_ahead_behind.jpg>) | ![Grid](<docs/images/store/03_grid.jpg>) |
 |---|---|---|
@@ -52,12 +52,12 @@ monkeydo bin/RacePilot-test.prg vivoactive6 /t
 
 ## Status
 
-Versi v2.2.2 menambahkan tiga getaran pendek untuk alert Behind Target dan memperbesar teks Ahead/Behind serta FINISHED di layout Standard. Setting Auto Pause (RacePilot) dari v2.2.1 tetap tersedia.
+Versi v2.2.3 memakai tiga getaran pendek yang lebih jelas terpisah untuk alert Behind Target, plus teks Ahead/Behind dan FINISHED yang lebih besar di layout Standard. Setting Auto Pause (RacePilot) dari v2.2.1 tetap tersedia.
 
-- Package: `bin/RacePilot-v2.2.2.iq`
+- Package: `bin/RacePilot-v2.2.3.iq`
 - Unit test: 23/23 PASS di vivoactive6
 - Hardware vibration test: pending
-- Hardware Standard readability test: pending
+- Hardware Standard readability test: confirmed by Dave on Vivoactive 6
 - Store upload: pending
 
 ## Dokumentasi
@@ -65,5 +65,5 @@ Versi v2.2.2 menambahkan tiga getaran pendek untuk alert Behind Target dan mempe
 - `docs/ARCHITECTURE.md`
 - `docs/ROADMAP.md`
 - `docs/HARDWARE_TEST_CHECKLIST.md`
-- `docs/store/STORE_UPLOAD_v2.2.2.md`
+- `docs/store/STORE_UPLOAD_v2.2.3.md`
 - `docs/store/STORE_METADATA_DRAFT.md`

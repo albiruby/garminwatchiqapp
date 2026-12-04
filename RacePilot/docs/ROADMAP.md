@@ -1,8 +1,8 @@
 # RacePilot - Roadmap
 
 > Dokumen ini melacak rencana update RacePilot agar tidak terlupa.
-> **Versi terakhir:** v2.2.2 (multi-device, 71 device)
-> **Status rilis:** v2.2.2 alert dan Standard readability, package siap; hardware test dan store upload pending.
+> **Versi terakhir:** v2.2.3 (multi-device, 71 device)
+> **Status rilis:** v2.2.3 vibration spacing, package siap; hardware test dan store upload pending.
 
 ---
 
@@ -65,10 +65,27 @@ Catatan: setting ini hanya mematikan stop detection internal RacePilot. Auto pau
 | Unit test vivoactive6 | 23/23 PASS |
 | Package `bin/RacePilot-v2.2.2.iq` | Built, 85 PRG |
 | Hardware vibration test | Pending |
-| Hardware Standard readability test | Pending |
+| Hardware Standard readability test | Confirmed by Dave on Vivoactive 6 |
 | Store upload | Pending |
 
 Catatan: pola getar hanya untuk alert Behind Target internal RacePilot. Alert lain dan lap alert Garmin tidak diubah.
+
+---
+
+## v2.2.3 - "Vibration Separation"  (4 Dec 2026)
+
+> Follow-up Dave: pola 3 pulse v2.2.2 terasa seperti satu getaran karena jeda terlalu rapat.
+
+| Item | Status |
+|---|---|
+| Behind Target: 180 ms pulse, 220 ms gap, 3 pulses | Implemented |
+| Start-to-start interval sekitar 400 ms, total sekitar 1 detik | Implemented |
+| Unit test vivoactive6 | 23/23 PASS |
+| Package `bin/RacePilot-v2.2.3.iq` | Built, 85 PRG |
+| Hardware vibration feel | Pending |
+| Store upload | Pending |
+
+Catatan: teks Standard sudah dikonfirmasi Dave di Vivoactive 6 pada build v2.2.2. Perubahan v2.2.3 hanya pada jarak pulse getar.
 
 ---
 
@@ -185,4 +202,4 @@ v3.0  ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬�
 
 ---
 
-_Last updated: v2.1.0 re-release._
+_Last updated: v2.2.3._

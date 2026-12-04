@@ -81,7 +81,7 @@ class RacePilotView extends WatchUi.DataField {
     }
 
     // ============================================================
-    // v2.2: Off-target vibration alert (throttled to every 30s)
+    // v2.2: Off-target vibration alert (reminded at most every 2 min)
     // ============================================================
     private function checkAlerts(snap as RPDisplaySnapshot) as Void {
         if (!snap.alertsEnabled) { return; }
@@ -103,14 +103,15 @@ class RacePilotView extends WatchUi.DataField {
     private function vibrateAlert() as Void {
         try {
             if (Attention has :vibrate) {
-                // Three short pulses with silence between them. A single 200 ms pulse
-                // was too easy to confuse with the watch's normal lap alert.
+                // Three clearly separated pulses. 180 ms on / 220 ms off gives a
+                // 400 ms start-to-start interval; the previous 90/80 pattern was
+                // too tight and felt like one continuous buzz on Vivoactive 6.
                 var profiles = new [5];
-                profiles[0] = new Attention.VibeProfile(80, 90);
-                profiles[1] = new Attention.VibeProfile(0, 80);
-                profiles[2] = new Attention.VibeProfile(80, 90);
-                profiles[3] = new Attention.VibeProfile(0, 80);
-                profiles[4] = new Attention.VibeProfile(80, 90);
+                profiles[0] = new Attention.VibeProfile(80, 180);
+                profiles[1] = new Attention.VibeProfile(0, 220);
+                profiles[2] = new Attention.VibeProfile(80, 180);
+                profiles[3] = new Attention.VibeProfile(0, 220);
+                profiles[4] = new Attention.VibeProfile(80, 180);
                 Attention.vibrate(profiles);
             }
         } catch (ex) {}

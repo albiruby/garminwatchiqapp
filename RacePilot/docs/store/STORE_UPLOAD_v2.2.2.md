@@ -1,5 +1,7 @@
 # RacePilot v2.2.2 - Store Upload Notes
 
+> Superseded by `STORE_UPLOAD_v2.2.3.md`. Build v2.2.3 memperbaiki jarak pulse getar.
+
 Paket: `bin/RacePilot-v2.2.2.iq`
 
 Gunakan title, description, dan screenshot dari `STORE_UPLOAD_v2.2.0.md`. Ganti package dan What's New.

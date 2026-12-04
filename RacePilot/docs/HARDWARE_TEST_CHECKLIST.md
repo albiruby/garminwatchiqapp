@@ -1,4 +1,4 @@
-# RacePilot v2.2.2 - Hardware Test Checklist (FR165 dan Vivoactive 6)
+# RacePilot v2.2.3 - Hardware Test Checklist (FR165 dan Vivoactive 6)
 
 > **Tujuan:** Validasi runtime di jam fisik sebelum submit Connect IQ Store.
 > Simulator tidak bisa memvalidasi sensor GPS/speed asli, jadi checklist ini wajib.
@@ -148,17 +148,19 @@
 
 ---
 
-## 9. Vibration and Standard Text (v2.2.2)
+## 9. Vibration and Standard Text (v2.2.3)
 
 | Test | Langkah | Expected | Actual | Pass? |
 |------|---------|----------|--------|-------|
-| V1 | Alerts ON, jatuh di belakang target lebih dari 5 detik | Tiga getaran pendek dengan jeda, jelas berbeda dari lap alert | | |
+| V1 | Alerts ON, jatuh di belakang target lebih dari 5 detik | Tiga getaran pendek terpisah, start-to-start sekitar 400 ms, total sekitar 1 detik | | |
 | V2 | Alerts OFF | Tidak ada getaran Behind Target | | |
 | V3 | Layout Standard, Ahead/Behind | Teks lebih besar dan tetap muat di layar | | |
 | V4 | Layout Standard, FINISHED | Teks FINISHED lebih besar dan tidak terpotong | | |
 | V5 | Vivoactive 6, Standard | Tidak menabrak hero PROJECTED atau pair LAP/NEED | | |
 | V6 | FR165, Standard | Tidak menabrak bezel atau nilai lain | | |
 | V7 | Lap alert Garmin | Tetap berfungsi normal, tidak berubah | | |
+| V8 | Tetap behind lebih dari 2 menit | Reminder berikutnya muncul setelah sekitar 2 menit | | |
+| V9 | Pulih ke ahead lalu turun lagi di bawah target | Alert baru muncul saat kembali behind | | |
 
 ---
 

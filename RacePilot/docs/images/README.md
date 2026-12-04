@@ -10,5 +10,5 @@ Semua gambar dokumentasi ada di folder ini. Tidak ada folder versi.
 ## Aturan update
 
 - Saat rilis baru, ganti file di folder yang sama.
-- Jangan membuat folder versi seperti `v2.2.2`.
+- Jangan membuat folder versi seperti `vX.Y.Z`.
 - File `.iq` lama tetap disimpan di `bin/_archive/`.
