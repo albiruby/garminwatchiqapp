@@ -10,7 +10,6 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`WatchCraft/`](WatchCraft/) | **WatchCraft** | Studio watch face + data field (web + Connect IQ) |
 | [`Batik Watchface/`](Batik%20Watchface/) | **NUSANTARA** | Batik watch faces: Kawung, Megamendung, Parang |
 | [`Fish Tank App/`](Fish%20Tank%20App/) | **FISH TANK** | Pocket aquarium device app: lari jadi koin untuk akuarium |
-| [`Mushroom Tales/`](Mushroom%20Tales/) | **MUSHROOM TALES** | 2x2 Zen Garden mushroom app: 60 spesies, 25 quest, 12 jam AMOLED |
 | [`Multisport FR165/`](Multisport%20FR165/) | **AQUATHLON 165** | Aquathlon watch app FR165: swim, T1, run, T2 |
 | [`PawTrail/`](PawTrail/) | **PAWTRAIL** | Cozy cat sanctuary: adopt, play, build, seasonal events |
 | [`Tiny Reef - Aquarium Watchface/`](Tiny%20Reef%20-%20Aquarium%20Watchface/) | **TINY REEF** | Pixel-art aquarium watch face with step-reactive reef |
@@ -46,11 +45,6 @@ Kawung, Parang dan Mega Mendung: motif batik yang terisi seiring langkah menuju 
 Akuarium pixel-art di pergelangan tangan. Lari dengan app Run bawaan Garmin menghasilkan koin (100 m = 1 koin) untuk merawat, mengoleksi dan mendekorasi akuarium. 3 art style, 6 tema, 36 spesies, quest, liga dan mini-game.
 
 [![FISH TANK](docs/previews/fish-tank.jpg)](Fish%20Tank%20App/)
-
-## MUSHROOM TALES
-Zen garden 2x2: tanam, rawat, dan panen 60 spesies jamur, lengkap dengan quest, biome, dan tampilan AMOLED.
-
-[![MUSHROOM TALES](docs/previews/mushroom-tales.jpg)](Mushroom%20Tales/)
 
 ## AQUATHLON 165
 Aquathlon watch app untuk Forerunner 165: swim, T1, run, dan T2 dengan auto-lap, GPS badge, dan transition grid.
