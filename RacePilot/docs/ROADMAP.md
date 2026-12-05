@@ -1,8 +1,8 @@
 # RacePilot - Roadmap
 
 > Dokumen ini melacak rencana update RacePilot agar tidak terlupa.
-> **Versi terakhir:** v2.2.3 (multi-device, 71 device)
-> **Status rilis:** v2.2.3 vibration spacing, package siap; hardware test dan store upload pending.
+> **Versi terakhir:** v2.2.4 (multi-device, 71 device)
+> **Status rilis:** v2.2.4 vibration spacing, package siap; hardware test dan store upload pending.
 
 ---
 
@@ -86,6 +86,23 @@ Catatan: pola getar hanya untuk alert Behind Target internal RacePilot. Alert la
 | Store upload | Pending |
 
 Catatan: teks Standard sudah dikonfirmasi Dave di Vivoactive 6 pada build v2.2.2. Perubahan v2.2.3 hanya pada jarak pulse getar.
+
+---
+
+## v2.2.4 - "Longer Vibration Pulses"  (5 Dec 2026)
+
+> Follow-up Dave: pola 180/220 ms masih terasa seperti satu pulse dengan amplitudo berubah.
+
+| Item | Status |
+|---|---|
+| Behind Target: 300 ms pulse, 400 ms gap, 3 pulses | Implemented |
+| Start-to-start interval 700 ms, total sekitar 1,7 detik | Implemented |
+| Unit test vivoactive6 | 23/23 PASS |
+| Package `bin/RacePilot-v2.2.4.iq` | Built, 85 PRG |
+| Hardware vibration feel | Pending |
+| Store upload | Pending |
+
+Catatan: jika Vivoactive 6 masih menggabungkan profile, fallback berikutnya adalah pemisahan pulse dengan timer, bukan memperpanjang gap lagi.
 
 ---
 
@@ -202,4 +219,4 @@ v3.0  ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬�
 
 ---
 
-_Last updated: v2.2.3._
+_Last updated: v2.2.4._

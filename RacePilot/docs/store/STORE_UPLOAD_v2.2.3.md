@@ -1,5 +1,7 @@
 # RacePilot v2.2.3 - Store Upload Notes
 
+> Superseded by `STORE_UPLOAD_v2.2.4.md`. Build v2.2.4 memakai pulse 300 ms dan gap 400 ms.
+
 Paket: `bin/RacePilot-v2.2.3.iq`
 Menggantikan v2.2.2. Perubahan utama: jarak pulse getar Behind Target supaya terasa tiga getaran terpisah.
 

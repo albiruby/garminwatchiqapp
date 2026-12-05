@@ -103,15 +103,15 @@ class RacePilotView extends WatchUi.DataField {
     private function vibrateAlert() as Void {
         try {
             if (Attention has :vibrate) {
-                // Three clearly separated pulses. 180 ms on / 220 ms off gives a
-                // 400 ms start-to-start interval; the previous 90/80 pattern was
-                // too tight and felt like one continuous buzz on Vivoactive 6.
+                // Three clearly separated pulses. 300 ms on / 400 ms off gives a
+                // 700 ms start-to-start interval and 1.7 s total; shorter gaps
+                // still felt like one continuous buzz on Vivoactive 6.
                 var profiles = new [5];
-                profiles[0] = new Attention.VibeProfile(80, 180);
-                profiles[1] = new Attention.VibeProfile(0, 220);
-                profiles[2] = new Attention.VibeProfile(80, 180);
-                profiles[3] = new Attention.VibeProfile(0, 220);
-                profiles[4] = new Attention.VibeProfile(80, 180);
+                profiles[0] = new Attention.VibeProfile(80, 300);
+                profiles[1] = new Attention.VibeProfile(0, 400);
+                profiles[2] = new Attention.VibeProfile(80, 300);
+                profiles[3] = new Attention.VibeProfile(0, 400);
+                profiles[4] = new Attention.VibeProfile(80, 300);
                 Attention.vibrate(profiles);
             }
         } catch (ex) {}

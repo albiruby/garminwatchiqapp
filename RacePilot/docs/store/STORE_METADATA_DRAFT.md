@@ -1,4 +1,4 @@
-# RacePilot v2.2.3 - Connect IQ Store Metadata Draft
+# RacePilot v2.2.4 - Connect IQ Store Metadata Draft
 
 > Draft siap pakai untuk Connect IQ Store submission.
 > Isi bagian `<isi>` (support email/URL) sebelum submit.
@@ -14,10 +14,10 @@
 | **Category** | Data Fields |
 | **Sub-category** | Running |
 | **Price** | (gratis / berbayar ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â tentukan) |
-| **Version** | 2.2.3 |
+| **Version** | 2.2.4 |
 | **Min SDK** | 3.2.0 |
 | **Languages** | English |
-| **Package** | `bin/RacePilot-v2.2.3.iq` |
+| **Package** | `bin/RacePilot-v2.2.4.iq` |
 
 ---
 
@@ -77,12 +77,12 @@ tempo runs, and interval sessions on the track.
 
 ---
 
-## 4. "What's New" (v2.2.3)
+## 4. "What's New" (v2.2.4)
 
 ```
-v2.2.3
+v2.2.4
 
-- Behind Target alert now uses three clearly separated short vibrations, making it easier to tell apart from the normal lap alert.
+- Behind Target alert now uses three longer, clearly separated vibrations, making it easier to tell apart from the normal lap alert.
 - Larger Ahead/Behind and FINISHED text in the Standard layout, especially on Vivoactive 6.
 - Auto Pause (RacePilot) from v2.2.1 is still available.
 ```
@@ -144,9 +144,9 @@ Catatan: angka berasal dari simulasi (target 5K sub-25). Untuk store yang lebih 
 ## 10. Pre-Submit Checklist
 
 - [x] Build clean (0 code warnings; hanya info icon auto-scale)
-- [x] Store package `bin/RacePilot-v2.2.3.iq` (85 device build)
+- [x] Store package `bin/RacePilot-v2.2.4.iq` (85 device build)
 - [x] 23 unit test lulus
-- [x] Version bump 2.2.3
+- [x] Version bump 2.2.4
 - [x] Description + What's New
 - [x] 5 screenshot store
 - [x] FIT contributions (chart di Garmin Connect)
