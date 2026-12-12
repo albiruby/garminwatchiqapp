@@ -1,0 +1,8 @@
+<properties>
+    <property id="poolLengthCode" type="number">1</property>
+    <property id="activePresetIdx" type="number">0</property>
+    <property id="customWorkoutName" type="string">LANEPILOT SET</property>
+    <property id="customWorkoutDsl" type="string">WU 200 R20 | 8x100 FREE R20 | CD 200</property>
+    <property id="autoTouchLock" type="boolean">true</property>
+    <property id="enableAlerts" type="boolean">true</property>
+</properties>

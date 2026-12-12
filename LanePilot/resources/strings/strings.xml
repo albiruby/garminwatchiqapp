@@ -1,0 +1,33 @@
+<strings>
+    <string id="AppName">LanePilot</string>
+
+    <!-- Connect IQ Settings Strings -->
+    <string id="SetPoolLengthTitle">Pool Length (m)</string>
+    <string id="Pool20">20m Pool</string>
+    <string id="Pool25">25m Pool</string>
+    <string id="Pool33">33.3m Pool</string>
+    <string id="Pool50">50m Pool</string>
+
+    <string id="SetActivePresetTitle">Active Workout Mode</string>
+    <string id="Preset0">8x100m FREE (1200m)</string>
+    <string id="Preset1">CSS Threshold (1600m)</string>
+    <string id="Preset2">Speed &amp; Drill (900m)</string>
+    <string id="Preset3">Pyramid (1500m)</string>
+    <string id="Preset4">Custom Workout (Phone)</string>
+    <string id="Preset5">Quick Builder (Watch)</string>
+
+    <string id="SetCustomTitle">Custom Workout Name</string>
+    <string id="SetCustomPlanTitle">Custom Workout Steps (DSL)</string>
+    <string id="SetCustomPlanPrompt">Example: WU 200 R20 | 8x100 FREE R20 | 4x50 KICK R15 | CD 200</string>
+
+    <string id="SetTouchLockTitle">Auto Touch Lock in Swim</string>
+    <string id="SetAlertsTitle">Countdown Vibe &amp; Tone</string>
+
+    <!-- FIT Contributor Strings -->
+    <string id="FitStepLabel">Workout Step</string>
+    <string id="FitStepUnits">step</string>
+    <string id="FitDrillLabel">Drill Distance</string>
+    <string id="FitDrillUnits">m</string>
+    <string id="FitPlanTotalLabel">Planned Distance</string>
+    <string id="FitPlanTotalUnits">m</string>
+</strings>

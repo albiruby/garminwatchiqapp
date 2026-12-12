@@ -1,0 +1,28 @@
+<fitContributions>
+    <fitField
+        id="0"
+        displayInChart="false"
+        displayInActivityLaps="true"
+        sortOrder="0"
+        precision="0"
+        dataLabel="@Strings.FitStepLabel"
+        unitLabel="@Strings.FitStepUnits" />
+
+    <fitField
+        id="1"
+        displayInChart="false"
+        displayInActivitySummary="true"
+        sortOrder="1"
+        precision="0"
+        dataLabel="@Strings.FitDrillLabel"
+        unitLabel="@Strings.FitDrillUnits" />
+
+    <fitField
+        id="2"
+        displayInChart="false"
+        displayInActivitySummary="true"
+        sortOrder="2"
+        precision="0"
+        dataLabel="@Strings.FitPlanTotalLabel"
+        unitLabel="@Strings.FitPlanTotalUnits" />
+</fitContributions>

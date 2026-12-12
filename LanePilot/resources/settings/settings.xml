@@ -1,0 +1,37 @@
+<settings>
+    <setting propertyKey="@Properties.poolLengthCode" title="@Strings.SetPoolLengthTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Pool20</listEntry>
+            <listEntry value="1">@Strings.Pool25</listEntry>
+            <listEntry value="2">@Strings.Pool33</listEntry>
+            <listEntry value="3">@Strings.Pool50</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.activePresetIdx" title="@Strings.SetActivePresetTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Preset0</listEntry>
+            <listEntry value="1">@Strings.Preset1</listEntry>
+            <listEntry value="2">@Strings.Preset2</listEntry>
+            <listEntry value="3">@Strings.Preset3</listEntry>
+            <listEntry value="4">@Strings.Preset4</listEntry>
+            <listEntry value="5">@Strings.Preset5</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.customWorkoutName" title="@Strings.SetCustomTitle">
+        <settingConfig type="alphaNumeric" maxLength="24" />
+    </setting>
+
+    <setting propertyKey="@Properties.customWorkoutDsl" title="@Strings.SetCustomPlanTitle" prompt="@Strings.SetCustomPlanPrompt">
+        <settingConfig type="alphaNumeric" maxLength="240" />
+    </setting>
+
+    <setting propertyKey="@Properties.autoTouchLock" title="@Strings.SetTouchLockTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="@Properties.enableAlerts" title="@Strings.SetAlertsTitle">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

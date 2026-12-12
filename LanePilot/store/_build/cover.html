@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:500px; height:500px; overflow:hidden; }
+  body {
+    background:#04070A;
+    font-family:"Bahnschrift","Segoe UI",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .cover {
+    position:relative; width:500px; height:500px;
+    background:
+      radial-gradient(120% 90% at 50% 118%, rgba(32,220,255,.30) 0%, rgba(32,220,255,.10) 38%, rgba(4,7,10,0) 70%),
+      radial-gradient(70% 50% at 50% -10%, rgba(32,220,255,.10) 0%, rgba(4,7,10,0) 70%),
+      #04070A;
+    display:flex; flex-direction:column; align-items:center;
+    padding:30px 26px 24px;
+  }
+  .lane {
+    position:absolute; inset:0;
+    background-image:repeating-linear-gradient(90deg, rgba(32,220,255,.055) 0 1px, transparent 1px 42px);
+    mask-image:linear-gradient(180deg, transparent 55%, black 100%);
+    -webkit-mask-image:linear-gradient(180deg, transparent 55%, black 100%);
+  }
+  .brand { position:relative; font-size:31px; font-weight:600; letter-spacing:.20em; color:#F2F7FA; }
+  .brand b { color:#20DCFF; font-weight:600; }
+  .rule { position:relative; width:54px; height:3px; background:#20DCFF; border-radius:2px; margin:14px 0 0; box-shadow:0 0 18px rgba(32,220,255,.65); }
+  .watch-wrap { position:relative; margin-top:22px; width:250px; height:250px; }
+  .watch-wrap::before {
+    content:""; position:absolute; inset:-16px; border-radius:50%;
+    background:radial-gradient(circle, rgba(32,220,255,.28) 0%, rgba(32,220,255,0) 66%);
+    filter:blur(6px);
+  }
+  .watch {
+    position:relative; width:250px; height:250px; border-radius:50%; overflow:hidden;
+    box-shadow:0 0 0 6px #12181E, 0 0 0 7px #232C34, 0 26px 50px rgba(0,0,0,.75);
+  }
+  .watch img { width:100%; height:100%; object-fit:cover; display:block; }
+  .tag { position:relative; margin-top:26px; font-size:12px; letter-spacing:.34em; color:#9FB3BF; text-transform:uppercase; }
+  .foot { position:relative; margin-top:auto; font-size:10px; letter-spacing:.30em; color:#20DCFF; opacity:.85; text-transform:uppercase; }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="lane"></div>
+    <div class="brand">LANE<b>PILOT</b></div>
+    <div class="rule"></div>
+    <div class="watch-wrap"><div class="watch"><img src="../screens/screen-1-ready.png" alt=""></div></div>
+    <div class="tag">Custom Pool Workouts</div>
+    <div class="foot">Forerunner 165 &nbsp;·&nbsp; Connect IQ</div>
+  </div>
+</body>
+</html>
