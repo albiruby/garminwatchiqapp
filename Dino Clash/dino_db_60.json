@@ -1,0 +1,1903 @@
+{
+  "schema_version": 1,
+  "elements": [
+    "FIRE",
+    "WATER",
+    "NATURE",
+    "VOLT",
+    "ROCK",
+    "SHADOW",
+    "STEEL"
+  ],
+  "type_chart_pct": {
+    "FIRE": {
+      "FIRE": 67,
+      "WATER": 67,
+      "NATURE": 150,
+      "VOLT": 100,
+      "ROCK": 67,
+      "SHADOW": 100,
+      "STEEL": 150
+    },
+    "WATER": {
+      "FIRE": 150,
+      "WATER": 67,
+      "NATURE": 67,
+      "VOLT": 100,
+      "ROCK": 150,
+      "SHADOW": 100,
+      "STEEL": 100
+    },
+    "NATURE": {
+      "FIRE": 67,
+      "WATER": 150,
+      "NATURE": 67,
+      "VOLT": 100,
+      "ROCK": 150,
+      "SHADOW": 100,
+      "STEEL": 67
+    },
+    "VOLT": {
+      "FIRE": 100,
+      "WATER": 150,
+      "NATURE": 67,
+      "VOLT": 67,
+      "ROCK": 67,
+      "SHADOW": 100,
+      "STEEL": 150
+    },
+    "ROCK": {
+      "FIRE": 150,
+      "WATER": 67,
+      "NATURE": 67,
+      "VOLT": 150,
+      "ROCK": 100,
+      "SHADOW": 100,
+      "STEEL": 67
+    },
+    "SHADOW": {
+      "FIRE": 100,
+      "WATER": 100,
+      "NATURE": 100,
+      "VOLT": 100,
+      "ROCK": 100,
+      "SHADOW": 150,
+      "STEEL": 67
+    },
+    "STEEL": {
+      "FIRE": 67,
+      "WATER": 67,
+      "NATURE": 100,
+      "VOLT": 67,
+      "ROCK": 150,
+      "SHADOW": 150,
+      "STEEL": 67
+    }
+  },
+  "moves": [
+    {
+      "id": 0,
+      "name": "Ember Bite",
+      "element": "FIRE",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 1,
+      "name": "Magma Fang",
+      "element": "FIRE",
+      "power": 75,
+      "acc": 90,
+      "effect": "BURN",
+      "eff_chance": 25
+    },
+    {
+      "id": 2,
+      "name": "Flame Burst",
+      "element": "FIRE",
+      "power": 60,
+      "acc": 95,
+      "effect": "BURN",
+      "eff_chance": 20
+    },
+    {
+      "id": 3,
+      "name": "Roar Up",
+      "element": "FIRE",
+      "power": 0,
+      "acc": 100,
+      "effect": "ATK_UP",
+      "eff_chance": 100
+    },
+    {
+      "id": 4,
+      "name": "Aqua Jet",
+      "element": "WATER",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 5,
+      "name": "Tidal Crash",
+      "element": "WATER",
+      "power": 75,
+      "acc": 90,
+      "effect": "ATK_DN",
+      "eff_chance": 25
+    },
+    {
+      "id": 6,
+      "name": "Frost Claw",
+      "element": "WATER",
+      "power": 60,
+      "acc": 95,
+      "effect": "STUN",
+      "eff_chance": 20
+    },
+    {
+      "id": 7,
+      "name": "Bubble Guard",
+      "element": "WATER",
+      "power": 0,
+      "acc": 100,
+      "effect": "SHIELD",
+      "eff_chance": 100
+    },
+    {
+      "id": 8,
+      "name": "Leaf Slash",
+      "element": "NATURE",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 9,
+      "name": "Vine Whip",
+      "element": "NATURE",
+      "power": 70,
+      "acc": 95,
+      "effect": "DEF_DN",
+      "eff_chance": 25
+    },
+    {
+      "id": 10,
+      "name": "Spore Cloud",
+      "element": "NATURE",
+      "power": 50,
+      "acc": 95,
+      "effect": "POISON",
+      "eff_chance": 35
+    },
+    {
+      "id": 11,
+      "name": "Bloom Heal",
+      "element": "NATURE",
+      "power": 0,
+      "acc": 100,
+      "effect": "HEAL",
+      "eff_chance": 100
+    },
+    {
+      "id": 12,
+      "name": "Spark Dash",
+      "element": "VOLT",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 13,
+      "name": "Thunder Bolt",
+      "element": "VOLT",
+      "power": 75,
+      "acc": 90,
+      "effect": "STUN",
+      "eff_chance": 25
+    },
+    {
+      "id": 14,
+      "name": "Static Fang",
+      "element": "VOLT",
+      "power": 60,
+      "acc": 95,
+      "effect": "STUN",
+      "eff_chance": 20
+    },
+    {
+      "id": 15,
+      "name": "Overcharge",
+      "element": "VOLT",
+      "power": 0,
+      "acc": 100,
+      "effect": "SPD_UP",
+      "eff_chance": 100
+    },
+    {
+      "id": 16,
+      "name": "Pebble Toss",
+      "element": "ROCK",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 17,
+      "name": "Quake Slam",
+      "element": "ROCK",
+      "power": 80,
+      "acc": 85,
+      "effect": "DEF_DN",
+      "eff_chance": 25
+    },
+    {
+      "id": 18,
+      "name": "Crystal Tail",
+      "element": "ROCK",
+      "power": 65,
+      "acc": 95,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 19,
+      "name": "Stone Shell",
+      "element": "ROCK",
+      "power": 0,
+      "acc": 100,
+      "effect": "DEF_UP",
+      "eff_chance": 100
+    },
+    {
+      "id": 20,
+      "name": "Dusk Swipe",
+      "element": "SHADOW",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 21,
+      "name": "Eclipse Pulse",
+      "element": "SHADOW",
+      "power": 75,
+      "acc": 90,
+      "effect": "POISON",
+      "eff_chance": 25
+    },
+    {
+      "id": 22,
+      "name": "Hex Gaze",
+      "element": "SHADOW",
+      "power": 55,
+      "acc": 95,
+      "effect": "ATK_DN",
+      "eff_chance": 35
+    },
+    {
+      "id": 23,
+      "name": "Shadow Veil",
+      "element": "SHADOW",
+      "power": 0,
+      "acc": 100,
+      "effect": "SHIELD",
+      "eff_chance": 100
+    },
+    {
+      "id": 24,
+      "name": "Iron Claw",
+      "element": "STEEL",
+      "power": 45,
+      "acc": 100,
+      "effect": "NONE",
+      "eff_chance": 0
+    },
+    {
+      "id": 25,
+      "name": "Mecha Smash",
+      "element": "STEEL",
+      "power": 80,
+      "acc": 88,
+      "effect": "DEF_DN",
+      "eff_chance": 20
+    },
+    {
+      "id": 26,
+      "name": "Sonic Horn",
+      "element": "STEEL",
+      "power": 60,
+      "acc": 95,
+      "effect": "STUN",
+      "eff_chance": 15
+    },
+    {
+      "id": 27,
+      "name": "Chrome Guard",
+      "element": "STEEL",
+      "power": 0,
+      "acc": 100,
+      "effect": "DEF_UP",
+      "eff_chance": 100
+    },
+    {
+      "id": 28,
+      "name": "Solar Flare",
+      "element": "FIRE",
+      "power": 95,
+      "acc": 85,
+      "effect": "BURN",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 29,
+      "name": "Abyss Surge",
+      "element": "WATER",
+      "power": 95,
+      "acc": 85,
+      "effect": "ATK_DN",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 30,
+      "name": "Forest Wrath",
+      "element": "NATURE",
+      "power": 95,
+      "acc": 85,
+      "effect": "POISON",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 31,
+      "name": "Storm Nova",
+      "element": "VOLT",
+      "power": 95,
+      "acc": 85,
+      "effect": "STUN",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 32,
+      "name": "Meteor Crash",
+      "element": "ROCK",
+      "power": 100,
+      "acc": 80,
+      "effect": "DEF_DN",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 33,
+      "name": "Eclipse Void",
+      "element": "SHADOW",
+      "power": 95,
+      "acc": 85,
+      "effect": "ATK_DN",
+      "eff_chance": 30,
+      "stage3_only": true
+    },
+    {
+      "id": 34,
+      "name": "Titan Cannon",
+      "element": "STEEL",
+      "power": 100,
+      "acc": 80,
+      "effect": "DEF_DN",
+      "eff_chance": 30,
+      "stage3_only": true
+    }
+  ],
+  "dinos": [
+    {
+      "dex_id": 1,
+      "line_id": 1,
+      "stage": 1,
+      "name": "Pyrex",
+      "species": "T-REX",
+      "element": "FIRE",
+      "sprite_file": "01_trex_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 54,
+        "atk": 62,
+        "def": 48,
+        "spd": 52
+      },
+      "moves": [
+        0,
+        1,
+        16,
+        3
+      ]
+    },
+    {
+      "dex_id": 2,
+      "line_id": 1,
+      "stage": 2,
+      "name": "Ignirex",
+      "species": "T-REX",
+      "element": "FIRE",
+      "sprite_file": "01_trex_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 69,
+        "atk": 79,
+        "def": 61,
+        "spd": 67
+      },
+      "moves": [
+        0,
+        1,
+        16,
+        3
+      ]
+    },
+    {
+      "dex_id": 3,
+      "line_id": 1,
+      "stage": 3,
+      "name": "Volcanorex",
+      "species": "T-REX",
+      "element": "FIRE",
+      "sprite_file": "01_trex_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 85,
+        "atk": 98,
+        "def": 76,
+        "spd": 82
+      },
+      "moves": [
+        0,
+        28,
+        16,
+        3
+      ]
+    },
+    {
+      "dex_id": 4,
+      "line_id": 2,
+      "stage": 1,
+      "name": "Bubblesaur",
+      "species": "PLESIOSAURUS",
+      "element": "WATER",
+      "sprite_file": "02_plesiosaurus_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 56,
+        "spd": 50
+      },
+      "moves": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "dex_id": 5,
+      "line_id": 2,
+      "stage": 2,
+      "name": "Tideples",
+      "species": "PLESIOSAURUS",
+      "element": "WATER",
+      "sprite_file": "02_plesiosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 77,
+        "atk": 64,
+        "def": 72,
+        "spd": 64
+      },
+      "moves": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "dex_id": 6,
+      "line_id": 2,
+      "stage": 3,
+      "name": "Abyssios",
+      "species": "PLESIOSAURUS",
+      "element": "WATER",
+      "sprite_file": "02_plesiosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 95,
+        "atk": 79,
+        "def": 88,
+        "spd": 79
+      },
+      "moves": [
+        4,
+        29,
+        6,
+        7
+      ]
+    },
+    {
+      "dex_id": 7,
+      "line_id": 3,
+      "stage": 1,
+      "name": "Sproutops",
+      "species": "TRICERATOPS",
+      "element": "NATURE",
+      "sprite_file": "03_triceratops_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 62,
+        "atk": 54,
+        "def": 60,
+        "spd": 40
+      },
+      "moves": [
+        8,
+        9,
+        16,
+        11
+      ]
+    },
+    {
+      "dex_id": 8,
+      "line_id": 3,
+      "stage": 2,
+      "name": "Fernatops",
+      "species": "TRICERATOPS",
+      "element": "NATURE",
+      "sprite_file": "03_triceratops_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 79,
+        "atk": 69,
+        "def": 77,
+        "spd": 51
+      },
+      "moves": [
+        8,
+        9,
+        16,
+        11
+      ]
+    },
+    {
+      "dex_id": 9,
+      "line_id": 3,
+      "stage": 3,
+      "name": "Floratops",
+      "species": "TRICERATOPS",
+      "element": "NATURE",
+      "sprite_file": "03_triceratops_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 98,
+        "atk": 85,
+        "def": 95,
+        "spd": 63
+      },
+      "moves": [
+        8,
+        30,
+        16,
+        11
+      ]
+    },
+    {
+      "dex_id": 10,
+      "line_id": 4,
+      "stage": 1,
+      "name": "Zaptor",
+      "species": "VELOCIRAPTOR",
+      "element": "VOLT",
+      "sprite_file": "04_velociraptor_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 48,
+        "atk": 58,
+        "def": 42,
+        "spd": 68
+      },
+      "moves": [
+        12,
+        13,
+        20,
+        15
+      ]
+    },
+    {
+      "dex_id": 11,
+      "line_id": 4,
+      "stage": 2,
+      "name": "Sparktor",
+      "species": "VELOCIRAPTOR",
+      "element": "VOLT",
+      "sprite_file": "04_velociraptor_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 61,
+        "atk": 74,
+        "def": 54,
+        "spd": 87
+      },
+      "moves": [
+        12,
+        13,
+        20,
+        15
+      ]
+    },
+    {
+      "dex_id": 12,
+      "line_id": 4,
+      "stage": 3,
+      "name": "Thundraptor",
+      "species": "VELOCIRAPTOR",
+      "element": "VOLT",
+      "sprite_file": "04_velociraptor_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 76,
+        "atk": 92,
+        "def": 66,
+        "spd": 107
+      },
+      "moves": [
+        12,
+        31,
+        20,
+        15
+      ]
+    },
+    {
+      "dex_id": 13,
+      "line_id": 5,
+      "stage": 1,
+      "name": "Pebblos",
+      "species": "ANKYLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "05_ankylosaurus_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 64,
+        "atk": 54,
+        "def": 66,
+        "spd": 32
+      },
+      "moves": [
+        16,
+        17,
+        24,
+        19
+      ]
+    },
+    {
+      "dex_id": 14,
+      "line_id": 5,
+      "stage": 2,
+      "name": "Bouldylos",
+      "species": "ANKYLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "05_ankylosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 82,
+        "atk": 69,
+        "def": 84,
+        "spd": 41
+      },
+      "moves": [
+        16,
+        17,
+        24,
+        19
+      ]
+    },
+    {
+      "dex_id": 15,
+      "line_id": 5,
+      "stage": 3,
+      "name": "Quakylos",
+      "species": "ANKYLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "05_ankylosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 101,
+        "atk": 85,
+        "def": 104,
+        "spd": 51
+      },
+      "moves": [
+        16,
+        32,
+        24,
+        19
+      ]
+    },
+    {
+      "dex_id": 16,
+      "line_id": 6,
+      "stage": 1,
+      "name": "Cinderwing",
+      "species": "PTERODACTYL",
+      "element": "FIRE",
+      "sprite_file": "06_pterodactyl_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 50,
+        "atk": 56,
+        "def": 44,
+        "spd": 66
+      },
+      "moves": [
+        0,
+        2,
+        12,
+        3
+      ]
+    },
+    {
+      "dex_id": 17,
+      "line_id": 6,
+      "stage": 2,
+      "name": "Flarepteryx",
+      "species": "PTERODACTYL",
+      "element": "FIRE",
+      "sprite_file": "06_pterodactyl_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 64,
+        "atk": 72,
+        "def": 56,
+        "spd": 84
+      },
+      "moves": [
+        0,
+        2,
+        12,
+        3
+      ]
+    },
+    {
+      "dex_id": 18,
+      "line_id": 6,
+      "stage": 3,
+      "name": "Solarodon",
+      "species": "PTERODACTYL",
+      "element": "FIRE",
+      "sprite_file": "06_pterodactyl_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 79,
+        "atk": 88,
+        "def": 70,
+        "spd": 104
+      },
+      "moves": [
+        0,
+        28,
+        12,
+        3
+      ]
+    },
+    {
+      "dex_id": 19,
+      "line_id": 7,
+      "stage": 1,
+      "name": "Frostino",
+      "species": "SPINOSAURUS",
+      "element": "WATER",
+      "sprite_file": "07_spinosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 56,
+        "atk": 62,
+        "def": 50,
+        "spd": 48
+      },
+      "moves": [
+        4,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "dex_id": 20,
+      "line_id": 7,
+      "stage": 2,
+      "name": "Glacispin",
+      "species": "SPINOSAURUS",
+      "element": "WATER",
+      "sprite_file": "07_spinosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 72,
+        "atk": 79,
+        "def": 64,
+        "spd": 61
+      },
+      "moves": [
+        4,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "dex_id": 21,
+      "line_id": 7,
+      "stage": 3,
+      "name": "Cryospino",
+      "species": "SPINOSAURUS",
+      "element": "WATER",
+      "sprite_file": "07_spinosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 88,
+        "atk": 98,
+        "def": 79,
+        "spd": 76
+      },
+      "moves": [
+        4,
+        29,
+        5,
+        3
+      ]
+    },
+    {
+      "dex_id": 22,
+      "line_id": 8,
+      "stage": 1,
+      "name": "Twiggy",
+      "species": "BRACHIOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "08_brachiosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 70,
+        "atk": 48,
+        "def": 60,
+        "spd": 38
+      },
+      "moves": [
+        8,
+        10,
+        18,
+        11
+      ]
+    },
+    {
+      "dex_id": 23,
+      "line_id": 8,
+      "stage": 2,
+      "name": "Canopios",
+      "species": "BRACHIOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "08_brachiosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 90,
+        "atk": 61,
+        "def": 77,
+        "spd": 49
+      },
+      "moves": [
+        8,
+        10,
+        18,
+        11
+      ]
+    },
+    {
+      "dex_id": 24,
+      "line_id": 8,
+      "stage": 3,
+      "name": "Yggdrasaur",
+      "species": "BRACHIOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "08_brachiosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 111,
+        "atk": 76,
+        "def": 95,
+        "spd": 60
+      },
+      "moves": [
+        8,
+        30,
+        18,
+        11
+      ]
+    },
+    {
+      "dex_id": 25,
+      "line_id": 9,
+      "stage": 1,
+      "name": "Gloomstego",
+      "species": "STEGOSAURUS",
+      "element": "SHADOW",
+      "sprite_file": "09_stegosaurus_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 60,
+        "atk": 54,
+        "def": 58,
+        "spd": 44
+      },
+      "moves": [
+        20,
+        21,
+        16,
+        23
+      ]
+    },
+    {
+      "dex_id": 26,
+      "line_id": 9,
+      "stage": 2,
+      "name": "Duskstego",
+      "species": "STEGOSAURUS",
+      "element": "SHADOW",
+      "sprite_file": "09_stegosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 77,
+        "atk": 69,
+        "def": 74,
+        "spd": 56
+      },
+      "moves": [
+        20,
+        21,
+        16,
+        23
+      ]
+    },
+    {
+      "dex_id": 27,
+      "line_id": 9,
+      "stage": 3,
+      "name": "Eclipsego",
+      "species": "STEGOSAURUS",
+      "element": "SHADOW",
+      "sprite_file": "09_stegosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 95,
+        "atk": 85,
+        "def": 92,
+        "spd": 70
+      },
+      "moves": [
+        20,
+        33,
+        16,
+        23
+      ]
+    },
+    {
+      "dex_id": 28,
+      "line_id": 10,
+      "stage": 1,
+      "name": "Tinysaur",
+      "species": "PARASAUROLOPHUS",
+      "element": "STEEL",
+      "sprite_file": "10_parasaurolophus_s1.png",
+      "is_starter_option": true,
+      "unlock_coins": 100,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 56,
+        "atk": 52,
+        "def": 58,
+        "spd": 50
+      },
+      "moves": [
+        24,
+        26,
+        25,
+        27
+      ]
+    },
+    {
+      "dex_id": 29,
+      "line_id": 10,
+      "stage": 2,
+      "name": "Chromeloph",
+      "species": "PARASAUROLOPHUS",
+      "element": "STEEL",
+      "sprite_file": "10_parasaurolophus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 72,
+        "atk": 67,
+        "def": 74,
+        "spd": 64
+      },
+      "moves": [
+        24,
+        26,
+        25,
+        27
+      ]
+    },
+    {
+      "dex_id": 30,
+      "line_id": 10,
+      "stage": 3,
+      "name": "Mechaloph",
+      "species": "PARASAUROLOPHUS",
+      "element": "STEEL",
+      "sprite_file": "10_parasaurolophus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 88,
+        "atk": 82,
+        "def": 92,
+        "spd": 79
+      },
+      "moves": [
+        24,
+        34,
+        25,
+        27
+      ]
+    },
+    {
+      "dex_id": 31,
+      "line_id": 11,
+      "stage": 1,
+      "name": "Carnokit",
+      "species": "CARNOTAURUS",
+      "element": "FIRE",
+      "sprite_file": "11_carnotaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 52,
+        "atk": 64,
+        "def": 46,
+        "spd": 56
+      },
+      "moves": [
+        0,
+        1,
+        20,
+        3
+      ]
+    },
+    {
+      "dex_id": 32,
+      "line_id": 11,
+      "stage": 2,
+      "name": "Magmataur",
+      "species": "CARNOTAURUS",
+      "element": "FIRE",
+      "sprite_file": "11_carnotaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 67,
+        "atk": 82,
+        "def": 59,
+        "spd": 72
+      },
+      "moves": [
+        0,
+        1,
+        20,
+        3
+      ]
+    },
+    {
+      "dex_id": 33,
+      "line_id": 11,
+      "stage": 3,
+      "name": "Infernataur",
+      "species": "CARNOTAURUS",
+      "element": "FIRE",
+      "sprite_file": "11_carnotaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 82,
+        "atk": 101,
+        "def": 73,
+        "spd": 88
+      },
+      "moves": [
+        0,
+        28,
+        20,
+        3
+      ]
+    },
+    {
+      "dex_id": 34,
+      "line_id": 12,
+      "stage": 1,
+      "name": "Mosapup",
+      "species": "MOSASAURUS",
+      "element": "WATER",
+      "sprite_file": "12_mosasaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 180,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 58,
+        "atk": 60,
+        "def": 52,
+        "spd": 50
+      },
+      "moves": [
+        4,
+        5,
+        20,
+        7
+      ]
+    },
+    {
+      "dex_id": 35,
+      "line_id": 12,
+      "stage": 2,
+      "name": "Tidalsaur",
+      "species": "MOSASAURUS",
+      "element": "WATER",
+      "sprite_file": "12_mosasaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 74,
+        "atk": 77,
+        "def": 67,
+        "spd": 64
+      },
+      "moves": [
+        4,
+        5,
+        20,
+        7
+      ]
+    },
+    {
+      "dex_id": 36,
+      "line_id": 12,
+      "stage": 3,
+      "name": "Leviamosa",
+      "species": "MOSASAURUS",
+      "element": "WATER",
+      "sprite_file": "12_mosasaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 92,
+        "atk": 95,
+        "def": 82,
+        "spd": 79
+      },
+      "moves": [
+        4,
+        29,
+        20,
+        7
+      ]
+    },
+    {
+      "dex_id": 37,
+      "line_id": 13,
+      "stage": 1,
+      "name": "Iguabud",
+      "species": "IGUANODON",
+      "element": "NATURE",
+      "sprite_file": "13_iguanodon_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 56,
+        "atk": 56,
+        "def": 52,
+        "spd": 52
+      },
+      "moves": [
+        8,
+        9,
+        24,
+        11
+      ]
+    },
+    {
+      "dex_id": 38,
+      "line_id": 13,
+      "stage": 2,
+      "name": "Thornodon",
+      "species": "IGUANODON",
+      "element": "NATURE",
+      "sprite_file": "13_iguanodon_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 72,
+        "atk": 72,
+        "def": 67,
+        "spd": 67
+      },
+      "moves": [
+        8,
+        9,
+        24,
+        11
+      ]
+    },
+    {
+      "dex_id": 39,
+      "line_id": 13,
+      "stage": 3,
+      "name": "Floraguana",
+      "species": "IGUANODON",
+      "element": "NATURE",
+      "sprite_file": "13_iguanodon_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 88,
+        "atk": 88,
+        "def": 82,
+        "spd": 82
+      },
+      "moves": [
+        8,
+        30,
+        24,
+        11
+      ]
+    },
+    {
+      "dex_id": 40,
+      "line_id": 14,
+      "stage": 1,
+      "name": "Dilozap",
+      "species": "DILOPHOSAURUS",
+      "element": "VOLT",
+      "sprite_file": "14_dilophosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 50,
+        "atk": 60,
+        "def": 44,
+        "spd": 62
+      },
+      "moves": [
+        12,
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "dex_id": 41,
+      "line_id": 14,
+      "stage": 2,
+      "name": "Voltophos",
+      "species": "DILOPHOSAURUS",
+      "element": "VOLT",
+      "sprite_file": "14_dilophosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 64,
+        "atk": 77,
+        "def": 56,
+        "spd": 79
+      },
+      "moves": [
+        12,
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "dex_id": 42,
+      "line_id": 14,
+      "stage": 3,
+      "name": "Stormloph",
+      "species": "DILOPHOSAURUS",
+      "element": "VOLT",
+      "sprite_file": "14_dilophosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 79,
+        "atk": 95,
+        "def": 70,
+        "spd": 98
+      },
+      "moves": [
+        12,
+        31,
+        10,
+        15
+      ]
+    },
+    {
+      "dex_id": 43,
+      "line_id": 15,
+      "stage": 1,
+      "name": "Allopeb",
+      "species": "ALLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "15_allosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 58,
+        "atk": 62,
+        "def": 54,
+        "spd": 46
+      },
+      "moves": [
+        16,
+        17,
+        0,
+        19
+      ]
+    },
+    {
+      "dex_id": 44,
+      "line_id": 15,
+      "stage": 2,
+      "name": "Cragsaur",
+      "species": "ALLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "15_allosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 74,
+        "atk": 79,
+        "def": 69,
+        "spd": 59
+      },
+      "moves": [
+        16,
+        17,
+        0,
+        19
+      ]
+    },
+    {
+      "dex_id": 45,
+      "line_id": 15,
+      "stage": 3,
+      "name": "Terrallos",
+      "species": "ALLOSAURUS",
+      "element": "ROCK",
+      "sprite_file": "15_allosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 92,
+        "atk": 98,
+        "def": 85,
+        "spd": 73
+      },
+      "moves": [
+        16,
+        32,
+        0,
+        19
+      ]
+    },
+    {
+      "dex_id": 46,
+      "line_id": 16,
+      "stage": 1,
+      "name": "Dimetiny",
+      "species": "DIMETRODON",
+      "element": "FIRE",
+      "sprite_file": "16_dimetrodon_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 58,
+        "atk": 56,
+        "def": 54,
+        "spd": 48
+      },
+      "moves": [
+        0,
+        2,
+        18,
+        3
+      ]
+    },
+    {
+      "dex_id": 47,
+      "line_id": 16,
+      "stage": 2,
+      "name": "Flaresail",
+      "species": "DIMETRODON",
+      "element": "FIRE",
+      "sprite_file": "16_dimetrodon_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 74,
+        "atk": 72,
+        "def": 69,
+        "spd": 61
+      },
+      "moves": [
+        0,
+        2,
+        18,
+        3
+      ]
+    },
+    {
+      "dex_id": 48,
+      "line_id": 16,
+      "stage": 3,
+      "name": "Solardon",
+      "species": "DIMETRODON",
+      "element": "FIRE",
+      "sprite_file": "16_dimetrodon_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "ANY",
+      "stats": {
+        "hp": 92,
+        "atk": 88,
+        "def": 85,
+        "spd": 76
+      },
+      "moves": [
+        0,
+        28,
+        18,
+        3
+      ]
+    },
+    {
+      "dex_id": 49,
+      "line_id": 17,
+      "stage": 1,
+      "name": "Baryfrost",
+      "species": "BARYONYX",
+      "element": "WATER",
+      "sprite_file": "17_baryonyx_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 150,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 54,
+        "atk": 58,
+        "def": 48,
+        "spd": 56
+      },
+      "moves": [
+        4,
+        6,
+        24,
+        7
+      ]
+    },
+    {
+      "dex_id": 50,
+      "line_id": 17,
+      "stage": 2,
+      "name": "Glacionyx",
+      "species": "BARYONYX",
+      "element": "WATER",
+      "sprite_file": "17_baryonyx_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 69,
+        "atk": 74,
+        "def": 61,
+        "spd": 72
+      },
+      "moves": [
+        4,
+        6,
+        24,
+        7
+      ]
+    },
+    {
+      "dex_id": 51,
+      "line_id": 17,
+      "stage": 3,
+      "name": "Cryonyx",
+      "species": "BARYONYX",
+      "element": "WATER",
+      "sprite_file": "17_baryonyx_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 85,
+        "atk": 92,
+        "def": 76,
+        "spd": 88
+      },
+      "moves": [
+        4,
+        29,
+        24,
+        7
+      ]
+    },
+    {
+      "dex_id": 52,
+      "line_id": 18,
+      "stage": 1,
+      "name": "Theribud",
+      "species": "THERIZINOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "18_therizinosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 180,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 56,
+        "atk": 64,
+        "def": 50,
+        "spd": 48
+      },
+      "moves": [
+        8,
+        9,
+        20,
+        11
+      ]
+    },
+    {
+      "dex_id": 53,
+      "line_id": 18,
+      "stage": 2,
+      "name": "Scythezino",
+      "species": "THERIZINOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "18_therizinosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 72,
+        "atk": 82,
+        "def": 64,
+        "spd": 61
+      },
+      "moves": [
+        8,
+        9,
+        20,
+        11
+      ]
+    },
+    {
+      "dex_id": 54,
+      "line_id": 18,
+      "stage": 3,
+      "name": "Sylvazino",
+      "species": "THERIZINOSAURUS",
+      "element": "NATURE",
+      "sprite_file": "18_therizinosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 88,
+        "atk": 101,
+        "def": 79,
+        "spd": 76
+      },
+      "moves": [
+        8,
+        30,
+        20,
+        11
+      ]
+    },
+    {
+      "dex_id": 55,
+      "line_id": 19,
+      "stage": 1,
+      "name": "Ovishade",
+      "species": "OVIRAPTOR",
+      "element": "SHADOW",
+      "sprite_file": "19_oviraptor_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 48,
+        "atk": 58,
+        "def": 44,
+        "spd": 66
+      },
+      "moves": [
+        20,
+        22,
+        21,
+        23
+      ]
+    },
+    {
+      "dex_id": 56,
+      "line_id": 19,
+      "stage": 2,
+      "name": "Lunaptor",
+      "species": "OVIRAPTOR",
+      "element": "SHADOW",
+      "sprite_file": "19_oviraptor_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 61,
+        "atk": 74,
+        "def": 56,
+        "spd": 84
+      },
+      "moves": [
+        20,
+        22,
+        21,
+        23
+      ]
+    },
+    {
+      "dex_id": 57,
+      "line_id": 19,
+      "stage": 3,
+      "name": "Eclipraptor",
+      "species": "OVIRAPTOR",
+      "element": "SHADOW",
+      "sprite_file": "19_oviraptor_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "CARDIO",
+      "stats": {
+        "hp": 76,
+        "atk": 92,
+        "def": 70,
+        "spd": 104
+      },
+      "moves": [
+        20,
+        33,
+        21,
+        23
+      ]
+    },
+    {
+      "dex_id": 58,
+      "line_id": 20,
+      "stage": 1,
+      "name": "Kentrotin",
+      "species": "KENTROSAURUS",
+      "element": "STEEL",
+      "sprite_file": "20_kentrosaurus_s1.png",
+      "is_starter_option": false,
+      "unlock_coins": 180,
+      "evo_wins_req": 0,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 60,
+        "atk": 56,
+        "def": 66,
+        "spd": 38
+      },
+      "moves": [
+        24,
+        25,
+        18,
+        27
+      ]
+    },
+    {
+      "dex_id": 59,
+      "line_id": 20,
+      "stage": 2,
+      "name": "Chromekent",
+      "species": "KENTROSAURUS",
+      "element": "STEEL",
+      "sprite_file": "20_kentrosaurus_s2.png",
+      "is_starter_option": false,
+      "unlock_coins": 120,
+      "evo_wins_req": 3,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 77,
+        "atk": 72,
+        "def": 84,
+        "spd": 49
+      },
+      "moves": [
+        24,
+        25,
+        18,
+        27
+      ]
+    },
+    {
+      "dex_id": 60,
+      "line_id": 20,
+      "stage": 3,
+      "name": "Aegiskent",
+      "species": "KENTROSAURUS",
+      "element": "STEEL",
+      "sprite_file": "20_kentrosaurus_s3.png",
+      "is_starter_option": false,
+      "unlock_coins": 240,
+      "evo_wins_req": 6,
+      "evo_activity_bias": "STRENGTH",
+      "stats": {
+        "hp": 95,
+        "atk": 88,
+        "def": 104,
+        "spd": 60
+      },
+      "moves": [
+        24,
+        34,
+        18,
+        27
+      ]
+    }
+  ]
+}

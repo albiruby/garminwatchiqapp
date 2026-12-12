@@ -1,0 +1,5 @@
+<fonts>
+    <font id="PixelXS" filename="pixelify_xs.fnt" antialias="false" />
+    <font id="PixelSM" filename="pixelify_sm.fnt" antialias="false" />
+    <font id="PixelLG" filename="pixelify_lg.fnt" antialias="false" />
+</fonts>
