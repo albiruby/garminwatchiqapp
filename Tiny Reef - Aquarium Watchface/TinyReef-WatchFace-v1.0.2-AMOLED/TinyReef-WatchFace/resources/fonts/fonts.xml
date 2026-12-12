@@ -3,4 +3,5 @@
     <font id="FontTimeAod" filename="pixelify_time_outline_56.fnt" filter="0123456789:"/>
     <font id="FontSec" filename="pixelify_sec_28.fnt" filter="0123456789"/>
     <font id="FontUi" filename="pixelify_ui_21.fnt" filter="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ:,.%/-+ "/>
+    <font id="FontMetric" filename="pixelify_metric_16.fnt" filter="0123456789,.%- KMIF"/>
 </fonts>

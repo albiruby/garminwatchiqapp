@@ -24,7 +24,8 @@ class TinyReefView extends WatchUi.WatchFace {
         var fTimeAod = WatchUi.loadResource(Rez.Fonts.FontTimeAod) as Graphics.FontType;
         var fSec = WatchUi.loadResource(Rez.Fonts.FontSec) as Graphics.FontType;
         var fUi = WatchUi.loadResource(Rez.Fonts.FontUi) as Graphics.FontType;
-        _renderer = new TinyReefRenderer(fTime, fTimeAod, fSec, fUi);
+        var fMetric = WatchUi.loadResource(Rez.Fonts.FontMetric) as Graphics.FontType;
+        _renderer = new TinyReefRenderer(fTime, fTimeAod, fSec, fUi, fMetric);
     }
 
     function onShow() as Void {
@@ -67,7 +68,6 @@ class TinyReefView extends WatchUi.WatchFace {
     private function maybeStartSmoothBurst() as Void {
         stopAnimTimer();
         if (TinyReefSettings.animationMode == TinyReefSettings.ANIM_SMOOTH && _isAwake) {
-            // 4 FPS for 6 seconds (24 ticks) on wrist wake, then auto-stops to save battery
             _burstTicksLeft = 24;
             _animTimer = new Timer.Timer();
             _animTimer.start(method(:onAnimTimerTick), 250, true);
@@ -84,6 +84,13 @@ class TinyReefView extends WatchUi.WatchFace {
         WatchUi.requestUpdate();
     }
 
+    private function getStressScore(info as ActivityMonitor.Info or Null) as Number or Null {
+        if (info != null && info has :stressScore && info.stressScore != null) {
+            return info.stressScore as Number;
+        }
+        return null;
+    }
+
     function onUpdate(dc as Dc) as Void {
         if (_renderer == null) {
             return;
@@ -92,37 +99,63 @@ class TinyReefView extends WatchUi.WatchFace {
         var clockTime = System.getClockTime();
         var now = Time.now();
         var dateInfo = Gregorian.info(now, Time.FORMAT_MEDIUM);
-        var dateStr = (dateInfo.day_of_week.toUpper() + " " + dateInfo.day.format("%02d") + " " + dateInfo.month.toUpper());
+        var dateStr = ((dateInfo.day_of_week as String).toUpper() + " " + dateInfo.day.format("%02d") + " " + (dateInfo.month as String).toUpper());
 
-        // Low-power / AMOLED Always-On Display path (<10% lit pixels)
         if (!_isAwake) {
             _renderer.drawAod(dc, clockTime, dateStr);
             return;
         }
 
-        // Gather live daily metrics safely (null-checked)
         var actInfo = ActivityMonitor.getInfo();
         var stepsVal = 0;
         var stepGoal = 8000;
         var calVal = 0;
+        var distCm = 0;
+        var floorsVal = 0;
+        var activeMin = 0;
+        var stressVal = getStressScore(actInfo);
+
         if (actInfo != null) {
             if (actInfo.steps != null) { stepsVal = actInfo.steps as Number; }
             if (actInfo.stepGoal != null && (actInfo.stepGoal as Number) > 0) {
                 stepGoal = actInfo.stepGoal as Number;
             }
             if (actInfo.calories != null) { calVal = actInfo.calories as Number; }
+            if (actInfo.distance != null) { distCm = actInfo.distance as Number; }
+            if (actInfo has :floorsClimbed && actInfo.floorsClimbed != null) {
+                floorsVal = actInfo.floorsClimbed as Number;
+            }
+            if (actInfo has :activeMinutesDay && actInfo.activeMinutesDay != null) {
+                var amDay = actInfo.activeMinutesDay;
+                if (amDay != null) {
+                    activeMin = amDay.total;
+                }
+            }
         }
 
-        var hrVal as Number or Null = null;
         var liveAct = Activity.getActivityInfo();
-        if (liveAct != null && liveAct.currentHeartRate != null) {
-            hrVal = liveAct.currentHeartRate as Number;
-        }
+        var hrVal = (liveAct != null) ? liveAct.currentHeartRate : null;
 
         var stats = System.getSystemStats();
         var batPct = (stats != null && stats.battery != null) ? (stats.battery.toNumber()) : 0;
 
-        // Choose tick source according to Animation & Battery Mode
+        var devSet = System.getDeviceSettings();
+        var notifCount = (devSet != null && devSet has :notificationCount && devSet.notificationCount != null)
+            ? (devSet.notificationCount as Number)
+            : 0;
+
+        var metrics = {
+            :hr => hrVal,
+            :steps => stepsVal,
+            :bat => batPct,
+            :cal => calVal,
+            :distCm => distCm,
+            :floors => floorsVal,
+            :activeMin => activeMin,
+            :notif => notifCount,
+            :stress => stressVal
+        } as Dictionary<Symbol, Object or Null>;
+
         var tick = clockTime.min;
         if (TinyReefSettings.animationMode == TinyReefSettings.ANIM_SMOOTH) {
             tick = _animTick;
@@ -130,17 +163,10 @@ class TinyReefView extends WatchUi.WatchFace {
             tick = clockTime.min * 60 + clockTime.sec;
         }
 
-        _renderer.drawActive(
-            dc,
-            clockTime,
-            dateInfo,
-            dateStr,
-            hrVal,
-            stepsVal,
-            stepGoal,
-            batPct,
-            calVal,
-            tick
-        );
+        var rend = _renderer;
+        if (rend == null) {
+            return;
+        }
+        rend.drawActive(dc, clockTime, dateInfo, dateStr, metrics, stepGoal, tick);
     }
 }

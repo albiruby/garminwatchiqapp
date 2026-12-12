@@ -10,11 +10,17 @@
     <string id="SettingFish2Title">Slot Ikan 2</string>
     <string id="SettingFish3Title">Slot Ikan 3 (Opsional)</string>
     <string id="FishClownfish">Clownfish</string>
-    <string id="FishBlueTang">Ikan Biru</string>
+    <string id="FishBlueTang">Blue Tang (Dory)</string>
     <string id="FishYellowTang">Yellow Tang</string>
-    <string id="FishGoldfish">Goldfish</string>
+    <string id="FishGoldfish">Ikan Mas Koki</string>
     <string id="FishJellyfish">Ubur-Ubur Neon</string>
     <string id="FishNeonTetra">Neon Tetra</string>
+    <string id="FishAngelfish">Ikan Manfish</string>
+    <string id="FishPufferfish">Ikan Buntal</string>
+    <string id="FishBetta">Ikan Cupang</string>
+    <string id="FishSeahorse">Kuda Laut</string>
+    <string id="FishShark">Hiu Mini</string>
+    <string id="FishKoi">Ikan Koi</string>
     <string id="OptionNone">Kosong</string>
 
     <string id="SettingLeftOrnamentTitle">Ornamen Kiri</string>
@@ -25,6 +31,19 @@
     <string id="OrnPurpleCoral">Koral Ungu &amp; Batu</string>
     <string id="OrnKelpOrangeCoral">Kelp &amp; Koral Oranye</string>
     <string id="OrnGlowCoral">Koral &amp; Kristal Menyala</string>
+
+    <string id="SettingMetricLeftTitle">Metrik Bawah (Kiri)</string>
+    <string id="SettingMetricCenterTitle">Metrik Bawah (Tengah)</string>
+    <string id="SettingMetricRightTitle">Metrik Bawah (Kanan)</string>
+    <string id="MetricHR">Detak Jantung</string>
+    <string id="MetricSteps">Langkah</string>
+    <string id="MetricBattery">Baterai %</string>
+    <string id="MetricCalories">Kalori</string>
+    <string id="MetricDistance">Jarak</string>
+    <string id="MetricFloors">Lantai</string>
+    <string id="MetricActiveMin">Menit Aktif</string>
+    <string id="MetricNotif">Notifikasi</string>
+    <string id="MetricStress">Skor Stres</string>
 
     <string id="SettingAnimTitle">Mode Animasi &amp; Baterai</string>
     <string id="AnimSmooth">Halus (4 FPS singkat saat bangun)</string>
@@ -37,11 +56,6 @@
 
     <string id="SettingStepReactiveTitle">Akuarium Dinamis Langkah (5 Tahap)</string>
     <string id="SettingShowSecondsTitle">Tampilkan Detik (Saat Aktif)</string>
-
-    <string id="SettingMetricsTitle">Baris Metrik Bawah</string>
-    <string id="MetricsHrStepsBat">Detak Jantung / Langkah / Baterai</string>
-    <string id="MetricsStepsBatCal">Langkah / Baterai / Kalori</string>
-    <string id="MetricsHidden">Sembunyikan (Akuarium Penuh)</string>
 
     <string id="SettingSeasonalTitle">Event Musiman &amp; Hari Laut</string>
     <string id="SeasonalAll">Semua Event</string>

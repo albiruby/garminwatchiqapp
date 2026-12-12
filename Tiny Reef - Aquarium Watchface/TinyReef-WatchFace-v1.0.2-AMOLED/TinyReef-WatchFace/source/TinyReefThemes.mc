@@ -125,7 +125,9 @@ module TinyReefThemes {
             return EVENT_NONE;
         }
 
-        var md = info.month * 100 + info.day;
+        // FORMAT_MEDIUM returns month/day names; get the numeric month separately
+        var monthNum = Gregorian.info(Time.now(), Time.FORMAT_SHORT).month as Number;
+        var md = monthNum * 100 + info.day;
 
         // Ocean & Nature Days (enabled in ALL and OCEAN_ONLY)
         if (md == 322) { return EVENT_WORLD_WATER; }

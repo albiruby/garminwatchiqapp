@@ -10,11 +10,17 @@
     <string id="SettingFish2Title">Fish Slot 2</string>
     <string id="SettingFish3Title">Fish Slot 3 (Optional)</string>
     <string id="FishClownfish">Clownfish</string>
-    <string id="FishBlueTang">Blue Fish</string>
+    <string id="FishBlueTang">Regal Blue Tang</string>
     <string id="FishYellowTang">Yellow Tang</string>
-    <string id="FishGoldfish">Goldfish</string>
+    <string id="FishGoldfish">Fancy Goldfish</string>
     <string id="FishJellyfish">Neon Jellyfish</string>
     <string id="FishNeonTetra">Neon Tetra</string>
+    <string id="FishAngelfish">Angelfish</string>
+    <string id="FishPufferfish">Pufferfish</string>
+    <string id="FishBetta">Betta Fish</string>
+    <string id="FishSeahorse">Seahorse</string>
+    <string id="FishShark">Mini Shark</string>
+    <string id="FishKoi">Koi Fish</string>
     <string id="OptionNone">None</string>
 
     <string id="SettingLeftOrnamentTitle">Left Ornament</string>
@@ -25,6 +31,19 @@
     <string id="OrnPurpleCoral">Purple Coral &amp; Rock</string>
     <string id="OrnKelpOrangeCoral">Kelp &amp; Orange Coral</string>
     <string id="OrnGlowCoral">Glowing Coral &amp; Crystal</string>
+
+    <string id="SettingMetricLeftTitle">Bottom Metric (Left)</string>
+    <string id="SettingMetricCenterTitle">Bottom Metric (Center)</string>
+    <string id="SettingMetricRightTitle">Bottom Metric (Right)</string>
+    <string id="MetricHR">Heart Rate</string>
+    <string id="MetricSteps">Steps</string>
+    <string id="MetricBattery">Battery %</string>
+    <string id="MetricCalories">Calories</string>
+    <string id="MetricDistance">Distance</string>
+    <string id="MetricFloors">Floors Climbed</string>
+    <string id="MetricActiveMin">Active Minutes</string>
+    <string id="MetricNotif">Notifications</string>
+    <string id="MetricStress">Stress Score</string>
 
     <string id="SettingAnimTitle">Animation &amp; Battery Mode</string>
     <string id="AnimSmooth">Smooth (4 FPS burst on wake)</string>
@@ -37,11 +56,6 @@
 
     <string id="SettingStepReactiveTitle">Step-Reactive Reef (5 Stages)</string>
     <string id="SettingShowSecondsTitle">Show Seconds (High Power)</string>
-
-    <string id="SettingMetricsTitle">Bottom Metrics Bar</string>
-    <string id="MetricsHrStepsBat">HR / Steps / Battery</string>
-    <string id="MetricsStepsBatCal">Steps / Battery / Calories</string>
-    <string id="MetricsHidden">Hidden (Pure Aquarium)</string>
 
     <string id="SettingSeasonalTitle">Seasonal &amp; Ocean Events</string>
     <string id="SeasonalAll">All Events</string>

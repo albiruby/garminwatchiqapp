@@ -16,7 +16,13 @@
             <listEntry value="3">@Strings.FishGoldfish</listEntry>
             <listEntry value="4">@Strings.FishJellyfish</listEntry>
             <listEntry value="5">@Strings.FishNeonTetra</listEntry>
-            <listEntry value="6">@Strings.OptionNone</listEntry>
+            <listEntry value="6">@Strings.FishAngelfish</listEntry>
+            <listEntry value="7">@Strings.FishPufferfish</listEntry>
+            <listEntry value="8">@Strings.FishBetta</listEntry>
+            <listEntry value="9">@Strings.FishSeahorse</listEntry>
+            <listEntry value="10">@Strings.FishShark</listEntry>
+            <listEntry value="11">@Strings.FishKoi</listEntry>
+            <listEntry value="12">@Strings.OptionNone</listEntry>
         </settingConfig>
     </setting>
 
@@ -28,7 +34,13 @@
             <listEntry value="3">@Strings.FishGoldfish</listEntry>
             <listEntry value="4">@Strings.FishJellyfish</listEntry>
             <listEntry value="5">@Strings.FishNeonTetra</listEntry>
-            <listEntry value="6">@Strings.OptionNone</listEntry>
+            <listEntry value="6">@Strings.FishAngelfish</listEntry>
+            <listEntry value="7">@Strings.FishPufferfish</listEntry>
+            <listEntry value="8">@Strings.FishBetta</listEntry>
+            <listEntry value="9">@Strings.FishSeahorse</listEntry>
+            <listEntry value="10">@Strings.FishShark</listEntry>
+            <listEntry value="11">@Strings.FishKoi</listEntry>
+            <listEntry value="12">@Strings.OptionNone</listEntry>
         </settingConfig>
     </setting>
 
@@ -40,7 +52,13 @@
             <listEntry value="3">@Strings.FishGoldfish</listEntry>
             <listEntry value="4">@Strings.FishJellyfish</listEntry>
             <listEntry value="5">@Strings.FishNeonTetra</listEntry>
-            <listEntry value="6">@Strings.OptionNone</listEntry>
+            <listEntry value="6">@Strings.FishAngelfish</listEntry>
+            <listEntry value="7">@Strings.FishPufferfish</listEntry>
+            <listEntry value="8">@Strings.FishBetta</listEntry>
+            <listEntry value="9">@Strings.FishSeahorse</listEntry>
+            <listEntry value="10">@Strings.FishShark</listEntry>
+            <listEntry value="11">@Strings.FishKoi</listEntry>
+            <listEntry value="12">@Strings.OptionNone</listEntry>
         </settingConfig>
     </setting>
 
@@ -59,6 +77,51 @@
             <listEntry value="1">@Strings.OrnKelpOrangeCoral</listEntry>
             <listEntry value="2">@Strings.OrnGlowCoral</listEntry>
             <listEntry value="3">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.metricLeft" title="@Strings.SettingMetricLeftTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricHR</listEntry>
+            <listEntry value="1">@Strings.MetricSteps</listEntry>
+            <listEntry value="2">@Strings.MetricBattery</listEntry>
+            <listEntry value="3">@Strings.MetricCalories</listEntry>
+            <listEntry value="4">@Strings.MetricDistance</listEntry>
+            <listEntry value="5">@Strings.MetricFloors</listEntry>
+            <listEntry value="6">@Strings.MetricActiveMin</listEntry>
+            <listEntry value="7">@Strings.MetricNotif</listEntry>
+            <listEntry value="8">@Strings.MetricStress</listEntry>
+            <listEntry value="9">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.metricCenter" title="@Strings.SettingMetricCenterTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricHR</listEntry>
+            <listEntry value="1">@Strings.MetricSteps</listEntry>
+            <listEntry value="2">@Strings.MetricBattery</listEntry>
+            <listEntry value="3">@Strings.MetricCalories</listEntry>
+            <listEntry value="4">@Strings.MetricDistance</listEntry>
+            <listEntry value="5">@Strings.MetricFloors</listEntry>
+            <listEntry value="6">@Strings.MetricActiveMin</listEntry>
+            <listEntry value="7">@Strings.MetricNotif</listEntry>
+            <listEntry value="8">@Strings.MetricStress</listEntry>
+            <listEntry value="9">@Strings.OptionNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.metricRight" title="@Strings.SettingMetricRightTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricHR</listEntry>
+            <listEntry value="1">@Strings.MetricSteps</listEntry>
+            <listEntry value="2">@Strings.MetricBattery</listEntry>
+            <listEntry value="3">@Strings.MetricCalories</listEntry>
+            <listEntry value="4">@Strings.MetricDistance</listEntry>
+            <listEntry value="5">@Strings.MetricFloors</listEntry>
+            <listEntry value="6">@Strings.MetricActiveMin</listEntry>
+            <listEntry value="7">@Strings.MetricNotif</listEntry>
+            <listEntry value="8">@Strings.MetricStress</listEntry>
+            <listEntry value="9">@Strings.OptionNone</listEntry>
         </settingConfig>
     </setting>
 
@@ -83,14 +146,6 @@
 
     <setting propertyKey="@Properties.showSeconds" title="@Strings.SettingShowSecondsTitle">
         <settingConfig type="boolean"/>
-    </setting>
-
-    <setting propertyKey="@Properties.bottomMetricsMode" title="@Strings.SettingMetricsTitle">
-        <settingConfig type="list">
-            <listEntry value="0">@Strings.MetricsHrStepsBat</listEntry>
-            <listEntry value="1">@Strings.MetricsStepsBatCal</listEntry>
-            <listEntry value="2">@Strings.MetricsHidden</listEntry>
-        </settingConfig>
     </setting>
 
     <setting propertyKey="@Properties.seasonalEvents" title="@Strings.SettingSeasonalTitle">

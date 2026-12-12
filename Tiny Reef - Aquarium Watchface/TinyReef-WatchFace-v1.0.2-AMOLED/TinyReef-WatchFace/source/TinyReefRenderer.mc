@@ -8,17 +8,20 @@ class TinyReefRenderer {
     private var _fontTimeAod as Graphics.FontType;
     private var _fontSec as Graphics.FontType;
     private var _fontUi as Graphics.FontType;
+    private var _fontMetric as Graphics.FontType;
 
     function initialize(
         fTime as Graphics.FontType,
         fTimeAod as Graphics.FontType,
         fSec as Graphics.FontType,
-        fUi as Graphics.FontType
+        fUi as Graphics.FontType,
+        fMetric as Graphics.FontType
     ) {
         _fontTime = fTime;
         _fontTimeAod = fTimeAod;
         _fontSec = fSec;
         _fontUi = fUi;
+        _fontMetric = fMetric;
     }
 
     // AMOLED Always-On Display (<10% active pixel budget, anti-burn-in shift per minute)
@@ -27,24 +30,19 @@ class TinyReefRenderer {
         var h = dc.getHeight();
         var cx = w / 2;
 
-        // Pure AMOLED black background
         dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
         dc.clear();
 
-        // Subtle minute-based burn-in shift (-8..+8 px X, -4..+4 px Y)
         var shiftX = ((clockTime.min % 5) - 2) * 4;
         var shiftY = (((clockTime.min / 5) % 3) - 1) * 3;
 
-        // Dim date
         dc.setColor(0x3B5F6B, Graphics.COLOR_TRANSPARENT);
         dc.drawText(cx + shiftX, (h * 17) / 100 + shiftY, _fontUi, dateStr, Graphics.TEXT_JUSTIFY_CENTER);
 
-        // Thin hollow-outline Pixelify time (no seconds in AOD)
         var timeStr = formatTime(clockTime);
         dc.setColor(0x7FA6B2, Graphics.COLOR_TRANSPARENT);
         dc.drawText(cx + shiftX, (h * 25) / 100 + shiftY, _fontTimeAod, timeStr, Graphics.TEXT_JUSTIFY_CENTER);
 
-        // Optional single dim mini clownfish + 2 pixel bubbles
         if (TinyReefSettings.aodStyle == TinyReefSettings.AOD_TIME_AND_FISH) {
             var px = (w >= 410) ? 3 : 2;
             var fishX = cx - (4 * px) + shiftX * 2;
@@ -62,17 +60,16 @@ class TinyReefRenderer {
         clockTime as System.ClockTime,
         dateInfo as Gregorian.Info,
         dateStr as String,
-        hrVal as Number or Null,
-        stepsVal as Number,
+        metrics as Dictionary<Symbol, Object or Null>,
         stepGoal as Number,
-        batPct as Number,
-        calVal as Number,
         tick as Number
     ) as Void {
         var w = dc.getWidth();
         var h = dc.getHeight();
         var cx = w / 2;
         var px = (w >= 440) ? 4 : 3;
+
+        var stepsVal = (metrics[:steps] != null) ? (metrics[:steps] as Number) : 0;
 
         // Compute 5-stage step progress (1..5)
         var stage = 2;
@@ -132,14 +129,12 @@ class TinyReefRenderer {
             }
         }
 
-        // 4. Lower dark navy pocket + curved bottom gravel rim
+        // 4. Lower dark navy pocket + horizontal gravel shelf + curved bottom rim
         dc.setColor(pal[:pocketBg] as Number, Graphics.COLOR_TRANSPARENT);
         dc.fillRectangle(0, yPocketTop, w, h - yPocketTop);
 
-        // Horizontal purple/sand/volcanic gravel shelf
         drawGravelShelf(dc, w, yGravel, gravelH, px, pal);
 
-        // Curved bottom gravel rim hugging lower circular bezel (200..340 deg)
         var rimThickness = (h * 6) / 100;
         var rimRadius = (w / 2) - (rimThickness / 2);
         dc.setColor(pal[:gravelMid] as Number, Graphics.COLOR_TRANSPARENT);
@@ -170,14 +165,14 @@ class TinyReefRenderer {
             (stage >= 4)
         );
 
-        // 6. Rising pixel bubbles (golden at Stage 5 100%+)
+        // 6. Rising pixel bubbles
         drawBubbles(dc, w, yWave, yGravel, px, stage, tick, pal, eventId);
 
-        // 7. Selectable Fish (Slots 1..3)
-        var swimYBase = (stage == 1) ? ((h * 56) / 100) : ((h * 48) / 100);
+        // 7. Selectable Fish (Slots 1..3) with separated swim lanes & initial phases
+        var swimYBase = (stage == 1) ? ((h * 56) / 100) : ((h * 47) / 100);
         drawFishSlot(dc, TinyReefSettings.fishSlot1, 0, w, swimYBase, px, stage, tick);
-        drawFishSlot(dc, TinyReefSettings.fishSlot2, 1, w, swimYBase - (stage == 1 ? 0 : 2 * px), px, stage, tick);
-        drawFishSlot(dc, TinyReefSettings.fishSlot3, 2, w, swimYBase + 4 * px, px, stage, tick);
+        drawFishSlot(dc, TinyReefSettings.fishSlot2, 1, w, swimYBase + (stage == 1 ? 0 : 4 * px), px, stage, tick);
+        drawFishSlot(dc, TinyReefSettings.fishSlot3, 2, w, swimYBase - (stage == 1 ? 0 : 4 * px), px, stage, tick);
 
         // 8. Bonus Step Creatures: Stage 3+ Crab & Stage 5 (100%+) Sea Turtle
         if (stage >= 3) {
@@ -210,10 +205,119 @@ class TinyReefRenderer {
             drawOutlinedText(dc, secX, secY, _fontSec, secStr, pal[:secColor] as Number, outCol, Graphics.TEXT_JUSTIFY_LEFT);
         }
 
-        // 10. Optically centered bottom metrics row inside dark lower pocket
-        if (TinyReefSettings.bottomMetricsMode != TinyReefSettings.METRICS_HIDDEN) {
-            drawBottomMetrics(dc, w, h, px, hrVal, stepsVal, batPct, calVal, (stage >= 5));
+        // 10. Auto-centered custom 3-slot bottom metrics with exact 1:1 icon & text height (16px)
+        drawCustomBottomMetrics(dc, w, h, metrics, (stage >= 5));
+    }
+
+    private function drawCustomBottomMetrics(
+        dc as Dc,
+        w as Number,
+        h as Number,
+        metrics as Dictionary<Symbol, Object or Null>,
+        goldSteps as Boolean
+    ) as Void {
+        var slotTypes = [
+            TinyReefSettings.metricLeft,
+            TinyReefSettings.metricCenter,
+            TinyReefSettings.metricRight
+        ];
+
+        var iconPx = 2; // 8 rows * 2px = 16px, matching 16px FontMetric 1:1!
+        var iconTextGap = (w >= 416) ? 8 : 6; // generous breathing space between icon and value
+        var groupGap = (w >= 416) ? 18 : 14;   // generous space between each metric group
+
+        var activeTypes = [] as Array<Number>;
+        var activeTexts = [] as Array<String>;
+        var activeIconW = [] as Array<Number>;
+        var activeTextW = [] as Array<Number>;
+
+        var totalW = 0;
+        for (var i = 0; i < 3; i += 1) {
+            var mType = slotTypes[i];
+            if (mType == TinyReefSettings.METRIC_NONE) {
+                continue;
+            }
+            var txt = formatMetricValue(mType, metrics);
+            var iw = TinyReefSprites.getMetricIconWidth(mType, iconPx);
+            var tw = dc.getTextWidthInPixels(txt, _fontMetric);
+            activeTypes.add(mType);
+            activeTexts.add(txt);
+            activeIconW.add(iw);
+            activeTextW.add(tw);
+            totalW += iw + iconTextGap + tw;
         }
+
+        var count = activeTypes.size();
+        if (count == 0) {
+            return;
+        }
+        totalW += groupGap * (count - 1);
+
+        var curX = (w - totalW) / 2;
+        var rowY = (h * 76) / 100; // optically centered in the dark navy pocket
+        var batPct = (metrics[:bat] != null) ? (metrics[:bat] as Number) : 0;
+
+        for (var j = 0; j < count; j += 1) {
+            var t = activeTypes[j];
+            var valStr = activeTexts[j];
+            var iw = activeIconW[j];
+            var tw = activeTextW[j];
+
+            // Draw 16px icon aligned cleanly to the same top baseline as 16px FontMetric
+            TinyReefSprites.drawMetricIcon(dc, t, curX, rowY, iconPx, batPct, goldSteps);
+
+            var txtCol = (t == TinyReefSettings.METRIC_STEPS && goldSteps) ? 0xFFC83D : 0xFFFFFF;
+            dc.setColor(txtCol, Graphics.COLOR_TRANSPARENT);
+            dc.drawText(curX + iw + iconTextGap, rowY, _fontMetric, valStr, Graphics.TEXT_JUSTIFY_LEFT);
+
+            curX += iw + iconTextGap + tw + groupGap;
+        }
+    }
+
+    private function formatMetricValue(mType as Number, metrics as Dictionary<Symbol, Object or Null>) as String {
+        if (mType == TinyReefSettings.METRIC_HR) {
+            var hr = metrics[:hr];
+            return (hr != null) ? (hr as Number).format("%d") : "--";
+        }
+        if (mType == TinyReefSettings.METRIC_STEPS) {
+            var st = (metrics[:steps] != null) ? (metrics[:steps] as Number) : 0;
+            return formatWithComma(st);
+        }
+        if (mType == TinyReefSettings.METRIC_BATTERY) {
+            var bat = (metrics[:bat] != null) ? (metrics[:bat] as Number) : 0;
+            return bat.format("%d") + "%";
+        }
+        if (mType == TinyReefSettings.METRIC_CALORIES) {
+            var cal = (metrics[:cal] != null) ? (metrics[:cal] as Number) : 0;
+            return formatWithComma(cal);
+        }
+        if (mType == TinyReefSettings.METRIC_DISTANCE) {
+            var distCm = (metrics[:distCm] != null) ? (metrics[:distCm] as Number) : 0;
+            var isStatute = (System.getDeviceSettings().distanceUnits == System.UNIT_STATUTE);
+            if (isStatute) {
+                var miles = distCm / 160934.4;
+                return miles.format("%.1f") + "MI";
+            }
+            var km = distCm / 100000.0;
+            return km.format("%.1f") + "KM";
+        }
+        if (mType == TinyReefSettings.METRIC_FLOORS) {
+            var fl = (metrics[:floors] != null) ? (metrics[:floors] as Number) : 0;
+            return fl.format("%d") + "F";
+        }
+        if (mType == TinyReefSettings.METRIC_ACTIVE_MIN) {
+            var am = (metrics[:activeMin] != null) ? (metrics[:activeMin] as Number) : 0;
+            return am.format("%d") + "M";
+        }
+        if (mType == TinyReefSettings.METRIC_NOTIF) {
+            var nf = (metrics[:notif] != null) ? (metrics[:notif] as Number) : 0;
+            return nf.format("%d");
+        }
+        if (mType == TinyReefSettings.METRIC_STRESS) {
+            var stScore = metrics[:stress];
+            return (stScore != null) ? (stScore as Number).format("%d") : "--";
+        }
+        return "--";
     }
 
     private function drawGravelShelf(dc as Dc, w as Number, yTop as Number, gh as Number, px as Number, pal as Dictionary<Symbol, Number>) as Void {
@@ -224,7 +328,6 @@ class TinyReefRenderer {
         dc.setColor(pal[:gravelDark] as Number, Graphics.COLOR_TRANSPARENT);
         dc.fillRectangle(0, yTop + gh - px, w, px);
 
-        // Crisp pixel gravel texture highlights
         dc.setColor(pal[:gravelSpark] as Number, Graphics.COLOR_TRANSPARENT);
         for (var gx = px * 3; gx < w - px * 3; gx += px * 7) {
             var gy = yTop + ((gx % 2 == 0) ? px : (px * 2));
@@ -287,72 +390,24 @@ class TinyReefRenderer {
             return;
         }
         var minX = (w * 20) / 100;
-        var maxX = (w * 72) / 100;
+        var maxX = (w * 70) / 100;
         var range = maxX - minX;
         if (range < 20) { range = 20; }
 
+        // Start fish on opposite sides so Slot 1 & Slot 2 never overlap on initial wake
         var speed = (stage == 1) ? 1 : (2 + (slotIdx % 2));
-        var phase = (tick * speed + slotIdx * 47) % (range * 2);
+        var initOffset = 0;
+        if (slotIdx == 0) { initOffset = (range / 4); }
+        else if (slotIdx == 1) { initOffset = range + (range / 4); }
+        else { initOffset = (range * 3) / 4; }
+
+        var phase = (tick * speed + initOffset) % (range * 2);
         var movingRight = (phase < range);
         var fx = movingRight ? (minX + phase) : (maxX - (phase - range));
         var bob = (((tick + slotIdx * 3) / 2) % 2 == 0) ? 0 : px;
         var fy = yBase + bob;
 
         TinyReefSprites.drawFish(dc, species, fx, fy, px, !movingRight, (tick % 2));
-    }
-
-    private function drawBottomMetrics(
-        dc as Dc,
-        w as Number,
-        h as Number,
-        px as Number,
-        hrVal as Number or Null,
-        stepsVal as Number,
-        batPct as Number,
-        calVal as Number,
-        goldSteps as Boolean
-    ) as Void {
-        var rowY = (h * 74) / 100;
-        var iconPx = (w >= 410) ? 3 : 2;
-        var textY = rowY - 2;
-        var stepsStr = formatWithComma(stepsVal);
-        var batStr = batPct.format("%d") + "%";
-
-        if (TinyReefSettings.bottomMetricsMode == TinyReefSettings.METRICS_HR_STEPS_BAT) {
-            var hrStr = (hrVal != null) ? hrVal.format("%d") : "--";
-            var x1 = (w * 26) / 100;
-            var x2 = (w * 43) / 100;
-            var x3 = (w * 65) / 100;
-
-            TinyReefSprites.drawHeartIcon(dc, x1, rowY, iconPx);
-            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x1 + iconPx * 9, textY, _fontUi, hrStr, Graphics.TEXT_JUSTIFY_LEFT);
-
-            TinyReefSprites.drawStepsIcon(dc, x2, rowY, iconPx, goldSteps);
-            dc.setColor(goldSteps ? 0xFFC83D : 0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x2 + iconPx * 8, textY, _fontUi, stepsStr, Graphics.TEXT_JUSTIFY_LEFT);
-
-            TinyReefSprites.drawBatteryIcon(dc, x3, rowY, iconPx, batPct);
-            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x3 + iconPx * 6, textY, _fontUi, batStr, Graphics.TEXT_JUSTIFY_LEFT);
-        } else {
-            var calStr = calVal.format("%d");
-            var x1 = (w * 23) / 100;
-            var x2 = (w * 48) / 100;
-            var x3 = (w * 67) / 100;
-
-            TinyReefSprites.drawStepsIcon(dc, x1, rowY, iconPx, goldSteps);
-            dc.setColor(goldSteps ? 0xFFC83D : 0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x1 + iconPx * 8, textY, _fontUi, stepsStr, Graphics.TEXT_JUSTIFY_LEFT);
-
-            TinyReefSprites.drawBatteryIcon(dc, x2, rowY, iconPx, batPct);
-            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x2 + iconPx * 6, textY, _fontUi, batStr, Graphics.TEXT_JUSTIFY_LEFT);
-
-            TinyReefSprites.drawCalIcon(dc, x3, rowY, iconPx);
-            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(x3 + iconPx * 7, textY, _fontUi, calStr, Graphics.TEXT_JUSTIFY_LEFT);
-        }
     }
 
     private function drawOutlinedText(
