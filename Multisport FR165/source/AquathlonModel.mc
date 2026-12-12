@@ -22,11 +22,11 @@ class AquathlonModel {
 
     private static const KEY_POOL_LEN = "pool_len_m";
     private static const KEY_SAVE_TRANS = "save_trans";
-    private static const KEY_SWIM_GUARD = "swim_guard";
 
-    private static const CONFIRM_WINDOW_MS = 3500;
     private static const AUTO_LAP_DIST_M = 1000.0f;
     private static const STALE_GUARD_MS = 1500;
+    private static const START_CONFIRM_MS = 3000;
+    private static const HR_STALE_MS = 10000;
 
     public var state as Number = STATE_READY;
     public var isPaused as Boolean = false;
@@ -38,11 +38,11 @@ class AquathlonModel {
     // Configurable settings (persisted in Application.Storage)
     public var poolLengthM as Float = 25.0f;
     public var saveTransitions as Boolean = false;
-    public var swimDoublePressGuard as Boolean = true;
 
     // Live hardware/sensor state
     public var gpsQuality as Position.Quality = Position.QUALITY_NOT_AVAILABLE;
     public var liveHeartRate as Number? = null;
+    private var _lastHrUpdateMs as Number = 0;
     private var _t2GpsLockAlerted as Boolean = false;
 
     // User HR zones for Run 5-zone arc: [minZ1, maxZ1, maxZ2, maxZ3, maxZ4, maxZ5]
@@ -51,6 +51,7 @@ class AquathlonModel {
     // Active recording session
     private var _session as Session? = null;
     private var _sessionStartSysMs as Number = 0;
+    private var _legSessionOffsetMs as Number = 0;
     private var _gpsEnabled as Boolean = false;
     private var _tickTimer as Timer.Timer? = null;
 
@@ -76,8 +77,12 @@ class AquathlonModel {
     private var _swimHrCount as Number = 0;
     private var _swimMaxHr as Number = 0;
 
-    // Swim double-press confirmation window
-    public var swimConfirmUntilMs as Number = 0;
+    // Manual pool length counting (LAP = one length)
+    private var _swimLengthCount as Number = 0;
+    private var _swimManualDistM as Float = 0.0f;
+
+    // GPS start confirmation window (second START overrides)
+    public var startConfirmUntilMs as Number = 0;
 
     // Completed splits for Summary & transition screens
     public var r1TimeMs as Number = 0;
@@ -113,11 +118,6 @@ class AquathlonModel {
         if (storedTrans instanceof Boolean) {
             saveTransitions = storedTrans;
         }
-
-        var storedGuard = Storage.getValue(KEY_SWIM_GUARD);
-        if (storedGuard instanceof Boolean) {
-            swimDoublePressGuard = storedGuard;
-        }
     }
 
     private function loadHrZones() as Void {
@@ -141,10 +141,19 @@ class AquathlonModel {
         WatchUi.requestUpdate();
     }
 
-    public function toggleSwimGuard() as Void {
-        swimDoublePressGuard = !swimDoublePressGuard;
-        Storage.setValue(KEY_SWIM_GUARD, swimDoublePressGuard);
-        WatchUi.requestUpdate();
+    // --- GPS start guard ---
+
+    public function isGpsReady() as Boolean {
+        return gpsQuality == Position.QUALITY_GOOD || gpsQuality == Position.QUALITY_USABLE;
+    }
+
+    public function armStartConfirm() as Void {
+        startConfirmUntilMs = System.getTimer() + START_CONFIRM_MS;
+        showToast("PRESS AGAIN", 2500);
+    }
+
+    public function isStartConfirmActive() as Boolean {
+        return (startConfirmUntilMs > 0) && (System.getTimer() < startConfirmUntilMs);
     }
 
     // --- Page Switching (UP / DOWN) ---
@@ -200,15 +209,16 @@ class AquathlonModel {
 
     public function updateSensorInfo(info as Sensor.Info) as Void {
         var hr = info.heartRate;
-        if (hr != null) {
+        if (hr != null && hr > 0) {
             liveHeartRate = hr;
+            _lastHrUpdateMs = System.getTimer();
         }
     }
 
     public function onTick() as Void {
         var now = System.getTimer();
-        if (swimConfirmUntilMs > 0 && now >= swimConfirmUntilMs) {
-            swimConfirmUntilMs = 0;
+        if (startConfirmUntilMs > 0 && now >= startConfirmUntilMs) {
+            startConfirmUntilMs = 0;
         }
         if (statusToast != null && now >= _toastUntilMs) {
             statusToast = null;
@@ -286,8 +296,8 @@ class AquathlonModel {
         WatchUi.requestUpdate();
     }
 
-    public function isSwimConfirmActive() as Boolean {
-        return (swimConfirmUntilMs > 0) && (System.getTimer() < swimConfirmUntilMs);
+    public function getSwimLengthCount() as Number {
+        return _swimLengthCount;
     }
 
     // --- Race Flow Control ---
@@ -300,6 +310,7 @@ class AquathlonModel {
         _raceStartSysMs = now;
         _raceEndSysMs = 0;
         _racePausedAccumMs = 0;
+        startConfirmUntilMs = 0;
         r1TimeMs = 0;
         r1DistM = 0.0f;
         t1TimeMs = 0;
@@ -309,7 +320,7 @@ class AquathlonModel {
         r2TimeMs = 0;
         r2DistM = 0.0f;
 
-        enterLeg(STATE_RUN1);
+        enterLeg(STATE_RUN1, now);
         alertLegChange();
     }
 
@@ -318,32 +329,27 @@ class AquathlonModel {
             return;
         }
 
+        if (state == STATE_SWIM) {
+            countSwimLength();
+            return;
+        }
+
+        var transitionAt = System.getTimer();
+
         if (state == STATE_RUN1) {
             captureCurrentLegMetrics();
             closeActiveSession(true);
-            enterLeg(STATE_T1);
+            enterLeg(STATE_T1, transitionAt);
             alertLegChange();
         } else if (state == STATE_T1) {
             captureCurrentLegMetrics();
             closeActiveSession(true);
-            enterLeg(STATE_SWIM);
-            alertLegChange();
-        } else if (state == STATE_SWIM) {
-            if (swimDoublePressGuard && !isSwimConfirmActive()) {
-                swimConfirmUntilMs = System.getTimer() + CONFIRM_WINDOW_MS;
-                alertShortBuzz();
-                WatchUi.requestUpdate();
-                return;
-            }
-            swimConfirmUntilMs = 0;
-            captureCurrentLegMetrics();
-            closeActiveSession(true);
-            enterLeg(STATE_T2);
+            enterLeg(STATE_SWIM, transitionAt);
             alertLegChange();
         } else if (state == STATE_T2) {
             captureCurrentLegMetrics();
             closeActiveSession(true);
-            enterLeg(STATE_RUN2);
+            enterLeg(STATE_RUN2, transitionAt);
             alertLegChange();
         } else if (state == STATE_RUN2) {
             // Manual lap inside Run 2
@@ -357,6 +363,44 @@ class AquathlonModel {
                 showToast("LAP", 1600);
             }
         }
+    }
+
+    // LAP during swim = one completed pool length.
+    public function countSwimLength() as Void {
+        if (state != STATE_SWIM || isPaused) {
+            return;
+        }
+
+        _swimLengthCount += 1;
+        _swimManualDistM = _swimLengthCount.toFloat() * poolLengthM;
+
+        var sess = _session;
+        if (sess != null && sess.isRecording()) {
+            sess.addLap();
+        }
+
+        showToast("LEN " + _swimLengthCount.toString() + " | " + _swimManualDistM.toNumber().toString() + "m", 1600);
+        alertShortBuzz();
+        WatchUi.requestUpdate();
+    }
+
+    // Called from the pause menu: finish swim and start T2 at the moment
+    // START was pressed, so the menu time belongs to T2, not to the swim.
+    public function finishSwim() as Void {
+        if (state != STATE_SWIM) {
+            return;
+        }
+
+        var transitionStart = isPaused ? _pauseStartSysMs : System.getTimer();
+        captureCurrentLegMetrics();
+
+        if (isPaused) {
+            isPaused = false;
+        }
+
+        closeActiveSession(true);
+        enterLeg(STATE_T2, transitionStart);
+        alertLegChange();
     }
 
     public function pauseActiveLeg() as Void {
@@ -410,12 +454,13 @@ class AquathlonModel {
         WatchUi.requestUpdate();
     }
 
-    private function enterLeg(nextState as Number) as Void {
+    private function enterLeg(nextState as Number, startAtMs as Number?) as Void {
         state = nextState;
         isPaused = false;
         statusToast = null;
-        _legStartSysMs = System.getTimer();
+        _legStartSysMs = (startAtMs != null) ? startAtMs : System.getTimer();
         _legPausedAccumMs = 0;
+        _legSessionOffsetMs = 0;
 
         _speedBufCount = 0;
         _speedBufIdx = 0;
@@ -438,6 +483,8 @@ class AquathlonModel {
             _swimHrSum = 0;
             _swimHrCount = 0;
             _swimMaxHr = 0;
+            _swimLengthCount = 0;
+            _swimManualDistM = 0.0f;
             disableGps();
             startFitSession("Aqua Swim", Activity.SPORT_SWIMMING, Activity.SUB_SPORT_LAP_SWIMMING, poolLengthM);
         } else if (nextState == STATE_T2) {
@@ -478,6 +525,10 @@ class AquathlonModel {
 
         _session = sess;
         _sessionStartSysMs = System.getTimer();
+        _legSessionOffsetMs = _sessionStartSysMs - _legStartSysMs;
+        if (_legSessionOffsetMs < 0) {
+            _legSessionOffsetMs = 0;
+        }
         sess.start();
     }
 
@@ -541,14 +592,21 @@ class AquathlonModel {
         var info = Activity.getActivityInfo();
         if (sess != null && info != null) {
             var tTime = info.timerTime;
-            if (tTime != null && tTime > 0 && (System.getTimer() - _sessionStartSysMs >= STALE_GUARD_MS || tTime <= 3000)) {
-                return tTime;
+            if (tTime != null && tTime > 0 && (System.getTimer() - _sessionStartSysMs >= STALE_GUARD_MS)) {
+                return tTime + _legSessionOffsetMs;
             }
         }
         return wallElapsed;
     }
 
     public function getLegDistanceM() as Float {
+        if (state == STATE_SWIM) {
+            return _swimManualDistM;
+        }
+        if (state != STATE_RUN1 && state != STATE_RUN2) {
+            return 0.0f;
+        }
+
         var sess = _session;
         var info = Activity.getActivityInfo();
         if (sess != null && info != null) {
@@ -593,14 +651,32 @@ class AquathlonModel {
     }
 
     public function getCurrentHeartRate() as Number? {
-        var info = Activity.getActivityInfo();
-        if (info != null) {
-            var hr = info.currentHeartRate;
-            if (hr != null) {
-                return hr;
+        if (state == STATE_SWIM) {
+            return getFreshLiveHeartRate();
+        }
+
+        var sess = _session;
+        if (sess != null) {
+            var info = Activity.getActivityInfo();
+            if (info != null) {
+                var hr = info.currentHeartRate;
+                if (hr != null && hr > 0) {
+                    return hr;
+                }
             }
         }
-        return liveHeartRate;
+        return getFreshLiveHeartRate();
+    }
+
+    private function getFreshLiveHeartRate() as Number? {
+        var hr = liveHeartRate;
+        if (hr == null || hr <= 0) {
+            return null;
+        }
+        if (_lastHrUpdateMs <= 0 || (System.getTimer() - _lastHrUpdateMs) > HR_STALE_MS) {
+            return null;
+        }
+        return hr;
     }
 
     public function getHrZoneIndex(hr as Number?) as Number {
@@ -629,23 +705,37 @@ class AquathlonModel {
     }
 
     public function getSwimAvgHr() as Number? {
-        var info = Activity.getActivityInfo();
-        if (info != null && info.averageHeartRate != null && info.averageHeartRate > 0) {
-            return info.averageHeartRate;
-        }
         if (_swimHrCount > 0) {
             return _swimHrSum / _swimHrCount;
+        }
+
+        var sess = _session;
+        if (sess != null) {
+            var info = Activity.getActivityInfo();
+            if (info != null) {
+                var avg = info.averageHeartRate;
+                if (avg != null && avg > 0) {
+                    return avg;
+                }
+            }
         }
         return null;
     }
 
     public function getSwimMaxHr() as Number? {
-        var info = Activity.getActivityInfo();
-        if (info != null && info.maxHeartRate != null && info.maxHeartRate > 0) {
-            return info.maxHeartRate;
-        }
         if (_swimMaxHr > 0) {
             return _swimMaxHr;
+        }
+
+        var sess = _session;
+        if (sess != null) {
+            var info = Activity.getActivityInfo();
+            if (info != null) {
+                var max = info.maxHeartRate;
+                if (max != null && max > 0) {
+                    return max;
+                }
+            }
         }
         return null;
     }

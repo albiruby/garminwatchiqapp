@@ -6,7 +6,6 @@ import Toybox.WatchUi;
 
 class AquathlonApp extends Application.AppBase {
     private var _model as AquathlonModel?;
-    private var _view as AquathlonView?;
 
     function initialize() {
         AppBase.initialize();
@@ -43,8 +42,7 @@ class AquathlonApp extends Application.AppBase {
             _model = model;
         }
         var view = new AquathlonView(model);
-        _view = view;
-        var delegate = new AquathlonDelegate(model, view);
+        var delegate = new AquathlonDelegate(model);
         return [view, delegate];
     }
 }

@@ -4,22 +4,23 @@ import Toybox.WatchUi;
 
 class AquathlonDelegate extends WatchUi.BehaviorDelegate {
     private var _model as AquathlonModel;
-    private var _view as AquathlonView;
 
-    function initialize(model as AquathlonModel, view as AquathlonView) {
+    function initialize(model as AquathlonModel) {
         BehaviorDelegate.initialize();
         _model = model;
-        _view = view;
     }
 
     function onSelect() as Boolean {
         var st = _model.state;
         if (st == AquathlonModel.STATE_READY) {
-            _model.startRace();
+            if (_model.isGpsReady() || _model.isStartConfirmActive()) {
+                _model.startRace();
+            } else {
+                _model.armStartConfirm();
+            }
             return true;
         } else if (st == AquathlonModel.STATE_SUMMARY) {
             System.exit();
-            return true;
         } else {
             _model.pauseActiveLeg();
             openPauseMenu();
@@ -95,21 +96,17 @@ class AquathlonDelegate extends WatchUi.BehaviorDelegate {
             _model.saveTransitions,
             null
         ));
-        menu.addItem(new WatchUi.ToggleMenuItem(
-            "Swim 2x-LAP",
-            {:enabled => "Confirm on", :disabled => "Single press"},
-            :swim_guard,
-            _model.swimDoublePressGuard,
-            null
-        ));
         WatchUi.pushView(menu, new AquathlonSettingsDelegate(_model), WatchUi.SLIDE_UP);
     }
 
     private function openPauseMenu() as Void {
         var menu = new WatchUi.Menu2({:title => WatchUi.loadResource(Rez.Strings.PauseTitle) as String});
         menu.addItem(new WatchUi.MenuItem("Resume", null, :resume, null));
-        menu.addItem(new WatchUi.MenuItem("Finish & Save", "Save current leg", :finish_save, null));
-        menu.addItem(new WatchUi.MenuItem("Finish (Discard Leg)", "Keep prior legs", :finish_discard, null));
+        if (_model.state == AquathlonModel.STATE_SWIM) {
+            menu.addItem(new WatchUi.MenuItem("Finish Swim > T2", "Save swim leg", :finish_swim, null));
+        }
+        menu.addItem(new WatchUi.MenuItem("Finish Race & Save", "Save current leg", :finish_save, null));
+        menu.addItem(new WatchUi.MenuItem("Finish Race (Discard Leg)", "Keep prior legs", :finish_discard, null));
         WatchUi.pushView(menu, new AquathlonPauseDelegate(_model), WatchUi.SLIDE_UP);
     }
 }
@@ -140,8 +137,6 @@ class AquathlonSettingsDelegate extends WatchUi.Menu2InputDelegate {
             item.setSubLabel(_model.formatPoolLabel());
         } else if (id == :save_trans) {
             _model.toggleSaveTransitions();
-        } else if (id == :swim_guard) {
-            _model.toggleSwimGuard();
         }
     }
 
@@ -163,12 +158,17 @@ class AquathlonPauseDelegate extends WatchUi.Menu2InputDelegate {
         if (id == :resume) {
             WatchUi.popView(WatchUi.SLIDE_DOWN);
             _model.resumeActiveLeg();
+        } else if (id == :finish_swim) {
+            WatchUi.popView(WatchUi.SLIDE_DOWN);
+            _model.finishSwim();
         } else if (id == :finish_save) {
             WatchUi.popView(WatchUi.SLIDE_DOWN);
             _model.finishRace(true);
         } else if (id == :finish_discard) {
-            var dialog = new WatchUi.Confirmation(WatchUi.loadResource(Rez.Strings.DiscardPrompt) as String);
-            WatchUi.pushView(dialog, new AquathlonDiscardConfirmDelegate(_model), WatchUi.SLIDE_IMMEDIATE);
+            var menu = new WatchUi.Menu2({:title => WatchUi.loadResource(Rez.Strings.DiscardPrompt) as String});
+            menu.addItem(new WatchUi.MenuItem("Cancel", null, :discard_no, null));
+            menu.addItem(new WatchUi.MenuItem("Discard Leg", "Keep prior legs", :discard_yes, null));
+            WatchUi.pushView(menu, new AquathlonDiscardMenuDelegate(_model), WatchUi.SLIDE_UP);
         }
     }
 
@@ -178,19 +178,25 @@ class AquathlonPauseDelegate extends WatchUi.Menu2InputDelegate {
     }
 }
 
-class AquathlonDiscardConfirmDelegate extends WatchUi.ConfirmationDelegate {
+class AquathlonDiscardMenuDelegate extends WatchUi.Menu2InputDelegate {
     private var _model as AquathlonModel;
 
     function initialize(model as AquathlonModel) {
-        ConfirmationDelegate.initialize();
+        Menu2InputDelegate.initialize();
         _model = model;
     }
 
-    function onResponse(response as WatchUi.Confirm) as Boolean {
-        if (response == WatchUi.CONFIRM_YES) {
-            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE);
+    function onSelect(item as WatchUi.MenuItem) as Void {
+        if (item.getId() == :discard_yes) {
+            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE); // discard menu
+            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE); // pause menu
             _model.finishRace(false);
+        } else {
+            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE);
         }
-        return true;
+    }
+
+    function onBack() as Void {
+        WatchUi.popView(WatchUi.SLIDE_IMMEDIATE);
     }
 }

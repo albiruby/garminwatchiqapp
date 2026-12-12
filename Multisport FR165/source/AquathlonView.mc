@@ -95,6 +95,7 @@ class AquathlonView extends WatchUi.View {
     private function drawRunScreen(dc as Dc, w as Number, h as Number, cx as Number, isRun1 as Boolean) as Void {
         var page = _model.runPage;
         drawPageDots(dc, w, h, 2, page);
+        drawGpsDot(dc, w, h);
 
         var topLineY = (h * 0.40).toNumber();
         var botLineY = (h * 0.67).toNumber();
@@ -196,7 +197,9 @@ class AquathlonView extends WatchUi.View {
         dc.drawText(leftX, midValY, Graphics.FONT_NUMBER_MILD, formatDuration(_model.getTotalRaceMs()), Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
 
         // Middle-Right: Previous leg time
-        var prevLabel = isT1 ? "RUN 1" : "SWIM";
+        var prevLabel = isT1
+            ? ("RUN 1 | " + (_model.r1DistM / 1000.0f).format("%.2f") + "km")
+            : ("SWIM | " + _model.swimDistM.toNumber().toString() + "m");
         var prevTime = isT1 ? formatDuration(_model.r1TimeMs) : formatDuration(_model.swimTimeMs);
         dc.setColor(COL_LABEL, Graphics.COLOR_TRANSPARENT);
         dc.drawText(rightX, midLabelY, Graphics.FONT_XTINY, prevLabel, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
@@ -229,21 +232,24 @@ class AquathlonView extends WatchUi.View {
 
         var distM = _model.getLegDistanceM().toNumber();
         var legTimeStr = formatDuration(_model.getLegElapsedMs());
+        var lenCount = _model.getSwimLengthCount();
+        var distLabel = (lenCount > 0) ? ("DIST | " + lenCount.toString() + " LEN") : "DIST";
+        var distanceLabel = (lenCount > 0) ? ("DISTANCE | " + lenCount.toString() + " LEN") : "DISTANCE";
 
         if (page == 0) {
-            // Swim Page 1: INT. DISTANCE / INTERVAL TIME / INT PACE
+            // Swim Page 1: DISTANCE / TIME / PACE (manual length count)
             var line1Y = (h * 0.32).toNumber();
             var line2Y = (h * 0.68).toNumber();
 
             dc.setColor(COL_LABEL, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, (h * 0.13).toNumber(), Graphics.FONT_XTINY, "INT. DIST", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+            dc.drawText(cx, (h * 0.13).toNumber(), Graphics.FONT_XTINY, distLabel, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
             dc.setColor(COL_TEXT, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, (h * 0.24).toNumber(), Graphics.FONT_NUMBER_MILD, (distM > 0) ? distM.toString() : "--", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
 
             drawColorDivider(dc, w, line1Y, COL_SWIM_GRID, 0.10f);
 
             dc.setColor(COL_LABEL, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, (h * 0.39).toNumber(), Graphics.FONT_XTINY, "INT. TIME", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+            dc.drawText(cx, (h * 0.39).toNumber(), Graphics.FONT_XTINY, "TIME", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
             dc.setColor(COL_TEXT, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, (h * 0.54).toNumber(), Graphics.FONT_NUMBER_MEDIUM, legTimeStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
 
@@ -252,7 +258,7 @@ class AquathlonView extends WatchUi.View {
             var pace100 = _model.getSwimAvgPaceSecPer100m();
             var paceStr = (pace100 != null) ? formatPace(pace100) : "0:00";
             dc.setColor(COL_LABEL, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, (h * 0.75).toNumber(), Graphics.FONT_XTINY, "INT. PACE", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+            dc.drawText(cx, (h * 0.75).toNumber(), Graphics.FONT_XTINY, "PACE /100m", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
             dc.setColor(COL_TEXT, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, (h * 0.86).toNumber(), Graphics.FONT_NUMBER_MILD, paceStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         } else if (page == 1) {
@@ -267,7 +273,7 @@ class AquathlonView extends WatchUi.View {
             drawColorDivider(dc, w, midY, COL_SWIM_GRID, 0.08f);
 
             dc.setColor(COL_LABEL, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, (h * 0.59).toNumber(), Graphics.FONT_XTINY, "DISTANCE", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+            dc.drawText(cx, (h * 0.59).toNumber(), Graphics.FONT_XTINY, distanceLabel, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
             dc.setColor(COL_TEXT, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, (h * 0.75).toNumber(), Graphics.FONT_NUMBER_MEDIUM, distM.toString(), Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         } else {
@@ -299,19 +305,8 @@ class AquathlonView extends WatchUi.View {
             dc.drawText(cx, (h * 0.86).toNumber(), Graphics.FONT_NUMBER_MILD, (maxHr != null) ? maxHr.toString() : "--", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         }
 
-        // Compact auto-sized amber confirmation pill at bottom when 2x-LAP is armed
-        if (_model.isSwimConfirmActive()) {
-            var msg = "LAP AGAIN > T2";
-            var tw = dc.getTextWidthInPixels(msg, Graphics.FONT_XTINY);
-            var th = dc.getFontHeight(Graphics.FONT_XTINY);
-            var pillW = tw + 32;
-            var pillH = th + 12;
-            var pillY = (h * 0.80).toNumber();
-            dc.setColor(COL_TRANS, Graphics.COLOR_TRANSPARENT);
-            dc.fillRoundedRectangle(cx - (pillW / 2), pillY - (pillH / 2), pillW, pillH, pillH / 2);
-            dc.setColor(COL_BG, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, pillY, Graphics.FONT_XTINY, msg, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
-        }
+        dc.setColor(COL_MUTED, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(cx, (h * 0.94).toNumber(), Graphics.FONT_XTINY, "LAP=LEN | START=MENU", Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
     }
 
     // --- 5. Summary Screen ---
@@ -422,6 +417,22 @@ class AquathlonView extends WatchUi.View {
         dc.drawText(rightX, y, Graphics.FONT_XTINY, val, Graphics.TEXT_JUSTIFY_RIGHT | Graphics.TEXT_JUSTIFY_VCENTER);
     }
 
+    private function drawGpsDot(dc as Dc, w as Number, h as Number) as Void {
+        var q = _model.gpsQuality;
+        var col = COL_DANGER;
+        if (q == Position.QUALITY_GOOD || q == Position.QUALITY_USABLE) {
+            col = COL_GREEN;
+        } else if (q == Position.QUALITY_POOR) {
+            col = COL_TRANS;
+        }
+        var x = (w * 0.08).toNumber();
+        var y = (h * 0.13).toNumber();
+        dc.setColor(col, Graphics.COLOR_TRANSPARENT);
+        dc.fillCircle(x, y, 4);
+        dc.setColor(COL_MUTED, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(x + 10, y, Graphics.FONT_XTINY, "GPS", Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
+    }
+
     // Auto-sized GPS badge using real text dimensions so dot & text never collide
     private function drawGpsBadge(dc as Dc, cx as Number, y as Number) as Void {
         var q = _model.gpsQuality;
@@ -462,7 +473,7 @@ class AquathlonView extends WatchUi.View {
         var th = dc.getFontHeight(Graphics.FONT_XTINY);
         var pillW = tw + 30;
         var pillH = th + 10;
-        var y = (h * 0.14).toNumber();
+        var y = (h * 0.06).toNumber();
 
         dc.setColor(COL_GREEN, Graphics.COLOR_TRANSPARENT);
         dc.fillRoundedRectangle(cx - (pillW / 2), y - (pillH / 2), pillW, pillH, pillH / 2);
