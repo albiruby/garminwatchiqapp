@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
-    <iq:application id="df51d728e3cc4da6ba695e85fa3da00c" type="watch-app" name="@Strings.AppName" entry="AquathlonApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.0.0" version="1.1.0">
+    <iq:application id="df51d728e3cc4da6ba695e85fa3da00c" type="watch-app" name="@Strings.AppName" entry="AquathlonApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.0.0" version="1.2.0">
         <iq:products>
             <iq:product id="fr165"/>
             <iq:product id="fr165m"/>
