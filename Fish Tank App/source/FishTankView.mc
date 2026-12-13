@@ -288,6 +288,10 @@ class FishTankView extends WatchUi.View {
         mode = m;
         _origStyle = eng.style;
         _origTheme = eng.theme;
+        if (!ob) {
+            eng.heldStyle = eng.style;
+            eng.heldTheme = eng.theme;
+        }
         var opts = options();
         var cur = m == Modes.STYLE ? eng.style : eng.theme;
         pickPos = opts.indexOf(cur);
@@ -323,6 +327,8 @@ class FishTankView extends WatchUi.View {
         }
         var label = mode == Modes.STYLE ? CustomizationManager.STYLE_NAME[eng.style] : ThemeDatabase.NAME[eng.theme];
         mode = Modes.PLAY;
+        eng.heldStyle = null;
+        eng.heldTheme = null;
         eng.save();
         eng.toast(label + " - progress kept", 0x7FE7FF);
     }
@@ -339,6 +345,8 @@ class FishTankView extends WatchUi.View {
         }
         eng.setStyle(_origStyle);
         eng.setTheme(_origTheme);
+        eng.heldStyle = null;
+        eng.heldTheme = null;
         mode = Modes.PLAY;
         return true;
     }

@@ -422,7 +422,7 @@ class TreasureDiveView extends MiniGameView {
         hudLine(dc, loot.toString() + "c", "D" + depth.toString() + "/5");
         for (var i = 0; i < 3; i++) {
             var hx = 172 + i * 16;
-            if (i < lives) { AquariumHUD.icon(dc, SpriteData.ICON_HEART, hx, 64, 2); }
+            if (i < lives) { AquariumHUD.iconFx(dc, SpriteData.ICON_HEART, hx, 64, 2); }
             else { PixelKit.rect(dc, 0x23314F, hx + 4, 68, 6, 6); }
         }
         // depth tint bands

@@ -27,6 +27,10 @@ module CollectionSystem {
 
     const BAG_MAX = 20;
 
+    function hasEggRoom(eng) {
+        return eng.eggs.size() < incubatorSlots(eng) || eng.eggBag.size() < BAG_MAX;
+    }
+
     function addEgg(eng, type, fixedSp, varHint) {
         var egg = [type, EGG_KM[type].toFloat(), EGG_HOURS[type] * 3600, fixedSp, varHint];
         if (eng.eggs.size() < incubatorSlots(eng)) { eng.eggs.add(egg); }

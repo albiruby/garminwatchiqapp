@@ -58,6 +58,19 @@ module EventSystem {
         return out;
     }
 
+    // One paid run asks about its day several times in a tick: remember the last answer.
+    var _cacheKey = null;
+    var _cacheList = null;
+
+    function activeOnCached(eng, day) {
+        var k = day * 10 + eng.hijriShift;
+        if (_cacheKey != k) {
+            _cacheList = activeOn(eng, day);
+            _cacheKey = k;
+        }
+        return _cacheList;
+    }
+
     // [[id, startDay], ...] active on `day`.
     function activeOn(eng, day) {
         var out = [];
@@ -165,16 +178,16 @@ module EventSystem {
         eventOn(eng, type, amount, null);
     }
 
-    // `day` (or null = today) is when it happened: a run read later only counts for events
-    // that were running on the day of the run.
+    // `day` (or null = today) is when it happened: a run read later counts for the events
+    // that were running on the day of the run, even if they have ended since.
     function eventOn(eng, type, amount, day) {
         if (eng.preview != null || eng.events == null) { return; }
-        for (var i = 0; i < eng.events.size(); i++) {
-            var id = eng.events[i][0];
+        var ev = day == null ? eng.events : activeOnCached(eng, day);
+        for (var i = 0; i < ev.size(); i++) {
+            var id = ev[i][0];
             var q = QUEST[id];
             if (q[0] != type) { continue; }
-            var start = eng.events[i][1];
-            if (day != null && (day < start || day >= start + LEN[id])) { continue; }
+            var start = ev[i][1];
             var k = key(eng, id, start);
             var v = eng.evp.get(k);
             v = (v == null ? 0 : v) + amount;

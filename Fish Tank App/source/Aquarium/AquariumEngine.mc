@@ -7,6 +7,8 @@ import Toybox.Time;
 class AquariumEngine {
     // ---- persistent ----
     var onboarded = false;
+    var heldStyle = null;       // saved instead of style / theme while a picker previews
+    var heldTheme = null;
     var style = 0;
     var theme = 3;
     var coins = 50;
@@ -253,7 +255,8 @@ class AquariumEngine {
         var fa = [];
         for (var i = 0; i < fish.size(); i++) { fa.add(fish[i].toArr()); }
         return {
-            "v" => SaveManager.VERSION, "ob" => onboarded, "st" => style, "th" => theme,
+            "v" => SaveManager.VERSION, "ob" => onboarded, "st" => heldStyle == null ? style : heldStyle,
+            "th" => heldTheme == null ? theme : heldTheme,
             "c" => coins, "cf" => coinFrac, "lv" => lv, "xp" => xp, "cl" => clean,
             "f" => fa, "dc" => decor, "dp" => placed, "fd" => food, "sf" => selFood,
             "ls" => lastSeen, "rd" => rewardDay, "sk" => streak, "dx" => dex, "hp" => haptics,
@@ -290,6 +293,8 @@ class AquariumEngine {
     function resetAll() {
         SaveManager.clear();
         fromDict(SaveManager.defaults());
+        heldStyle = null;
+        heldTheme = null;
         foods = [];
         cards = [];
         infoFish = null;
@@ -813,6 +818,7 @@ class AquariumEngine {
     }
 
     function buyEgg(type) {
+        if (!CollectionSystem.hasEggRoom(self)) { return "Egg bag full - hatch one first"; }
         if (coins < CollectionSystem.EGG_PRICE_C[type]) { return "Need " + CollectionSystem.EGG_PRICE_C[type].toString() + " coins"; }
         if (pearls < CollectionSystem.EGG_PRICE_P[type]) { return "Need " + CollectionSystem.EGG_PRICE_P[type].toString() + " pearls"; }
         coins -= CollectionSystem.EGG_PRICE_C[type];

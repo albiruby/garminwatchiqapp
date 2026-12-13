@@ -12,31 +12,19 @@ class FishTankApp extends Application.AppBase {
         AppBase.initialize();
     }
 
-    function onStart(state as Dictionary?) as Void {
-        // The glance runs in a tiny memory budget; it cannot run Scale.init(), so stop
-        // before the full-app setup.
-        if (System.getDeviceSettings().isGlanceModeEnabled == true) { return; }
-        Scale.init();
-        PixelKit.warmHudIcons();
-        Math.srand(Time.now().value());
-        _eng = new AquariumEngine();
-        _eng.load();
-        Globals.engine = _eng;
-    }
-
     function onStop(state as Dictionary?) as Void {
         if (_eng != null) { _eng.save(); }
     }
 
     function getInitialView() as [WatchUi.Views] or [WatchUi.Views, WatchUi.InputDelegates] {
-        // The glance path returns before onStart calls Scale.init(); this is the full-app
-        // path, so make sure the 390 canvas is always mapped to the real screen.
+        // All full-app setup lives here: the glance process runs in a tiny memory budget
+        // and never calls getInitialView, so none of this runs there.
         Scale.init();
-        if (_eng == null) {
-            _eng = new AquariumEngine();
-            _eng.load();
-            Globals.engine = _eng;
-        }
+        PixelKit.warmHudIcons();
+        Math.srand(Time.now().value() + System.getTimer());
+        _eng = new AquariumEngine();
+        _eng.load();
+        Globals.engine = _eng;
         var v = new FishTankView(_eng);
         Globals.view = v;
         return [v, new FishTankDelegate(v)];
