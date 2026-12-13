@@ -458,6 +458,8 @@ class SessionPlayerDelegate extends WatchUi.BehaviorDelegate {
 //! time while this is shown, exactly as before.
 class EndSessionView extends WatchUi.View {
 
+    var title = null;   // e.g. "End workout?"; null = "End session?"
+
     function initialize() {
         View.initialize();
     }
@@ -470,7 +472,7 @@ class EndSessionView extends WatchUi.View {
         dc.clear();
         var cx = Theme.cx(dc);
         Theme.centerText(dc, Theme.px(dc, 96), Theme.label(), Theme.AMBER, Tr.s(Rez.Strings.SessionRunning));
-        Theme.centerText(dc, Theme.px(dc, 120), Theme.title(), Theme.WHITE, Tr.s(Rez.Strings.EndSession));
+        Theme.centerText(dc, Theme.px(dc, 120), Theme.title(), Theme.WHITE, (title != null) ? title : Tr.s(Rez.Strings.EndSession));
         Theme.centerText(dc, Theme.px(dc, 158), Theme.small(), Theme.GREY, Tr.s(Rez.Strings.SavedIfOver));
         Theme.divider(dc, Theme.px(dc, 196), Theme.SAFE_PAGE, Theme.px(dc, Theme.SP_XXXL));
         var w = Theme.px(dc, 120);

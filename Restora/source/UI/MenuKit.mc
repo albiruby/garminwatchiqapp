@@ -71,7 +71,8 @@ class MenuTitle extends WatchUi.Drawable {
             }
             dc.drawBitmap(cx - _mark.getWidth() / 2, Theme.px(dc, 64), _mark);
         }
-        Theme.text(dc, cx, Theme.px(dc, _logo ? 104 : 84), Theme.title(), Theme.WHITE, _title, Graphics.TEXT_JUSTIFY_CENTER);
+        // fitLine: a long title (a workout's own name) falls back to the body font, then is cut
+        Theme.fitLine(dc, Theme.px(dc, _logo ? 104 : 84), _title, Theme.title(), Theme.body(), Theme.SAFE_MENU, Theme.WHITE);
         if (_sub != null) {
             Theme.text(dc, cx, Theme.px(dc, _logo ? 131 : 113), Theme.label(), Theme.GREY, _sub, Graphics.TEXT_JUSTIFY_CENTER);
         }
@@ -142,6 +143,57 @@ class RowItem extends WatchUi.CustomMenuItem {
                 valueOn ? Theme.GREEN : Theme.GREY, value, Graphics.TEXT_JUSTIFY_RIGHT);
         } else {
             Icons.draw(dc, Icons.CHEVRON, rightX - Theme.px(dc, Theme.SP_S), midY, Theme.px(dc, 18), focused ? Theme.SOFT : Theme.GREY);
+        }
+    }
+}
+
+//! Row whose name wraps onto two lines (long Garmin exercise names): the
+//! whole name in the body font when it fits two lines, the subtitle below.
+class WrapRowItem extends WatchUi.CustomMenuItem {
+
+    var name as String;
+    var sub;
+    hidden var _lines = null;
+    hidden var _w as Number = 0;
+
+    function initialize(id, name as String, sub) {
+        CustomMenuItem.initialize(id, {});
+        self.name = name;
+        self.sub = sub;
+    }
+
+    function draw(dc as Graphics.Dc) as Void {
+        var w = dc.getWidth();
+        var h = dc.getHeight();
+        var focused = isFocused();
+        var off = System.getDeviceSettings().screenWidth - w;
+        if (off < 0) {
+            off = 0;
+        }
+        var textX = Theme.px(dc, 84) - off;
+        var x0 = Theme.px(dc, 48) - off;
+        var surfaceR = Theme.px(dc, 342) - off;
+        var right = Theme.px(dc, 324) - off - Theme.px(dc, Theme.SP_L);
+        if (focused) {
+            dc.setColor(Theme.SURFACE, Graphics.COLOR_TRANSPARENT);
+            dc.fillRoundedRectangle(x0, Theme.px(dc, Theme.SP_M), surfaceR - x0, h - Theme.px(dc, 2 * Theme.SP_M), Theme.px(dc, Theme.SP_L));
+            dc.setColor(Theme.GREEN, Graphics.COLOR_TRANSPARENT);
+            dc.fillRoundedRectangle(x0, h / 2 - Theme.px(dc, 18), Theme.px(dc, 4), Theme.px(dc, 36), 2);
+        }
+        var font = Theme.body();
+        if (_lines == null || _w != right - textX) {
+            _w = right - textX;
+            _lines = Theme.wrap(dc, name, font, _w, (sub != null) ? 2 : 3);
+        }
+        var lh = dc.getFontHeight(font) - Theme.px(dc, 4);
+        var subH = (sub != null) ? dc.getFontHeight(Theme.small()) : 0;
+        var y = (h - _lines.size() * lh - subH) / 2;
+        for (var i = 0; i < _lines.size(); i++) {
+            Theme.text(dc, textX, y + i * lh, font, focused ? Theme.WHITE : Theme.SOFT, _lines[i], Graphics.TEXT_JUSTIFY_LEFT);
+        }
+        if (sub != null) {
+            Theme.text(dc, textX, y + _lines.size() * lh, Theme.small(), focused ? Theme.GREEN : Theme.GREY,
+                Theme.fit(dc, sub, Theme.small(), _w), Graphics.TEXT_JUSTIFY_LEFT);
         }
     }
 }

@@ -290,8 +290,15 @@ class FigureRenderer {
         }
         drawProps(dc, def);
 
+        var equip = def[:equip];
         if (_natural) {
+            if (equip != null) {
+                drawEquip(dc, equip, p, true);
+            }
             drawNatural(dc, def, p);
+            if (equip != null) {
+                drawEquip(dc, equip, p, false);
+            }
         } else {
             var xr = _xray && _style != SKELETAL;
             var p0 = xr ? PASS_RIM : PASS_CLASSIC;
@@ -323,6 +330,10 @@ class FigureRenderer {
                 arm(dc, Skeleton.J_ELBOW_N, Skeleton.J_WRIST_N, p[Skeleton.P_FAN], Skeleton.PART_ARM_N, C_NEAR);
             }
             _pass = PASS_CLASSIC;
+            if (equip != null) {
+                drawEquip(dc, equip, p, true);
+                drawEquip(dc, equip, p, false);
+            }
         }
 
         if (showGuides) {
@@ -1562,6 +1573,180 @@ class FigureRenderer {
     hidden function setPt(pt as Array, x, y) as Void {
         pt[0] = x.toNumber();
         pt[1] = y.toNumber();
+    }
+
+    // ---- Equipment (custom workouts) -----------------------------------------
+    // def[:equip] = [kind, attach, both]. Far pieces are drawn before the
+    // figure, near pieces after it. Mirrors equip_ops in tools/motion/motion_model.py.
+    const EQ_BARBELL = 1;
+    const EQ_DB = 2;
+    const EQ_DB_END = 3;
+    const EQ_KB = 4;
+    const EQ_KB_SWING = 5;
+    const EQ_BALL = 6;
+    const EQ_PLATE = 7;
+    const EQ_BAND = 8;
+    const EQ_BAR = 9;
+    const EQ_SWISS = 10;
+    const EQ_SLED = 11;
+    const EQ_SANDBAG = 12;
+    const AT_HANDS = 0;
+    const AT_BACK = 1;
+    const AT_FRONT = 2;
+    const EQ_IRON = [0x202428, 0x3B4249, 0x5E6870];
+    const EQ_IRON_F = [0x14171A, 0x23282D, 0x30373D];
+    const EQ_HUB = 0x9AA3AB;
+    const EQ_LEATHER = [0x3A2C22, 0x5E4636, 0x80624D];
+    const EQ_BALL_SW = [0x2C3A44, 0x46596A, 0x68808F];
+    const EQ_BAND_N = 0xD9783A;
+    const EQ_BAND_F = 0x8A4E28;
+    const EQ_SAND = [0x3D3A26, 0x5E5A3A, 0x7E7A52];
+
+    //! Where a piece sits, in figure units: wrist, upper back, front of the
+    //! shoulders or the elbow.
+    hidden function eqPoint(p as Array, att as Number, near as Boolean) as Array {
+        var wr = near ? Skeleton.J_WRIST_N : Skeleton.J_WRIST_F;
+        if (att == AT_HANDS) {
+            return [_j[2 * wr], _j[2 * wr + 1]];
+        }
+        var a = p[Skeleton.P_TORSO] * Skeleton.DEG;
+        var tx = Math.cos(a);
+        var ty = Math.sin(a);
+        var bx = -ty;
+        var by = tx;
+        var shx = _j[2 * Skeleton.J_SHOULDER];
+        var shy = _j[2 * Skeleton.J_SHOULDER + 1];
+        if (att == AT_BACK) {
+            return [shx + bx * 4.6 + tx * 1.2, shy + by * 4.6 + ty * 1.2];
+        }
+        if (att == AT_FRONT) {
+            return [shx - bx * 4.4 + tx * 0.6, shy - by * 4.4 + ty * 0.6];
+        }
+        var el = near ? Skeleton.J_ELBOW_N : Skeleton.J_ELBOW_F;
+        return [_j[2 * el] - bx * 1.6, _j[2 * el + 1] - by * 1.6];
+    }
+
+    //! Shaded disc (plate, dumbbell head, ball) at (x, y) figure units.
+    hidden function eqDisc(dc as Graphics.Dc, x, y, r, mat as Array, hub as Boolean) as Void {
+        var cx = sx(x);
+        var cy = sy(y);
+        var s = _scale;
+        dc.setColor(mat[0], Graphics.COLOR_TRANSPARENT);
+        dc.fillCircle(cx.toNumber(), cy.toNumber(), nRad(r));
+        dc.setColor(mat[1], Graphics.COLOR_TRANSPARENT);
+        dc.fillCircle((cx + N_LX * r * 0.14 * s).toNumber(), (cy + N_LY * r * 0.14 * s).toNumber(), nRad(r * 0.8));
+        dc.setColor(mat[2], Graphics.COLOR_TRANSPARENT);
+        dc.fillCircle((cx + N_LX * r * 0.42 * s).toNumber(), (cy + N_LY * r * 0.42 * s).toNumber(), nRad(r * 0.22));
+        if (hub) {
+            dc.setColor(EQ_HUB, Graphics.COLOR_TRANSPARENT);
+            dc.fillCircle(cx.toNumber(), cy.toNumber(), nRad((r * 0.16 > 0.6) ? r * 0.16 : 0.6));
+        }
+    }
+
+    hidden function eqLine(dc as Graphics.Dc, c as Number, pen as Number, ax, ay, bx, by) as Void {
+        dc.setColor(c, Graphics.COLOR_TRANSPARENT);
+        dc.setPenWidth(pen < 1 ? 1 : pen);
+        dc.drawLine(sx(ax).toNumber(), sy(ay).toNumber(), sx(bx).toNumber(), sy(by).toNumber());
+        dc.setPenWidth(1);
+    }
+
+    hidden function drawEquip(dc as Graphics.Dc, eq as Array, p as Array, far as Boolean) as Void {
+        var kind = eq[0];
+        var att = eq[1];
+        var both = eq[2] != 0;
+        if (kind == EQ_SWISS) {
+            // between the back and the wall
+            if (far) {
+                var a = p[Skeleton.P_TORSO] * Skeleton.DEG;
+                var tx = Math.cos(a);
+                var ty = Math.sin(a);
+                var mx = _j[2 * Skeleton.J_HIP] + tx * 13.0;
+                var my = _j[2 * Skeleton.J_HIP + 1] + ty * 13.0;
+                eqDisc(dc, mx - ty * 15.0, my + tx * 15.0, 11.0, EQ_BALL_SW, false);
+            }
+            return;
+        }
+        if (kind == EQ_SLED) {
+            // leg press platform under the near sole, square to the shin
+            if (!far) {
+                var hx = _j[2 * Skeleton.J_HEEL_N];
+                var hy = _j[2 * Skeleton.J_HEEL_N + 1];
+                var dx = _j[2 * Skeleton.J_TOE_N] - hx;
+                var dy = _j[2 * Skeleton.J_TOE_N + 1] - hy;
+                var ln = Math.sqrt(dx * dx + dy * dy);
+                if (ln < 0.01) {
+                    ln = 1.0;
+                }
+                var ux = dx / ln;
+                var uy = dy / ln;
+                eqLine(dc, EQ_IRON[1], 4, hx - ux * 3 + uy * 1.6, hy - uy * 3 - ux * 1.6,
+                    hx + dx + ux * 3 + uy * 1.6, hy + dy + uy * 3 - ux * 1.6);
+            }
+            return;
+        }
+        if (kind == EQ_BAND) {
+            if (!far || both) {
+                var wr = far ? Skeleton.J_WRIST_F : Skeleton.J_WRIST_N;
+                var toe = far ? Skeleton.J_TOE_F : Skeleton.J_TOE_N;
+                var heel = far ? Skeleton.J_HEEL_F : Skeleton.J_HEEL_N;
+                var fy = _j[2 * toe + 1] < _j[2 * heel + 1] ? _j[2 * toe + 1] : _j[2 * heel + 1];
+                eqLine(dc, far ? EQ_BAND_F : EQ_BAND_N, 2, (_j[2 * toe] + _j[2 * heel]) / 2.0, fy + 0.4,
+                    _j[2 * wr], _j[2 * wr + 1]);
+            }
+            return;
+        }
+        if (far && !both) {
+            return;
+        }
+        var mat = far ? EQ_IRON_F : EQ_IRON;
+        var c = eqPoint(p, att, !far);
+        if (kind == EQ_BARBELL) {
+            if (!far) {
+                eqDisc(dc, c[0], c[1], 9.5, EQ_IRON, true);   // the far plate hides behind it
+            }
+        } else if (kind == EQ_BAR) {
+            if (!far) {
+                dc.setColor(EQ_IRON[0], Graphics.COLOR_TRANSPARENT);
+                dc.fillCircle(sx(c[0]).toNumber(), sy(c[1]).toNumber(), nRad(1.7));
+                dc.setColor(EQ_HUB, Graphics.COLOR_TRANSPARENT);
+                dc.fillCircle(sx(c[0]).toNumber(), sy(c[1]).toNumber(), nRad(0.8));
+            }
+        } else if (kind == EQ_PLATE) {
+            if (!far) {
+                eqDisc(dc, c[0], c[1], 7.0, EQ_IRON, true);
+            }
+        } else if (kind == EQ_DB_END) {
+            eqDisc(dc, c[0], c[1], 3.4, mat, !far);
+        } else if (kind == EQ_DB) {
+            eqDisc(dc, c[0] - 3.6, c[1], 2.5, mat, false);
+            eqDisc(dc, c[0] + 3.6, c[1], 2.5, mat, false);
+            eqLine(dc, mat[1], (1.6 * _scale + 0.5).toNumber(), c[0] - 3.6, c[1], c[0] + 3.6, c[1]);
+        } else if (kind == EQ_KB || kind == EQ_KB_SWING) {
+            var dx = 0.0;
+            var dy = -1.0;
+            if (kind == EQ_KB_SWING) {
+                var fa = (far ? p[Skeleton.P_FAF] : p[Skeleton.P_FAN]) + _handBend;
+                dx = Math.cos(fa * Skeleton.DEG);
+                dy = Math.sin(fa * Skeleton.DEG);
+            }
+            eqLine(dc, mat[0], (1.4 * _scale + 0.5).toNumber(), c[0] + dx * 0.6, c[1] + dy * 0.6,
+                c[0] + dx * 3.0, c[1] + dy * 3.0);
+            eqDisc(dc, c[0] + dx * 5.6, c[1] + dy * 5.6, 4.2, mat, false);
+        } else if (kind == EQ_BALL) {
+            if (!far) {
+                var fb = (p[Skeleton.P_FAN] + _handBend) * Skeleton.DEG;
+                eqDisc(dc, c[0] + Math.cos(fb) * 2.8, c[1] + Math.sin(fb) * 2.8, 5.0, EQ_LEATHER, false);
+            }
+        } else if (kind == EQ_SANDBAG) {
+            if (!far) {
+                var ex = sx(c[0]);
+                var ey = sy(c[1]);
+                dc.setColor(EQ_SAND[0], Graphics.COLOR_TRANSPARENT);
+                dc.fillEllipse(ex.toNumber(), ey.toNumber(), nRad(7.0), nRad(3.6));
+                dc.setColor(EQ_SAND[1], Graphics.COLOR_TRANSPARENT);
+                dc.fillEllipse((ex + N_LX * _scale).toNumber(), (ey + N_LY * _scale).toNumber(), nRad(5.8), nRad(2.8));
+            }
+        }
     }
 
     hidden function drawProps(dc as Graphics.Dc, def) as Void {

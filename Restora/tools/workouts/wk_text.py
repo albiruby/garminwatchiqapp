@@ -1,0 +1,103 @@
+"""Workout text: Garmin category names and animation cues with their
+Indonesian translation, phase labels new to the workout animations, and the
+rule that shortens Garmin exercise names to fit the player title."""
+import re
+
+# Garmin category (English, as in the FIT exercise list) -> Indonesian
+CAT_ID = {
+    "Bench Press": "Bench Press", "Calf Raise": "Angkat Betis", "Cardio": "Kardio", "Carry": "Bawa Beban",
+    "Chop": "Chop", "Core": "Core", "Crunch": "Crunch", "Curl": "Curl", "Deadlift": "Deadlift",
+    "Flye": "Fly", "Hip Raise": "Angkat Pinggul", "Hip Stability": "Stabilitas Pinggul",
+    "Hip Swing": "Ayun Pinggul", "Hyperextension": "Hiperekstensi", "Lateral Raise": "Angkat Samping",
+    "Leg Curl": "Leg Curl", "Leg Raise": "Angkat Kaki", "Lunge": "Lunge", "Olympic Lift": "Angkat Olimpik",
+    "Plank": "Plank", "Plyo": "Plyo", "Pull Up": "Pull Up", "Push Up": "Push Up", "Row": "Row",
+    "Shoulder Press": "Press Bahu", "Shoulder Stability": "Stabilitas Bahu", "Shrug": "Shrug",
+    "Sit Up": "Sit Up", "Squat": "Squat", "Total Body": "Seluruh Tubuh", "Move": "Gerak",
+    "Pose": "Pose", "Triceps Extension": "Ekstensi Trisep", "Warm Up": "Pemanasan", "Run": "Lari",
+    "Bike": "Sepeda", "Banded Exercises": "Latihan Band", "Battle Rope": "Battle Rope",
+    "Elliptical": "Elliptical", "Floor Climb": "Naik Lantai", "Indoor Bike": "Sepeda Indoor",
+    "Indoor Row": "Row Indoor", "Ladder": "Tangga", "Sandbag": "Sandbag", "Sled": "Sled",
+    "Sledge Hammer": "Palu", "Stair Stepper": "Stair Stepper", "Suspension": "Suspensi", "Tire": "Ban",
+    "Bike Outdoor": "Sepeda Luar", "Run Indoor": "Lari Indoor",
+}
+
+# animation cue (English) -> Indonesian
+CUE_ID = {
+    "Animation coming soon": "Animasi segera hadir",
+    "Chest up, knees out": "Dada tegak, lutut keluar",
+    "Stay square, brace": "Badan lurus, kencangkan",
+    "Push the band up": "Dorong band ke atas",
+    "Elbows open, chest up": "Siku buka, dada tegak",
+    "Brace, sit between heels": "Kencangkan, duduk rendah",
+    "Bar over mid-foot": "Bar di atas tengah kaki",
+    "Short, fast drive": "Pendek, dorong cepat",
+    "Heels up, knees forward": "Tumit naik, lutut maju",
+    "Up on toes, knees travel": "Jinjit, lutut maju",
+    "Stay tall on the toes": "Tegak di ujung kaki",
+    "Elbows high, chest up": "Siku tinggi, dada tegak",
+    "Elbows inside knees": "Siku di dalam lutut",
+    "Hug the ball, sit deep": "Peluk bola, duduk dalam",
+    "Push the bar to the sky": "Dorong bar ke atas",
+    "Lock the arms out": "Kunci lengan lurus",
+    "Lock the arm out": "Kunci lengan lurus",
+    "Bar behind the legs": "Bar di belakang kaki",
+    "Bar in the elbows": "Bar di lipatan siku",
+    "Knees over the toes": "Lutut searah jari kaki",
+    "Tall spine, knees open": "Punggung tegak, lutut buka",
+    "Rise high, lower slowly": "Naik tinggi, turun pelan",
+    "Elbows high and wide": "Siku tinggi dan lebar",
+    "Sit back, tap, stand": "Duduk, sentuh, berdiri",
+    "Chop down, reach high": "Tebas turun, raih atas",
+    "Back flat, knees at 90": "Punggung rata, lutut 90",
+    "Roll the ball down": "Gulirkan bola ke bawah",
+    "Drop the back knee": "Turunkan lutut belakang",
+    "Weight on the front leg": "Beban di kaki depan",
+    "Heel down, leg long": "Tumit turun, kaki lurus",
+    "Knee over the toes": "Lutut searah jari kaki",
+    "Hips back, knee steady": "Pinggul mundur, lutut stabil",
+    "Sit to the bench": "Duduk ke bangku",
+    "Ankle on the knee": "Pergelangan di lutut",
+    "Drive through the heel": "Dorong lewat tumit",
+    "Land soft, sink back": "Mendarat lembut, turun",
+    "Drive and press": "Dorong lalu tekan",
+    "Squat, drive, throw": "Squat, dorong, lempar",
+    "Pull, drop, catch": "Tarik, turun, tangkap",
+    "Pull, drop under the bar": "Tarik, masuk ke bawah bar",
+    "Pull, drop, punch up": "Tarik, turun, tinju atas",
+    "Snap the hips": "Hentak pinggul",
+    "Snap the hips, arms long": "Hentak pinggul, lengan lurus",
+    "Push the platform away": "Dorong platform menjauh",
+}
+
+# phase labels used only by workout animations -> Indonesian
+PHASE_ID = {
+    "JUMP": "LOMPAT", "PRESS": "TEKAN", "THROW": "LEMPAR", "CATCH": "TANGKAP", "STAND": "BERDIRI",
+    "PUSH": "DORONG", "READY": "SIAP",
+}
+
+# ------------------------------------------------------------ short names
+# applied in order until the name fits the player title
+ABBREV = [
+    (r"\bWeighted\b", "W."), (r"\bDumbbells?\b", "DB"), (r"\bBarbell\b", "BB"), (r"\bKettlebell\b", "KB"),
+    (r"\bMedicine Ball\b", "Med Ball"), (r"\bSwiss Ball\b", "Swiss"), (r"\bBody ?Weight\b", "BW"),
+    (r"\bSingle Leg\b", "1-Leg"), (r"\bSingle Arm\b", "1-Arm"), (r"\bOne Legged\b", "1-Leg"),
+    (r"\bAlternating\b", "Alt"), (r"\bWith\b", "w/"), (r"\bOverhead\b", "OH"), (r"\bRotational\b", "Rot."),
+    (r"\bRotation\b", "Rot."), (r"\bLateral\b", "Lat."), (r"\bElevated\b", "Elev."), (r"\bPartial\b", "Part."),
+    (r"\bStaggered\b", "Stag."), (r"\bResistance\b", "Res."), (r"\bExercises?\b", "Ex."),
+    (r"\bAnd\b", "&"), (r"\bSquats\b", "Squat"), (r"\bPosition\b", "Pos."), (r"\bStraight\b", "Str."),
+    (r"\bVariation\b", "Var."),
+]
+
+
+def short_name(name, fits):
+    """Shortest readable form of a Garmin exercise name that fits; the
+    original when it already fits. fits(s) -> bool measures the real font."""
+    s = name
+    if fits(s):
+        return s
+    for pat, rep in ABBREV:
+        s = re.sub(pat, rep, s)
+        s = re.sub(r"\s+", " ", s).strip()
+        if fits(s):
+            return s
+    return s

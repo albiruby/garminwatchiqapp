@@ -2900,6 +2900,135 @@ def check_body_map():
     return problems
 
 
+# ---------------------------------------------------------------------------
+# Equipment held or used by the figure (custom workouts, side view only).
+# def "equip" = [kind, attach, both]: both = 1 draws the far-hand copy too.
+# Far-side pieces are drawn before the figure (behind it), near-side pieces
+# after it (on top). Mirrors FigureRenderer.drawEquip.
+# ---------------------------------------------------------------------------
+EQ_NONE, EQ_BARBELL, EQ_DB, EQ_DB_END, EQ_KB, EQ_KB_SWING = 0, 1, 2, 3, 4, 5
+EQ_BALL, EQ_PLATE, EQ_BAND, EQ_BAR, EQ_SWISS, EQ_SLED, EQ_SANDBAG = 6, 7, 8, 9, 10, 11, 12
+AT_HANDS, AT_BACK, AT_FRONT, AT_ELBOW = 0, 1, 2, 3
+EQ_IRON = ["#202428", "#3B4249", "#5E6870"]
+EQ_IRON_F = ["#14171A", "#23282D", "#30373D"]
+EQ_HUB = "#9AA3AB"
+EQ_LEATHER = ["#3A2C22", "#5E4636", "#80624D"]
+EQ_BALL_SW = ["#2C3A44", "#46596A", "#68808F"]
+EQ_BAND_C = "#D9783A"
+EQ_SAND = ["#3D3A26", "#5E5A3A", "#7E7A52"]
+EQ_R_PLATE, EQ_R_DB, EQ_R_KB, EQ_R_BALL, EQ_R_SWISS = 9.5, 2.5, 4.2, 5.0, 11.0
+
+
+def equip_point(j, p, att, side):
+    """Where the piece sits: near/far wrist, upper back, front of shoulders, elbow."""
+    wr = j[J_WRIST_N] if side == "n" else j[J_WRIST_F]
+    if att == AT_HANDS:
+        return wr
+    t = dirv(p[P_TORSO])
+    back = (-t[1], t[0])
+    sh = j[J_SHOULDER]
+    if att == AT_BACK:
+        return (sh[0] + back[0] * 4.6 + t[0] * 1.2, sh[1] + back[1] * 4.6 + t[1] * 1.2)
+    if att == AT_FRONT:
+        return (sh[0] - back[0] * 4.4 + t[0] * 0.6, sh[1] - back[1] * 4.4 + t[1] * 0.6)
+    el = j[J_ELBOW_N] if side == "n" else j[J_ELBOW_F]
+    return (el[0] - back[0] * 1.6, el[1] - back[1] * 1.6)
+
+
+def equip_ops(o, a, p, j, S, scale, far):
+    eq = a.get("equip")
+    if not eq or a.get("view") == VIEW_BUST:
+        return
+    kind, att, both = eq[0], eq[1], eq[2]
+    lx, ly = N_LIGHT
+
+    def disc(c, r, mat, hub):
+        C = S(c)
+        o.add("circle", mat[0], C[0], C[1], r * scale)
+        o.add("circle", mat[1], C[0] + lx * r * 0.14 * scale, C[1] + ly * r * 0.14 * scale, r * 0.8 * scale)
+        o.add("circle", mat[2], C[0] + lx * r * 0.42 * scale, C[1] + ly * r * 0.42 * scale, r * 0.22 * scale)
+        if hub:
+            o.add("circle", EQ_HUB, C[0], C[1], max(0.6, r * 0.16) * scale)
+
+    # pieces behind the body (swiss ball between the back and the wall)
+    if kind == EQ_SWISS:
+        if far:
+            t = dirv(p[P_TORSO])
+            back = (-t[1], t[0])
+            mid = (j[J_HIP][0] + t[0] * 13.0, j[J_HIP][1] + t[1] * 13.0)
+            disc((mid[0] + back[0] * (EQ_R_SWISS + 4.0), mid[1] + back[1] * (EQ_R_SWISS + 4.0)), EQ_R_SWISS,
+                 EQ_BALL_SW, False)
+        return
+    if kind == EQ_SLED:
+        # leg press platform under the near sole, square to the shin
+        if not far:
+            hl, tp = j[J_HEEL_N], j[J_TOE_N]
+            dx, dy = tp[0] - hl[0], tp[1] - hl[1]
+            ln = math.hypot(dx, dy) or 1.0
+            ux, uy = dx / ln, dy / ln
+            nx, ny = uy, -ux                      # away from the foot
+            a0 = S((hl[0] - ux * 3 + nx * 1.6, hl[1] - uy * 3 + ny * 1.6))
+            a1 = S((tp[0] + ux * 3 + nx * 1.6, tp[1] + uy * 3 + ny * 1.6))
+            o.add("line", EQ_IRON[1], 4, a0[0], a0[1], a1[0], a1[1])
+        return
+    if kind == EQ_BAND:
+        sides = ("f",) if far else ("n",)
+        if both or not far:
+            for s in sides:
+                wr = j[J_WRIST_N] if s == "n" else j[J_WRIST_F]
+                toe, heel = (j[J_TOE_N], j[J_HEEL_N]) if s == "n" else (j[J_TOE_F], j[J_HEEL_F])
+                A = S(((toe[0] + heel[0]) / 2, min(toe[1], heel[1]) + 0.4))
+                B = S(wr)
+                o.add("line", EQ_BAND_C if s == "n" else "#8A4E28", 2, A[0], A[1], B[0], B[1])
+        return
+    if far and not both:
+        return
+    side = "f" if far else "n"
+    mat = EQ_IRON_F if far else EQ_IRON
+    c = equip_point(j, p, att, side)
+    if kind == EQ_BARBELL:
+        if far:
+            return                                  # the far plate hides behind the near one
+        disc(c, EQ_R_PLATE, EQ_IRON, True)
+    elif kind == EQ_BAR:
+        if not far:
+            C = S(c)
+            o.add("circle", EQ_IRON[0], C[0], C[1], 1.7 * scale)
+            o.add("circle", EQ_HUB, C[0], C[1], 0.8 * scale)
+    elif kind == EQ_PLATE:
+        if not far:
+            disc(c, 7.0, EQ_IRON, True)
+    elif kind == EQ_DB_END:
+        disc(c, EQ_R_DB + 0.9, mat, not far)
+    elif kind == EQ_DB:
+        # neutral grip: handle runs forward-back, one head each end
+        for s in (-1, 1):
+            disc((c[0] + s * 3.6, c[1]), EQ_R_DB, mat, False)
+        A, B = S((c[0] - 3.6, c[1])), S((c[0] + 3.6, c[1]))
+        o.add("line", mat[1], max(1, int(1.6 * scale + 0.5)), A[0], A[1], B[0], B[1])
+    elif kind in (EQ_KB, EQ_KB_SWING):
+        if kind == EQ_KB:
+            d = (0.0, -1.0)
+        else:
+            fa = p[P_FAN] if side == "n" else p[P_FAF]
+            d = dirv(fa + a.get("handBend", 0.0))
+        bc = (c[0] + d[0] * 5.6, c[1] + d[1] * 5.6)
+        H0, H1 = S((c[0] + d[0] * 0.6, c[1] + d[1] * 0.6)), S((c[0] + d[0] * 3.0, c[1] + d[1] * 3.0))
+        o.add("line", mat[0], max(1, int(1.4 * scale + 0.5)), H0[0], H0[1], H1[0], H1[1])
+        disc(bc, EQ_R_KB, mat, False)
+    elif kind == EQ_BALL:
+        if not far:
+            fa = p[P_FAN]
+            d = dirv(fa + a.get("handBend", 0.0))
+            disc((c[0] + d[0] * 2.8, c[1] + d[1] * 2.8), EQ_R_BALL, EQ_LEATHER, False)
+    elif kind == EQ_SANDBAG:
+        if not far:
+            C = S(c)
+            o.add("ellipse", EQ_SAND[0], C[0], C[1], 7.0 * scale, 3.6 * scale)
+            o.add("ellipse", EQ_SAND[1], C[0] + lx * scale, C[1] + ly * scale, 5.8 * scale, 2.8 * scale)
+
+
+
 def render(a, t_ms, box, mirror=False, reduced=False):
     """box = (cx, cy) screen centre of the figure area. Returns (ops, info)."""
     if a.get("view") == VIEW_BUST:
@@ -2990,7 +3119,9 @@ def render(a, t_ms, box, mirror=False, reduced=False):
     natural = not XRAY
     g_far = g_body = g_arm = g_end = len(o.ops)
     if natural:
+        equip_ops(o, a, p, j, S, scale, True)
         natural_figure(o, a, p, j, S, m, scale)
+        equip_ops(o, a, p, j, S, scale, False)
     else:
         # far side first (darker)
         g_far = len(o.ops)
@@ -3037,6 +3168,8 @@ def render(a, t_ms, box, mirror=False, reduced=False):
         leg(J_KNEE_N, J_ANKLE_N, PART_THIGH_N, PART_SHIN_N, PART_FOOT_N, p[P_FTN], SOFT)
         g_arm = len(o.ops)
         arm(J_ELBOW_N, J_WRIST_N, p[P_FAN], PART_ARM_N, SOFT)
+        equip_ops(o, a, p, j, S, scale, True)
+        equip_ops(o, a, p, j, S, scale, False)
         g_end = len(o.ops)
 
     # range indicator

@@ -19,6 +19,7 @@ if a name or a cue would be cut.
 
 Usage: python3 tools/l10n/l10n.py
 """
+import json
 import math
 import os
 import re
@@ -322,6 +323,51 @@ UI = [
     ("GlancePick", "$1$ · $2$ min", "$1$ · $2$ min"),
     ("GlanceStreak", "Streak: $1$ days", "Streak: $1$ hari"),
     ("GlanceNoStreak", "Start a streak today", "Mulai streak hari ini"),
+    # ---- custom workouts (Garmin exercise catalog)
+    ("Workouts", "Workouts", "Workout"),
+    ("WorkoutsSub0", "Build your own", "Buat sendiri"),
+    ("WorkoutsSubN", "$1$ saved", "$1$ tersimpan"),
+    ("WorkoutsCaps", "MY WORKOUTS", "WORKOUT SAYA"),
+    ("NewWorkout", "New workout", "Workout baru"),
+    ("NewWorkoutSub", "From Garmin's catalog", "Dari katalog Garmin"),
+    ("WorkoutN", "Workout $1$", "Workout $1$"),
+    ("WorkoutSub", "$1$ moves · $2$ sets", "$1$ gerakan · $2$ set"),
+    ("WorkoutEmpty", "No moves yet", "Belum ada gerakan"),
+    ("AddMove", "Add move", "Tambah gerakan"),
+    ("AddMoveSub", "Garmin exercise catalog", "Katalog latihan Garmin"),
+    ("Rename", "Rename", "Ganti nama"),
+    ("DeleteWorkout", "Delete workout", "Hapus workout"),
+    ("DeleteAsk", "Delete this workout?", "Hapus workout ini?"),
+    ("CategoryCaps", "CATEGORY", "KATEGORI"),
+    ("CatMoves", "$1$ moves · $2$ animated", "$1$ gerakan · $2$ animasi"),
+    ("CatMovesN", "$1$ moves", "$1$ gerakan"),
+    ("PageMore", "More moves", "Gerakan lain"),
+    ("PagePrev", "Previous moves", "Gerakan sebelumnya"),
+    ("PageSub", "$1$-$2$ of $3$", "$1$-$2$ dari $3$"),
+    ("Animated", "Own animation", "Animasi sendiri"),
+    ("Similar", "Similar animation", "Animasi mirip"),
+    ("BasicFigure", "Basic figure", "Figur dasar"),
+    ("StepSubReps", "$1$ x $2$ · rest $3$ s", "$1$ x $2$ · jeda $3$ dtk"),
+    ("StepSubTime", "$1$ x $2$ s · rest $3$ s", "$1$ x $2$ dtk · jeda $3$ dtk"),
+    ("Sets", "Sets", "Set"),
+    ("CountBy", "Count by", "Hitung"),
+    ("ByReps", "Reps", "Repetisi"),
+    ("ByTime", "Time", "Waktu"),
+    ("Secs", "$1$ s", "$1$ dtk"),
+    ("MoveUp", "Move up", "Pindah ke atas"),
+    ("MoveDown", "Move down", "Pindah ke bawah"),
+    ("RemoveMove", "Remove move", "Hapus gerakan"),
+    ("MaxMoves", "Up to $1$ moves", "Maksimal $1$ gerakan"),
+    ("MaxWorkouts", "Up to $1$ workouts", "Maksimal $1$ workout"),
+    ("Added", "Added", "Ditambahkan"),
+    ("SetOf", "SET $1$/$2$", "SET $1$/$2$"),
+    ("RepsN", "$1$ reps", "$1$ repetisi"),
+    ("StartSetDone", "START: set done", "START: set selesai"),
+    ("StartSkipRest", "START: skip rest", "START: lewati jeda"),
+    ("WorkoutDone", "Workout done", "Workout selesai"),
+    ("WorkoutEnded", "Workout ended", "Workout diakhiri"),
+    ("SetsDone", "Sets done", "Set selesai"),
+    ("EndWorkout", "End workout?", "Akhiri workout?"),
 ]
 
 # Strings the glance loads (resource scope "glance"; everything else stays
@@ -535,7 +581,30 @@ def phases_en():
     src = read("source/Motion/Exercise/ExercisePoseData.mc")
     labels = set(re.findall(r'"([A-Z][A-Z &/-]*)"\]', src))
     labels |= set(re.findall(r':holdLabel => "([^"]+)"', src))
+    # custom-workout animations (tools/workouts/gen_workouts.py)
+    wdir = os.path.join(ROOT, "resources/workouts")
+    if os.path.isdir(wdir):
+        for fn in os.listdir(wdir):
+            if re.match(r"v\d+\.json$", fn):
+                with open(os.path.join(wdir, fn), encoding="utf-8") as f:
+                    a = json.load(f)
+                labels |= {seg[4] for seg in a["s"]}
+                if a.get("hl"):
+                    labels.add(a["hl"])
     return sorted(labels)
+
+
+def workout_text():
+    """Category names, cues and phase labels of the custom-workout catalog."""
+    path = os.path.join(ROOT, "tools/workouts/wk_strings.json")
+    if not os.path.exists(path):
+        return {"cats": [], "cues": [], "phases": {}}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+WK = workout_text()
+PHASE_ID.update(WK["phases"])
 
 
 # ------------------------------------------------------------- measuring
@@ -729,6 +798,48 @@ def check(ex_en, ses_en):
     need("Adaptive", "title", room, "settings row")
     need("AdaptiveSub", "small", room, "settings row")
 
+    # ---- custom workouts
+    row_w = chevron_right - 84                       # menu row without icon
+    for k in ("Workouts", "NewWorkout", "AddMove", "Rename", "DeleteWorkout", "PageMore", "PagePrev",
+              "MoveUp", "MoveDown", "RemoveMove", "WorkoutEmpty"):
+        need(k, "title", row_w, "workout menu row")
+    need("Workouts", "title", chevron_right - 116, "home row")
+    for k in ("WorkoutsSub0", "WorkoutsSubN"):
+        need(k, "small", chevron_right - 116, "home row")
+    for k in ("NewWorkoutSub", "WorkoutSub", "AddMoveSub", "CatMoves", "CatMovesN", "PageSub",
+              "Animated", "Similar", "BasicFigure", "StepSubReps", "StepSubTime"):
+        need(k, "small", row_w, "workout menu sub")
+    for k in ("WorkoutsCaps", "CategoryCaps"):
+        need(k, "label", line_w(113, 23, 164) - 8, "menu caps")
+    need("WorkoutN", "title", row_w, "workout name")
+    opt_vals = [ui[k][n] for k in ("ByReps", "ByTime") for n in (0, 1)] + [ui["Secs"][n].replace("$1$", "300") for n in (0, 1)]
+    opt_room = 324 - max(width("body", v) for v in opt_vals) - 8 - 84
+    for k in ("Sets", "CountBy", "ByReps", "ByTime", "Rest"):
+        need(k, "title", opt_room, "step option row")
+    for k in ("MaxMoves", "MaxWorkouts", "Added", "DeleteAsk"):
+        need(k, "body", line_w(180, 28, 170) - 8, "toast")
+    need("EndWorkout", "title", line_w(120, 34, 170) - 8, "end prompt")
+    hud_state = line_w(286, LH["small"], 160) - 8
+    for k in ("StartSetDone", "StartSkipRest"):
+        need(k, "small", hud_state, "workout HUD")
+    for k in ("SetOf",):
+        need(k, "label", line_w(236, LH["label"], 160) - 8, "workout HUD")
+    need("RepsN", "body", line_w(194, 40, 160) - 8, "workout HUD")
+    for k in ("WorkoutDone", "WorkoutEnded"):
+        need(k, "title", line_w(84, 34, 170) - 8, "workout summary")
+    need("SetsDone", "body", 132, "workout summary")
+    for en_c, id_c in WK["cats"]:
+        for n, t in ((1, en_c), (2, id_c)):
+            if width("title", t) > row_w:
+                problems.append("workout category cut in menu (%s): %s" % (("en", "id")[n - 1], t))
+            bad = missing_glyphs(t)
+            if bad:
+                problems.append("missing glyphs %s in %s" % (bad, t))
+    for q, en_q, id_q in WK["cues"]:
+        for t in (en_q, id_q):
+            if width("small", t) > hud_state:
+                problems.append("workout cue cut on HUD: %s" % t)
+
     # every id in the libraries must have been parsed
     for rel, found in (("source/Content/SessionLibrary.mc", ses_en), ("source/Content/ExerciseLibrary.mc", ex_en)):
         ids = set(re.findall(r'^\s*"([a-z0-9_]+)" => \["', read(rel), re.M))
@@ -783,6 +894,12 @@ def main():
     for p in phases_en():
         en.append((rid("PL_", p), p))
         ind.append((rid("PL_", p), PHASE_ID[p]))
+    for i, (en_c, id_c) in enumerate(WK["cats"]):
+        en.append(("WkCat%d" % i, en_c))
+        ind.append(("WkCat%d" % i, id_c))
+    for q, en_q, id_q in WK["cues"]:
+        en.append(("WkQ%d" % q, en_q))
+        ind.append(("WkQ%d" % q, id_q))
     write("resources/strings/content.xml", xml(en))
     write("resources-ind/strings/content.xml", xml(ind))
 

@@ -1,0 +1,1847 @@
+No,Category,Exercise,FIT name,Short name,Animation,Status
+1,Bench Press,Alternating Dumbbell Chest Press On Swiss Ball,alternatingDumbbellChestPressOnSwissBall,Alt DB Chest Press On Swiss,pending,pending
+2,Bench Press,Barbell Bench Press,barbellBenchPress,BB Bench Press,pending,pending
+3,Bench Press,Barbell Board Bench Press,barbellBoardBenchPress,BB Board Bench Press,pending,pending
+4,Bench Press,Barbell Floor Press,barbellFloorPress,Barbell Floor Press,pending,pending
+5,Bench Press,Close Grip Barbell Bench Press,closeGripBarbellBenchPress,Close Grip BB Bench Press,pending,pending
+6,Bench Press,Decline Dumbbell Bench Press,declineDumbbellBenchPress,Decline DB Bench Press,pending,pending
+7,Bench Press,Dumbbell Bench Press,dumbbellBenchPress,DB Bench Press,pending,pending
+8,Bench Press,Dumbbell Floor Press,dumbbellFloorPress,DB Floor Press,pending,pending
+9,Bench Press,Incline Barbell Bench Press,inclineBarbellBenchPress,Incline BB Bench Press,pending,pending
+10,Bench Press,Incline Dumbbell Bench Press,inclineDumbbellBenchPress,Incline DB Bench Press,pending,pending
+11,Bench Press,Incline Smith Machine Bench Press,inclineSmithMachineBenchPress,Incline Smith Machine Bench Press,pending,pending
+12,Bench Press,Isometric Barbell Bench Press,isometricBarbellBenchPress,Isometric BB Bench Press,pending,pending
+13,Bench Press,Kettlebell Chest Press,kettlebellChestPress,KB Chest Press,pending,pending
+14,Bench Press,Neutral Grip Dumbbell Bench Press,neutralGripDumbbellBenchPress,Neutral Grip DB Bench Press,pending,pending
+15,Bench Press,Neutral Grip Dumbbell Incline Bench Press,neutralGripDumbbellInclineBenchPress,Neutral Grip DB Incline Bench Press,pending,pending
+16,Bench Press,One Arm Floor Press,oneArmFloorPress,One Arm Floor Press,pending,pending
+17,Bench Press,Weighted One Arm Floor Press,weightedOneArmFloorPress,W. One Arm Floor Press,pending,pending
+18,Bench Press,Partial Lockout,partialLockout,Partial Lockout,pending,pending
+19,Bench Press,Reverse Grip Barbell Bench Press,reverseGripBarbellBenchPress,Reverse Grip BB Bench Press,pending,pending
+20,Bench Press,Reverse Grip Incline Bench Press,reverseGripInclineBenchPress,Reverse Grip Incline Bench Press,pending,pending
+21,Bench Press,Single Arm Cable Chest Press,singleArmCableChestPress,1-Arm Cable Chest Press,pending,pending
+22,Bench Press,Single Arm Dumbbell Bench Press,singleArmDumbbellBenchPress,1-Arm DB Bench Press,pending,pending
+23,Bench Press,Smith Machine Bench Press,smithMachineBenchPress,Smith Machine Bench Press,pending,pending
+24,Bench Press,Swiss Ball Dumbbell Chest Press,swissBallDumbbellChestPress,Swiss DB Chest Press,pending,pending
+25,Bench Press,Triple Stop Barbell Bench Press,tripleStopBarbellBenchPress,Triple Stop BB Bench Press,pending,pending
+26,Bench Press,Wide Grip Barbell Bench Press,wideGripBarbellBenchPress,Wide Grip BB Bench Press,pending,pending
+27,Bench Press,Alternating Dumbbell Chest Press,alternatingDumbbellChestPress,Alt DB Chest Press,pending,pending
+28,Calf Raise,3 Way Calf Raise,3WayCalfRaise,3 Way Calf Raise,pending,pending
+29,Calf Raise,3 Way Weighted Calf Raise,3WayWeightedCalfRaise,3 Way W. Calf Raise,pending,pending
+30,Calf Raise,3 Way Single Leg Calf Raise,3WaySingleLegCalfRaise,3 Way 1-Leg Calf Raise,pending,pending
+31,Calf Raise,3 Way Weighted Single Leg Calf Raise,3WayWeightedSingleLegCalfRaise,3 Way W. 1-Leg Calf Raise,pending,pending
+32,Calf Raise,Donkey Calf Raise,donkeyCalfRaise,Donkey Calf Raise,pending,pending
+33,Calf Raise,Weighted Donkey Calf Raise,weightedDonkeyCalfRaise,W. Donkey Calf Raise,pending,pending
+34,Calf Raise,Seated Calf Raise,seatedCalfRaise,Seated Calf Raise,pending,pending
+35,Calf Raise,Weighted Seated Calf Raise,weightedSeatedCalfRaise,W. Seated Calf Raise,pending,pending
+36,Calf Raise,Seated Dumbbell Toe Raise,seatedDumbbellToeRaise,Seated DB Toe Raise,pending,pending
+37,Calf Raise,Single Leg Bent Knee Calf Raise,singleLegBentKneeCalfRaise,1-Leg Bent Knee Calf Raise,pending,pending
+38,Calf Raise,Weighted Single Leg Bent Knee Calf Raise,weightedSingleLegBentKneeCalfRaise,W. 1-Leg Bent Knee Calf Raise,pending,pending
+39,Calf Raise,Single Leg Decline Push Up,singleLegDeclinePushUp,1-Leg Decline Push Up,pending,pending
+40,Calf Raise,Single Leg Donkey Calf Raise,singleLegDonkeyCalfRaise,1-Leg Donkey Calf Raise,pending,pending
+41,Calf Raise,Weighted Single Leg Donkey Calf Raise,weightedSingleLegDonkeyCalfRaise,W. 1-Leg Donkey Calf Raise,pending,pending
+42,Calf Raise,Single Leg Hip Raise With Knee Hold,singleLegHipRaiseWithKneeHold,1-Leg Hip Raise w/ Knee Hold,pending,pending
+43,Calf Raise,Single Leg Standing Calf Raise,singleLegStandingCalfRaise,1-Leg Standing Calf Raise,pending,pending
+44,Calf Raise,Single Leg Standing Dumbbell Calf Raise,singleLegStandingDumbbellCalfRaise,1-Leg Standing DB Calf Raise,pending,pending
+45,Calf Raise,Standing Barbell Calf Raise,standingBarbellCalfRaise,Standing BB Calf Raise,pending,pending
+46,Calf Raise,Standing Calf Raise,standingCalfRaise,Standing Calf Raise,pending,pending
+47,Calf Raise,Weighted Standing Calf Raise,weightedStandingCalfRaise,W. Standing Calf Raise,pending,pending
+48,Calf Raise,Standing Dumbbell Calf Raise,standingDumbbellCalfRaise,Standing DB Calf Raise,pending,pending
+49,Cardio,Bob And Weave Circle,bobAndWeaveCircle,Bob & Weave Circle,pending,pending
+50,Cardio,Weighted Bob And Weave Circle,weightedBobAndWeaveCircle,W. Bob & Weave Circle,pending,pending
+51,Cardio,Cardio Core Crawl,cardioCoreCrawl,Cardio Core Crawl,pending,pending
+52,Cardio,Weighted Cardio Core Crawl,weightedCardioCoreCrawl,W. Cardio Core Crawl,pending,pending
+53,Cardio,Double Under,doubleUnder,Double Under,pending,pending
+54,Cardio,Weighted Double Under,weightedDoubleUnder,W. Double Under,pending,pending
+55,Cardio,Jump Rope,jumpRope,Jump Rope,pending,pending
+56,Cardio,Weighted Jump Rope,weightedJumpRope,W. Jump Rope,pending,pending
+57,Cardio,Jump Rope Crossover,jumpRopeCrossover,Jump Rope Crossover,pending,pending
+58,Cardio,Weighted Jump Rope Crossover,weightedJumpRopeCrossover,W. Jump Rope Crossover,pending,pending
+59,Cardio,Jump Rope Jog,jumpRopeJog,Jump Rope Jog,pending,pending
+60,Cardio,Weighted Jump Rope Jog,weightedJumpRopeJog,W. Jump Rope Jog,pending,pending
+61,Cardio,Jumping Jacks,jumpingJacks,Jumping Jacks,pending,pending
+62,Cardio,Weighted Jumping Jacks,weightedJumpingJacks,W. Jumping Jacks,pending,pending
+63,Cardio,Ski Moguls,skiMoguls,Ski Moguls,pending,pending
+64,Cardio,Weighted Ski Moguls,weightedSkiMoguls,W. Ski Moguls,pending,pending
+65,Cardio,Split Jacks,splitJacks,Split Jacks,pending,pending
+66,Cardio,Weighted Split Jacks,weightedSplitJacks,W. Split Jacks,pending,pending
+67,Cardio,Squat Jacks,squatJacks,Squat Jacks,pending,pending
+68,Cardio,Weighted Squat Jacks,weightedSquatJacks,W. Squat Jacks,pending,pending
+69,Cardio,Triple Under,tripleUnder,Triple Under,pending,pending
+70,Cardio,Weighted Triple Under,weightedTripleUnder,W. Triple Under,pending,pending
+71,Cardio,Elliptical,elliptical,Elliptical,pending,pending
+72,Cardio,Spinning,spinning,Spinning,pending,pending
+73,Cardio,Pole Paddle Forward Wheelchair,polePaddleForwardWheelchair,Pole Paddle Forward Wheelchair,pending,pending
+74,Cardio,Pole Paddle Backward Wheelchair,polePaddleBackwardWheelchair,Pole Paddle Backward Wheelchair,pending,pending
+75,Cardio,Pole Handcycle Forward Wheelchair,poleHandcycleForwardWheelchair,Pole Handcycle Forward Wheelchair,pending,pending
+76,Cardio,Pole Handcycle Backward Wheelchair,poleHandcycleBackwardWheelchair,Pole Handcycle Backward Wheelchair,pending,pending
+77,Cardio,Pole Rainbow Wheelchair,poleRainbowWheelchair,Pole Rainbow Wheelchair,pending,pending
+78,Cardio,Double Punch Forward Wheelchair,doublePunchForwardWheelchair,Double Punch Forward Wheelchair,pending,pending
+79,Cardio,Double Punch Down Wheelchair,doublePunchDownWheelchair,Double Punch Down Wheelchair,pending,pending
+80,Cardio,Double Punch Sideways Wheelchair,doublePunchSidewaysWheelchair,Double Punch Sideways Wheelchair,pending,pending
+81,Cardio,Double Punch Up Wheelchair,doublePunchUpWheelchair,Double Punch Up Wheelchair,pending,pending
+82,Cardio,Sit Ski Wheelchair,sitSkiWheelchair,Sit Ski Wheelchair,pending,pending
+83,Cardio,Sitting Jacks Wheelchair,sittingJacksWheelchair,Sitting Jacks Wheelchair,pending,pending
+84,Cardio,Punch Forward Wheelchair,punchForwardWheelchair,Punch Forward Wheelchair,pending,pending
+85,Cardio,Punch Down Wheelchair,punchDownWheelchair,Punch Down Wheelchair,pending,pending
+86,Cardio,Punch Sideways Wheelchair,punchSidewaysWheelchair,Punch Sideways Wheelchair,pending,pending
+87,Cardio,Punch Up Wheelchair,punchUpWheelchair,Punch Up Wheelchair,pending,pending
+88,Cardio,Punch Bag Wheelchair,punchBagWheelchair,Punch Bag Wheelchair,pending,pending
+89,Cardio,Pole Dd Ff Uu Wheelchair,poleDdFfUuWheelchair,Pole Dd Ff Uu Wheelchair,pending,pending
+90,Cardio,Butterfly Arms Wheelchair,butterflyArmsWheelchair,Butterfly Arms Wheelchair,pending,pending
+91,Cardio,Punch,punch,Punch,pending,pending
+92,Carry,Bar Holds,barHolds,Bar Holds,pending,pending
+93,Carry,Farmers Walk,farmersWalk,Farmers Walk,pending,pending
+94,Carry,Farmers Walk On Toes,farmersWalkOnToes,Farmers Walk On Toes,pending,pending
+95,Carry,Hex Dumbbell Hold,hexDumbbellHold,Hex Dumbbell Hold,pending,pending
+96,Carry,Overhead Carry,overheadCarry,Overhead Carry,pending,pending
+97,Carry,Dumbbell Waiter Carry,dumbbellWaiterCarry,DB Waiter Carry,pending,pending
+98,Carry,Farmers Carry Walk Lunge,farmersCarryWalkLunge,Farmers Carry Walk Lunge,pending,pending
+99,Carry,Farmers Carry,farmersCarry,Farmers Carry,pending,pending
+100,Carry,Farmers Carry On Toes,farmersCarryOnToes,Farmers Carry On Toes,pending,pending
+101,Chop,Cable Pull Through,cablePullThrough,Cable Pull Through,pending,pending
+102,Chop,Cable Rotational Lift,cableRotationalLift,Cable Rot. Lift,pending,pending
+103,Chop,Cable Woodchop,cableWoodchop,Cable Woodchop,pending,pending
+104,Chop,Cross Chop To Knee,crossChopToKnee,Cross Chop To Knee,pending,pending
+105,Chop,Weighted Cross Chop To Knee,weightedCrossChopToKnee,W. Cross Chop To Knee,pending,pending
+106,Chop,Dumbbell Chop,dumbbellChop,Dumbbell Chop,pending,pending
+107,Chop,Half Kneeling Rotation,halfKneelingRotation,Half Kneeling Rot.,pending,pending
+108,Chop,Weighted Half Kneeling Rotation,weightedHalfKneelingRotation,W. Half Kneeling Rot.,pending,pending
+109,Chop,Half Kneeling Rotational Chop,halfKneelingRotationalChop,Half Kneeling Rot. Chop,pending,pending
+110,Chop,Half Kneeling Rotational Reverse Chop,halfKneelingRotationalReverseChop,Half Kneeling Rot. Reverse Chop,pending,pending
+111,Chop,Half Kneeling Stability Chop,halfKneelingStabilityChop,Half Kneeling Stability Chop,pending,pending
+112,Chop,Half Kneeling Stability Reverse Chop,halfKneelingStabilityReverseChop,Half Kneeling Stability Reverse Chop,pending,pending
+113,Chop,Kneeling Rotational Chop,kneelingRotationalChop,Kneeling Rot. Chop,pending,pending
+114,Chop,Kneeling Rotational Reverse Chop,kneelingRotationalReverseChop,Kneeling Rot. Reverse Chop,pending,pending
+115,Chop,Kneeling Stability Chop,kneelingStabilityChop,Kneeling Stability Chop,pending,pending
+116,Chop,Kneeling Woodchopper,kneelingWoodchopper,Kneeling Woodchopper,pending,pending
+117,Chop,Medicine Ball Wood Chops,medicineBallWoodChops,Med Ball Wood Chops,pending,pending
+118,Chop,Power Squat Chops,powerSquatChops,Power Squat Chops,pending,pending
+119,Chop,Weighted Power Squat Chops,weightedPowerSquatChops,W. Power Squat Chops,pending,pending
+120,Chop,Standing Rotational Chop,standingRotationalChop,Standing Rot. Chop,pending,pending
+121,Chop,Standing Split Rotational Chop,standingSplitRotationalChop,Standing Split Rot. Chop,pending,pending
+122,Chop,Standing Split Rotational Reverse Chop,standingSplitRotationalReverseChop,Standing Split Rot. Reverse Chop,pending,pending
+123,Chop,Standing Stability Reverse Chop,standingStabilityReverseChop,Standing Stability Reverse Chop,pending,pending
+124,Core,Abs Jabs,absJabs,Abs Jabs,pending,pending
+125,Core,Weighted Abs Jabs,weightedAbsJabs,Weighted Abs Jabs,pending,pending
+126,Core,Alternating Plate Reach,alternatingPlateReach,Alt Plate Reach,pending,pending
+127,Core,Barbell Rollout,barbellRollout,Barbell Rollout,pending,pending
+128,Core,Weighted Barbell Rollout,weightedBarbellRollout,W. Barbell Rollout,pending,pending
+129,Core,Body Bar Oblique Twist,bodyBarObliqueTwist,Body Bar Oblique Twist,pending,pending
+130,Core,Cable Core Press,cableCorePress,Cable Core Press,pending,pending
+131,Core,Cable Side Bend,cableSideBend,Cable Side Bend,pending,pending
+132,Core,Side Bend,sideBend,Side Bend,pending,pending
+133,Core,Weighted Side Bend,weightedSideBend,Weighted Side Bend,pending,pending
+134,Core,Crescent Circle,crescentCircle,Crescent Circle,pending,pending
+135,Core,Weighted Crescent Circle,weightedCrescentCircle,W. Crescent Circle,pending,pending
+136,Core,Cycling Russian Twist,cyclingRussianTwist,Cycling Russian Twist,pending,pending
+137,Core,Weighted Cycling Russian Twist,weightedCyclingRussianTwist,W. Cycling Russian Twist,pending,pending
+138,Core,Elevated Feet Russian Twist,elevatedFeetRussianTwist,Elev. Feet Russian Twist,pending,pending
+139,Core,Weighted Elevated Feet Russian Twist,weightedElevatedFeetRussianTwist,W. Elev. Feet Russian Twist,pending,pending
+140,Core,Half Turkish Get Up,halfTurkishGetUp,Half Turkish Get Up,pending,pending
+141,Core,Kettlebell Windmill,kettlebellWindmill,Kettlebell Windmill,pending,pending
+142,Core,Kneeling Ab Wheel,kneelingAbWheel,Kneeling Ab Wheel,pending,pending
+143,Core,Weighted Kneeling Ab Wheel,weightedKneelingAbWheel,W. Kneeling Ab Wheel,pending,pending
+144,Core,Modified Front Lever,modifiedFrontLever,Modified Front Lever,pending,pending
+145,Core,Open Knee Tucks,openKneeTucks,Open Knee Tucks,pending,pending
+146,Core,Weighted Open Knee Tucks,weightedOpenKneeTucks,W. Open Knee Tucks,pending,pending
+147,Core,Side Abs Leg Lift,sideAbsLegLift,Side Abs Leg Lift,pending,pending
+148,Core,Weighted Side Abs Leg Lift,weightedSideAbsLegLift,W. Side Abs Leg Lift,pending,pending
+149,Core,Swiss Ball Jackknife,swissBallJackknife,Swiss Jackknife,pending,pending
+150,Core,Weighted Swiss Ball Jackknife,weightedSwissBallJackknife,W. Swiss Jackknife,pending,pending
+151,Core,Swiss Ball Pike,swissBallPike,Swiss Ball Pike,pending,pending
+152,Core,Weighted Swiss Ball Pike,weightedSwissBallPike,W. Swiss Ball Pike,pending,pending
+153,Core,Swiss Ball Rollout,swissBallRollout,Swiss Ball Rollout,pending,pending
+154,Core,Weighted Swiss Ball Rollout,weightedSwissBallRollout,W. Swiss Rollout,pending,pending
+155,Core,Triangle Hip Press,triangleHipPress,Triangle Hip Press,pending,pending
+156,Core,Weighted Triangle Hip Press,weightedTriangleHipPress,W. Triangle Hip Press,pending,pending
+157,Core,Trx Suspended Jackknife,trxSuspendedJackknife,Trx Suspended Jackknife,pending,pending
+158,Core,Weighted Trx Suspended Jackknife,weightedTrxSuspendedJackknife,W. Trx Suspended Jackknife,pending,pending
+159,Core,U Boat,uBoat,U Boat,pending,pending
+160,Core,Weighted U Boat,weightedUBoat,Weighted U Boat,pending,pending
+161,Core,Windmill Switches,windmillSwitches,Windmill Switches,pending,pending
+162,Core,Weighted Windmill Switches,weightedWindmillSwitches,W. Windmill Switches,pending,pending
+163,Core,Alternating Slide Out,alternatingSlideOut,Alt Slide Out,pending,pending
+164,Core,Weighted Alternating Slide Out,weightedAlternatingSlideOut,W. Alt Slide Out,pending,pending
+165,Core,Ghd Back Extensions,ghdBackExtensions,Ghd Back Extensions,pending,pending
+166,Core,Weighted Ghd Back Extensions,weightedGhdBackExtensions,W. Ghd Back Extensions,pending,pending
+167,Core,Overhead Walk,overheadWalk,Overhead Walk,pending,pending
+168,Core,Inchworm,inchworm,Inchworm,pending,pending
+169,Core,Weighted Modified Front Lever,weightedModifiedFrontLever,W. Modified Front Lever,pending,pending
+170,Core,Russian Twist,russianTwist,Russian Twist,pending,pending
+171,Core,Abdominal Leg Rotations,abdominalLegRotations,Abdominal Leg Rotations,pending,pending
+172,Core,Arm And Leg Extension On Knees,armAndLegExtensionOnKnees,Arm & Leg Extension On Knees,pending,pending
+173,Core,Bicycle,bicycle,Bicycle,pending,pending
+174,Core,Bicep Curl With Leg Extension,bicepCurlWithLegExtension,Bicep Curl w/ Leg Extension,pending,pending
+175,Core,Cat Cow,catCow,Cat Cow,pending,pending
+176,Core,Corkscrew,corkscrew,Corkscrew,pending,pending
+177,Core,Criss Cross,crissCross,Criss Cross,pending,pending
+178,Core,Criss Cross With Ball,crissCrossWithBall,Criss Cross w/ Ball,pending,pending
+179,Core,Double Leg Stretch,doubleLegStretch,Double Leg Stretch,pending,pending
+180,Core,Knee Folds,kneeFolds,Knee Folds,pending,pending
+181,Core,Lower Lift,lowerLift,Lower Lift,pending,pending
+182,Core,Neck Pull,neckPull,Neck Pull,pending,pending
+183,Core,Pelvic Clocks,pelvicClocks,Pelvic Clocks,pending,pending
+184,Core,Roll Over,rollOver,Roll Over,pending,pending
+185,Core,Roll Up,rollUp,Roll Up,pending,pending
+186,Core,Rolling,rolling,Rolling,pending,pending
+187,Core,Rowing1,rowing1,Rowing1,pending,pending
+188,Core,Rowing2,rowing2,Rowing2,pending,pending
+189,Core,Scissors,scissors,Scissors,pending,pending
+190,Core,Single Leg Circles,singleLegCircles,Single Leg Circles,pending,pending
+191,Core,Single Leg Stretch,singleLegStretch,Single Leg Stretch,pending,pending
+192,Core,Snake Twist1 And2,snakeTwist1And2,Snake Twist1 And2,pending,pending
+193,Core,Swan,swan,Swan,pending,pending
+194,Core,Swimming,swimming,Swimming,pending,pending
+195,Core,Teaser,teaser,Teaser,pending,pending
+196,Core,The Hundred,theHundred,The Hundred,pending,pending
+197,Core,Bicep Curl With Leg Extension With Weights,bicepCurlWithLegExtensionWithWeights,Bicep Curl w/ Leg Extension w/ Weights,pending,pending
+198,Core,Hanging L Sit,hangingLSit,Hanging L Sit,pending,pending
+199,Core,Lower Lift With Weights,lowerLiftWithWeights,Lower Lift w/ Weights,pending,pending
+200,Core,Ring L Sit,ringLSit,Ring L Sit,pending,pending
+201,Core,Rowing1 With Weights,rowing1WithWeights,Rowing1 w/ Weights,pending,pending
+202,Core,Rowing2 With Weights,rowing2WithWeights,Rowing2 w/ Weights,pending,pending
+203,Core,Scissors With Weights,scissorsWithWeights,Scissors w/ Weights,pending,pending
+204,Core,Single Leg Stretch With Weights,singleLegStretchWithWeights,1-Leg Stretch w/ Weights,pending,pending
+205,Core,Toes To Elbows,toesToElbows,Toes To Elbows,pending,pending
+206,Core,Weighted Criss Cross,weightedCrissCross,W. Criss Cross,pending,pending
+207,Core,Weighted Double Leg Stretch,weightedDoubleLegStretch,W. Double Leg Stretch,pending,pending
+208,Core,Weighted The Hundred,weightedTheHundred,W. The Hundred,pending,pending
+209,Core,L Sit,lSit,L Sit,pending,pending
+210,Core,Turkish Get Up,turkishGetUp,Turkish Get Up,pending,pending
+211,Core,Weighted Ring L Sit,weightedRingLSit,Weighted Ring L Sit,pending,pending
+212,Core,Weighted Hanging L Sit,weightedHangingLSit,W. Hanging L Sit,pending,pending
+213,Core,Weighted L Sit,weightedLSit,Weighted L Sit,pending,pending
+214,Core,Side Bend Low Wheelchair,sideBendLowWheelchair,Side Bend Low Wheelchair,pending,pending
+215,Core,Side Bend Mid Wheelchair,sideBendMidWheelchair,Side Bend Mid Wheelchair,pending,pending
+216,Core,Side Bend High Wheelchair,sideBendHighWheelchair,Side Bend High Wheelchair,pending,pending
+217,Core,Seated Side Bend,seatedSideBend,Seated Side Bend,pending,pending
+218,Crunch,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,pending,pending
+219,Crunch,Cable Crunch,cableCrunch,Cable Crunch,pending,pending
+220,Crunch,Circular Arm Crunch,circularArmCrunch,Circular Arm Crunch,pending,pending
+221,Crunch,Crossed Arms Crunch,crossedArmsCrunch,Crossed Arms Crunch,pending,pending
+222,Crunch,Weighted Crossed Arms Crunch,weightedCrossedArmsCrunch,W. Crossed Arms Crunch,pending,pending
+223,Crunch,Cross Leg Reverse Crunch,crossLegReverseCrunch,Cross Leg Reverse Crunch,pending,pending
+224,Crunch,Weighted Cross Leg Reverse Crunch,weightedCrossLegReverseCrunch,W. Cross Leg Reverse Crunch,pending,pending
+225,Crunch,Crunch Chop,crunchChop,Crunch Chop,pending,pending
+226,Crunch,Weighted Crunch Chop,weightedCrunchChop,W. Crunch Chop,pending,pending
+227,Crunch,Double Crunch,doubleCrunch,Double Crunch,pending,pending
+228,Crunch,Weighted Double Crunch,weightedDoubleCrunch,W. Double Crunch,pending,pending
+229,Crunch,Elbow To Knee Crunch,elbowToKneeCrunch,Elbow To Knee Crunch,pending,pending
+230,Crunch,Weighted Elbow To Knee Crunch,weightedElbowToKneeCrunch,W. Elbow To Knee Crunch,pending,pending
+231,Crunch,Flutter Kicks,flutterKicks,Flutter Kicks,pending,pending
+232,Crunch,Weighted Flutter Kicks,weightedFlutterKicks,W. Flutter Kicks,pending,pending
+233,Crunch,Foam Roller Reverse Crunch On Bench,foamRollerReverseCrunchOnBench,Foam Roller Reverse Crunch On Bench,pending,pending
+234,Crunch,Weighted Foam Roller Reverse Crunch On Bench,weightedFoamRollerReverseCrunchOnBench,W. Foam Roller Reverse Crunch On Bench,pending,pending
+235,Crunch,Foam Roller Reverse Crunch With Dumbbell,foamRollerReverseCrunchWithDumbbell,Foam Roller Reverse Crunch w/ DB,pending,pending
+236,Crunch,Foam Roller Reverse Crunch With Medicine Ball,foamRollerReverseCrunchWithMedicineBall,Foam Roller Reverse Crunch w/ Med Ball,pending,pending
+237,Crunch,Frog Press,frogPress,Frog Press,pending,pending
+238,Crunch,Hanging Knee Raise Oblique Crunch,hangingKneeRaiseObliqueCrunch,Hanging Knee Raise Oblique Crunch,pending,pending
+239,Crunch,Weighted Hanging Knee Raise Oblique Crunch,weightedHangingKneeRaiseObliqueCrunch,W. Hanging Knee Raise Oblique Crunch,pending,pending
+240,Crunch,Hip Crossover,hipCrossover,Hip Crossover,pending,pending
+241,Crunch,Weighted Hip Crossover,weightedHipCrossover,W. Hip Crossover,pending,pending
+242,Crunch,Hollow Rock,hollowRock,Hollow Rock,pending,pending
+243,Crunch,Weighted Hollow Rock,weightedHollowRock,W. Hollow Rock,pending,pending
+244,Crunch,Incline Reverse Crunch,inclineReverseCrunch,Incline Reverse Crunch,pending,pending
+245,Crunch,Weighted Incline Reverse Crunch,weightedInclineReverseCrunch,W. Incline Reverse Crunch,pending,pending
+246,Crunch,Kneeling Cable Crunch,kneelingCableCrunch,Kneeling Cable Crunch,pending,pending
+247,Crunch,Kneeling Cross Crunch,kneelingCrossCrunch,Kneeling Cross Crunch,pending,pending
+248,Crunch,Weighted Kneeling Cross Crunch,weightedKneelingCrossCrunch,W. Kneeling Cross Crunch,pending,pending
+249,Crunch,Kneeling Oblique Cable Crunch,kneelingObliqueCableCrunch,Kneeling Oblique Cable Crunch,pending,pending
+250,Crunch,Knees To Elbow,kneesToElbow,Knees To Elbow,pending,pending
+251,Crunch,Leg Extensions,legExtensions,Leg Extensions,pending,pending
+252,Crunch,Weighted Leg Extensions,weightedLegExtensions,W. Leg Extensions,pending,pending
+253,Crunch,Leg Levers,legLevers,Leg Levers,pending,pending
+254,Crunch,Mcgill Curl Up,mcgillCurlUp,Mcgill Curl Up,pending,pending
+255,Crunch,Weighted Mcgill Curl Up,weightedMcgillCurlUp,W. Mcgill Curl Up,pending,pending
+256,Crunch,Modified Pilates Roll Up With Ball,modifiedPilatesRollUpWithBall,Modified Pilates Roll Up w/ Ball,pending,pending
+257,Crunch,Weighted Modified Pilates Roll Up With Ball,weightedModifiedPilatesRollUpWithBall,W. Modified Pilates Roll Up w/ Ball,pending,pending
+258,Crunch,Pilates Crunch,pilatesCrunch,Pilates Crunch,pending,pending
+259,Crunch,Weighted Pilates Crunch,weightedPilatesCrunch,W. Pilates Crunch,pending,pending
+260,Crunch,Pilates Roll Up With Ball,pilatesRollUpWithBall,Pilates Roll Up w/ Ball,pending,pending
+261,Crunch,Weighted Pilates Roll Up With Ball,weightedPilatesRollUpWithBall,W. Pilates Roll Up w/ Ball,pending,pending
+262,Crunch,Raised Legs Crunch,raisedLegsCrunch,Raised Legs Crunch,pending,pending
+263,Crunch,Weighted Raised Legs Crunch,weightedRaisedLegsCrunch,W. Raised Legs Crunch,pending,pending
+264,Crunch,Reverse Crunch,reverseCrunch,Reverse Crunch,pending,pending
+265,Crunch,Weighted Reverse Crunch,weightedReverseCrunch,W. Reverse Crunch,pending,pending
+266,Crunch,Reverse Crunch On A Bench,reverseCrunchOnABench,Reverse Crunch On A Bench,pending,pending
+267,Crunch,Weighted Reverse Crunch On A Bench,weightedReverseCrunchOnABench,W. Reverse Crunch On A Bench,pending,pending
+268,Crunch,Reverse Curl And Lift,reverseCurlAndLift,Reverse Curl & Lift,pending,pending
+269,Crunch,Weighted Reverse Curl And Lift,weightedReverseCurlAndLift,W. Reverse Curl & Lift,pending,pending
+270,Crunch,Rotational Lift,rotationalLift,Rotational Lift,pending,pending
+271,Crunch,Weighted Rotational Lift,weightedRotationalLift,W. Rotational Lift,pending,pending
+272,Crunch,Seated Alternating Reverse Crunch,seatedAlternatingReverseCrunch,Seated Alt Reverse Crunch,pending,pending
+273,Crunch,Weighted Seated Alternating Reverse Crunch,weightedSeatedAlternatingReverseCrunch,W. Seated Alt Reverse Crunch,pending,pending
+274,Crunch,Seated Leg U,seatedLegU,Seated Leg U,pending,pending
+275,Crunch,Weighted Seated Leg U,weightedSeatedLegU,W. Seated Leg U,pending,pending
+276,Crunch,Side To Side Crunch And Weave,sideToSideCrunchAndWeave,Side To Side Crunch & Weave,pending,pending
+277,Crunch,Weighted Side To Side Crunch And Weave,weightedSideToSideCrunchAndWeave,W. Side To Side Crunch & Weave,pending,pending
+278,Crunch,Single Leg Reverse Crunch,singleLegReverseCrunch,1-Leg Reverse Crunch,pending,pending
+279,Crunch,Weighted Single Leg Reverse Crunch,weightedSingleLegReverseCrunch,W. 1-Leg Reverse Crunch,pending,pending
+280,Crunch,Skater Crunch Cross,skaterCrunchCross,Skater Crunch Cross,pending,pending
+281,Crunch,Weighted Skater Crunch Cross,weightedSkaterCrunchCross,W. Skater Crunch Cross,pending,pending
+282,Crunch,Standing Cable Crunch,standingCableCrunch,Standing Cable Crunch,pending,pending
+283,Crunch,Standing Side Crunch,standingSideCrunch,Standing Side Crunch,pending,pending
+284,Crunch,Step Climb,stepClimb,Step Climb,pending,pending
+285,Crunch,Weighted Step Climb,weightedStepClimb,W. Step Climb,pending,pending
+286,Crunch,Swiss Ball Crunch,swissBallCrunch,Swiss Ball Crunch,pending,pending
+287,Crunch,Swiss Ball Reverse Crunch,swissBallReverseCrunch,Swiss Reverse Crunch,pending,pending
+288,Crunch,Weighted Swiss Ball Reverse Crunch,weightedSwissBallReverseCrunch,W. Swiss Reverse Crunch,pending,pending
+289,Crunch,Swiss Ball Russian Twist,swissBallRussianTwist,Swiss Russian Twist,pending,pending
+290,Crunch,Weighted Swiss Ball Russian Twist,weightedSwissBallRussianTwist,W. Swiss Russian Twist,pending,pending
+291,Crunch,Swiss Ball Side Crunch,swissBallSideCrunch,Swiss Side Crunch,pending,pending
+292,Crunch,Weighted Swiss Ball Side Crunch,weightedSwissBallSideCrunch,W. Swiss Side Crunch,pending,pending
+293,Crunch,Thoracic Crunches On Foam Roller,thoracicCrunchesOnFoamRoller,Thoracic Crunches On Foam Roller,pending,pending
+294,Crunch,Weighted Thoracic Crunches On Foam Roller,weightedThoracicCrunchesOnFoamRoller,W. Thoracic Crunches On Foam Roller,pending,pending
+295,Crunch,Triceps Crunch,tricepsCrunch,Triceps Crunch,pending,pending
+296,Crunch,Weighted Bicycle Crunch,weightedBicycleCrunch,W. Bicycle Crunch,pending,pending
+297,Crunch,Weighted Crunch,weightedCrunch,Weighted Crunch,pending,pending
+298,Crunch,Weighted Swiss Ball Crunch,weightedSwissBallCrunch,W. Swiss Crunch,pending,pending
+299,Crunch,Toes To Bar,toesToBar,Toes To Bar,pending,pending
+300,Crunch,Weighted Toes To Bar,weightedToesToBar,W. Toes To Bar,pending,pending
+301,Crunch,Crunch,crunch,Crunch,pending,pending
+302,Crunch,Straight Leg Crunch With Ball,straightLegCrunchWithBall,Str. Leg Crunch w/ Ball,pending,pending
+303,Crunch,Leg Climb Crunch,legClimbCrunch,Leg Climb Crunch,pending,pending
+304,Curl,Alternating Dumbbell Biceps Curl,alternatingDumbbellBicepsCurl,Alt DB Biceps Curl,pending,pending
+305,Curl,Alternating Dumbbell Biceps Curl On Swiss Ball,alternatingDumbbellBicepsCurlOnSwissBall,Alt DB Biceps Curl On Swiss,pending,pending
+306,Curl,Alternating Incline Dumbbell Biceps Curl,alternatingInclineDumbbellBicepsCurl,Alt Incline DB Biceps Curl,pending,pending
+307,Curl,Barbell Biceps Curl,barbellBicepsCurl,Barbell Biceps Curl,pending,pending
+308,Curl,Barbell Reverse Wrist Curl,barbellReverseWristCurl,BB Reverse Wrist Curl,pending,pending
+309,Curl,Barbell Wrist Curl,barbellWristCurl,Barbell Wrist Curl,pending,pending
+310,Curl,Behind The Back Barbell Reverse Wrist Curl,behindTheBackBarbellReverseWristCurl,Behind The Back BB Reverse Wrist Curl,pending,pending
+311,Curl,Behind The Back One Arm Cable Curl,behindTheBackOneArmCableCurl,Behind The Back One Arm Cable Curl,pending,pending
+312,Curl,Cable Biceps Curl,cableBicepsCurl,Cable Biceps Curl,pending,pending
+313,Curl,Cable Hammer Curl,cableHammerCurl,Cable Hammer Curl,pending,pending
+314,Curl,Cheating Barbell Biceps Curl,cheatingBarbellBicepsCurl,Cheating BB Biceps Curl,pending,pending
+315,Curl,Close Grip Ez Bar Biceps Curl,closeGripEzBarBicepsCurl,Close Grip Ez Bar Biceps Curl,pending,pending
+316,Curl,Cross Body Dumbbell Hammer Curl,crossBodyDumbbellHammerCurl,Cross Body DB Hammer Curl,pending,pending
+317,Curl,Dead Hang Biceps Curl,deadHangBicepsCurl,Dead Hang Biceps Curl,pending,pending
+318,Curl,Decline Hammer Curl,declineHammerCurl,Decline Hammer Curl,pending,pending
+319,Curl,Dumbbell Biceps Curl With Static Hold,dumbbellBicepsCurlWithStaticHold,DB Biceps Curl w/ Static Hold,pending,pending
+320,Curl,Dumbbell Hammer Curl,dumbbellHammerCurl,DB Hammer Curl,pending,pending
+321,Curl,Dumbbell Reverse Wrist Curl,dumbbellReverseWristCurl,DB Reverse Wrist Curl,pending,pending
+322,Curl,Dumbbell Wrist Curl,dumbbellWristCurl,Dumbbell Wrist Curl,pending,pending
+323,Curl,Ez Bar Preacher Curl,ezBarPreacherCurl,Ez Bar Preacher Curl,pending,pending
+324,Curl,Forward Bend Biceps Curl,forwardBendBicepsCurl,Forward Bend Biceps Curl,pending,pending
+325,Curl,Hammer Curl To Press,hammerCurlToPress,Hammer Curl To Press,pending,pending
+326,Curl,Incline Dumbbell Biceps Curl,inclineDumbbellBicepsCurl,Incline DB Biceps Curl,pending,pending
+327,Curl,Incline Offset Thumb Dumbbell Curl,inclineOffsetThumbDumbbellCurl,Incline Offset Thumb DB Curl,pending,pending
+328,Curl,Kettlebell Biceps Curl,kettlebellBicepsCurl,KB Biceps Curl,pending,pending
+329,Curl,Lying Concentration Cable Curl,lyingConcentrationCableCurl,Lying Concentration Cable Curl,pending,pending
+330,Curl,One Arm Preacher Curl,oneArmPreacherCurl,One Arm Preacher Curl,pending,pending
+331,Curl,Plate Pinch Curl,platePinchCurl,Plate Pinch Curl,pending,pending
+332,Curl,Preacher Curl With Cable,preacherCurlWithCable,Preacher Curl w/ Cable,pending,pending
+333,Curl,Reverse Ez Bar Curl,reverseEzBarCurl,Reverse Ez Bar Curl,pending,pending
+334,Curl,Reverse Grip Wrist Curl,reverseGripWristCurl,Reverse Grip Wrist Curl,pending,pending
+335,Curl,Reverse Grip Barbell Biceps Curl,reverseGripBarbellBicepsCurl,Reverse Grip BB Biceps Curl,pending,pending
+336,Curl,Seated Alternating Dumbbell Biceps Curl,seatedAlternatingDumbbellBicepsCurl,Seated Alt DB Biceps Curl,pending,pending
+337,Curl,Seated Dumbbell Biceps Curl,seatedDumbbellBicepsCurl,Seated DB Biceps Curl,pending,pending
+338,Curl,Seated Reverse Dumbbell Curl,seatedReverseDumbbellCurl,Seated Reverse DB Curl,pending,pending
+339,Curl,Split Stance Offset Pinky Dumbbell Curl,splitStanceOffsetPinkyDumbbellCurl,Split Stance Offset Pinky DB Curl,pending,pending
+340,Curl,Standing Alternating Dumbbell Curls,standingAlternatingDumbbellCurls,Standing Alt DB Curls,pending,pending
+341,Curl,Standing Dumbbell Biceps Curl,standingDumbbellBicepsCurl,Standing DB Biceps Curl,pending,pending
+342,Curl,Standing Ez Bar Biceps Curl,standingEzBarBicepsCurl,Standing Ez Bar Biceps Curl,pending,pending
+343,Curl,Static Curl,staticCurl,Static Curl,pending,pending
+344,Curl,Swiss Ball Dumbbell Overhead Triceps Extension,swissBallDumbbellOverheadTricepsExtension,Swiss DB OH Triceps Extension,pending,pending
+345,Curl,Swiss Ball Ez Bar Preacher Curl,swissBallEzBarPreacherCurl,Swiss Ez Bar Preacher Curl,pending,pending
+346,Curl,Twisting Standing Dumbbell Biceps Curl,twistingStandingDumbbellBicepsCurl,Twisting Standing DB Biceps Curl,pending,pending
+347,Curl,Wide Grip Ez Bar Biceps Curl,wideGripEzBarBicepsCurl,Wide Grip Ez Bar Biceps Curl,pending,pending
+348,Curl,One Arm Concentration Curl,oneArmConcentrationCurl,One Arm Concentration Curl,pending,pending
+349,Curl,Standing Zottman Biceps Curl,standingZottmanBicepsCurl,Standing Zottman Biceps Curl,pending,pending
+350,Curl,Dumbbell Biceps Curl,dumbbellBicepsCurl,DB Biceps Curl,pending,pending
+351,Curl,Drag Curl Wheelchair,dragCurlWheelchair,Drag Curl Wheelchair,pending,pending
+352,Curl,Dumbbell Biceps Curl Wheelchair,dumbbellBicepsCurlWheelchair,DB Biceps Curl Wheelchair,pending,pending
+353,Curl,Bottle Curl,bottleCurl,Bottle Curl,pending,pending
+354,Curl,Seated Bottle Curl,seatedBottleCurl,Seated Bottle Curl,pending,pending
+355,Deadlift,Barbell Deadlift,barbellDeadlift,Barbell Deadlift,pending,pending
+356,Deadlift,Barbell Straight Leg Deadlift,barbellStraightLegDeadlift,BB Str. Leg Deadlift,pending,pending
+357,Deadlift,Dumbbell Deadlift,dumbbellDeadlift,Dumbbell Deadlift,pending,pending
+358,Deadlift,Dumbbell Single Leg Deadlift To Row,dumbbellSingleLegDeadliftToRow,DB 1-Leg Deadlift To Row,pending,pending
+359,Deadlift,Dumbbell Straight Leg Deadlift,dumbbellStraightLegDeadlift,DB Str. Leg Deadlift,pending,pending
+360,Deadlift,Kettlebell Floor To Shelf,kettlebellFloorToShelf,KB Floor To Shelf,pending,pending
+361,Deadlift,One Arm One Leg Deadlift,oneArmOneLegDeadlift,One Arm One Leg Deadlift,pending,pending
+362,Deadlift,Rack Pull,rackPull,Rack Pull,pending,pending
+363,Deadlift,Rotational Dumbbell Straight Leg Deadlift,rotationalDumbbellStraightLegDeadlift,Rot. DB Str. Leg Deadlift,pending,pending
+364,Deadlift,Single Arm Deadlift,singleArmDeadlift,Single Arm Deadlift,pending,pending
+365,Deadlift,Single Leg Barbell Deadlift,singleLegBarbellDeadlift,1-Leg BB Deadlift,pending,pending
+366,Deadlift,Single Leg Barbell Straight Leg Deadlift,singleLegBarbellStraightLegDeadlift,1-Leg BB Str. Leg Deadlift,pending,pending
+367,Deadlift,Single Leg Deadlift With Barbell,singleLegDeadliftWithBarbell,1-Leg Deadlift w/ BB,pending,pending
+368,Deadlift,Single Leg Rdl Circuit,singleLegRdlCircuit,1-Leg Rdl Circuit,pending,pending
+369,Deadlift,Single Leg Romanian Deadlift With Dumbbell,singleLegRomanianDeadliftWithDumbbell,1-Leg Romanian Deadlift w/ DB,pending,pending
+370,Deadlift,Sumo Deadlift,sumoDeadlift,Sumo Deadlift,pending,pending
+371,Deadlift,Sumo Deadlift High Pull,sumoDeadliftHighPull,Sumo Deadlift High Pull,pending,pending
+372,Deadlift,Trap Bar Deadlift,trapBarDeadlift,Trap Bar Deadlift,pending,pending
+373,Deadlift,Wide Grip Barbell Deadlift,wideGripBarbellDeadlift,Wide Grip BB Deadlift,pending,pending
+374,Deadlift,Kettlebell Deadlift,kettlebellDeadlift,Kettlebell Deadlift,pending,pending
+375,Deadlift,Kettlebell Sumo Deadlift,kettlebellSumoDeadlift,KB Sumo Deadlift,pending,pending
+376,Deadlift,Romanian Deadlift,romanianDeadlift,Romanian Deadlift,pending,pending
+377,Deadlift,Single Leg Romanian Deadlift Circuit,singleLegRomanianDeadliftCircuit,1-Leg Romanian Deadlift Circuit,pending,pending
+378,Deadlift,Straight Leg Deadlift,straightLegDeadlift,Str. Leg Deadlift,pending,pending
+379,Flye,Cable Crossover,cableCrossover,Cable Crossover,pending,pending
+380,Flye,Decline Dumbbell Flye,declineDumbbellFlye,Decline DB Flye,pending,pending
+381,Flye,Dumbbell Flye,dumbbellFlye,Dumbbell Flye,pending,pending
+382,Flye,Incline Dumbbell Flye,inclineDumbbellFlye,Incline DB Flye,pending,pending
+383,Flye,Kettlebell Flye,kettlebellFlye,Kettlebell Flye,pending,pending
+384,Flye,Kneeling Rear Flye,kneelingRearFlye,Kneeling Rear Flye,pending,pending
+385,Flye,Single Arm Standing Cable Reverse Flye,singleArmStandingCableReverseFlye,1-Arm Standing Cable Reverse Flye,pending,pending
+386,Flye,Swiss Ball Dumbbell Flye,swissBallDumbbellFlye,Swiss Ball DB Flye,pending,pending
+387,Flye,Arm Rotations,armRotations,Arm Rotations,pending,pending
+388,Flye,Hug A Tree,hugATree,Hug A Tree,pending,pending
+389,Flye,Face Down Incline Reverse Flye,faceDownInclineReverseFlye,Face Down Incline Reverse Flye,pending,pending
+390,Flye,Incline Reverse Flye,inclineReverseFlye,Incline Reverse Flye,pending,pending
+391,Flye,Rear Delt Fly Wheelchair,rearDeltFlyWheelchair,Rear Delt Fly Wheelchair,pending,pending
+392,Hip Raise,Barbell Hip Thrust On Floor,barbellHipThrustOnFloor,BB Hip Thrust On Floor,pending,pending
+393,Hip Raise,Barbell Hip Thrust With Bench,barbellHipThrustWithBench,BB Hip Thrust w/ Bench,pending,pending
+394,Hip Raise,Bent Knee Swiss Ball Reverse Hip Raise,bentKneeSwissBallReverseHipRaise,Bent Knee Swiss Reverse Hip Raise,pending,pending
+395,Hip Raise,Weighted Bent Knee Swiss Ball Reverse Hip Raise,weightedBentKneeSwissBallReverseHipRaise,W. Bent Knee Swiss Reverse Hip Raise,pending,pending
+396,Hip Raise,Bridge With Leg Extension,bridgeWithLegExtension,Bridge w/ Leg Extension,pending,pending
+397,Hip Raise,Weighted Bridge With Leg Extension,weightedBridgeWithLegExtension,W. Bridge w/ Leg Extension,pending,pending
+398,Hip Raise,Clam Bridge,clamBridge,Clam Bridge,pending,pending
+399,Hip Raise,Front Kick Tabletop,frontKickTabletop,Front Kick Tabletop,pending,pending
+400,Hip Raise,Weighted Front Kick Tabletop,weightedFrontKickTabletop,W. Front Kick Tabletop,pending,pending
+401,Hip Raise,Hip Extension And Cross,hipExtensionAndCross,Hip Extension & Cross,pending,pending
+402,Hip Raise,Weighted Hip Extension And Cross,weightedHipExtensionAndCross,W. Hip Extension & Cross,pending,pending
+403,Hip Raise,Hip Raise,hipRaise,Hip Raise,pending,pending
+404,Hip Raise,Weighted Hip Raise,weightedHipRaise,Weighted Hip Raise,pending,pending
+405,Hip Raise,Hip Raise With Feet On Swiss Ball,hipRaiseWithFeetOnSwissBall,Hip Raise w/ Feet On Swiss,pending,pending
+406,Hip Raise,Weighted Hip Raise With Feet On Swiss Ball,weightedHipRaiseWithFeetOnSwissBall,W. Hip Raise w/ Feet On Swiss,pending,pending
+407,Hip Raise,Hip Raise With Head On Bosu Ball,hipRaiseWithHeadOnBosuBall,Hip Raise w/ Head On Bosu Ball,pending,pending
+408,Hip Raise,Weighted Hip Raise With Head On Bosu Ball,weightedHipRaiseWithHeadOnBosuBall,W. Hip Raise w/ Head On Bosu Ball,pending,pending
+409,Hip Raise,Hip Raise With Head On Swiss Ball,hipRaiseWithHeadOnSwissBall,Hip Raise w/ Head On Swiss,pending,pending
+410,Hip Raise,Weighted Hip Raise With Head On Swiss Ball,weightedHipRaiseWithHeadOnSwissBall,W. Hip Raise w/ Head On Swiss,pending,pending
+411,Hip Raise,Hip Raise With Knee Squeeze,hipRaiseWithKneeSqueeze,Hip Raise w/ Knee Squeeze,pending,pending
+412,Hip Raise,Weighted Hip Raise With Knee Squeeze,weightedHipRaiseWithKneeSqueeze,W. Hip Raise w/ Knee Squeeze,pending,pending
+413,Hip Raise,Incline Rear Leg Extension,inclineRearLegExtension,Incline Rear Leg Extension,pending,pending
+414,Hip Raise,Weighted Incline Rear Leg Extension,weightedInclineRearLegExtension,W. Incline Rear Leg Extension,pending,pending
+415,Hip Raise,Kettlebell Swing,kettlebellSwing,Kettlebell Swing,pending,pending
+416,Hip Raise,Marching Hip Raise,marchingHipRaise,Marching Hip Raise,pending,pending
+417,Hip Raise,Weighted Marching Hip Raise,weightedMarchingHipRaise,W. Marching Hip Raise,pending,pending
+418,Hip Raise,Marching Hip Raise With Feet On A Swiss Ball,marchingHipRaiseWithFeetOnASwissBall,Marching Hip Raise w/ Feet On A Swiss,pending,pending
+419,Hip Raise,Weighted Marching Hip Raise With Feet On A Swiss Ball,weightedMarchingHipRaiseWithFeetOnASwissBall,W. Marching Hip Raise w/ Feet On A Swiss,pending,pending
+420,Hip Raise,Reverse Hip Raise,reverseHipRaise,Reverse Hip Raise,pending,pending
+421,Hip Raise,Weighted Reverse Hip Raise,weightedReverseHipRaise,W. Reverse Hip Raise,pending,pending
+422,Hip Raise,Single Leg Hip Raise,singleLegHipRaise,1-Leg Hip Raise,pending,pending
+423,Hip Raise,Weighted Single Leg Hip Raise,weightedSingleLegHipRaise,W. 1-Leg Hip Raise,pending,pending
+424,Hip Raise,Single Leg Hip Raise With Foot On Bench,singleLegHipRaiseWithFootOnBench,1-Leg Hip Raise w/ Foot On Bench,pending,pending
+425,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bench,weightedSingleLegHipRaiseWithFootOnBench,W. 1-Leg Hip Raise w/ Foot On Bench,pending,pending
+426,Hip Raise,Single Leg Hip Raise With Foot On Bosu Ball,singleLegHipRaiseWithFootOnBosuBall,1-Leg Hip Raise w/ Foot On Bosu Ball,pending,pending
+427,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bosu Ball,weightedSingleLegHipRaiseWithFootOnBosuBall,W. 1-Leg Hip Raise w/ Foot On Bosu Ball,pending,pending
+428,Hip Raise,Single Leg Hip Raise With Foot On Foam Roller,singleLegHipRaiseWithFootOnFoamRoller,1-Leg Hip Raise w/ Foot On Foam Roller,pending,pending
+429,Hip Raise,Weighted Single Leg Hip Raise With Foot On Foam Roller,weightedSingleLegHipRaiseWithFootOnFoamRoller,W. 1-Leg Hip Raise w/ Foot On Foam Roller,pending,pending
+430,Hip Raise,Single Leg Hip Raise With Foot On Medicine Ball,singleLegHipRaiseWithFootOnMedicineBall,1-Leg Hip Raise w/ Foot On Med Ball,pending,pending
+431,Hip Raise,Weighted Single Leg Hip Raise With Foot On Medicine Ball,weightedSingleLegHipRaiseWithFootOnMedicineBall,W. 1-Leg Hip Raise w/ Foot On Med Ball,pending,pending
+432,Hip Raise,Single Leg Hip Raise With Head On Bosu Ball,singleLegHipRaiseWithHeadOnBosuBall,1-Leg Hip Raise w/ Head On Bosu Ball,pending,pending
+433,Hip Raise,Weighted Single Leg Hip Raise With Head On Bosu Ball,weightedSingleLegHipRaiseWithHeadOnBosuBall,W. 1-Leg Hip Raise w/ Head On Bosu Ball,pending,pending
+434,Hip Raise,Weighted Clam Bridge,weightedClamBridge,W. Clam Bridge,pending,pending
+435,Hip Raise,Single Leg Swiss Ball Hip Raise And Leg Curl,singleLegSwissBallHipRaiseAndLegCurl,1-Leg Swiss Hip Raise & Leg Curl,pending,pending
+436,Hip Raise,Clams,clams,Clams,pending,pending
+437,Hip Raise,Inner Thigh Circles,innerThighCircles,Inner Thigh Circles,pending,pending
+438,Hip Raise,Inner Thigh Side Lift,innerThighSideLift,Inner Thigh Side Lift,pending,pending
+439,Hip Raise,Leg Circles,legCircles,Leg Circles,pending,pending
+440,Hip Raise,Leg Lift,legLift,Leg Lift,pending,pending
+441,Hip Raise,Leg Lift In External Rotation,legLiftInExternalRotation,Leg Lift In External Rot.,pending,pending
+442,Hip Stability,Band Side Lying Leg Raise,bandSideLyingLegRaise,Band Side Lying Leg Raise,pending,pending
+443,Hip Stability,Dead Bug,deadBug,Dead Bug,pending,pending
+444,Hip Stability,Weighted Dead Bug,weightedDeadBug,Weighted Dead Bug,pending,pending
+445,Hip Stability,External Hip Raise,externalHipRaise,External Hip Raise,pending,pending
+446,Hip Stability,Weighted External Hip Raise,weightedExternalHipRaise,W. External Hip Raise,pending,pending
+447,Hip Stability,Fire Hydrant Kicks,fireHydrantKicks,Fire Hydrant Kicks,pending,pending
+448,Hip Stability,Weighted Fire Hydrant Kicks,weightedFireHydrantKicks,W. Fire Hydrant Kicks,pending,pending
+449,Hip Stability,Hip Circles,hipCircles,Hip Circles,pending,pending
+450,Hip Stability,Weighted Hip Circles,weightedHipCircles,W. Hip Circles,pending,pending
+451,Hip Stability,Inner Thigh Lift,innerThighLift,Inner Thigh Lift,pending,pending
+452,Hip Stability,Weighted Inner Thigh Lift,weightedInnerThighLift,W. Inner Thigh Lift,pending,pending
+453,Hip Stability,Lateral Walks With Band At Ankles,lateralWalksWithBandAtAnkles,Lat. Walks w/ Band At Ankles,pending,pending
+454,Hip Stability,Pretzel Side Kick,pretzelSideKick,Pretzel Side Kick,pending,pending
+455,Hip Stability,Weighted Pretzel Side Kick,weightedPretzelSideKick,W. Pretzel Side Kick,pending,pending
+456,Hip Stability,Prone Hip Internal Rotation,proneHipInternalRotation,Prone Hip Internal Rot.,pending,pending
+457,Hip Stability,Weighted Prone Hip Internal Rotation,weightedProneHipInternalRotation,W. Prone Hip Internal Rot.,pending,pending
+458,Hip Stability,Quadruped,quadruped,Quadruped,pending,pending
+459,Hip Stability,Quadruped Hip Extension,quadrupedHipExtension,Quadruped Hip Extension,pending,pending
+460,Hip Stability,Weighted Quadruped Hip Extension,weightedQuadrupedHipExtension,W. Quadruped Hip Extension,pending,pending
+461,Hip Stability,Quadruped With Leg Lift,quadrupedWithLegLift,Quadruped w/ Leg Lift,pending,pending
+462,Hip Stability,Weighted Quadruped With Leg Lift,weightedQuadrupedWithLegLift,W. Quadruped w/ Leg Lift,pending,pending
+463,Hip Stability,Side Lying Leg Raise,sideLyingLegRaise,Side Lying Leg Raise,pending,pending
+464,Hip Stability,Weighted Side Lying Leg Raise,weightedSideLyingLegRaise,W. Side Lying Leg Raise,pending,pending
+465,Hip Stability,Sliding Hip Adduction,slidingHipAdduction,Sliding Hip Adduction,pending,pending
+466,Hip Stability,Weighted Sliding Hip Adduction,weightedSlidingHipAdduction,W. Sliding Hip Adduction,pending,pending
+467,Hip Stability,Standing Adduction,standingAdduction,Standing Adduction,pending,pending
+468,Hip Stability,Weighted Standing Adduction,weightedStandingAdduction,W. Standing Adduction,pending,pending
+469,Hip Stability,Standing Cable Hip Abduction,standingCableHipAbduction,Standing Cable Hip Abduction,pending,pending
+470,Hip Stability,Standing Hip Abduction,standingHipAbduction,Standing Hip Abduction,pending,pending
+471,Hip Stability,Weighted Standing Hip Abduction,weightedStandingHipAbduction,W. Standing Hip Abduction,pending,pending
+472,Hip Stability,Standing Rear Leg Raise,standingRearLegRaise,Standing Rear Leg Raise,pending,pending
+473,Hip Stability,Weighted Standing Rear Leg Raise,weightedStandingRearLegRaise,W. Standing Rear Leg Raise,pending,pending
+474,Hip Stability,Supine Hip Internal Rotation,supineHipInternalRotation,Supine Hip Internal Rot.,pending,pending
+475,Hip Stability,Weighted Supine Hip Internal Rotation,weightedSupineHipInternalRotation,W. Supine Hip Internal Rot.,pending,pending
+476,Hip Stability,Lying Abduction Stretch,lyingAbductionStretch,Lying Abduction Stretch,pending,pending
+477,Hip Swing,Single Arm Kettlebell Swing,singleArmKettlebellSwing,1-Arm KB Swing,pending,pending
+478,Hip Swing,Single Arm Dumbbell Swing,singleArmDumbbellSwing,1-Arm DB Swing,pending,pending
+479,Hip Swing,Step Out Swing,stepOutSwing,Step Out Swing,pending,pending
+480,Hip Swing,One Arm Swing,oneArmSwing,One Arm Swing,pending,pending
+481,Hyperextension,Back Extension With Opposite Arm And Leg Reach,backExtensionWithOppositeArmAndLegReach,Back Extension w/ Opposite Arm & Leg Reach,pending,pending
+482,Hyperextension,Weighted Back Extension With Opposite Arm And Leg Reach,weightedBackExtensionWithOppositeArmAndLegReach,W. Back Extension w/ Opposite Arm & Leg Reach,pending,pending
+483,Hyperextension,Base Rotations,baseRotations,Base Rotations,pending,pending
+484,Hyperextension,Weighted Base Rotations,weightedBaseRotations,W. Base Rotations,pending,pending
+485,Hyperextension,Bent Knee Reverse Hyperextension,bentKneeReverseHyperextension,Bent Knee Reverse Hyperextension,pending,pending
+486,Hyperextension,Weighted Bent Knee Reverse Hyperextension,weightedBentKneeReverseHyperextension,W. Bent Knee Reverse Hyperextension,pending,pending
+487,Hyperextension,Hollow Hold And Roll,hollowHoldAndRoll,Hollow Hold & Roll,pending,pending
+488,Hyperextension,Weighted Hollow Hold And Roll,weightedHollowHoldAndRoll,W. Hollow Hold & Roll,pending,pending
+489,Hyperextension,Kicks,kicks,Kicks,pending,pending
+490,Hyperextension,Weighted Kicks,weightedKicks,Weighted Kicks,pending,pending
+491,Hyperextension,Knee Raises,kneeRaises,Knee Raises,pending,pending
+492,Hyperextension,Weighted Knee Raises,weightedKneeRaises,W. Knee Raises,pending,pending
+493,Hyperextension,Kneeling Superman,kneelingSuperman,Kneeling Superman,pending,pending
+494,Hyperextension,Weighted Kneeling Superman,weightedKneelingSuperman,W. Kneeling Superman,pending,pending
+495,Hyperextension,Lat Pull Down With Row,latPullDownWithRow,Lat Pull Down w/ Row,pending,pending
+496,Hyperextension,Medicine Ball Deadlift To Reach,medicineBallDeadliftToReach,Med Ball Deadlift To Reach,pending,pending
+497,Hyperextension,One Arm One Leg Row,oneArmOneLegRow,One Arm One Leg Row,pending,pending
+498,Hyperextension,One Arm Row With Band,oneArmRowWithBand,One Arm Row w/ Band,pending,pending
+499,Hyperextension,Overhead Lunge With Medicine Ball,overheadLungeWithMedicineBall,OH Lunge w/ Med Ball,pending,pending
+500,Hyperextension,Plank Knee Tucks,plankKneeTucks,Plank Knee Tucks,pending,pending
+501,Hyperextension,Weighted Plank Knee Tucks,weightedPlankKneeTucks,W. Plank Knee Tucks,pending,pending
+502,Hyperextension,Side Step,sideStep,Side Step,pending,pending
+503,Hyperextension,Weighted Side Step,weightedSideStep,Weighted Side Step,pending,pending
+504,Hyperextension,Single Leg Back Extension,singleLegBackExtension,1-Leg Back Extension,pending,pending
+505,Hyperextension,Weighted Single Leg Back Extension,weightedSingleLegBackExtension,W. 1-Leg Back Extension,pending,pending
+506,Hyperextension,Spine Extension,spineExtension,Spine Extension,pending,pending
+507,Hyperextension,Weighted Spine Extension,weightedSpineExtension,W. Spine Extension,pending,pending
+508,Hyperextension,Static Back Extension,staticBackExtension,Static Back Extension,pending,pending
+509,Hyperextension,Weighted Static Back Extension,weightedStaticBackExtension,W. Static Back Extension,pending,pending
+510,Hyperextension,Superman From Floor,supermanFromFloor,Superman From Floor,pending,pending
+511,Hyperextension,Weighted Superman From Floor,weightedSupermanFromFloor,W. Superman From Floor,pending,pending
+512,Hyperextension,Swiss Ball Back Extension,swissBallBackExtension,Swiss Back Extension,pending,pending
+513,Hyperextension,Weighted Swiss Ball Back Extension,weightedSwissBallBackExtension,W. Swiss Back Extension,pending,pending
+514,Hyperextension,Swiss Ball Hyperextension,swissBallHyperextension,Swiss Hyperextension,pending,pending
+515,Hyperextension,Weighted Swiss Ball Hyperextension,weightedSwissBallHyperextension,W. Swiss Hyperextension,pending,pending
+516,Hyperextension,Swiss Ball Opposite Arm And Leg Lift,swissBallOppositeArmAndLegLift,Swiss Opposite Arm & Leg Lift,pending,pending
+517,Hyperextension,Weighted Swiss Ball Opposite Arm And Leg Lift,weightedSwissBallOppositeArmAndLegLift,W. Swiss Opposite Arm & Leg Lift,pending,pending
+518,Hyperextension,Superman On Swiss Ball,supermanOnSwissBall,Superman On Swiss,pending,pending
+519,Hyperextension,Cobra,cobra,Cobra,pending,pending
+520,Hyperextension,Supine Floor Barre,supineFloorBarre,Supine Floor Barre,pending,pending
+521,Lateral Raise,45 Degree Cable External Rotation,45DegreeCableExternalRotation,45 Degree Cable External Rot.,pending,pending
+522,Lateral Raise,Alternating Lateral Raise With Static Hold,alternatingLateralRaiseWithStaticHold,Alt Lat. Raise w/ Static Hold,pending,pending
+523,Lateral Raise,Bar Muscle Up,barMuscleUp,Bar Muscle Up,pending,pending
+524,Lateral Raise,Bent Over Lateral Raise,bentOverLateralRaise,Bent Over Lat. Raise,pending,pending
+525,Lateral Raise,Cable Diagonal Raise,cableDiagonalRaise,Cable Diagonal Raise,pending,pending
+526,Lateral Raise,Cable Front Raise,cableFrontRaise,Cable Front Raise,pending,pending
+527,Lateral Raise,Calorie Row,calorieRow,Calorie Row,pending,pending
+528,Lateral Raise,Combo Shoulder Raise,comboShoulderRaise,Combo Shoulder Raise,pending,pending
+529,Lateral Raise,Dumbbell Diagonal Raise,dumbbellDiagonalRaise,DB Diagonal Raise,pending,pending
+530,Lateral Raise,Dumbbell V Raise,dumbbellVRaise,Dumbbell V Raise,pending,pending
+531,Lateral Raise,Front Raise,frontRaise,Front Raise,pending,pending
+532,Lateral Raise,Leaning Dumbbell Lateral Raise,leaningDumbbellLateralRaise,Leaning DB Lat. Raise,pending,pending
+533,Lateral Raise,Lying Dumbbell Raise,lyingDumbbellRaise,Lying DB Raise,pending,pending
+534,Lateral Raise,Muscle Up,muscleUp,Muscle Up,pending,pending
+535,Lateral Raise,One Arm Cable Lateral Raise,oneArmCableLateralRaise,One Arm Cable Lat. Raise,pending,pending
+536,Lateral Raise,Overhand Grip Rear Lateral Raise,overhandGripRearLateralRaise,Overhand Grip Rear Lat. Raise,pending,pending
+537,Lateral Raise,Plate Raises,plateRaises,Plate Raises,pending,pending
+538,Lateral Raise,Ring Dip,ringDip,Ring Dip,pending,pending
+539,Lateral Raise,Weighted Ring Dip,weightedRingDip,Weighted Ring Dip,pending,pending
+540,Lateral Raise,Ring Muscle Up,ringMuscleUp,Ring Muscle Up,pending,pending
+541,Lateral Raise,Weighted Ring Muscle Up,weightedRingMuscleUp,W. Ring Muscle Up,pending,pending
+542,Lateral Raise,Rope Climb,ropeClimb,Rope Climb,pending,pending
+543,Lateral Raise,Weighted Rope Climb,weightedRopeClimb,W. Rope Climb,pending,pending
+544,Lateral Raise,Scaption,scaption,Scaption,pending,pending
+545,Lateral Raise,Seated Lateral Raise,seatedLateralRaise,Seated Lat. Raise,pending,pending
+546,Lateral Raise,Seated Rear Lateral Raise,seatedRearLateralRaise,Seated Rear Lat. Raise,pending,pending
+547,Lateral Raise,Side Lying Lateral Raise,sideLyingLateralRaise,Side Lying Lat. Raise,pending,pending
+548,Lateral Raise,Standing Lift,standingLift,Standing Lift,pending,pending
+549,Lateral Raise,Suspended Row,suspendedRow,Suspended Row,pending,pending
+550,Lateral Raise,Underhand Grip Rear Lateral Raise,underhandGripRearLateralRaise,Underhand Grip Rear Lat. Raise,pending,pending
+551,Lateral Raise,Wall Slide,wallSlide,Wall Slide,pending,pending
+552,Lateral Raise,Weighted Wall Slide,weightedWallSlide,Weighted Wall Slide,pending,pending
+553,Lateral Raise,Arm Circles,armCircles,Arm Circles,pending,pending
+554,Lateral Raise,Shaving The Head,shavingTheHead,Shaving The Head,pending,pending
+555,Lateral Raise,Dumbbell Lateral Raise,dumbbellLateralRaise,DB Lateral Raise,pending,pending
+556,Lateral Raise,Ring Dip Kipping,ringDipKipping,Ring Dip Kipping,pending,pending
+557,Lateral Raise,Wall Walk,wallWalk,Wall Walk,pending,pending
+558,Lateral Raise,Dumbbell Front Raise Wheelchair,dumbbellFrontRaiseWheelchair,DB Front Raise Wheelchair,pending,pending
+559,Lateral Raise,Dumbbell Lateral Raise Wheelchair,dumbbellLateralRaiseWheelchair,DB Lat. Raise Wheelchair,pending,pending
+560,Lateral Raise,Pole Double Arm Overhead And Forward Wheelchair,poleDoubleArmOverheadAndForwardWheelchair,Pole Double Arm OH & Forward Wheelchair,pending,pending
+561,Lateral Raise,Pole Straight Arm Overhead Wheelchair,poleStraightArmOverheadWheelchair,Pole Str. Arm OH Wheelchair,pending,pending
+562,Leg Curl,Leg Curl,legCurl,Leg Curl,pending,pending
+563,Leg Curl,Weighted Leg Curl,weightedLegCurl,Weighted Leg Curl,pending,pending
+564,Leg Curl,Good Morning,goodMorning,Good Morning,pending,pending
+565,Leg Curl,Seated Barbell Good Morning,seatedBarbellGoodMorning,Seated BB Good Morning,pending,pending
+566,Leg Curl,Single Leg Barbell Good Morning,singleLegBarbellGoodMorning,1-Leg BB Good Morning,pending,pending
+567,Leg Curl,Single Leg Sliding Leg Curl,singleLegSlidingLegCurl,1-Leg Sliding Leg Curl,pending,pending
+568,Leg Curl,Sliding Leg Curl,slidingLegCurl,Sliding Leg Curl,pending,pending
+569,Leg Curl,Split Barbell Good Morning,splitBarbellGoodMorning,Split BB Good Morning,pending,pending
+570,Leg Curl,Split Stance Extension,splitStanceExtension,Split Stance Extension,pending,pending
+571,Leg Curl,Staggered Stance Good Morning,staggeredStanceGoodMorning,Stag. Stance Good Morning,pending,pending
+572,Leg Curl,Swiss Ball Hip Raise And Leg Curl,swissBallHipRaiseAndLegCurl,Swiss Hip Raise & Leg Curl,pending,pending
+573,Leg Curl,Zercher Good Morning,zercherGoodMorning,Zercher Good Morning,pending,pending
+574,Leg Curl,Band Good Morning,bandGoodMorning,Band Good Morning,pending,pending
+575,Leg Curl,Bar Good Morning,barGoodMorning,Bar Good Morning,pending,pending
+576,Leg Raise,Hanging Knee Raise,hangingKneeRaise,Hanging Knee Raise,pending,pending
+577,Leg Raise,Hanging Leg Raise,hangingLegRaise,Hanging Leg Raise,pending,pending
+578,Leg Raise,Weighted Hanging Leg Raise,weightedHangingLegRaise,W. Hanging Leg Raise,pending,pending
+579,Leg Raise,Hanging Single Leg Raise,hangingSingleLegRaise,Hanging 1-Leg Raise,pending,pending
+580,Leg Raise,Weighted Hanging Single Leg Raise,weightedHangingSingleLegRaise,W. Hanging 1-Leg Raise,pending,pending
+581,Leg Raise,Kettlebell Leg Raises,kettlebellLegRaises,KB Leg Raises,pending,pending
+582,Leg Raise,Leg Lowering Drill,legLoweringDrill,Leg Lowering Drill,pending,pending
+583,Leg Raise,Weighted Leg Lowering Drill,weightedLegLoweringDrill,W. Leg Lowering Drill,pending,pending
+584,Leg Raise,Lying Straight Leg Raise,lyingStraightLegRaise,Lying Str. Leg Raise,pending,pending
+585,Leg Raise,Weighted Lying Straight Leg Raise,weightedLyingStraightLegRaise,W. Lying Str. Leg Raise,pending,pending
+586,Leg Raise,Medicine Ball Leg Drops,medicineBallLegDrops,Med Ball Leg Drops,pending,pending
+587,Leg Raise,Quadruped Leg Raise,quadrupedLegRaise,Quadruped Leg Raise,pending,pending
+588,Leg Raise,Weighted Quadruped Leg Raise,weightedQuadrupedLegRaise,W. Quadruped Leg Raise,pending,pending
+589,Leg Raise,Reverse Leg Raise,reverseLegRaise,Reverse Leg Raise,pending,pending
+590,Leg Raise,Weighted Reverse Leg Raise,weightedReverseLegRaise,W. Reverse Leg Raise,pending,pending
+591,Leg Raise,Reverse Leg Raise On Swiss Ball,reverseLegRaiseOnSwissBall,Reverse Leg Raise On Swiss,pending,pending
+592,Leg Raise,Weighted Reverse Leg Raise On Swiss Ball,weightedReverseLegRaiseOnSwissBall,W. Reverse Leg Raise On Swiss,pending,pending
+593,Leg Raise,Single Leg Lowering Drill,singleLegLoweringDrill,1-Leg Lowering Drill,pending,pending
+594,Leg Raise,Weighted Single Leg Lowering Drill,weightedSingleLegLoweringDrill,W. 1-Leg Lowering Drill,pending,pending
+595,Leg Raise,Weighted Hanging Knee Raise,weightedHangingKneeRaise,W. Hanging Knee Raise,pending,pending
+596,Leg Raise,Lateral Stepover,lateralStepover,Lateral Stepover,pending,pending
+597,Leg Raise,Weighted Lateral Stepover,weightedLateralStepover,W. Lateral Stepover,pending,pending
+598,Lunge,Overhead Lunge,overheadLunge,Overhead Lunge,pending,pending
+599,Lunge,Lunge Matrix,lungeMatrix,Lunge Matrix,pending,pending
+600,Lunge,Weighted Lunge Matrix,weightedLungeMatrix,W. Lunge Matrix,pending,pending
+601,Lunge,Alternating Barbell Forward Lunge,alternatingBarbellForwardLunge,Alt BB Forward Lunge,pending,pending
+602,Lunge,Alternating Dumbbell Lunge With Reach,alternatingDumbbellLungeWithReach,Alt DB Lunge w/ Reach,pending,pending
+603,Lunge,Back Foot Elevated Dumbbell Split Squat,backFootElevatedDumbbellSplitSquat,Back Foot Elev. DB Split Squat,pending,pending
+604,Lunge,Barbell Box Lunge,barbellBoxLunge,Barbell Box Lunge,pending,pending
+605,Lunge,Barbell Bulgarian Split Squat,barbellBulgarianSplitSquat,BB Bulgarian Split Squat,pending,pending
+606,Lunge,Barbell Crossover Lunge,barbellCrossoverLunge,BB Crossover Lunge,pending,pending
+607,Lunge,Barbell Front Split Squat,barbellFrontSplitSquat,BB Front Split Squat,pending,pending
+608,Lunge,Barbell Lunge,barbellLunge,Barbell Lunge,pending,pending
+609,Lunge,Barbell Reverse Lunge,barbellReverseLunge,BB Reverse Lunge,pending,pending
+610,Lunge,Barbell Side Lunge,barbellSideLunge,Barbell Side Lunge,pending,pending
+611,Lunge,Barbell Split Squat,barbellSplitSquat,Barbell Split Squat,pending,pending
+612,Lunge,Core Control Rear Lunge,coreControlRearLunge,Core Control Rear Lunge,pending,pending
+613,Lunge,Diagonal Lunge,diagonalLunge,Diagonal Lunge,pending,pending
+614,Lunge,Drop Lunge,dropLunge,Drop Lunge,pending,pending
+615,Lunge,Dumbbell Box Lunge,dumbbellBoxLunge,Dumbbell Box Lunge,pending,pending
+616,Lunge,Dumbbell Bulgarian Split Squat,dumbbellBulgarianSplitSquat,DB Bulgarian Split Squat,pending,pending
+617,Lunge,Dumbbell Crossover Lunge,dumbbellCrossoverLunge,DB Crossover Lunge,pending,pending
+618,Lunge,Dumbbell Diagonal Lunge,dumbbellDiagonalLunge,DB Diagonal Lunge,pending,pending
+619,Lunge,Dumbbell Lunge,dumbbellLunge,Dumbbell Lunge,pending,pending
+620,Lunge,Dumbbell Lunge And Rotation,dumbbellLungeAndRotation,DB Lunge And Rot.,pending,pending
+621,Lunge,Dumbbell Overhead Bulgarian Split Squat,dumbbellOverheadBulgarianSplitSquat,DB OH Bulgarian Split Squat,pending,pending
+622,Lunge,Dumbbell Reverse Lunge To High Knee And Press,dumbbellReverseLungeToHighKneeAndPress,DB Reverse Lunge To High Knee & Press,pending,pending
+623,Lunge,Dumbbell Side Lunge,dumbbellSideLunge,DB Side Lunge,pending,pending
+624,Lunge,Elevated Front Foot Barbell Split Squat,elevatedFrontFootBarbellSplitSquat,Elev. Front Foot BB Split Squat,pending,pending
+625,Lunge,Front Foot Elevated Dumbbell Split Squat,frontFootElevatedDumbbellSplitSquat,Front Foot Elev. DB Split Squat,pending,pending
+626,Lunge,Gunslinger Lunge,gunslingerLunge,Gunslinger Lunge,pending,pending
+627,Lunge,Lawnmower Lunge,lawnmowerLunge,Lawnmower Lunge,pending,pending
+628,Lunge,Low Lunge With Isometric Adduction,lowLungeWithIsometricAdduction,Low Lunge w/ Isometric Adduction,pending,pending
+629,Lunge,Low Side To Side Lunge,lowSideToSideLunge,Low Side To Side Lunge,pending,pending
+630,Lunge,Lunge,lunge,Lunge,pending,pending
+631,Lunge,Weighted Lunge,weightedLunge,Weighted Lunge,pending,pending
+632,Lunge,Lunge With Arm Reach,lungeWithArmReach,Lunge With Arm Reach,pending,pending
+633,Lunge,Lunge With Diagonal Reach,lungeWithDiagonalReach,Lunge w/ Diagonal Reach,pending,pending
+634,Lunge,Lunge With Side Bend,lungeWithSideBend,Lunge w/ Side Bend,pending,pending
+635,Lunge,Offset Dumbbell Lunge,offsetDumbbellLunge,Offset DB Lunge,pending,pending
+636,Lunge,Offset Dumbbell Reverse Lunge,offsetDumbbellReverseLunge,Offset DB Reverse Lunge,pending,pending
+637,Lunge,Overhead Bulgarian Split Squat,overheadBulgarianSplitSquat,OH Bulgarian Split Squat,pending,pending
+638,Lunge,Overhead Dumbbell Reverse Lunge,overheadDumbbellReverseLunge,OH DB Reverse Lunge,pending,pending
+639,Lunge,Overhead Dumbbell Split Squat,overheadDumbbellSplitSquat,OH DB Split Squat,pending,pending
+640,Lunge,Overhead Lunge With Rotation,overheadLungeWithRotation,OH Lunge w/ Rot.,pending,pending
+641,Lunge,Reverse Barbell Box Lunge,reverseBarbellBoxLunge,Reverse BB Box Lunge,pending,pending
+642,Lunge,Reverse Box Lunge,reverseBoxLunge,Reverse Box Lunge,pending,pending
+643,Lunge,Reverse Dumbbell Box Lunge,reverseDumbbellBoxLunge,Reverse DB Box Lunge,pending,pending
+644,Lunge,Reverse Dumbbell Crossover Lunge,reverseDumbbellCrossoverLunge,Reverse DB Crossover Lunge,pending,pending
+645,Lunge,Reverse Dumbbell Diagonal Lunge,reverseDumbbellDiagonalLunge,Reverse DB Diagonal Lunge,pending,pending
+646,Lunge,Reverse Lunge With Reach Back,reverseLungeWithReachBack,Reverse Lunge w/ Reach Back,pending,pending
+647,Lunge,Weighted Reverse Lunge With Reach Back,weightedReverseLungeWithReachBack,W. Reverse Lunge w/ Reach Back,pending,pending
+648,Lunge,Reverse Lunge With Twist And Overhead Reach,reverseLungeWithTwistAndOverheadReach,Reverse Lunge w/ Twist & OH Reach,pending,pending
+649,Lunge,Weighted Reverse Lunge With Twist And Overhead Reach,weightedReverseLungeWithTwistAndOverheadReach,W. Reverse Lunge w/ Twist & OH Reach,pending,pending
+650,Lunge,Reverse Sliding Box Lunge,reverseSlidingBoxLunge,Reverse Sliding Box Lunge,pending,pending
+651,Lunge,Weighted Reverse Sliding Box Lunge,weightedReverseSlidingBoxLunge,W. Reverse Sliding Box Lunge,pending,pending
+652,Lunge,Reverse Sliding Lunge,reverseSlidingLunge,Reverse Sliding Lunge,pending,pending
+653,Lunge,Weighted Reverse Sliding Lunge,weightedReverseSlidingLunge,W. Reverse Sliding Lunge,pending,pending
+654,Lunge,Runners Lunge To Balance,runnersLungeToBalance,Runners Lunge To Balance,pending,pending
+655,Lunge,Weighted Runners Lunge To Balance,weightedRunnersLungeToBalance,W. Runners Lunge To Balance,pending,pending
+656,Lunge,Shifting Side Lunge,shiftingSideLunge,Shifting Side Lunge,pending,pending
+657,Lunge,Side And Crossover Lunge,sideAndCrossoverLunge,Side & Crossover Lunge,pending,pending
+658,Lunge,Weighted Side And Crossover Lunge,weightedSideAndCrossoverLunge,W. Side & Crossover Lunge,pending,pending
+659,Lunge,Side Lunge,sideLunge,Side Lunge,pending,pending
+660,Lunge,Weighted Side Lunge,weightedSideLunge,W. Side Lunge,pending,pending
+661,Lunge,Side Lunge And Press,sideLungeAndPress,Side Lunge & Press,pending,pending
+662,Lunge,Side Lunge Jump Off,sideLungeJumpOff,Side Lunge Jump Off,pending,pending
+663,Lunge,Side Lunge Sweep,sideLungeSweep,Side Lunge Sweep,pending,pending
+664,Lunge,Weighted Side Lunge Sweep,weightedSideLungeSweep,W. Side Lunge Sweep,pending,pending
+665,Lunge,Side Lunge To Crossover Tap,sideLungeToCrossoverTap,Side Lunge To Crossover Tap,pending,pending
+666,Lunge,Weighted Side Lunge To Crossover Tap,weightedSideLungeToCrossoverTap,W. Side Lunge To Crossover Tap,pending,pending
+667,Lunge,Side To Side Lunge Chops,sideToSideLungeChops,Side To Side Lunge Chops,pending,pending
+668,Lunge,Weighted Side To Side Lunge Chops,weightedSideToSideLungeChops,W. Side To Side Lunge Chops,pending,pending
+669,Lunge,Siff Jump Lunge,siffJumpLunge,Siff Jump Lunge,pending,pending
+670,Lunge,Weighted Siff Jump Lunge,weightedSiffJumpLunge,W. Siff Jump Lunge,pending,pending
+671,Lunge,Single Arm Reverse Lunge And Press,singleArmReverseLungeAndPress,1-Arm Reverse Lunge & Press,pending,pending
+672,Lunge,Sliding Lateral Lunge,slidingLateralLunge,Sliding Lat. Lunge,pending,pending
+673,Lunge,Weighted Sliding Lateral Lunge,weightedSlidingLateralLunge,W. Sliding Lat. Lunge,pending,pending
+674,Lunge,Walking Barbell Lunge,walkingBarbellLunge,Walking BB Lunge,pending,pending
+675,Lunge,Walking Dumbbell Lunge,walkingDumbbellLunge,Walking DB Lunge,pending,pending
+676,Lunge,Walking Lunge,walkingLunge,Walking Lunge,pending,pending
+677,Lunge,Weighted Walking Lunge,weightedWalkingLunge,W. Walking Lunge,pending,pending
+678,Lunge,Wide Grip Overhead Barbell Split Squat,wideGripOverheadBarbellSplitSquat,Wide Grip OH BB Split Squat,pending,pending
+679,Lunge,Alternating Dumbbell Lunge,alternatingDumbbellLunge,Alt DB Lunge,pending,pending
+680,Lunge,Dumbbell Reverse Lunge,dumbbellReverseLunge,DB Reverse Lunge,pending,pending
+681,Lunge,Overhead Dumbbell Lunge,overheadDumbbellLunge,Overhead DB Lunge,pending,pending
+682,Lunge,Scissor Power Switch,scissorPowerSwitch,Scissor Power Switch,pending,pending
+683,Lunge,Dumbbell Overhead Walking Lunge,dumbbellOverheadWalkingLunge,DB OH Walking Lunge,pending,pending
+684,Lunge,Curtsy Lunge,curtsyLunge,Curtsy Lunge,pending,pending
+685,Lunge,Weighted Curtsy Lunge,weightedCurtsyLunge,W. Curtsy Lunge,pending,pending
+686,Lunge,Weighted Shifting Side Lunge,weightedShiftingSideLunge,W. Shifting Side Lunge,pending,pending
+687,Lunge,Weighted Side Lunge And Press,weightedSideLungeAndPress,W. Side Lunge & Press,pending,pending
+688,Lunge,Weighted Side Lunge Jump Off,weightedSideLungeJumpOff,W. Side Lunge Jump Off,pending,pending
+689,Olympic Lift,Barbell Hang Power Clean,barbellHangPowerClean,BB Hang Power Clean,pending,pending
+690,Olympic Lift,Barbell Hang Squat Clean,barbellHangSquatClean,BB Hang Squat Clean,pending,pending
+691,Olympic Lift,Barbell Power Clean,barbellPowerClean,Barbell Power Clean,pending,pending
+692,Olympic Lift,Barbell Power Snatch,barbellPowerSnatch,BB Power Snatch,pending,pending
+693,Olympic Lift,Barbell Squat Clean,barbellSquatClean,Barbell Squat Clean,pending,pending
+694,Olympic Lift,Clean And Jerk,cleanAndJerk,Clean And Jerk,pending,pending
+695,Olympic Lift,Barbell Hang Power Snatch,barbellHangPowerSnatch,BB Hang Power Snatch,pending,pending
+696,Olympic Lift,Barbell Hang Pull,barbellHangPull,Barbell Hang Pull,pending,pending
+697,Olympic Lift,Barbell High Pull,barbellHighPull,Barbell High Pull,pending,pending
+698,Olympic Lift,Barbell Snatch,barbellSnatch,Barbell Snatch,pending,pending
+699,Olympic Lift,Barbell Split Jerk,barbellSplitJerk,Barbell Split Jerk,pending,pending
+700,Olympic Lift,Clean,clean,Clean,pending,pending
+701,Olympic Lift,Dumbbell Clean,dumbbellClean,Dumbbell Clean,pending,pending
+702,Olympic Lift,Dumbbell Hang Pull,dumbbellHangPull,Dumbbell Hang Pull,pending,pending
+703,Olympic Lift,One Hand Dumbbell Split Snatch,oneHandDumbbellSplitSnatch,One Hand DB Split Snatch,pending,pending
+704,Olympic Lift,Push Jerk,pushJerk,Push Jerk,pending,pending
+705,Olympic Lift,Single Arm Dumbbell Snatch,singleArmDumbbellSnatch,1-Arm DB Snatch,pending,pending
+706,Olympic Lift,Single Arm Hang Snatch,singleArmHangSnatch,1-Arm Hang Snatch,pending,pending
+707,Olympic Lift,Single Arm Kettlebell Snatch,singleArmKettlebellSnatch,1-Arm KB Snatch,pending,pending
+708,Olympic Lift,Split Jerk,splitJerk,Split Jerk,pending,pending
+709,Olympic Lift,Squat Clean And Jerk,squatCleanAndJerk,Squat Clean & Jerk,pending,pending
+710,Olympic Lift,Dumbbell Hang Snatch,dumbbellHangSnatch,DB Hang Snatch,pending,pending
+711,Olympic Lift,Dumbbell Power Clean And Jerk,dumbbellPowerCleanAndJerk,DB Power Clean & Jerk,pending,pending
+712,Olympic Lift,Dumbbell Power Clean And Push Press,dumbbellPowerCleanAndPushPress,DB Power Clean & Push Press,pending,pending
+713,Olympic Lift,Dumbbell Power Clean And Strict Press,dumbbellPowerCleanAndStrictPress,DB Power Clean & Strict Press,pending,pending
+714,Olympic Lift,Dumbbell Snatch,dumbbellSnatch,Dumbbell Snatch,pending,pending
+715,Olympic Lift,Medicine Ball Clean,medicineBallClean,Medicine Ball Clean,pending,pending
+716,Olympic Lift,Clean And Press,cleanAndPress,Clean And Press,pending,pending
+717,Olympic Lift,Snatch,snatch,Snatch,pending,pending
+718,Plank,45 Degree Plank,45DegreePlank,45 Degree Plank,pending,pending
+719,Plank,Weighted45 Degree Plank,weighted45DegreePlank,Weighted45 Degree Plank,pending,pending
+720,Plank,90 Degree Static Hold,90DegreeStaticHold,90 Degree Static Hold,pending,pending
+721,Plank,Weighted90 Degree Static Hold,weighted90DegreeStaticHold,Weighted90 Degree Static Hold,pending,pending
+722,Plank,Bear Crawl,bearCrawl,Bear Crawl,pending,pending
+723,Plank,Weighted Bear Crawl,weightedBearCrawl,W. Bear Crawl,pending,pending
+724,Plank,Cross Body Mountain Climber,crossBodyMountainClimber,Cross Body Mountain Climber,pending,pending
+725,Plank,Weighted Cross Body Mountain Climber,weightedCrossBodyMountainClimber,W. Cross Body Mountain Climber,pending,pending
+726,Plank,Elbow Plank Pike Jacks,elbowPlankPikeJacks,Elbow Plank Pike Jacks,pending,pending
+727,Plank,Weighted Elbow Plank Pike Jacks,weightedElbowPlankPikeJacks,W. Elbow Plank Pike Jacks,pending,pending
+728,Plank,Elevated Feet Plank,elevatedFeetPlank,Elevated Feet Plank,pending,pending
+729,Plank,Weighted Elevated Feet Plank,weightedElevatedFeetPlank,W. Elev. Feet Plank,pending,pending
+730,Plank,Elevator Abs,elevatorAbs,Elevator Abs,pending,pending
+731,Plank,Weighted Elevator Abs,weightedElevatorAbs,W. Elevator Abs,pending,pending
+732,Plank,Extended Plank,extendedPlank,Extended Plank,pending,pending
+733,Plank,Weighted Extended Plank,weightedExtendedPlank,W. Extended Plank,pending,pending
+734,Plank,Full Plank Passe Twist,fullPlankPasseTwist,Full Plank Passe Twist,pending,pending
+735,Plank,Weighted Full Plank Passe Twist,weightedFullPlankPasseTwist,W. Full Plank Passe Twist,pending,pending
+736,Plank,Inching Elbow Plank,inchingElbowPlank,Inching Elbow Plank,pending,pending
+737,Plank,Weighted Inching Elbow Plank,weightedInchingElbowPlank,W. Inching Elbow Plank,pending,pending
+738,Plank,Inchworm To Side Plank,inchwormToSidePlank,Inchworm To Side Plank,pending,pending
+739,Plank,Weighted Inchworm To Side Plank,weightedInchwormToSidePlank,W. Inchworm To Side Plank,pending,pending
+740,Plank,Kneeling Plank,kneelingPlank,Kneeling Plank,pending,pending
+741,Plank,Weighted Kneeling Plank,weightedKneelingPlank,W. Kneeling Plank,pending,pending
+742,Plank,Kneeling Side Plank With Leg Lift,kneelingSidePlankWithLegLift,Kneeling Side Plank w/ Leg Lift,pending,pending
+743,Plank,Weighted Kneeling Side Plank With Leg Lift,weightedKneelingSidePlankWithLegLift,W. Kneeling Side Plank w/ Leg Lift,pending,pending
+744,Plank,Lateral Roll,lateralRoll,Lateral Roll,pending,pending
+745,Plank,Weighted Lateral Roll,weightedLateralRoll,W. Lateral Roll,pending,pending
+746,Plank,Lying Reverse Plank,lyingReversePlank,Lying Reverse Plank,pending,pending
+747,Plank,Weighted Lying Reverse Plank,weightedLyingReversePlank,W. Lying Reverse Plank,pending,pending
+748,Plank,Medicine Ball Mountain Climber,medicineBallMountainClimber,Med Ball Mountain Climber,pending,pending
+749,Plank,Weighted Medicine Ball Mountain Climber,weightedMedicineBallMountainClimber,W. Med Ball Mountain Climber,pending,pending
+750,Plank,Modified Mountain Climber And Extension,modifiedMountainClimberAndExtension,Modified Mountain Climber & Extension,pending,pending
+751,Plank,Weighted Modified Mountain Climber And Extension,weightedModifiedMountainClimberAndExtension,W. Modified Mountain Climber & Extension,pending,pending
+752,Plank,Mountain Climber,mountainClimber,Mountain Climber,pending,pending
+753,Plank,Weighted Mountain Climber,weightedMountainClimber,W. Mountain Climber,pending,pending
+754,Plank,Mountain Climber On Sliding Discs,mountainClimberOnSlidingDiscs,Mountain Climber On Sliding Discs,pending,pending
+755,Plank,Weighted Mountain Climber On Sliding Discs,weightedMountainClimberOnSlidingDiscs,W. Mountain Climber On Sliding Discs,pending,pending
+756,Plank,Mountain Climber With Feet On Bosu Ball,mountainClimberWithFeetOnBosuBall,Mountain Climber w/ Feet On Bosu Ball,pending,pending
+757,Plank,Weighted Mountain Climber With Feet On Bosu Ball,weightedMountainClimberWithFeetOnBosuBall,W. Mountain Climber w/ Feet On Bosu Ball,pending,pending
+758,Plank,Mountain Climber With Hands On Bench,mountainClimberWithHandsOnBench,Mountain Climber w/ Hands On Bench,pending,pending
+759,Plank,Mountain Climber With Hands On Swiss Ball,mountainClimberWithHandsOnSwissBall,Mountain Climber w/ Hands On Swiss,pending,pending
+760,Plank,Weighted Mountain Climber With Hands On Swiss Ball,weightedMountainClimberWithHandsOnSwissBall,W. Mountain Climber w/ Hands On Swiss,pending,pending
+761,Plank,Plank,plank,Plank,pending,pending
+762,Plank,Plank Jacks With Feet On Sliding Discs,plankJacksWithFeetOnSlidingDiscs,Plank Jacks w/ Feet On Sliding Discs,pending,pending
+763,Plank,Weighted Plank Jacks With Feet On Sliding Discs,weightedPlankJacksWithFeetOnSlidingDiscs,W. Plank Jacks w/ Feet On Sliding Discs,pending,pending
+764,Plank,Plank Knee Twist,plankKneeTwist,Plank Knee Twist,pending,pending
+765,Plank,Weighted Plank Knee Twist,weightedPlankKneeTwist,W. Plank Knee Twist,pending,pending
+766,Plank,Plank Pike Jumps,plankPikeJumps,Plank Pike Jumps,pending,pending
+767,Plank,Weighted Plank Pike Jumps,weightedPlankPikeJumps,W. Plank Pike Jumps,pending,pending
+768,Plank,Plank Pikes,plankPikes,Plank Pikes,pending,pending
+769,Plank,Weighted Plank Pikes,weightedPlankPikes,W. Plank Pikes,pending,pending
+770,Plank,Plank To Stand Up,plankToStandUp,Plank To Stand Up,pending,pending
+771,Plank,Weighted Plank To Stand Up,weightedPlankToStandUp,W. Plank To Stand Up,pending,pending
+772,Plank,Plank With Arm Raise,plankWithArmRaise,Plank w/ Arm Raise,pending,pending
+773,Plank,Weighted Plank With Arm Raise,weightedPlankWithArmRaise,W. Plank w/ Arm Raise,pending,pending
+774,Plank,Plank With Knee To Elbow,plankWithKneeToElbow,Plank w/ Knee To Elbow,pending,pending
+775,Plank,Weighted Plank With Knee To Elbow,weightedPlankWithKneeToElbow,W. Plank w/ Knee To Elbow,pending,pending
+776,Plank,Plank With Oblique Crunch,plankWithObliqueCrunch,Plank w/ Oblique Crunch,pending,pending
+777,Plank,Weighted Plank With Oblique Crunch,weightedPlankWithObliqueCrunch,W. Plank w/ Oblique Crunch,pending,pending
+778,Plank,Plyometric Side Plank,plyometricSidePlank,Plyometric Side Plank,pending,pending
+779,Plank,Weighted Plyometric Side Plank,weightedPlyometricSidePlank,W. Plyometric Side Plank,pending,pending
+780,Plank,Rolling Side Plank,rollingSidePlank,Rolling Side Plank,pending,pending
+781,Plank,Weighted Rolling Side Plank,weightedRollingSidePlank,W. Rolling Side Plank,pending,pending
+782,Plank,Side Kick Plank,sideKickPlank,Side Kick Plank,pending,pending
+783,Plank,Weighted Side Kick Plank,weightedSideKickPlank,W. Side Kick Plank,pending,pending
+784,Plank,Side Plank,sidePlank,Side Plank,pending,pending
+785,Plank,Weighted Side Plank,weightedSidePlank,W. Side Plank,pending,pending
+786,Plank,Side Plank And Row,sidePlankAndRow,Side Plank And Row,pending,pending
+787,Plank,Weighted Side Plank And Row,weightedSidePlankAndRow,W. Side Plank And Row,pending,pending
+788,Plank,Side Plank Lift,sidePlankLift,Side Plank Lift,pending,pending
+789,Plank,Weighted Side Plank Lift,weightedSidePlankLift,W. Side Plank Lift,pending,pending
+790,Plank,Side Plank With Elbow On Bosu Ball,sidePlankWithElbowOnBosuBall,Side Plank w/ Elbow On Bosu Ball,pending,pending
+791,Plank,Weighted Side Plank With Elbow On Bosu Ball,weightedSidePlankWithElbowOnBosuBall,W. Side Plank w/ Elbow On Bosu Ball,pending,pending
+792,Plank,Side Plank With Feet On Bench,sidePlankWithFeetOnBench,Side Plank w/ Feet On Bench,pending,pending
+793,Plank,Weighted Side Plank With Feet On Bench,weightedSidePlankWithFeetOnBench,W. Side Plank w/ Feet On Bench,pending,pending
+794,Plank,Side Plank With Knee Circle,sidePlankWithKneeCircle,Side Plank w/ Knee Circle,pending,pending
+795,Plank,Weighted Side Plank With Knee Circle,weightedSidePlankWithKneeCircle,W. Side Plank w/ Knee Circle,pending,pending
+796,Plank,Side Plank With Knee Tuck,sidePlankWithKneeTuck,Side Plank w/ Knee Tuck,pending,pending
+797,Plank,Weighted Side Plank With Knee Tuck,weightedSidePlankWithKneeTuck,W. Side Plank w/ Knee Tuck,pending,pending
+798,Plank,Side Plank With Leg Lift,sidePlankWithLegLift,Side Plank w/ Leg Lift,pending,pending
+799,Plank,Weighted Side Plank With Leg Lift,weightedSidePlankWithLegLift,W. Side Plank w/ Leg Lift,pending,pending
+800,Plank,Side Plank With Reach Under,sidePlankWithReachUnder,Side Plank w/ Reach Under,pending,pending
+801,Plank,Weighted Side Plank With Reach Under,weightedSidePlankWithReachUnder,W. Side Plank w/ Reach Under,pending,pending
+802,Plank,Single Leg Elevated Feet Plank,singleLegElevatedFeetPlank,1-Leg Elev. Feet Plank,pending,pending
+803,Plank,Weighted Single Leg Elevated Feet Plank,weightedSingleLegElevatedFeetPlank,W. 1-Leg Elev. Feet Plank,pending,pending
+804,Plank,Single Leg Flex And Extend,singleLegFlexAndExtend,1-Leg Flex & Extend,pending,pending
+805,Plank,Weighted Single Leg Flex And Extend,weightedSingleLegFlexAndExtend,W. 1-Leg Flex & Extend,pending,pending
+806,Plank,Single Leg Side Plank,singleLegSidePlank,1-Leg Side Plank,pending,pending
+807,Plank,Weighted Single Leg Side Plank,weightedSingleLegSidePlank,W. 1-Leg Side Plank,pending,pending
+808,Plank,Spiderman Plank,spidermanPlank,Spiderman Plank,pending,pending
+809,Plank,Weighted Spiderman Plank,weightedSpidermanPlank,W. Spiderman Plank,pending,pending
+810,Plank,Straight Arm Plank,straightArmPlank,Straight Arm Plank,pending,pending
+811,Plank,Weighted Straight Arm Plank,weightedStraightArmPlank,W. Str. Arm Plank,pending,pending
+812,Plank,Straight Arm Plank With Shoulder Touch,straightArmPlankWithShoulderTouch,Str. Arm Plank w/ Shoulder Touch,pending,pending
+813,Plank,Weighted Straight Arm Plank With Shoulder Touch,weightedStraightArmPlankWithShoulderTouch,W. Str. Arm Plank w/ Shoulder Touch,pending,pending
+814,Plank,Swiss Ball Plank,swissBallPlank,Swiss Ball Plank,pending,pending
+815,Plank,Weighted Swiss Ball Plank,weightedSwissBallPlank,W. Swiss Ball Plank,pending,pending
+816,Plank,Swiss Ball Plank Leg Lift,swissBallPlankLegLift,Swiss Plank Leg Lift,pending,pending
+817,Plank,Weighted Swiss Ball Plank Leg Lift,weightedSwissBallPlankLegLift,W. Swiss Plank Leg Lift,pending,pending
+818,Plank,Swiss Ball Plank Leg Lift And Hold,swissBallPlankLegLiftAndHold,Swiss Plank Leg Lift & Hold,pending,pending
+819,Plank,Swiss Ball Plank With Feet On Bench,swissBallPlankWithFeetOnBench,Swiss Plank w/ Feet On Bench,pending,pending
+820,Plank,Weighted Swiss Ball Plank With Feet On Bench,weightedSwissBallPlankWithFeetOnBench,W. Swiss Plank w/ Feet On Bench,pending,pending
+821,Plank,Swiss Ball Prone Jackknife,swissBallProneJackknife,Swiss Prone Jackknife,pending,pending
+822,Plank,Weighted Swiss Ball Prone Jackknife,weightedSwissBallProneJackknife,W. Swiss Prone Jackknife,pending,pending
+823,Plank,Swiss Ball Side Plank,swissBallSidePlank,Swiss Side Plank,pending,pending
+824,Plank,Weighted Swiss Ball Side Plank,weightedSwissBallSidePlank,W. Swiss Side Plank,pending,pending
+825,Plank,Three Way Plank,threeWayPlank,Three Way Plank,pending,pending
+826,Plank,Weighted Three Way Plank,weightedThreeWayPlank,W. Three Way Plank,pending,pending
+827,Plank,Towel Plank And Knee In,towelPlankAndKneeIn,Towel Plank & Knee In,pending,pending
+828,Plank,Weighted Towel Plank And Knee In,weightedTowelPlankAndKneeIn,W. Towel Plank & Knee In,pending,pending
+829,Plank,T Stabilization,tStabilization,T Stabilization,pending,pending
+830,Plank,Weighted T Stabilization,weightedTStabilization,W. T Stabilization,pending,pending
+831,Plank,Turkish Get Up To Side Plank,turkishGetUpToSidePlank,Turkish Get Up To Side Plank,pending,pending
+832,Plank,Weighted Turkish Get Up To Side Plank,weightedTurkishGetUpToSidePlank,W. Turkish Get Up To Side Plank,pending,pending
+833,Plank,Two Point Plank,twoPointPlank,Two Point Plank,pending,pending
+834,Plank,Weighted Two Point Plank,weightedTwoPointPlank,W. Two Point Plank,pending,pending
+835,Plank,Weighted Plank,weightedPlank,Weighted Plank,pending,pending
+836,Plank,Wide Stance Plank With Diagonal Arm Lift,wideStancePlankWithDiagonalArmLift,Wide Stance Plank w/ Diagonal Arm Lift,pending,pending
+837,Plank,Weighted Wide Stance Plank With Diagonal Arm Lift,weightedWideStancePlankWithDiagonalArmLift,W. Wide Stance Plank w/ Diagonal Arm Lift,pending,pending
+838,Plank,Wide Stance Plank With Diagonal Leg Lift,wideStancePlankWithDiagonalLegLift,Wide Stance Plank w/ Diagonal Leg Lift,pending,pending
+839,Plank,Weighted Wide Stance Plank With Diagonal Leg Lift,weightedWideStancePlankWithDiagonalLegLift,W. Wide Stance Plank w/ Diagonal Leg Lift,pending,pending
+840,Plank,Wide Stance Plank With Leg Lift,wideStancePlankWithLegLift,Wide Stance Plank w/ Leg Lift,pending,pending
+841,Plank,Weighted Wide Stance Plank With Leg Lift,weightedWideStancePlankWithLegLift,W. Wide Stance Plank w/ Leg Lift,pending,pending
+842,Plank,Wide Stance Plank With Opposite Arm And Leg Lift,wideStancePlankWithOppositeArmAndLegLift,Wide Stance Plank w/ Opposite Arm & Leg Lift,pending,pending
+843,Plank,Weighted Mountain Climber With Hands On Bench,weightedMountainClimberWithHandsOnBench,W. Mountain Climber w/ Hands On Bench,pending,pending
+844,Plank,Weighted Swiss Ball Plank Leg Lift And Hold,weightedSwissBallPlankLegLiftAndHold,W. Swiss Plank Leg Lift & Hold,pending,pending
+845,Plank,Weighted Wide Stance Plank With Opposite Arm And Leg Lift,weightedWideStancePlankWithOppositeArmAndLegLift,W. Wide Stance Plank w/ Opposite Arm & Leg Lift,pending,pending
+846,Plank,Plank With Feet On Swiss Ball,plankWithFeetOnSwissBall,Plank w/ Feet On Swiss,pending,pending
+847,Plank,Side Plank To Plank With Reach Under,sidePlankToPlankWithReachUnder,Side Plank To Plank w/ Reach Under,pending,pending
+848,Plank,Bridge With Glute Lower Lift,bridgeWithGluteLowerLift,Bridge w/ Glute Lower Lift,pending,pending
+849,Plank,Bridge One Leg Bridge,bridgeOneLegBridge,Bridge One Leg Bridge,pending,pending
+850,Plank,Plank With Arm Variations,plankWithArmVariations,Plank w/ Arm Variations,pending,pending
+851,Plank,Plank With Leg Lift,plankWithLegLift,Plank With Leg Lift,pending,pending
+852,Plank,Reverse Plank With Leg Pull,reversePlankWithLegPull,Reverse Plank w/ Leg Pull,pending,pending
+853,Plank,Ring Plank Sprawls,ringPlankSprawls,Ring Plank Sprawls,pending,pending
+854,Plyo,Alternating Jump Lunge,alternatingJumpLunge,Alt Jump Lunge,pending,pending
+855,Plyo,Weighted Alternating Jump Lunge,weightedAlternatingJumpLunge,W. Alt Jump Lunge,pending,pending
+856,Plyo,Barbell Jump Squat,barbellJumpSquat,Barbell Jump Squat,pending,pending
+857,Plyo,Body Weight Jump Squat,bodyWeightJumpSquat,BW Jump Squat,pending,pending
+858,Plyo,Weighted Jump Squat,weightedJumpSquat,W. Jump Squat,pending,pending
+859,Plyo,Cross Knee Strike,crossKneeStrike,Cross Knee Strike,pending,pending
+860,Plyo,Weighted Cross Knee Strike,weightedCrossKneeStrike,W. Cross Knee Strike,pending,pending
+861,Plyo,Depth Jump,depthJump,Depth Jump,pending,pending
+862,Plyo,Weighted Depth Jump,weightedDepthJump,W. Depth Jump,pending,pending
+863,Plyo,Dumbbell Jump Squat,dumbbellJumpSquat,DB Jump Squat,pending,pending
+864,Plyo,Dumbbell Split Jump,dumbbellSplitJump,DB Split Jump,pending,pending
+865,Plyo,Front Knee Strike,frontKneeStrike,Front Knee Strike,pending,pending
+866,Plyo,Weighted Front Knee Strike,weightedFrontKneeStrike,W. Front Knee Strike,pending,pending
+867,Plyo,High Box Jump,highBoxJump,High Box Jump,pending,pending
+868,Plyo,Weighted High Box Jump,weightedHighBoxJump,W. High Box Jump,pending,pending
+869,Plyo,Isometric Explosive Body Weight Jump Squat,isometricExplosiveBodyWeightJumpSquat,Isometric Explosive BW Jump Squat,pending,pending
+870,Plyo,Weighted Isometric Explosive Jump Squat,weightedIsometricExplosiveJumpSquat,W. Isometric Explosive Jump Squat,pending,pending
+871,Plyo,Lateral Leap And Hop,lateralLeapAndHop,Lat. Leap And Hop,pending,pending
+872,Plyo,Weighted Lateral Leap And Hop,weightedLateralLeapAndHop,W. Lat. Leap & Hop,pending,pending
+873,Plyo,Lateral Plyo Squats,lateralPlyoSquats,Lateral Plyo Squats,pending,pending
+874,Plyo,Weighted Lateral Plyo Squats,weightedLateralPlyoSquats,W. Lat. Plyo Squats,pending,pending
+875,Plyo,Lateral Slide,lateralSlide,Lateral Slide,pending,pending
+876,Plyo,Weighted Lateral Slide,weightedLateralSlide,W. Lateral Slide,pending,pending
+877,Plyo,Medicine Ball Overhead Throws,medicineBallOverheadThrows,Med Ball OH Throws,pending,pending
+878,Plyo,Medicine Ball Side Throw,medicineBallSideThrow,Med Ball Side Throw,pending,pending
+879,Plyo,Medicine Ball Slam,medicineBallSlam,Medicine Ball Slam,pending,pending
+880,Plyo,Side To Side Medicine Ball Throws,sideToSideMedicineBallThrows,Side To Side Med Ball Throws,pending,pending
+881,Plyo,Side To Side Shuffle Jump,sideToSideShuffleJump,Side To Side Shuffle Jump,pending,pending
+882,Plyo,Weighted Side To Side Shuffle Jump,weightedSideToSideShuffleJump,W. Side To Side Shuffle Jump,pending,pending
+883,Plyo,Squat Jump Onto Box,squatJumpOntoBox,Squat Jump Onto Box,pending,pending
+884,Plyo,Weighted Squat Jump Onto Box,weightedSquatJumpOntoBox,W. Squat Jump Onto Box,pending,pending
+885,Plyo,Squat Jumps In And Out,squatJumpsInAndOut,Squat Jumps In & Out,pending,pending
+886,Plyo,Weighted Squat Jumps In And Out,weightedSquatJumpsInAndOut,W. Squat Jumps In & Out,pending,pending
+887,Plyo,Box Jump,boxJump,Box Jump,pending,pending
+888,Plyo,Box Jump Overs,boxJumpOvers,Box Jump Overs,pending,pending
+889,Plyo,Box Jump Overs Over The Box,boxJumpOversOverTheBox,Box Jump Overs Over The Box,pending,pending
+890,Plyo,Star Jump Squats,starJumpSquats,Star Jump Squats,pending,pending
+891,Plyo,Jump Squat,jumpSquat,Jump Squat,pending,pending
+892,Pull Up,Banded Pull Ups,bandedPullUps,Banded Pull Ups,pending,pending
+893,Pull Up,30 Degree Lat Pulldown,30DegreeLatPulldown,30 Degree Lat Pulldown,pending,pending
+894,Pull Up,Band Assisted Chin Up,bandAssistedChinUp,Band Assisted Chin Up,pending,pending
+895,Pull Up,Close Grip Chin Up,closeGripChinUp,Close Grip Chin Up,pending,pending
+896,Pull Up,Weighted Close Grip Chin Up,weightedCloseGripChinUp,W. Close Grip Chin Up,pending,pending
+897,Pull Up,Close Grip Lat Pulldown,closeGripLatPulldown,Close Grip Lat Pulldown,pending,pending
+898,Pull Up,Crossover Chin Up,crossoverChinUp,Crossover Chin Up,pending,pending
+899,Pull Up,Weighted Crossover Chin Up,weightedCrossoverChinUp,W. Crossover Chin Up,pending,pending
+900,Pull Up,Ez Bar Pullover,ezBarPullover,Ez Bar Pullover,pending,pending
+901,Pull Up,Hanging Hurdle,hangingHurdle,Hanging Hurdle,pending,pending
+902,Pull Up,Weighted Hanging Hurdle,weightedHangingHurdle,W. Hanging Hurdle,pending,pending
+903,Pull Up,Kneeling Lat Pulldown,kneelingLatPulldown,Kneeling Lat Pulldown,pending,pending
+904,Pull Up,Kneeling Underhand Grip Lat Pulldown,kneelingUnderhandGripLatPulldown,Kneeling Underhand Grip Lat Pulldown,pending,pending
+905,Pull Up,Lat Pulldown,latPulldown,Lat Pulldown,pending,pending
+906,Pull Up,Mixed Grip Chin Up,mixedGripChinUp,Mixed Grip Chin Up,pending,pending
+907,Pull Up,Weighted Mixed Grip Chin Up,weightedMixedGripChinUp,W. Mixed Grip Chin Up,pending,pending
+908,Pull Up,Mixed Grip Pull Up,mixedGripPullUp,Mixed Grip Pull Up,pending,pending
+909,Pull Up,Weighted Mixed Grip Pull Up,weightedMixedGripPullUp,W. Mixed Grip Pull Up,pending,pending
+910,Pull Up,Reverse Grip Pulldown,reverseGripPulldown,Reverse Grip Pulldown,pending,pending
+911,Pull Up,Standing Cable Pullover,standingCablePullover,Standing Cable Pullover,pending,pending
+912,Pull Up,Straight Arm Pulldown,straightArmPulldown,Str. Arm Pulldown,pending,pending
+913,Pull Up,Swiss Ball Ez Bar Pullover,swissBallEzBarPullover,Swiss Ez Bar Pullover,pending,pending
+914,Pull Up,Towel Pull Up,towelPullUp,Towel Pull Up,pending,pending
+915,Pull Up,Weighted Towel Pull Up,weightedTowelPullUp,W. Towel Pull Up,pending,pending
+916,Pull Up,Weighted Pull Up,weightedPullUp,Weighted Pull Up,pending,pending
+917,Pull Up,Wide Grip Lat Pulldown,wideGripLatPulldown,Wide Grip Lat Pulldown,pending,pending
+918,Pull Up,Wide Grip Pull Up,wideGripPullUp,Wide Grip Pull Up,pending,pending
+919,Pull Up,Weighted Wide Grip Pull Up,weightedWideGripPullUp,W. Wide Grip Pull Up,pending,pending
+920,Pull Up,Burpee Pull Up,burpeePullUp,Burpee Pull Up,pending,pending
+921,Pull Up,Weighted Burpee Pull Up,weightedBurpeePullUp,W. Burpee Pull Up,pending,pending
+922,Pull Up,Jumping Pull Ups,jumpingPullUps,Jumping Pull Ups,pending,pending
+923,Pull Up,Weighted Jumping Pull Ups,weightedJumpingPullUps,W. Jumping Pull Ups,pending,pending
+924,Pull Up,Kipping Pull Up,kippingPullUp,Kipping Pull Up,pending,pending
+925,Pull Up,Weighted Kipping Pull Up,weightedKippingPullUp,W. Kipping Pull Up,pending,pending
+926,Pull Up,L Pull Up,lPullUp,L Pull Up,pending,pending
+927,Pull Up,Weighted L Pull Up,weightedLPullUp,Weighted L Pull Up,pending,pending
+928,Pull Up,Suspended Chin Up,suspendedChinUp,Suspended Chin Up,pending,pending
+929,Pull Up,Weighted Suspended Chin Up,weightedSuspendedChinUp,W. Suspended Chin Up,pending,pending
+930,Pull Up,Pull Up,pullUp,Pull Up,pending,pending
+931,Pull Up,Chin Up,chinUp,Chin Up,pending,pending
+932,Pull Up,Neutral Grip Chin Up,neutralGripChinUp,Neutral Grip Chin Up,pending,pending
+933,Pull Up,Weighted Chin Up,weightedChinUp,Weighted Chin Up,pending,pending
+934,Pull Up,Band Assisted Pull Up,bandAssistedPullUp,Band Assisted Pull Up,pending,pending
+935,Pull Up,Neutral Grip Pull Up,neutralGripPullUp,Neutral Grip Pull Up,pending,pending
+936,Pull Up,Weighted Neutral Grip Chin Up,weightedNeutralGripChinUp,W. Neutral Grip Chin Up,pending,pending
+937,Pull Up,Weighted Neutral Grip Pull Up,weightedNeutralGripPullUp,W. Neutral Grip Pull Up,pending,pending
+938,Push Up,Chest Press With Band,chestPressWithBand,Chest Press w/ Band,pending,pending
+939,Push Up,Alternating Staggered Push Up,alternatingStaggeredPushUp,Alt Stag. Push Up,pending,pending
+940,Push Up,Weighted Alternating Staggered Push Up,weightedAlternatingStaggeredPushUp,W. Alt Stag. Push Up,pending,pending
+941,Push Up,Alternating Hands Medicine Ball Push Up,alternatingHandsMedicineBallPushUp,Alt Hands Med Ball Push Up,pending,pending
+942,Push Up,Weighted Alternating Hands Medicine Ball Push Up,weightedAlternatingHandsMedicineBallPushUp,W. Alt Hands Med Ball Push Up,pending,pending
+943,Push Up,Bosu Ball Push Up,bosuBallPushUp,Bosu Ball Push Up,pending,pending
+944,Push Up,Weighted Bosu Ball Push Up,weightedBosuBallPushUp,W. Bosu Ball Push Up,pending,pending
+945,Push Up,Clapping Push Up,clappingPushUp,Clapping Push Up,pending,pending
+946,Push Up,Weighted Clapping Push Up,weightedClappingPushUp,W. Clapping Push Up,pending,pending
+947,Push Up,Close Grip Medicine Ball Push Up,closeGripMedicineBallPushUp,Close Grip Med Ball Push Up,pending,pending
+948,Push Up,Weighted Close Grip Medicine Ball Push Up,weightedCloseGripMedicineBallPushUp,W. Close Grip Med Ball Push Up,pending,pending
+949,Push Up,Close Hands Push Up,closeHandsPushUp,Close Hands Push Up,pending,pending
+950,Push Up,Weighted Close Hands Push Up,weightedCloseHandsPushUp,W. Close Hands Push Up,pending,pending
+951,Push Up,Decline Push Up,declinePushUp,Decline Push Up,pending,pending
+952,Push Up,Weighted Decline Push Up,weightedDeclinePushUp,W. Decline Push Up,pending,pending
+953,Push Up,Diamond Push Up,diamondPushUp,Diamond Push Up,pending,pending
+954,Push Up,Weighted Diamond Push Up,weightedDiamondPushUp,W. Diamond Push Up,pending,pending
+955,Push Up,Explosive Crossover Push Up,explosiveCrossoverPushUp,Explosive Crossover Push Up,pending,pending
+956,Push Up,Weighted Explosive Crossover Push Up,weightedExplosiveCrossoverPushUp,W. Explosive Crossover Push Up,pending,pending
+957,Push Up,Explosive Push Up,explosivePushUp,Explosive Push Up,pending,pending
+958,Push Up,Weighted Explosive Push Up,weightedExplosivePushUp,W. Explosive Push Up,pending,pending
+959,Push Up,Feet Elevated Side To Side Push Up,feetElevatedSideToSidePushUp,Feet Elev. Side To Side Push Up,pending,pending
+960,Push Up,Weighted Feet Elevated Side To Side Push Up,weightedFeetElevatedSideToSidePushUp,W. Feet Elev. Side To Side Push Up,pending,pending
+961,Push Up,Hand Release Push Up,handReleasePushUp,Hand Release Push Up,pending,pending
+962,Push Up,Weighted Hand Release Push Up,weightedHandReleasePushUp,W. Hand Release Push Up,pending,pending
+963,Push Up,Handstand Push Up,handstandPushUp,Handstand Push Up,pending,pending
+964,Push Up,Weighted Handstand Push Up,weightedHandstandPushUp,W. Handstand Push Up,pending,pending
+965,Push Up,Incline Push Up,inclinePushUp,Incline Push Up,pending,pending
+966,Push Up,Weighted Incline Push Up,weightedInclinePushUp,W. Incline Push Up,pending,pending
+967,Push Up,Isometric Explosive Push Up,isometricExplosivePushUp,Isometric Explosive Push Up,pending,pending
+968,Push Up,Weighted Isometric Explosive Push Up,weightedIsometricExplosivePushUp,W. Isometric Explosive Push Up,pending,pending
+969,Push Up,Judo Push Up,judoPushUp,Judo Push Up,pending,pending
+970,Push Up,Weighted Judo Push Up,weightedJudoPushUp,W. Judo Push Up,pending,pending
+971,Push Up,Kneeling Push Up,kneelingPushUp,Kneeling Push Up,pending,pending
+972,Push Up,Weighted Kneeling Push Up,weightedKneelingPushUp,W. Kneeling Push Up,pending,pending
+973,Push Up,Medicine Ball Chest Pass,medicineBallChestPass,Med Ball Chest Pass,pending,pending
+974,Push Up,Medicine Ball Push Up,medicineBallPushUp,Med Ball Push Up,pending,pending
+975,Push Up,Weighted Medicine Ball Push Up,weightedMedicineBallPushUp,W. Med Ball Push Up,pending,pending
+976,Push Up,One Arm Push Up,oneArmPushUp,One Arm Push Up,pending,pending
+977,Push Up,Weighted One Arm Push Up,weightedOneArmPushUp,W. One Arm Push Up,pending,pending
+978,Push Up,Weighted Push Up,weightedPushUp,Weighted Push Up,pending,pending
+979,Push Up,Push Up And Row,pushUpAndRow,Push Up And Row,pending,pending
+980,Push Up,Weighted Push Up And Row,weightedPushUpAndRow,W. Push Up & Row,pending,pending
+981,Push Up,Push Up Plus,pushUpPlus,Push Up Plus,pending,pending
+982,Push Up,Weighted Push Up Plus,weightedPushUpPlus,W. Push Up Plus,pending,pending
+983,Push Up,Push Up With Feet On Swiss Ball,pushUpWithFeetOnSwissBall,Push Up w/ Feet On Swiss,pending,pending
+984,Push Up,Weighted Push Up With Feet On Swiss Ball,weightedPushUpWithFeetOnSwissBall,W. Push Up w/ Feet On Swiss,pending,pending
+985,Push Up,Push Up With One Hand On Medicine Ball,pushUpWithOneHandOnMedicineBall,Push Up w/ One Hand On Med Ball,pending,pending
+986,Push Up,Weighted Push Up With One Hand On Medicine Ball,weightedPushUpWithOneHandOnMedicineBall,W. Push Up w/ One Hand On Med Ball,pending,pending
+987,Push Up,Shoulder Push Up,shoulderPushUp,Shoulder Push Up,pending,pending
+988,Push Up,Weighted Shoulder Push Up,weightedShoulderPushUp,W. Shoulder Push Up,pending,pending
+989,Push Up,Single Arm Medicine Ball Push Up,singleArmMedicineBallPushUp,1-Arm Med Ball Push Up,pending,pending
+990,Push Up,Weighted Single Arm Medicine Ball Push Up,weightedSingleArmMedicineBallPushUp,W. 1-Arm Med Ball Push Up,pending,pending
+991,Push Up,Spiderman Push Up,spidermanPushUp,Spiderman Push Up,pending,pending
+992,Push Up,Weighted Spiderman Push Up,weightedSpidermanPushUp,W. Spiderman Push Up,pending,pending
+993,Push Up,Stacked Feet Push Up,stackedFeetPushUp,Stacked Feet Push Up,pending,pending
+994,Push Up,Weighted Stacked Feet Push Up,weightedStackedFeetPushUp,W. Stacked Feet Push Up,pending,pending
+995,Push Up,Staggered Hands Push Up,staggeredHandsPushUp,Stag. Hands Push Up,pending,pending
+996,Push Up,Weighted Staggered Hands Push Up,weightedStaggeredHandsPushUp,W. Stag. Hands Push Up,pending,pending
+997,Push Up,Suspended Push Up,suspendedPushUp,Suspended Push Up,pending,pending
+998,Push Up,Weighted Suspended Push Up,weightedSuspendedPushUp,W. Suspended Push Up,pending,pending
+999,Push Up,Swiss Ball Push Up,swissBallPushUp,Swiss Ball Push Up,pending,pending
+1000,Push Up,Weighted Swiss Ball Push Up,weightedSwissBallPushUp,W. Swiss Push Up,pending,pending
+1001,Push Up,Swiss Ball Push Up Plus,swissBallPushUpPlus,Swiss Push Up Plus,pending,pending
+1002,Push Up,Weighted Swiss Ball Push Up Plus,weightedSwissBallPushUpPlus,W. Swiss Push Up Plus,pending,pending
+1003,Push Up,T Push Up,tPushUp,T Push Up,pending,pending
+1004,Push Up,Weighted T Push Up,weightedTPushUp,W. T Push Up,pending,pending
+1005,Push Up,Triple Stop Push Up,tripleStopPushUp,Triple Stop Push Up,pending,pending
+1006,Push Up,Weighted Triple Stop Push Up,weightedTripleStopPushUp,W. Triple Stop Push Up,pending,pending
+1007,Push Up,Wide Hands Push Up,wideHandsPushUp,Wide Hands Push Up,pending,pending
+1008,Push Up,Weighted Wide Hands Push Up,weightedWideHandsPushUp,W. Wide Hands Push Up,pending,pending
+1009,Push Up,Parallette Handstand Push Up,paralletteHandstandPushUp,Parallette Handstand Push Up,pending,pending
+1010,Push Up,Weighted Parallette Handstand Push Up,weightedParalletteHandstandPushUp,W. Parallette Handstand Push Up,pending,pending
+1011,Push Up,Ring Handstand Push Up,ringHandstandPushUp,Ring Handstand Push Up,pending,pending
+1012,Push Up,Weighted Ring Handstand Push Up,weightedRingHandstandPushUp,W. Ring Handstand Push Up,pending,pending
+1013,Push Up,Ring Push Up,ringPushUp,Ring Push Up,pending,pending
+1014,Push Up,Weighted Ring Push Up,weightedRingPushUp,W. Ring Push Up,pending,pending
+1015,Push Up,Push Up,pushUp,Push Up,pending,pending
+1016,Push Up,Pilates Pushup,pilatesPushup,Pilates Pushup,pending,pending
+1017,Push Up,Dynamic Push Up,dynamicPushUp,Dynamic Push Up,pending,pending
+1018,Push Up,Kipping Handstand Push Up,kippingHandstandPushUp,Kipping Handstand Push Up,pending,pending
+1019,Push Up,Shoulder Tapping Push Up,shoulderTappingPushUp,Shoulder Tapping Push Up,pending,pending
+1020,Push Up,Biceps Push Up,bicepsPushUp,Biceps Push Up,pending,pending
+1021,Push Up,Hindu Push Up,hinduPushUp,Hindu Push Up,pending,pending
+1022,Push Up,Pike Push Up,pikePushUp,Pike Push Up,pending,pending
+1023,Push Up,Wide Grip Push Up,wideGripPushUp,Wide Grip Push Up,pending,pending
+1024,Push Up,Weighted Biceps Push Up,weightedBicepsPushUp,W. Biceps Push Up,pending,pending
+1025,Push Up,Weighted Hindu Push Up,weightedHinduPushUp,W. Hindu Push Up,pending,pending
+1026,Push Up,Weighted Pike Push Up,weightedPikePushUp,W. Pike Push Up,pending,pending
+1027,Push Up,Kipping Parallette Handstand Push Up,kippingParalletteHandstandPushUp,Kipping Parallette Handstand Push Up,pending,pending
+1028,Push Up,Wall Push Up,wallPushUp,Wall Push Up,pending,pending
+1029,Row,Barbell Straight Leg Deadlift To Row,barbellStraightLegDeadliftToRow,BB Str. Leg Deadlift To Row,pending,pending
+1030,Row,Cable Row Standing,cableRowStanding,Cable Row Standing,pending,pending
+1031,Row,Dumbbell Row,dumbbellRow,Dumbbell Row,pending,pending
+1032,Row,Elevated Feet Inverted Row,elevatedFeetInvertedRow,Elev. Feet Inverted Row,pending,pending
+1033,Row,Weighted Elevated Feet Inverted Row,weightedElevatedFeetInvertedRow,W. Elev. Feet Inverted Row,pending,pending
+1034,Row,Face Pull,facePull,Face Pull,pending,pending
+1035,Row,Face Pull With External Rotation,facePullWithExternalRotation,Face Pull w/ External Rot.,pending,pending
+1036,Row,Inverted Row With Feet On Swiss Ball,invertedRowWithFeetOnSwissBall,Inverted Row w/ Feet On Swiss,pending,pending
+1037,Row,Weighted Inverted Row With Feet On Swiss Ball,weightedInvertedRowWithFeetOnSwissBall,W. Inverted Row w/ Feet On Swiss,pending,pending
+1038,Row,Kettlebell Row,kettlebellRow,Kettlebell Row,pending,pending
+1039,Row,Modified Inverted Row,modifiedInvertedRow,Modified Inverted Row,pending,pending
+1040,Row,Weighted Modified Inverted Row,weightedModifiedInvertedRow,W. Modified Inverted Row,pending,pending
+1041,Row,Neutral Grip Alternating Dumbbell Row,neutralGripAlternatingDumbbellRow,Neutral Grip Alt DB Row,pending,pending
+1042,Row,One Arm Bent Over Row,oneArmBentOverRow,One Arm Bent Over Row,pending,pending
+1043,Row,One Legged Dumbbell Row,oneLeggedDumbbellRow,One Legged DB Row,pending,pending
+1044,Row,Renegade Row,renegadeRow,Renegade Row,pending,pending
+1045,Row,Reverse Grip Barbell Row,reverseGripBarbellRow,Reverse Grip BB Row,pending,pending
+1046,Row,Rope Handle Cable Row,ropeHandleCableRow,Rope Handle Cable Row,pending,pending
+1047,Row,Seated Cable Row,seatedCableRow,Seated Cable Row,pending,pending
+1048,Row,Seated Dumbbell Row,seatedDumbbellRow,Seated DB Row,pending,pending
+1049,Row,Single Arm Cable Row,singleArmCableRow,1-Arm Cable Row,pending,pending
+1050,Row,Single Arm Cable Row And Rotation,singleArmCableRowAndRotation,1-Arm Cable Row & Rot.,pending,pending
+1051,Row,Single Arm Inverted Row,singleArmInvertedRow,1-Arm Inverted Row,pending,pending
+1052,Row,Weighted Single Arm Inverted Row,weightedSingleArmInvertedRow,W. 1-Arm Inverted Row,pending,pending
+1053,Row,Single Arm Neutral Grip Dumbbell Row,singleArmNeutralGripDumbbellRow,1-Arm Neutral Grip DB Row,pending,pending
+1054,Row,Single Arm Neutral Grip Dumbbell Row And Rotation,singleArmNeutralGripDumbbellRowAndRotation,1-Arm Neutral Grip DB Row & Rot.,pending,pending
+1055,Row,Suspended Inverted Row,suspendedInvertedRow,Suspended Inverted Row,pending,pending
+1056,Row,Weighted Suspended Inverted Row,weightedSuspendedInvertedRow,W. Suspended Inverted Row,pending,pending
+1057,Row,T Bar Row,tBarRow,T Bar Row,pending,pending
+1058,Row,Towel Grip Inverted Row,towelGripInvertedRow,Towel Grip Inverted Row,pending,pending
+1059,Row,Weighted Towel Grip Inverted Row,weightedTowelGripInvertedRow,W. Towel Grip Inverted Row,pending,pending
+1060,Row,Underhand Grip Cable Row,underhandGripCableRow,Underhand Grip Cable Row,pending,pending
+1061,Row,V Grip Cable Row,vGripCableRow,V Grip Cable Row,pending,pending
+1062,Row,Wide Grip Seated Cable Row,wideGripSeatedCableRow,Wide Grip Seated Cable Row,pending,pending
+1063,Row,Alternating Dumbbell Row,alternatingDumbbellRow,Alternating DB Row,pending,pending
+1064,Row,Inverted Row,invertedRow,Inverted Row,pending,pending
+1065,Row,Row,row,Row,pending,pending
+1066,Row,Weighted Row,weightedRow,Weighted Row,pending,pending
+1067,Row,Indoor Row,indoorRow,Indoor Row,pending,pending
+1068,Row,Banded Face Pulls,bandedFacePulls,Banded Face Pulls,pending,pending
+1069,Row,Chest Supported Dumbbell Row,chestSupportedDumbbellRow,Chest Supported DB Row,pending,pending
+1070,Row,Decline Ring Row,declineRingRow,Decline Ring Row,pending,pending
+1071,Row,Elevated Ring Row,elevatedRingRow,Elevated Ring Row,pending,pending
+1072,Row,Rdl Bent Over Row With Barbell Dumbbell,rdlBentOverRowWithBarbellDumbbell,Rdl Bent Over Row w/ BB DB,pending,pending
+1073,Row,Ring Row,ringRow,Ring Row,pending,pending
+1074,Row,Barbell Row,barbellRow,Barbell Row,pending,pending
+1075,Row,Bent Over Row With Barbell,bentOverRowWithBarbell,Bent Over Row w/ BB,pending,pending
+1076,Row,Bent Over Row With Dumbell,bentOverRowWithDumbell,Bent Over Row w/ Dumbell,pending,pending
+1077,Row,Seated Underhand Grip Cable Row,seatedUnderhandGripCableRow,Seated Underhand Grip Cable Row,pending,pending
+1078,Row,Trx Inverted Row,trxInvertedRow,Trx Inverted Row,pending,pending
+1079,Row,Weighted Inverted Row,weightedInvertedRow,W. Inverted Row,pending,pending
+1080,Row,Weighted Trx Inverted Row,weightedTrxInvertedRow,W. Trx Inverted Row,pending,pending
+1081,Row,Dumbbell Row Wheelchair,dumbbellRowWheelchair,DB Row Wheelchair,pending,pending
+1082,Shoulder Press,Alternating Dumbbell Shoulder Press,alternatingDumbbellShoulderPress,Alt DB Shoulder Press,pending,pending
+1083,Shoulder Press,Arnold Press,arnoldPress,Arnold Press,pending,pending
+1084,Shoulder Press,Barbell Front Squat To Push Press,barbellFrontSquatToPushPress,BB Front Squat To Push Press,pending,pending
+1085,Shoulder Press,Barbell Push Press,barbellPushPress,Barbell Push Press,pending,pending
+1086,Shoulder Press,Barbell Shoulder Press,barbellShoulderPress,BB Shoulder Press,pending,pending
+1087,Shoulder Press,Dead Curl Press,deadCurlPress,Dead Curl Press,pending,pending
+1088,Shoulder Press,Dumbbell Alternating Shoulder Press And Twist,dumbbellAlternatingShoulderPressAndTwist,DB Alt Shoulder Press & Twist,pending,pending
+1089,Shoulder Press,Dumbbell Hammer Curl To Lunge To Press,dumbbellHammerCurlToLungeToPress,DB Hammer Curl To Lunge To Press,pending,pending
+1090,Shoulder Press,Dumbbell Push Press,dumbbellPushPress,DB Push Press,pending,pending
+1091,Shoulder Press,Floor Inverted Shoulder Press,floorInvertedShoulderPress,Floor Inverted Shoulder Press,pending,pending
+1092,Shoulder Press,Weighted Floor Inverted Shoulder Press,weightedFloorInvertedShoulderPress,W. Floor Inverted Shoulder Press,pending,pending
+1093,Shoulder Press,Inverted Shoulder Press,invertedShoulderPress,Inverted Shoulder Press,pending,pending
+1094,Shoulder Press,Weighted Inverted Shoulder Press,weightedInvertedShoulderPress,W. Inverted Shoulder Press,pending,pending
+1095,Shoulder Press,One Arm Push Press,oneArmPushPress,One Arm Push Press,pending,pending
+1096,Shoulder Press,Overhead Barbell Press,overheadBarbellPress,Overhead BB Press,pending,pending
+1097,Shoulder Press,Overhead Dumbbell Press,overheadDumbbellPress,Overhead DB Press,pending,pending
+1098,Shoulder Press,Seated Barbell Shoulder Press,seatedBarbellShoulderPress,Seated BB Shoulder Press,pending,pending
+1099,Shoulder Press,Seated Dumbbell Shoulder Press,seatedDumbbellShoulderPress,Seated DB Shoulder Press,pending,pending
+1100,Shoulder Press,Single Arm Dumbbell Shoulder Press,singleArmDumbbellShoulderPress,1-Arm DB Shoulder Press,pending,pending
+1101,Shoulder Press,Single Arm Step Up And Press,singleArmStepUpAndPress,1-Arm Step Up & Press,pending,pending
+1102,Shoulder Press,Smith Machine Overhead Press,smithMachineOverheadPress,Smith Machine OH Press,pending,pending
+1103,Shoulder Press,Split Stance Hammer Curl To Press,splitStanceHammerCurlToPress,Split Stance Hammer Curl To Press,pending,pending
+1104,Shoulder Press,Swiss Ball Dumbbell Shoulder Press,swissBallDumbbellShoulderPress,Swiss DB Shoulder Press,pending,pending
+1105,Shoulder Press,Weight Plate Front Raise,weightPlateFrontRaise,Weight Plate Front Raise,pending,pending
+1106,Shoulder Press,Dumbbell Shoulder Press,dumbbellShoulderPress,DB Shoulder Press,pending,pending
+1107,Shoulder Press,Military Press,militaryPress,Military Press,pending,pending
+1108,Shoulder Press,Strict Press,strictPress,Strict Press,pending,pending
+1109,Shoulder Press,Dumbbell Front Raise,dumbbellFrontRaise,DB Front Raise,pending,pending
+1110,Shoulder Press,Dumbbell Curl To Overhead Press Wheelchair,dumbbellCurlToOverheadPressWheelchair,DB Curl To OH Press Wheelchair,pending,pending
+1111,Shoulder Press,Arnold Press Wheelchair,arnoldPressWheelchair,Arnold Press Wheelchair,pending,pending
+1112,Shoulder Press,Overhead Dumbbell Press Wheelchair,overheadDumbbellPressWheelchair,OH DB Press Wheelchair,pending,pending
+1113,Shoulder Stability,90 Degree Cable External Rotation,90DegreeCableExternalRotation,90 Degree Cable External Rot.,pending,pending
+1114,Shoulder Stability,Band External Rotation,bandExternalRotation,Band External Rot.,pending,pending
+1115,Shoulder Stability,Band Internal Rotation,bandInternalRotation,Band Internal Rot.,pending,pending
+1116,Shoulder Stability,Bent Arm Lateral Raise And External Rotation,bentArmLateralRaiseAndExternalRotation,Bent Arm Lat. Raise & External Rot.,pending,pending
+1117,Shoulder Stability,Cable External Rotation,cableExternalRotation,Cable External Rot.,pending,pending
+1118,Shoulder Stability,Dumbbell Face Pull With External Rotation,dumbbellFacePullWithExternalRotation,DB Face Pull w/ External Rot.,pending,pending
+1119,Shoulder Stability,Floor I Raise,floorIRaise,Floor I Raise,pending,pending
+1120,Shoulder Stability,Weighted Floor I Raise,weightedFloorIRaise,W. Floor I Raise,pending,pending
+1121,Shoulder Stability,Floor T Raise,floorTRaise,Floor T Raise,pending,pending
+1122,Shoulder Stability,Weighted Floor T Raise,weightedFloorTRaise,W. Floor T Raise,pending,pending
+1123,Shoulder Stability,Floor Y Raise,floorYRaise,Floor Y Raise,pending,pending
+1124,Shoulder Stability,Weighted Floor Y Raise,weightedFloorYRaise,W. Floor Y Raise,pending,pending
+1125,Shoulder Stability,Incline I Raise,inclineIRaise,Incline I Raise,pending,pending
+1126,Shoulder Stability,Weighted Incline I Raise,weightedInclineIRaise,W. Incline I Raise,pending,pending
+1127,Shoulder Stability,Incline L Raise,inclineLRaise,Incline L Raise,pending,pending
+1128,Shoulder Stability,Weighted Incline L Raise,weightedInclineLRaise,W. Incline L Raise,pending,pending
+1129,Shoulder Stability,Incline T Raise,inclineTRaise,Incline T Raise,pending,pending
+1130,Shoulder Stability,Weighted Incline T Raise,weightedInclineTRaise,W. Incline T Raise,pending,pending
+1131,Shoulder Stability,Incline W Raise,inclineWRaise,Incline W Raise,pending,pending
+1132,Shoulder Stability,Weighted Incline W Raise,weightedInclineWRaise,W. Incline W Raise,pending,pending
+1133,Shoulder Stability,Incline Y Raise,inclineYRaise,Incline Y Raise,pending,pending
+1134,Shoulder Stability,Weighted Incline Y Raise,weightedInclineYRaise,W. Incline Y Raise,pending,pending
+1135,Shoulder Stability,Lying External Rotation,lyingExternalRotation,Lying External Rot.,pending,pending
+1136,Shoulder Stability,Seated Dumbbell External Rotation,seatedDumbbellExternalRotation,Seated DB External Rot.,pending,pending
+1137,Shoulder Stability,Standing L Raise,standingLRaise,Standing L Raise,pending,pending
+1138,Shoulder Stability,Swiss Ball I Raise,swissBallIRaise,Swiss Ball I Raise,pending,pending
+1139,Shoulder Stability,Weighted Swiss Ball I Raise,weightedSwissBallIRaise,W. Swiss Ball I Raise,pending,pending
+1140,Shoulder Stability,Swiss Ball T Raise,swissBallTRaise,Swiss Ball T Raise,pending,pending
+1141,Shoulder Stability,Weighted Swiss Ball T Raise,weightedSwissBallTRaise,W. Swiss T Raise,pending,pending
+1142,Shoulder Stability,Swiss Ball W Raise,swissBallWRaise,Swiss Ball W Raise,pending,pending
+1143,Shoulder Stability,Weighted Swiss Ball W Raise,weightedSwissBallWRaise,W. Swiss W Raise,pending,pending
+1144,Shoulder Stability,Swiss Ball Y Raise,swissBallYRaise,Swiss Ball Y Raise,pending,pending
+1145,Shoulder Stability,Weighted Swiss Ball Y Raise,weightedSwissBallYRaise,W. Swiss Y Raise,pending,pending
+1146,Shoulder Stability,Cable Internal Rotation,cableInternalRotation,Cable Internal Rot.,pending,pending
+1147,Shoulder Stability,Lying Internal Rotation,lyingInternalRotation,Lying Internal Rot.,pending,pending
+1148,Shoulder Stability,Seated Dumbbell Internal Rotation,seatedDumbbellInternalRotation,Seated DB Internal Rot.,pending,pending
+1149,Shrug,Barbell Jump Shrug,barbellJumpShrug,Barbell Jump Shrug,pending,pending
+1150,Shrug,Barbell Shrug,barbellShrug,Barbell Shrug,pending,pending
+1151,Shrug,Barbell Upright Row,barbellUprightRow,BB Upright Row,pending,pending
+1152,Shrug,Behind The Back Smith Machine Shrug,behindTheBackSmithMachineShrug,Behind The Back Smith Machine Shrug,pending,pending
+1153,Shrug,Dumbbell Jump Shrug,dumbbellJumpShrug,DB Jump Shrug,pending,pending
+1154,Shrug,Dumbbell Shrug,dumbbellShrug,Dumbbell Shrug,pending,pending
+1155,Shrug,Dumbbell Upright Row,dumbbellUprightRow,DB Upright Row,pending,pending
+1156,Shrug,Incline Dumbbell Shrug,inclineDumbbellShrug,Incline DB Shrug,pending,pending
+1157,Shrug,Overhead Barbell Shrug,overheadBarbellShrug,Overhead BB Shrug,pending,pending
+1158,Shrug,Overhead Dumbbell Shrug,overheadDumbbellShrug,Overhead DB Shrug,pending,pending
+1159,Shrug,Scaption And Shrug,scaptionAndShrug,Scaption And Shrug,pending,pending
+1160,Shrug,Scapular Retraction,scapularRetraction,Scapular Retraction,pending,pending
+1161,Shrug,Serratus Chair Shrug,serratusChairShrug,Serratus Chair Shrug,pending,pending
+1162,Shrug,Weighted Serratus Chair Shrug,weightedSerratusChairShrug,W. Serratus Chair Shrug,pending,pending
+1163,Shrug,Serratus Shrug,serratusShrug,Serratus Shrug,pending,pending
+1164,Shrug,Weighted Serratus Shrug,weightedSerratusShrug,W. Serratus Shrug,pending,pending
+1165,Shrug,Wide Grip Jump Shrug,wideGripJumpShrug,Wide Grip Jump Shrug,pending,pending
+1166,Shrug,Wide Grip Barbell Shrug,wideGripBarbellShrug,Wide Grip BB Shrug,pending,pending
+1167,Shrug,Behind The Back Shrug,behindTheBackShrug,Behind The Back Shrug,pending,pending
+1168,Shrug,Dumbbell Shrug Wheelchair,dumbbellShrugWheelchair,DB Shrug Wheelchair,pending,pending
+1169,Shrug,Shrug Wheelchair,shrugWheelchair,Shrug Wheelchair,pending,pending
+1170,Shrug,Shrug Arm Down Wheelchair,shrugArmDownWheelchair,Shrug Arm Down Wheelchair,pending,pending
+1171,Shrug,Shrug Arm Mid Wheelchair,shrugArmMidWheelchair,Shrug Arm Mid Wheelchair,pending,pending
+1172,Shrug,Shrug Arm Up Wheelchair,shrugArmUpWheelchair,Shrug Arm Up Wheelchair,pending,pending
+1173,Shrug,Upright Row,uprightRow,Upright Row,pending,pending
+1174,Sit Up,Alternating Sit Up,alternatingSitUp,Alternating Sit Up,pending,pending
+1175,Sit Up,Weighted Alternating Sit Up,weightedAlternatingSitUp,W. Alt Sit Up,pending,pending
+1176,Sit Up,Bent Knee V Up,bentKneeVUp,Bent Knee V Up,pending,pending
+1177,Sit Up,Weighted Bent Knee V Up,weightedBentKneeVUp,W. Bent Knee V Up,pending,pending
+1178,Sit Up,Butterfly Sit Up,butterflySitUp,Butterfly Sit Up,pending,pending
+1179,Sit Up,Weighted Butterfly Situp,weightedButterflySitup,W. Butterfly Situp,pending,pending
+1180,Sit Up,Cross Punch Roll Up,crossPunchRollUp,Cross Punch Roll Up,pending,pending
+1181,Sit Up,Weighted Cross Punch Roll Up,weightedCrossPunchRollUp,W. Cross Punch Roll Up,pending,pending
+1182,Sit Up,Crossed Arms Sit Up,crossedArmsSitUp,Crossed Arms Sit Up,pending,pending
+1183,Sit Up,Weighted Crossed Arms Sit Up,weightedCrossedArmsSitUp,W. Crossed Arms Sit Up,pending,pending
+1184,Sit Up,Get Up Sit Up,getUpSitUp,Get Up Sit Up,pending,pending
+1185,Sit Up,Weighted Get Up Sit Up,weightedGetUpSitUp,W. Get Up Sit Up,pending,pending
+1186,Sit Up,Hovering Sit Up,hoveringSitUp,Hovering Sit Up,pending,pending
+1187,Sit Up,Weighted Hovering Sit Up,weightedHoveringSitUp,W. Hovering Sit Up,pending,pending
+1188,Sit Up,Kettlebell Sit Up,kettlebellSitUp,Kettlebell Sit Up,pending,pending
+1189,Sit Up,Medicine Ball Alternating V Up,medicineBallAlternatingVUp,Med Ball Alt V Up,pending,pending
+1190,Sit Up,Medicine Ball Sit Up,medicineBallSitUp,Medicine Ball Sit Up,pending,pending
+1191,Sit Up,Medicine Ball V Up,medicineBallVUp,Medicine Ball V Up,pending,pending
+1192,Sit Up,Modified Sit Up,modifiedSitUp,Modified Sit Up,pending,pending
+1193,Sit Up,Negative Sit Up,negativeSitUp,Negative Sit Up,pending,pending
+1194,Sit Up,One Arm Full Sit Up,oneArmFullSitUp,One Arm Full Sit Up,pending,pending
+1195,Sit Up,Reclining Circle,recliningCircle,Reclining Circle,pending,pending
+1196,Sit Up,Weighted Reclining Circle,weightedRecliningCircle,W. Reclining Circle,pending,pending
+1197,Sit Up,Reverse Curl Up,reverseCurlUp,Reverse Curl Up,pending,pending
+1198,Sit Up,Weighted Reverse Curl Up,weightedReverseCurlUp,W. Reverse Curl Up,pending,pending
+1199,Sit Up,Single Leg Swiss Ball Jackknife,singleLegSwissBallJackknife,1-Leg Swiss Jackknife,pending,pending
+1200,Sit Up,Weighted Single Leg Swiss Ball Jackknife,weightedSingleLegSwissBallJackknife,W. 1-Leg Swiss Jackknife,pending,pending
+1201,Sit Up,The Teaser,theTeaser,The Teaser,pending,pending
+1202,Sit Up,The Teaser Weighted,theTeaserWeighted,The Teaser W.,pending,pending
+1203,Sit Up,Three Part Roll Down,threePartRollDown,Three Part Roll Down,pending,pending
+1204,Sit Up,Weighted Three Part Roll Down,weightedThreePartRollDown,W. Three Part Roll Down,pending,pending
+1205,Sit Up,V Up,vUp,V Up,pending,pending
+1206,Sit Up,Weighted V Up,weightedVUp,Weighted V Up,pending,pending
+1207,Sit Up,Weighted Russian Twist On Swiss Ball,weightedRussianTwistOnSwissBall,W. Russian Twist On Swiss,pending,pending
+1208,Sit Up,Weighted Sit Up,weightedSitUp,Weighted Sit Up,pending,pending
+1209,Sit Up,X Abs,xAbs,X Abs,pending,pending
+1210,Sit Up,Weighted X Abs,weightedXAbs,Weighted X Abs,pending,pending
+1211,Sit Up,Sit Up,sitUp,Sit Up,pending,pending
+1212,Sit Up,Ghd Sit Ups,ghdSitUps,Ghd Sit Ups,pending,pending
+1213,Sit Up,Sit Up Turkish Get Up,sitUpTurkishGetUp,Sit Up Turkish Get Up,pending,pending
+1214,Sit Up,Russian Twist On Swiss Ball,russianTwistOnSwissBall,Russian Twist On Swiss,pending,pending
+1215,Squat,Leg Press,legPress,Leg Press,leg_press,exact
+1216,Squat,Back Squat With Body Bar,backSquatWithBodyBar,Back Squat w/ Body Bar,sq_back_bar,exact
+1217,Squat,Back Squats,backSquats,Back Squats,sq_back_bb,exact
+1218,Squat,Weighted Back Squats,weightedBackSquats,W. Back Squats,sq_back_bb,exact
+1219,Squat,Balancing Squat,balancingSquat,Balancing Squat,sq_heels_bw,approximate
+1220,Squat,Weighted Balancing Squat,weightedBalancingSquat,W. Balancing Squat,sq_heels_bb,approximate
+1221,Squat,Barbell Back Squat,barbellBackSquat,Barbell Back Squat,sq_back_bb,exact
+1222,Squat,Barbell Box Squat,barbellBoxSquat,Barbell Box Squat,box_bb,exact
+1223,Squat,Barbell Front Squat,barbellFrontSquat,Barbell Front Squat,sq_front_bb,exact
+1224,Squat,Barbell Hack Squat,barbellHackSquat,Barbell Hack Squat,sq_hack_bb,exact
+1225,Squat,Barbell Hang Squat Snatch,barbellHangSquatSnatch,BB Hang Squat Snatch,snatch_bb,exact
+1226,Squat,Barbell Lateral Step Up,barbellLateralStepUp,BB Lateral Step Up,step_bb,approximate
+1227,Squat,Barbell Quarter Squat,barbellQuarterSquat,BB Quarter Squat,sq_quarter_bb,exact
+1228,Squat,Barbell Siff Squat,barbellSiffSquat,Barbell Siff Squat,sq_siff_bb,exact
+1229,Squat,Barbell Squat Snatch,barbellSquatSnatch,BB Squat Snatch,snatch_bb,exact
+1230,Squat,Barbell Squat With Heels Raised,barbellSquatWithHeelsRaised,BB Squat w/ Heels Raised,sq_heels_bb,exact
+1231,Squat,Barbell Stepover,barbellStepover,Barbell Stepover,step_bb,approximate
+1232,Squat,Barbell Step Up,barbellStepUp,Barbell Step Up,step_bb,exact
+1233,Squat,Bench Squat With Rotational Chop,benchSquatWithRotationalChop,Bench Squat w/ Rot. Chop,box_chop,approximate
+1234,Squat,Weighted Bench Squat With Rotational Chop,weightedBenchSquatWithRotationalChop,W. Bench Squat w/ Rot. Chop,box_chop_ball,approximate
+1235,Squat,Body Weight Wall Squat,bodyWeightWallSquat,BW Wall Squat,wall_sit,exact
+1236,Squat,Weighted Wall Squat,weightedWallSquat,W. Wall Squat,wall_sit_db,exact
+1237,Squat,Box Step Squat,boxStepSquat,Box Step Squat,step_bw,approximate
+1238,Squat,Weighted Box Step Squat,weightedBoxStepSquat,W. Box Step Squat,step_db,approximate
+1239,Squat,Braced Squat,bracedSquat,Braced Squat,sq_braced,exact
+1240,Squat,Crossed Arm Barbell Front Squat,crossedArmBarbellFrontSquat,Crossed Arm BB Front Squat,sq_front_bb,exact
+1241,Squat,Crossover Dumbbell Step Up,crossoverDumbbellStepUp,Crossover DB Step Up,step_db,approximate
+1242,Squat,Dumbbell Front Squat,dumbbellFrontSquat,DB Front Squat,sq_front_db,exact
+1243,Squat,Dumbbell Split Squat,dumbbellSplitSquat,DB Split Squat,split_db,exact
+1244,Squat,Dumbbell Squat,dumbbellSquat,Dumbbell Squat,sq_db,exact
+1245,Squat,Dumbbell Squat Clean,dumbbellSquatClean,DB Squat Clean,clean_db,exact
+1246,Squat,Dumbbell Stepover,dumbbellStepover,Dumbbell Stepover,step_db,approximate
+1247,Squat,Dumbbell Step Up,dumbbellStepUp,Dumbbell Step Up,step_db,exact
+1248,Squat,Elevated Single Leg Squat,elevatedSingleLegSquat,Elev. 1-Leg Squat,sl_elev,exact
+1249,Squat,Weighted Elevated Single Leg Squat,weightedElevatedSingleLegSquat,W. Elev. 1-Leg Squat,sl_elev_db,exact
+1250,Squat,Figure Four Squats,figureFourSquats,Figure Four Squats,fig4,exact
+1251,Squat,Weighted Figure Four Squats,weightedFigureFourSquats,W. Figure Four Squats,fig4_db,exact
+1252,Squat,Goblet Squat,gobletSquat,Goblet Squat,sq_goblet_db,exact
+1253,Squat,Kettlebell Squat,kettlebellSquat,Kettlebell Squat,sq_goblet_kb,exact
+1254,Squat,Kettlebell Swing Overhead,kettlebellSwingOverhead,KB Swing Overhead,kb_swing_oh,exact
+1255,Squat,Kettlebell Swing With Flip To Squat,kettlebellSwingWithFlipToSquat,KB Swing w/ Flip To Squat,sq_goblet_kb,approximate
+1256,Squat,Lateral Dumbbell Step Up,lateralDumbbellStepUp,Lateral DB Step Up,step_db,approximate
+1257,Squat,One Legged Squat,oneLeggedSquat,One Legged Squat,pistol,exact
+1258,Squat,Overhead Dumbbell Squat,overheadDumbbellSquat,Overhead DB Squat,sq_overhead_db,exact
+1259,Squat,Overhead Squat,overheadSquat,Overhead Squat,sq_overhead_bb,exact
+1260,Squat,Partial Single Leg Squat,partialSingleLegSquat,Partial 1-Leg Squat,sl_partial,exact
+1261,Squat,Weighted Partial Single Leg Squat,weightedPartialSingleLegSquat,W. Partial 1-Leg Squat,sl_partial_db,exact
+1262,Squat,Pistol Squat,pistolSquat,Pistol Squat,pistol,exact
+1263,Squat,Weighted Pistol Squat,weightedPistolSquat,W. Pistol Squat,pistol_kb,exact
+1264,Squat,Plie Slides,plieSlides,Plie Slides,plie_bw,approximate
+1265,Squat,Weighted Plie Slides,weightedPlieSlides,W. Plie Slides,plie_db,approximate
+1266,Squat,Plie Squat,plieSquat,Plie Squat,plie_bw,exact
+1267,Squat,Weighted Plie Squat,weightedPlieSquat,W. Plie Squat,plie_db,exact
+1268,Squat,Prisoner Squat,prisonerSquat,Prisoner Squat,sq_prisoner,exact
+1269,Squat,Weighted Prisoner Squat,weightedPrisonerSquat,W. Prisoner Squat,sq_prisoner_w,exact
+1270,Squat,Single Leg Bench Get Up,singleLegBenchGetUp,1-Leg Bench Get Up,sl_box,exact
+1271,Squat,Weighted Single Leg Bench Get Up,weightedSingleLegBenchGetUp,W. 1-Leg Bench Get Up,sl_box_db,exact
+1272,Squat,Single Leg Bench Squat,singleLegBenchSquat,1-Leg Bench Squat,sl_box,exact
+1273,Squat,Weighted Single Leg Bench Squat,weightedSingleLegBenchSquat,W. 1-Leg Bench Squat,sl_box_db,exact
+1274,Squat,Single Leg Squat On Swiss Ball,singleLegSquatOnSwissBall,1-Leg Squat On Swiss,split_bw,approximate
+1275,Squat,Weighted Single Leg Squat On Swiss Ball,weightedSingleLegSquatOnSwissBall,W. 1-Leg Squat On Swiss,split_db,approximate
+1276,Squat,Squat,squat,Squat,sq_bw,exact
+1277,Squat,Weighted Squat,weightedSquat,Weighted Squat,sq_db,exact
+1278,Squat,Squats With Band,squatsWithBand,Squats With Band,sq_band,exact
+1279,Squat,Staggered Squat,staggeredSquat,Staggered Squat,stag_bw,exact
+1280,Squat,Weighted Staggered Squat,weightedStaggeredSquat,W. Staggered Squat,stag_db,exact
+1281,Squat,Step Up,stepUp,Step Up,step_bw,exact
+1282,Squat,Weighted Step Up,weightedStepUp,Weighted Step Up,step_db,exact
+1283,Squat,Suitcase Squats,suitcaseSquats,Suitcase Squats,sq_suitcase,exact
+1284,Squat,Sumo Squat,sumoSquat,Sumo Squat,sumo_bw,exact
+1285,Squat,Sumo Squat Slide In,sumoSquatSlideIn,Sumo Squat Slide In,sumo_bw,approximate
+1286,Squat,Weighted Sumo Squat Slide In,weightedSumoSquatSlideIn,W. Sumo Squat Slide In,sumo_kb,approximate
+1287,Squat,Sumo Squat To High Pull,sumoSquatToHighPull,Sumo Squat To High Pull,sumo_high_pull,exact
+1288,Squat,Sumo Squat To Stand,sumoSquatToStand,Sumo Squat To Stand,sumo_bw,approximate
+1289,Squat,Weighted Sumo Squat To Stand,weightedSumoSquatToStand,W. Sumo Squat To Stand,sumo_kb,approximate
+1290,Squat,Sumo Squat With Rotation,sumoSquatWithRotation,Sumo Squat w/ Rot.,sumo_bw,approximate
+1291,Squat,Weighted Sumo Squat With Rotation,weightedSumoSquatWithRotation,W. Sumo Squat w/ Rot.,sumo_kb,approximate
+1292,Squat,Swiss Ball Body Weight Wall Squat,swissBallBodyWeightWallSquat,Swiss BW Wall Squat,wall_swiss,exact
+1293,Squat,Weighted Swiss Ball Wall Squat,weightedSwissBallWallSquat,W. Swiss Wall Squat,wall_swiss_db,exact
+1294,Squat,Thrusters,thrusters,Thrusters,thruster_bb,exact
+1295,Squat,Uneven Squat,unevenSquat,Uneven Squat,stag_bw,approximate
+1296,Squat,Weighted Uneven Squat,weightedUnevenSquat,W. Uneven Squat,stag_db,approximate
+1297,Squat,Waist Slimming Squat,waistSlimmingSquat,Waist Slimming Squat,sq_bw,approximate
+1298,Squat,Wall Ball,wallBall,Wall Ball,wall_ball,exact
+1299,Squat,Wide Stance Barbell Squat,wideStanceBarbellSquat,Wide Stance BB Squat,sumo_bb,exact
+1300,Squat,Wide Stance Goblet Squat,wideStanceGobletSquat,Wide Stance Goblet Squat,sumo_goblet,exact
+1301,Squat,Zercher Squat,zercherSquat,Zercher Squat,sq_zercher,exact
+1302,Squat,Kbs Overhead,kbsOverhead,Kbs Overhead,kb_swing_oh,exact
+1303,Squat,Squat And Side Kick,squatAndSideKick,Squat And Side Kick,sq_bw,approximate
+1304,Squat,Squat Jumps In N Out,squatJumpsInNOut,Squat Jumps In N Out,jump_sq,approximate
+1305,Squat,Pilates Plie Squats Parallel Turned Out Flat And Heels,pilatesPlieSquatsParallelTurnedOutFlatAndHeels,Pilates Plie Squat Parallel Turned Out Flat & Heels,releve,approximate
+1306,Squat,Releve Straight Leg And Knee Bent With One Leg Variation,releveStraightLegAndKneeBentWithOneLegVariation,Releve Str. Leg & Knee Bent w/ One Leg Var.,releve,approximate
+1307,Squat,Alternating Box Dumbbell Step Ups,alternatingBoxDumbbellStepUps,Alt Box DB Step Ups,step_db,exact
+1308,Squat,Dumbbell Overhead Squat Single Arm,dumbbellOverheadSquatSingleArm,DB OH Squat 1-Arm,sq_overhead_db1,exact
+1309,Squat,Dumbbell Squat Snatch,dumbbellSquatSnatch,DB Squat Snatch,snatch_db,exact
+1310,Squat,Medicine Ball Squat,medicineBallSquat,Medicine Ball Squat,sq_ball,exact
+1311,Squat,Wall Ball Squat And Press,wallBallSquatAndPress,Wall Ball Squat & Press,wall_ball,exact
+1312,Squat,Squat American Swing,squatAmericanSwing,Squat American Swing,kb_swing_oh,exact
+1313,Squat,Air Squat,airSquat,Air Squat,sq_bw,exact
+1314,Squat,Dumbbell Thrusters,dumbbellThrusters,Dumbbell Thrusters,thruster_db,exact
+1315,Squat,Overhead Barbell Squat,overheadBarbellSquat,Overhead BB Squat,sq_overhead_bb,exact
+1316,Total Body,Burpee,burpee,Burpee,pending,pending
+1317,Total Body,Weighted Burpee,weightedBurpee,Weighted Burpee,pending,pending
+1318,Total Body,Burpee Box Jump,burpeeBoxJump,Burpee Box Jump,pending,pending
+1319,Total Body,Weighted Burpee Box Jump,weightedBurpeeBoxJump,W. Burpee Box Jump,pending,pending
+1320,Total Body,High Pull Burpee,highPullBurpee,High Pull Burpee,pending,pending
+1321,Total Body,Man Makers,manMakers,Man Makers,pending,pending
+1322,Total Body,One Arm Burpee,oneArmBurpee,One Arm Burpee,pending,pending
+1323,Total Body,Squat Thrusts,squatThrusts,Squat Thrusts,pending,pending
+1324,Total Body,Weighted Squat Thrusts,weightedSquatThrusts,W. Squat Thrusts,pending,pending
+1325,Total Body,Squat Plank Push Up,squatPlankPushUp,Squat Plank Push Up,pending,pending
+1326,Total Body,Weighted Squat Plank Push Up,weightedSquatPlankPushUp,W. Squat Plank Push Up,pending,pending
+1327,Total Body,Standing T Rotation Balance,standingTRotationBalance,Standing T Rot. Balance,pending,pending
+1328,Total Body,Weighted Standing T Rotation Balance,weightedStandingTRotationBalance,W. Standing T Rot. Balance,pending,pending
+1329,Total Body,Barbell Burpee,barbellBurpee,Barbell Burpee,pending,pending
+1330,Total Body,Burpee Box Jump Over Yes Literally Jumping Over The Box,burpeeBoxJumpOverYesLiterallyJumpingOverTheBox,Burpee Box Jump Over Yes Literally Jumping Over The Box,pending,pending
+1331,Total Body,Burpee Box Jump Step Up Over,burpeeBoxJumpStepUpOver,Burpee Box Jump Step Up Over,pending,pending
+1332,Total Body,Lateral Barbell Burpee,lateralBarbellBurpee,Lateral BB Burpee,pending,pending
+1333,Total Body,Total Body Burpee Over Bar,totalBodyBurpeeOverBar,Total Body Burpee Over Bar,pending,pending
+1334,Total Body,Burpee Box Jump Over,burpeeBoxJumpOver,Burpee Box Jump Over,pending,pending
+1335,Total Body,Burpee Wheelchair,burpeeWheelchair,Burpee Wheelchair,pending,pending
+1336,Move,Arch And Curl,archAndCurl,Arch And Curl,pending,pending
+1337,Move,Arm Circles With Ball Band And Weight,armCirclesWithBallBandAndWeight,Arm Circles w/ Ball Band & Weight,pending,pending
+1338,Move,Arm Stretch,armStretch,Arm Stretch,pending,pending
+1339,Move,Back Massage,backMassage,Back Massage,pending,pending
+1340,Move,Belly Breathing,bellyBreathing,Belly Breathing,pending,pending
+1341,Move,Bridge With Ball,bridgeWithBall,Bridge With Ball,pending,pending
+1342,Move,Diamond Leg Crunch,diamondLegCrunch,Diamond Leg Crunch,pending,pending
+1343,Move,Diamond Leg Lift,diamondLegLift,Diamond Leg Lift,pending,pending
+1344,Move,Eight Point Shoulder Opener,eightPointShoulderOpener,Eight Point Shoulder Opener,pending,pending
+1345,Move,Foot Rolling,footRolling,Foot Rolling,pending,pending
+1346,Move,Footwork,footwork,Footwork,pending,pending
+1347,Move,Footwork On Disc,footworkOnDisc,Footwork On Disc,pending,pending
+1348,Move,Forward Fold,forwardFold,Forward Fold,pending,pending
+1349,Move,Frog With Band,frogWithBand,Frog With Band,pending,pending
+1350,Move,Half Roll Up,halfRollUp,Half Roll Up,pending,pending
+1351,Move,Hamstring Curl,hamstringCurl,Hamstring Curl,pending,pending
+1352,Move,Hamstring Stretch,hamstringStretch,Hamstring Stretch,pending,pending
+1353,Move,Hip Stretch,hipStretch,Hip Stretch,pending,pending
+1354,Move,Hug A Tree With Ball Band And Weight,hugATreeWithBallBandAndWeight,Hug A Tree w/ Ball Band & Weight,pending,pending
+1355,Move,Knee Circles,kneeCircles,Knee Circles,pending,pending
+1356,Move,Knee Folds On Disc,kneeFoldsOnDisc,Knee Folds On Disc,pending,pending
+1357,Move,Lateral Flexion,lateralFlexion,Lateral Flexion,pending,pending
+1358,Move,Leg Stretch With Band,legStretchWithBand,Leg Stretch With Band,pending,pending
+1359,Move,Leg Stretch With Leg Circles,legStretchWithLegCircles,Leg Stretch w/ Leg Circles,pending,pending
+1360,Move,Lower Lift On Disc,lowerLiftOnDisc,Lower Lift On Disc,pending,pending
+1361,Move,Lunge Squat,lungeSquat,Lunge Squat,pending,pending
+1362,Move,Lunges With Knee Lift,lungesWithKneeLift,Lunges w/ Knee Lift,pending,pending
+1363,Move,Mermaid Stretch,mermaidStretch,Mermaid Stretch,pending,pending
+1364,Move,Neutral Pelvic Position,neutralPelvicPosition,Neutral Pelvic Pos.,pending,pending
+1365,Move,Pelvic Clocks On Disc,pelvicClocksOnDisc,Pelvic Clocks On Disc,pending,pending
+1366,Move,Pilates Plie Squats Parallel Turned Out Flat And Heels With Chair,pilatesPlieSquatsParallelTurnedOutFlatAndHeelsWithChair,Pilates Plie Squat Parallel Turned Out Flat & Heels w/ Chair,pending,pending
+1367,Move,Piriformis Stretch,piriformisStretch,Piriformis Stretch,pending,pending
+1368,Move,Plank Knee Crosses,plankKneeCrosses,Plank Knee Crosses,pending,pending
+1369,Move,Plank Knee Pulls,plankKneePulls,Plank Knee Pulls,pending,pending
+1370,Move,Plank Up Downs,plankUpDowns,Plank Up Downs,pending,pending
+1371,Move,Prayer Mudra,prayerMudra,Prayer Mudra,pending,pending
+1372,Move,Psoas Lunge Stretch,psoasLungeStretch,Psoas Lunge Stretch,pending,pending
+1373,Move,Ribcage Breathing,ribcageBreathing,Ribcage Breathing,pending,pending
+1374,Move,Roll Down,rollDown,Roll Down,pending,pending
+1375,Move,Roll Up With Weight And Band,rollUpWithWeightAndBand,Roll Up w/ Weight & Band,pending,pending
+1376,Move,Saw,saw,Saw,pending,pending
+1377,Move,Scapular Stabilization,scapularStabilization,Scapular Stabilization,pending,pending
+1378,Move,Scissors On Disc,scissorsOnDisc,Scissors On Disc,pending,pending
+1379,Move,Seated Hip Stretchup,seatedHipStretchup,Seated Hip Stretchup,pending,pending
+1380,Move,Seated Twist,seatedTwist,Seated Twist,pending,pending
+1381,Move,Shaving The Head With Ball Band And Weight,shavingTheHeadWithBallBandAndWeight,Shaving The Head w/ Ball Band & Weight,pending,pending
+1382,Move,Spinal Twist,spinalTwist,Spinal Twist,pending,pending
+1383,Move,Spinal Twist Stretch,spinalTwistStretch,Spinal Twist Stretch,pending,pending
+1384,Move,Spine Stretch Forward,spineStretchForward,Spine Stretch Forward,pending,pending
+1385,Move,Squat Open Arm Twist Pose,squatOpenArmTwistPose,Squat Open Arm Twist Pose,pending,pending
+1386,Move,Squats With Ball,squatsWithBall,Squats With Ball,pending,pending
+1387,Move,Stand And Hang,standAndHang,Stand And Hang,pending,pending
+1388,Move,Standing Side Stretch,standingSideStretch,Standing Side Stretch,pending,pending
+1389,Move,Standing Single Leg Forward Bend With It Band Opener,standingSingleLegForwardBendWithItBandOpener,Standing 1-Leg Forward Bend w/ It Band Opener,pending,pending
+1390,Move,Straight Leg Crunch With Leg Lift,straightLegCrunchWithLegLift,Str. Leg Crunch w/ Leg Lift,pending,pending
+1391,Move,Straight Leg Crunch With Leg Lift With Ball,straightLegCrunchWithLegLiftWithBall,Str. Leg Crunch w/ Leg Lift w/ Ball,pending,pending
+1392,Move,Straight Leg Crunch With Legs Crossed,straightLegCrunchWithLegsCrossed,Str. Leg Crunch w/ Legs Crossed,pending,pending
+1393,Move,Straight Leg Crunch With Legs Crossed With Ball,straightLegCrunchWithLegsCrossedWithBall,Str. Leg Crunch w/ Legs Crossed w/ Ball,pending,pending
+1394,Move,Straight Leg Diagonal Crunch,straightLegDiagonalCrunch,Str. Leg Diagonal Crunch,pending,pending
+1395,Move,Straight Leg Diagonal Crunch With Ball,straightLegDiagonalCrunchWithBall,Str. Leg Diagonal Crunch w/ Ball,pending,pending
+1396,Move,Tailbone Curl,tailboneCurl,Tailbone Curl,pending,pending
+1397,Move,Throat Lock,throatLock,Throat Lock,pending,pending
+1398,Move,Tick Tock Side Roll,tickTockSideRoll,Tick Tock Side Roll,pending,pending
+1399,Move,Twist,twist,Twist,pending,pending
+1400,Move,V Leg Crunches,vLegCrunches,V Leg Crunches,pending,pending
+1401,Move,V Sit,vSit,V Sit,pending,pending
+1402,Move,Forward Fold Wheelchair,forwardFoldWheelchair,Forward Fold Wheelchair,pending,pending
+1403,Move,Forward Fold Plus Wheelchair,forwardFoldPlusWheelchair,Forward Fold Plus Wheelchair,pending,pending
+1404,Move,Arm Circles Low Forward Wheelchair,armCirclesLowForwardWheelchair,Arm Circles Low Forward Wheelchair,pending,pending
+1405,Move,Arm Circles Mid Forward Wheelchair,armCirclesMidForwardWheelchair,Arm Circles Mid Forward Wheelchair,pending,pending
+1406,Move,Arm Circles High Forward Wheelchair,armCirclesHighForwardWheelchair,Arm Circles High Forward Wheelchair,pending,pending
+1407,Move,Arm Circles Low Backward Wheelchair,armCirclesLowBackwardWheelchair,Arm Circles Low Backward Wheelchair,pending,pending
+1408,Move,Arm Circles Mid Backward Wheelchair,armCirclesMidBackwardWheelchair,Arm Circles Mid Backward Wheelchair,pending,pending
+1409,Move,Arm Circles High Backward Wheelchair,armCirclesHighBackwardWheelchair,Arm Circles High Backward Wheelchair,pending,pending
+1410,Move,Core Twists Wheelchair,coreTwistsWheelchair,Core Twists Wheelchair,pending,pending
+1411,Move,Arm Raise Wheelchair,armRaiseWheelchair,Arm Raise Wheelchair,pending,pending
+1412,Move,Chest Expand Wheelchair,chestExpandWheelchair,Chest Expand Wheelchair,pending,pending
+1413,Move,Arm Extend Wheelchair,armExtendWheelchair,Arm Extend Wheelchair,pending,pending
+1414,Move,Forward Bend Wheelchair,forwardBendWheelchair,Forward Bend Wheelchair,pending,pending
+1415,Move,Toe Touch Wheelchair,toeTouchWheelchair,Toe Touch Wheelchair,pending,pending
+1416,Move,Extended Toe Touch Wheelchair,extendedToeTouchWheelchair,Extended Toe Touch Wheelchair,pending,pending
+1417,Move,Seated Arm Circles,seatedArmCircles,Seated Arm Circles,pending,pending
+1418,Move,Trunk Rotations,trunkRotations,Trunk Rotations,pending,pending
+1419,Move,Seated Trunk Rotations,seatedTrunkRotations,Seated Trunk Rotations,pending,pending
+1420,Move,Toe Touch,toeTouch,Toe Touch,pending,pending
+1421,Pose,All Fours,allFours,All Fours,pending,pending
+1422,Pose,Ankle To Knee,ankleToKnee,Ankle To Knee,pending,pending
+1423,Pose,Baby Cobra,babyCobra,Baby Cobra,pending,pending
+1424,Pose,Boat,boat,Boat,pending,pending
+1425,Pose,Bound Angle,boundAngle,Bound Angle,pending,pending
+1426,Pose,Bound Seated Single Leg Forward Bend,boundSeatedSingleLegForwardBend,Bound Seated 1-Leg Forward Bend,pending,pending
+1427,Pose,Bow,bow,Bow,pending,pending
+1428,Pose,Bowed Half Moon,bowedHalfMoon,Bowed Half Moon,pending,pending
+1429,Pose,Bridge,bridge,Bridge,pending,pending
+1430,Pose,Cat,cat,Cat,pending,pending
+1431,Pose,Chair,chair,Chair,pending,pending
+1432,Pose,Childs,childs,Childs,pending,pending
+1433,Pose,Corpse,corpse,Corpse,pending,pending
+1434,Pose,Cow Face,cowFace,Cow Face,pending,pending
+1435,Pose,Cow,cow,Cow,pending,pending
+1436,Pose,Devotional Warrior,devotionalWarrior,Devotional Warrior,pending,pending
+1437,Pose,Dolphin Plank,dolphinPlank,Dolphin Plank,pending,pending
+1438,Pose,Dolphin,dolphin,Dolphin,pending,pending
+1439,Pose,Down Dog Knee To Nose,downDogKneeToNose,Down Dog Knee To Nose,pending,pending
+1440,Pose,Down Dog Split,downDogSplit,Down Dog Split,pending,pending
+1441,Pose,Down Dog Split Open Hip Bent Knee,downDogSplitOpenHipBentKnee,Down Dog Split Open Hip Bent Knee,pending,pending
+1442,Pose,Downward Facing Dog,downwardFacingDog,Downward Facing Dog,pending,pending
+1443,Pose,Eagle,eagle,Eagle,pending,pending
+1444,Pose,Easy Seated,easySeated,Easy Seated,pending,pending
+1445,Pose,Extended Puppy,extendedPuppy,Extended Puppy,pending,pending
+1446,Pose,Extended Side Angle,extendedSideAngle,Extended Side Angle,pending,pending
+1447,Pose,Fish,fish,Fish,pending,pending
+1448,Pose,Four Limbed Staff,fourLimbedStaff,Four Limbed Staff,pending,pending
+1449,Pose,Full Split,fullSplit,Full Split,pending,pending
+1450,Pose,Gate,gate,Gate,pending,pending
+1451,Pose,Half Chair Half Ankle To Knee,halfChairHalfAnkleToKnee,Half Chair Half Ankle To Knee,pending,pending
+1452,Pose,Half Moon,halfMoon,Half Moon,pending,pending
+1453,Pose,Head To Knee,headToKnee,Head To Knee,pending,pending
+1454,Pose,Heron,heron,Heron,pending,pending
+1455,Pose,Heros,heros,Heros,pending,pending
+1456,Pose,High Lunge,highLunge,High Lunge,pending,pending
+1457,Pose,Knees Chest Chin,kneesChestChin,Knees Chest Chin,pending,pending
+1458,Pose,Lizard,lizard,Lizard,pending,pending
+1459,Pose,Locust,locust,Locust,pending,pending
+1460,Pose,Low Lunge,lowLunge,Low Lunge,pending,pending
+1461,Pose,Low Lunge Twist,lowLungeTwist,Low Lunge Twist,pending,pending
+1462,Pose,Low Lunge With Knee Down,lowLungeWithKneeDown,Low Lunge w/ Knee Down,pending,pending
+1463,Pose,Mermaid,mermaid,Mermaid,pending,pending
+1464,Pose,Mountain,mountain,Mountain,pending,pending
+1465,Pose,One Legged Downward Facing Pose Open Hip Bent Knee,oneLeggedDownwardFacingPoseOpenHipBentKnee,1-Leg Downward Facing Pose Open Hip Bent Knee,pending,pending
+1466,Pose,One Legged Pigeon,oneLeggedPigeon,One Legged Pigeon,pending,pending
+1467,Pose,Peaceful Warrior,peacefulWarrior,Peaceful Warrior,pending,pending
+1468,Pose,Plank,plank,Plank,pending,pending
+1469,Pose,Plow,plow,Plow,pending,pending
+1470,Pose,Reclined Hand To Foot,reclinedHandToFoot,Reclined Hand To Foot,pending,pending
+1471,Pose,Revolved Half Moon,revolvedHalfMoon,Revolved Half Moon,pending,pending
+1472,Pose,Revolved Head To Knee,revolvedHeadToKnee,Revolved Head To Knee,pending,pending
+1473,Pose,Revolved Triangle,revolvedTriangle,Revolved Triangle,pending,pending
+1474,Pose,Runners Lunge,runnersLunge,Runners Lunge,pending,pending
+1475,Pose,Seated Easy Side Bend,seatedEasySideBend,Seated Easy Side Bend,pending,pending
+1476,Pose,Seated Easy Twist,seatedEasyTwist,Seated Easy Twist,pending,pending
+1477,Pose,Seated Long Leg Forward Bend,seatedLongLegForwardBend,Seated Long Leg Forward Bend,pending,pending
+1478,Pose,Seated Wide Leg Forward Bend,seatedWideLegForwardBend,Seated Wide Leg Forward Bend,pending,pending
+1479,Pose,Shoulder Stand,shoulderStand,Shoulder Stand,pending,pending
+1480,Pose,Side Boat,sideBoat,Side Boat,pending,pending
+1481,Pose,Side Plank,sidePlank,Side Plank,pending,pending
+1482,Pose,Sphinx,sphinx,Sphinx,pending,pending
+1483,Pose,Squat Open Arm Twist,squatOpenArmTwist,Squat Open Arm Twist,pending,pending
+1484,Pose,Squat Palm Press,squatPalmPress,Squat Palm Press,pending,pending
+1485,Pose,Staff,staff,Staff,pending,pending
+1486,Pose,Standing Arms Up,standingArmsUp,Standing Arms Up,pending,pending
+1487,Pose,Standing Forward Bend Halfway Up,standingForwardBendHalfwayUp,Standing Forward Bend Halfway Up,pending,pending
+1488,Pose,Standing Forward Bend,standingForwardBend,Standing Forward Bend,pending,pending
+1489,Pose,Standing Side Opener,standingSideOpener,Standing Side Opener,pending,pending
+1490,Pose,Standing Single Leg Forward Bend,standingSingleLegForwardBend,Standing 1-Leg Forward Bend,pending,pending
+1491,Pose,Standing Split,standingSplit,Standing Split,pending,pending
+1492,Pose,Standing Wide Leg Forward Bend,standingWideLegForwardBend,Standing Wide Leg Forward Bend,pending,pending
+1493,Pose,Standing Wide Leg Forward Bend With Twist,standingWideLegForwardBendWithTwist,Standing Wide Leg Forward Bend w/ Twist,pending,pending
+1494,Pose,Supine Spinal Twist,supineSpinalTwist,Supine Spinal Twist,pending,pending
+1495,Pose,Table Top,tableTop,Table Top,pending,pending
+1496,Pose,Thread The Needle,threadTheNeedle,Thread The Needle,pending,pending
+1497,Pose,Thunderbolt,thunderbolt,Thunderbolt,pending,pending
+1498,Pose,Thunderbolt Pose Both Sides Arm Stretch,thunderboltPoseBothSidesArmStretch,Thunderbolt Pose Both Sides Arm Stretch,pending,pending
+1499,Pose,Tree,tree,Tree,pending,pending
+1500,Pose,Triangle,triangle,Triangle,pending,pending
+1501,Pose,Up Dog,upDog,Up Dog,pending,pending
+1502,Pose,Upward Facing Plank,upwardFacingPlank,Upward Facing Plank,pending,pending
+1503,Pose,Warrior One,warriorOne,Warrior One,pending,pending
+1504,Pose,Warrior Three,warriorThree,Warrior Three,pending,pending
+1505,Pose,Warrior Two,warriorTwo,Warrior Two,pending,pending
+1506,Pose,Wheel,wheel,Wheel,pending,pending
+1507,Pose,Wide Side Lunge,wideSideLunge,Wide Side Lunge,pending,pending
+1508,Pose,Deep Breathing Wheelchair,deepBreathingWheelchair,Deep Breathing Wheelchair,pending,pending
+1509,Pose,Deep Breathing Low Wheelchair,deepBreathingLowWheelchair,Deep Breathing Low Wheelchair,pending,pending
+1510,Pose,Deep Breathing Mid Wheelchair,deepBreathingMidWheelchair,Deep Breathing Mid Wheelchair,pending,pending
+1511,Pose,Deep Breathing High Wheelchair,deepBreathingHighWheelchair,Deep Breathing High Wheelchair,pending,pending
+1512,Pose,Prayer Wheelchair,prayerWheelchair,Prayer Wheelchair,pending,pending
+1513,Pose,Overhead Prayer Wheelchair,overheadPrayerWheelchair,OH Prayer Wheelchair,pending,pending
+1514,Pose,Cactus Wheelchair,cactusWheelchair,Cactus Wheelchair,pending,pending
+1515,Pose,Breathing Punches Wheelchair,breathingPunchesWheelchair,Breathing Punches Wheelchair,pending,pending
+1516,Pose,Breathing Punches Extended Wheelchair,breathingPunchesExtendedWheelchair,Breathing Punches Extended Wheelchair,pending,pending
+1517,Pose,Breathing Punches Overhead Wheelchair,breathingPunchesOverheadWheelchair,Breathing Punches OH Wheelchair,pending,pending
+1518,Pose,Breathing Punches Overhead And Down Wheelchair,breathingPunchesOverheadAndDownWheelchair,Breathing Punches OH & Down Wheelchair,pending,pending
+1519,Pose,Breathing Punches Side Wheelchair,breathingPunchesSideWheelchair,Breathing Punches Side Wheelchair,pending,pending
+1520,Pose,Breathing Punches Extended Side Wheelchair,breathingPunchesExtendedSideWheelchair,Breathing Punches Extended Side Wheelchair,pending,pending
+1521,Pose,Breathing Punches Overhead Side Wheelchair,breathingPunchesOverheadSideWheelchair,Breathing Punches OH Side Wheelchair,pending,pending
+1522,Pose,Breathing Punches Overhead And Down Side Wheelchair,breathingPunchesOverheadAndDownSideWheelchair,Breathing Punches OH & Down Side Wheelchair,pending,pending
+1523,Pose,Left Hand Back Wheelchair,leftHandBackWheelchair,Left Hand Back Wheelchair,pending,pending
+1524,Pose,Triangle Wheelchair,triangleWheelchair,Triangle Wheelchair,pending,pending
+1525,Pose,Thread The Needle Wheelchair,threadTheNeedleWheelchair,Thread The Needle Wheelchair,pending,pending
+1526,Pose,Neck Flexion And Extension Wheelchair,neckFlexionAndExtensionWheelchair,Neck Flexion & Extension Wheelchair,pending,pending
+1527,Pose,Neck Lateral Flexion Wheelchair,neckLateralFlexionWheelchair,Neck Lat. Flexion Wheelchair,pending,pending
+1528,Pose,Spine Flexion And Extension Wheelchair,spineFlexionAndExtensionWheelchair,Spine Flexion & Extension Wheelchair,pending,pending
+1529,Pose,Spine Rotation Wheelchair,spineRotationWheelchair,Spine Rot. Wheelchair,pending,pending
+1530,Pose,Spine Lateral Flexion Wheelchair,spineLateralFlexionWheelchair,Spine Lat. Flexion Wheelchair,pending,pending
+1531,Pose,Alternative Skiing Wheelchair,alternativeSkiingWheelchair,Alternative Skiing Wheelchair,pending,pending
+1532,Pose,Reach Forward Wheelchair,reachForwardWheelchair,Reach Forward Wheelchair,pending,pending
+1533,Pose,Warrior Wheelchair,warriorWheelchair,Warrior Wheelchair,pending,pending
+1534,Pose,Reverse Warrior Wheelchair,reverseWarriorWheelchair,Reverse Warrior Wheelchair,pending,pending
+1535,Pose,Downward Facing Dog To Cobra,downwardFacingDogToCobra,Downward Facing Dog To Cobra,pending,pending
+1536,Pose,Seated Cat Cow,seatedCatCow,Seated Cat Cow,pending,pending
+1537,Triceps Extension,Bench Dip,benchDip,Bench Dip,pending,pending
+1538,Triceps Extension,Weighted Bench Dip,weightedBenchDip,W. Bench Dip,pending,pending
+1539,Triceps Extension,Body Weight Dip,bodyWeightDip,Body Weight Dip,pending,pending
+1540,Triceps Extension,Cable Kickback,cableKickback,Cable Kickback,pending,pending
+1541,Triceps Extension,Cable Lying Triceps Extension,cableLyingTricepsExtension,Cable Lying Triceps Extension,pending,pending
+1542,Triceps Extension,Cable Overhead Triceps Extension,cableOverheadTricepsExtension,Cable OH Triceps Extension,pending,pending
+1543,Triceps Extension,Dumbbell Kickback,dumbbellKickback,Dumbbell Kickback,pending,pending
+1544,Triceps Extension,Dumbbell Lying Triceps Extension,dumbbellLyingTricepsExtension,DB Lying Triceps Extension,pending,pending
+1545,Triceps Extension,Ez Bar Overhead Triceps Extension,ezBarOverheadTricepsExtension,Ez Bar OH Triceps Extension,pending,pending
+1546,Triceps Extension,Incline Dip,inclineDip,Incline Dip,pending,pending
+1547,Triceps Extension,Weighted Incline Dip,weightedInclineDip,W. Incline Dip,pending,pending
+1548,Triceps Extension,Incline Ez Bar Lying Triceps Extension,inclineEzBarLyingTricepsExtension,Incline Ez Bar Lying Triceps Extension,pending,pending
+1549,Triceps Extension,Lying Dumbbell Pullover To Extension,lyingDumbbellPulloverToExtension,Lying DB Pullover To Extension,pending,pending
+1550,Triceps Extension,Lying Ez Bar Triceps Extension,lyingEzBarTricepsExtension,Lying Ez Bar Triceps Extension,pending,pending
+1551,Triceps Extension,Lying Triceps Extension To Close Grip Bench Press,lyingTricepsExtensionToCloseGripBenchPress,Lying Triceps Extension To Close Grip Bench Press,pending,pending
+1552,Triceps Extension,Overhead Dumbbell Triceps Extension,overheadDumbbellTricepsExtension,OH DB Triceps Extension,pending,pending
+1553,Triceps Extension,Reclining Triceps Press,recliningTricepsPress,Reclining Triceps Press,pending,pending
+1554,Triceps Extension,Reverse Grip Pressdown,reverseGripPressdown,Reverse Grip Pressdown,pending,pending
+1555,Triceps Extension,Reverse Grip Triceps Pressdown,reverseGripTricepsPressdown,Reverse Grip Triceps Pressdown,pending,pending
+1556,Triceps Extension,Rope Pressdown,ropePressdown,Rope Pressdown,pending,pending
+1557,Triceps Extension,Seated Barbell Overhead Triceps Extension,seatedBarbellOverheadTricepsExtension,Seated BB OH Triceps Extension,pending,pending
+1558,Triceps Extension,Seated Dumbbell Overhead Triceps Extension,seatedDumbbellOverheadTricepsExtension,Seated DB OH Triceps Extension,pending,pending
+1559,Triceps Extension,Seated Ez Bar Overhead Triceps Extension,seatedEzBarOverheadTricepsExtension,Seated Ez Bar OH Triceps Extension,pending,pending
+1560,Triceps Extension,Seated Single Arm Overhead Dumbbell Extension,seatedSingleArmOverheadDumbbellExtension,Seated 1-Arm OH DB Extension,pending,pending
+1561,Triceps Extension,Single Arm Dumbbell Overhead Triceps Extension,singleArmDumbbellOverheadTricepsExtension,1-Arm DB OH Triceps Extension,pending,pending
+1562,Triceps Extension,Single Dumbbell Seated Overhead Triceps Extension,singleDumbbellSeatedOverheadTricepsExtension,Single DB Seated OH Triceps Extension,pending,pending
+1563,Triceps Extension,Single Leg Bench Dip And Kick,singleLegBenchDipAndKick,1-Leg Bench Dip & Kick,pending,pending
+1564,Triceps Extension,Weighted Single Leg Bench Dip And Kick,weightedSingleLegBenchDipAndKick,W. 1-Leg Bench Dip & Kick,pending,pending
+1565,Triceps Extension,Single Leg Dip,singleLegDip,Single Leg Dip,pending,pending
+1566,Triceps Extension,Weighted Single Leg Dip,weightedSingleLegDip,W. Single Leg Dip,pending,pending
+1567,Triceps Extension,Static Lying Triceps Extension,staticLyingTricepsExtension,Static Lying Triceps Extension,pending,pending
+1568,Triceps Extension,Suspended Dip,suspendedDip,Suspended Dip,pending,pending
+1569,Triceps Extension,Weighted Suspended Dip,weightedSuspendedDip,W. Suspended Dip,pending,pending
+1570,Triceps Extension,Swiss Ball Dumbbell Lying Triceps Extension,swissBallDumbbellLyingTricepsExtension,Swiss DB Lying Triceps Extension,pending,pending
+1571,Triceps Extension,Swiss Ball Ez Bar Lying Triceps Extension,swissBallEzBarLyingTricepsExtension,Swiss Ez Bar Lying Triceps Extension,pending,pending
+1572,Triceps Extension,Swiss Ball Ez Bar Overhead Triceps Extension,swissBallEzBarOverheadTricepsExtension,Swiss Ez Bar OH Triceps Extension,pending,pending
+1573,Triceps Extension,Tabletop Dip,tabletopDip,Tabletop Dip,pending,pending
+1574,Triceps Extension,Weighted Tabletop Dip,weightedTabletopDip,W. Tabletop Dip,pending,pending
+1575,Triceps Extension,Triceps Extension On Floor,tricepsExtensionOnFloor,Triceps Extension On Floor,pending,pending
+1576,Triceps Extension,Triceps Pressdown,tricepsPressdown,Triceps Pressdown,pending,pending
+1577,Triceps Extension,Weighted Dip,weightedDip,Weighted Dip,pending,pending
+1578,Triceps Extension,Alternating Dumbbell Lying Triceps Extension,alternatingDumbbellLyingTricepsExtension,Alt DB Lying Triceps Extension,pending,pending
+1579,Triceps Extension,Triceps Press,tricepsPress,Triceps Press,pending,pending
+1580,Triceps Extension,Dumbbell Kickback Wheelchair,dumbbellKickbackWheelchair,DB Kickback Wheelchair,pending,pending
+1581,Triceps Extension,Overhead Dumbbell Triceps Extension Wheelchair,overheadDumbbellTricepsExtensionWheelchair,OH DB Triceps Extension Wheelchair,pending,pending
+1582,Warm Up,Quadruped Rocking,quadrupedRocking,Quadruped Rocking,pending,pending
+1583,Warm Up,Neck Tilts,neckTilts,Neck Tilts,pending,pending
+1584,Warm Up,Ankle Circles,ankleCircles,Ankle Circles,pending,pending
+1585,Warm Up,Ankle Dorsiflexion With Band,ankleDorsiflexionWithBand,Ankle Dorsiflexion w/ Band,pending,pending
+1586,Warm Up,Ankle Internal Rotation,ankleInternalRotation,Ankle Internal Rot.,pending,pending
+1587,Warm Up,Arm Circles,armCircles,Arm Circles,pending,pending
+1588,Warm Up,Bent Over Reach To Sky,bentOverReachToSky,Bent Over Reach To Sky,pending,pending
+1589,Warm Up,Cat Camel,catCamel,Cat Camel,pending,pending
+1590,Warm Up,Elbow To Foot Lunge,elbowToFootLunge,Elbow To Foot Lunge,pending,pending
+1591,Warm Up,Forward And Backward Leg Swings,forwardAndBackwardLegSwings,Forward & Backward Leg Swings,pending,pending
+1592,Warm Up,Groiners,groiners,Groiners,pending,pending
+1593,Warm Up,Inverted Hamstring Stretch,invertedHamstringStretch,Inverted Hamstring Stretch,pending,pending
+1594,Warm Up,Lateral Duck Under,lateralDuckUnder,Lateral Duck Under,pending,pending
+1595,Warm Up,Neck Rotations,neckRotations,Neck Rotations,pending,pending
+1596,Warm Up,Opposite Arm And Leg Balance,oppositeArmAndLegBalance,Opposite Arm & Leg Balance,pending,pending
+1597,Warm Up,Reach Roll And Lift,reachRollAndLift,Reach Roll And Lift,pending,pending
+1598,Warm Up,Scorpion,scorpion,Scorpion,pending,pending
+1599,Warm Up,Shoulder Circles,shoulderCircles,Shoulder Circles,pending,pending
+1600,Warm Up,Side To Side Leg Swings,sideToSideLegSwings,Side To Side Leg Swings,pending,pending
+1601,Warm Up,Sleeper Stretch,sleeperStretch,Sleeper Stretch,pending,pending
+1602,Warm Up,Slide Out,slideOut,Slide Out,pending,pending
+1603,Warm Up,Swiss Ball Hip Crossover,swissBallHipCrossover,Swiss Hip Crossover,pending,pending
+1604,Warm Up,Swiss Ball Reach Roll And Lift,swissBallReachRollAndLift,Swiss Reach Roll & Lift,pending,pending
+1605,Warm Up,Swiss Ball Windshield Wipers,swissBallWindshieldWipers,Swiss Windshield Wipers,pending,pending
+1606,Warm Up,Thoracic Rotation,thoracicRotation,Thoracic Rotation,pending,pending
+1607,Warm Up,Walking High Kicks,walkingHighKicks,Walking High Kicks,pending,pending
+1608,Warm Up,Walking High Knees,walkingHighKnees,Walking High Knees,pending,pending
+1609,Warm Up,Walking Knee Hugs,walkingKneeHugs,Walking Knee Hugs,pending,pending
+1610,Warm Up,Walking Leg Cradles,walkingLegCradles,Walking Leg Cradles,pending,pending
+1611,Warm Up,Walkout,walkout,Walkout,pending,pending
+1612,Warm Up,Walkout From Push Up Position,walkoutFromPushUpPosition,Walkout From Push Up Pos.,pending,pending
+1613,Warm Up,Biceps Stretch,bicepsStretch,Biceps Stretch,pending,pending
+1614,Warm Up,Glutes Stretch,glutesStretch,Glutes Stretch,pending,pending
+1615,Warm Up,Standing Hamstring Stretch,standingHamstringStretch,Standing Hamstring Stretch,pending,pending
+1616,Warm Up,Stretch90_90,stretch90_90,Stretch90_90,pending,pending
+1617,Warm Up,Stretch Abs,stretchAbs,Stretch Abs,pending,pending
+1618,Warm Up,Stretch Butterfly,stretchButterfly,Stretch Butterfly,pending,pending
+1619,Warm Up,Stretch Calf,stretchCalf,Stretch Calf,pending,pending
+1620,Warm Up,Stretch Cat Cow,stretchCatCow,Stretch Cat Cow,pending,pending
+1621,Warm Up,Stretch Childs Pose,stretchChildsPose,Stretch Childs Pose,pending,pending
+1622,Warm Up,Stretch Cobra,stretchCobra,Stretch Cobra,pending,pending
+1623,Warm Up,Stretch Forearms,stretchForearms,Stretch Forearms,pending,pending
+1624,Warm Up,Stretch Forward Glutes,stretchForwardGlutes,Stretch Forward Glutes,pending,pending
+1625,Warm Up,Stretch Front Split,stretchFrontSplit,Stretch Front Split,pending,pending
+1626,Warm Up,Stretch Hamstring,stretchHamstring,Stretch Hamstring,pending,pending
+1627,Warm Up,Stretch Hip Flexor And Quad,stretchHipFlexorAndQuad,Stretch Hip Flexor & Quad,pending,pending
+1628,Warm Up,Stretch Lat,stretchLat,Stretch Lat,pending,pending
+1629,Warm Up,Stretch Levator Scapulae,stretchLevatorScapulae,Stretch Levator Scapulae,pending,pending
+1630,Warm Up,Stretch Lunge With Spinal Twist,stretchLungeWithSpinalTwist,Stretch Lunge w/ Spinal Twist,pending,pending
+1631,Warm Up,Stretch Lunging Hip Flexor,stretchLungingHipFlexor,Stretch Lunging Hip Flexor,pending,pending
+1632,Warm Up,Stretch Lying Abduction,stretchLyingAbduction,Stretch Lying Abduction,pending,pending
+1633,Warm Up,Stretch Lying It Band,stretchLyingItBand,Stretch Lying It Band,pending,pending
+1634,Warm Up,Stretch Lying Knee To Chest,stretchLyingKneeToChest,Stretch Lying Knee To Chest,pending,pending
+1635,Warm Up,Stretch Lying Piriformis,stretchLyingPiriformis,Stretch Lying Piriformis,pending,pending
+1636,Warm Up,Stretch Lying Spinal Twist,stretchLyingSpinalTwist,Stretch Lying Spinal Twist,pending,pending
+1637,Warm Up,Stretch Neck,stretchNeck,Stretch Neck,pending,pending
+1638,Warm Up,Stretch Obliques,stretchObliques,Stretch Obliques,pending,pending
+1639,Warm Up,Stretch Over Under Shoulder,stretchOverUnderShoulder,Stretch Over Under Shoulder,pending,pending
+1640,Warm Up,Stretch Pectoral,stretchPectoral,Stretch Pectoral,pending,pending
+1641,Warm Up,Stretch Pigeon Pose,stretchPigeonPose,Stretch Pigeon Pose,pending,pending
+1642,Warm Up,Stretch Piriformis,stretchPiriformis,Stretch Piriformis,pending,pending
+1643,Warm Up,Stretch Quad,stretchQuad,Stretch Quad,pending,pending
+1644,Warm Up,Stretch Scorpion,stretchScorpion,Stretch Scorpion,pending,pending
+1645,Warm Up,Stretch Shoulder,stretchShoulder,Stretch Shoulder,pending,pending
+1646,Warm Up,Stretch Side,stretchSide,Stretch Side,pending,pending
+1647,Warm Up,Stretch Side Lunge,stretchSideLunge,Stretch Side Lunge,pending,pending
+1648,Warm Up,Stretch Side Split,stretchSideSplit,Stretch Side Split,pending,pending
+1649,Warm Up,Stretch Standing It Band,stretchStandingItBand,Stretch Standing It Band,pending,pending
+1650,Warm Up,Stretch Straddle,stretchStraddle,Stretch Straddle,pending,pending
+1651,Warm Up,Stretch Triceps,stretchTriceps,Stretch Triceps,pending,pending
+1652,Warm Up,Stretch Wall Chest And Shoulder,stretchWallChestAndShoulder,Stretch Wall Chest & Shoulder,pending,pending
+1653,Warm Up,Neck Rotations Wheelchair,neckRotationsWheelchair,Neck Rotations Wheelchair,pending,pending
+1654,Warm Up,Half Kneeling Arm Rotation,halfKneelingArmRotation,Half Kneeling Arm Rot.,pending,pending
+1655,Warm Up,Three Way Ankle Mobilization,threeWayAnkleMobilization,Three Way Ankle Mobilization,pending,pending
+1656,Warm Up,Ninety Ninety Hip Switch,ninetyNinetyHipSwitch,Ninety Ninety Hip Switch,pending,pending
+1657,Warm Up,Active Frog,activeFrog,Active Frog,pending,pending
+1658,Warm Up,Shoulder Sweeps,shoulderSweeps,Shoulder Sweeps,pending,pending
+1659,Warm Up,Ankle Lunges,ankleLunges,Ankle Lunges,pending,pending
+1660,Warm Up,Back Roll Foam Roller,backRollFoamRoller,Back Roll Foam Roller,pending,pending
+1661,Warm Up,Bear Crawl,bearCrawl,Bear Crawl,pending,pending
+1662,Warm Up,Latissimus Dorsi Foam Roll,latissimusDorsiFoamRoll,Latissimus Dorsi Foam Roll,pending,pending
+1663,Warm Up,Reverse T Hip Opener,reverseTHipOpener,Reverse T Hip Opener,pending,pending
+1664,Warm Up,Shoulder Rolls,shoulderRolls,Shoulder Rolls,pending,pending
+1665,Warm Up,Chest Openers,chestOpeners,Chest Openers,pending,pending
+1666,Warm Up,Triceps Stretch,tricepsStretch,Triceps Stretch,pending,pending
+1667,Warm Up,Upper Back Stretch,upperBackStretch,Upper Back Stretch,pending,pending
+1668,Warm Up,Hip Circles,hipCircles,Hip Circles,pending,pending
+1669,Warm Up,Ankle Stretch,ankleStretch,Ankle Stretch,pending,pending
+1670,Warm Up,Marching In Place,marchingInPlace,Marching In Place,pending,pending
+1671,Warm Up,Triceps Stretch Wheelchair,tricepsStretchWheelchair,Triceps Stretch Wheelchair,pending,pending
+1672,Warm Up,Upper Back Stretch Wheelchair,upperBackStretchWheelchair,Upper Back Stretch Wheelchair,pending,pending
+1673,Run,Run,run,Run,pending,pending
+1674,Run,Walk,walk,Walk,pending,pending
+1675,Run,Jog,jog,Jog,pending,pending
+1676,Run,Sprint,sprint,Sprint,pending,pending
+1677,Run,Run Or Walk,runOrWalk,Run Or Walk,pending,pending
+1678,Run,Speed Walk,speedWalk,Speed Walk,pending,pending
+1679,Run,Warm Up,warmUp,Warm Up,pending,pending
+1680,Bike,Bike,bike,Bike,pending,pending
+1681,Bike,Ride,ride,Ride,pending,pending
+1682,Bike,Sprint,sprint,Sprint,pending,pending
+1683,Banded Exercises,Ab Twist,abTwist,Ab Twist,pending,pending
+1684,Banded Exercises,Back Extension,backExtension,Back Extension,pending,pending
+1685,Banded Exercises,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,pending,pending
+1686,Banded Exercises,Calf Raises,calfRaises,Calf Raises,pending,pending
+1687,Banded Exercises,Chest Press,chestPress,Chest Press,pending,pending
+1688,Banded Exercises,Clam Shells,clamShells,Clam Shells,pending,pending
+1689,Banded Exercises,Curl,curl,Curl,pending,pending
+1690,Banded Exercises,Deadbug,deadbug,Deadbug,pending,pending
+1691,Banded Exercises,Deadlift,deadlift,Deadlift,pending,pending
+1692,Banded Exercises,Donkey Kick,donkeyKick,Donkey Kick,pending,pending
+1693,Banded Exercises,External Rotation,externalRotation,External Rotation,pending,pending
+1694,Banded Exercises,External Rotation At90 Degree Abduction,externalRotationAt90DegreeAbduction,External Rot. At90 Degree Abduction,pending,pending
+1695,Banded Exercises,Face Pull,facePull,Face Pull,pending,pending
+1696,Banded Exercises,Fire Hydrant,fireHydrant,Fire Hydrant,pending,pending
+1697,Banded Exercises,Fly,fly,Fly,pending,pending
+1698,Banded Exercises,Front Raise,frontRaise,Front Raise,pending,pending
+1699,Banded Exercises,Glute Bridge,gluteBridge,Glute Bridge,pending,pending
+1700,Banded Exercises,Hamstring Curls,hamstringCurls,Hamstring Curls,pending,pending
+1701,Banded Exercises,High Plank Leg Lifts,highPlankLegLifts,High Plank Leg Lifts,pending,pending
+1702,Banded Exercises,Hip Extension,hipExtension,Hip Extension,pending,pending
+1703,Banded Exercises,Internal Rotation,internalRotation,Internal Rotation,pending,pending
+1704,Banded Exercises,Jumping Jack,jumpingJack,Jumping Jack,pending,pending
+1705,Banded Exercises,Kneeling Crunch,kneelingCrunch,Kneeling Crunch,pending,pending
+1706,Banded Exercises,Lateral Band Walks,lateralBandWalks,Lateral Band Walks,pending,pending
+1707,Banded Exercises,Lateral Raise,lateralRaise,Lateral Raise,pending,pending
+1708,Banded Exercises,Latpull,latpull,Latpull,pending,pending
+1709,Banded Exercises,Leg Abduction,legAbduction,Leg Abduction,pending,pending
+1710,Banded Exercises,Leg Adduction,legAdduction,Leg Adduction,pending,pending
+1711,Banded Exercises,Leg Extension,legExtension,Leg Extension,pending,pending
+1712,Banded Exercises,Lunge,lunge,Lunge,pending,pending
+1713,Banded Exercises,Plank,plank,Plank,pending,pending
+1714,Banded Exercises,Pull Apart,pullApart,Pull Apart,pending,pending
+1715,Banded Exercises,Push Ups,pushUps,Push Ups,pending,pending
+1716,Banded Exercises,Reverse Crunch,reverseCrunch,Reverse Crunch,pending,pending
+1717,Banded Exercises,Row,row,Row,pending,pending
+1718,Banded Exercises,Shoulder Abduction,shoulderAbduction,Shoulder Abduction,pending,pending
+1719,Banded Exercises,Shoulder Extension,shoulderExtension,Shoulder Extension,pending,pending
+1720,Banded Exercises,Shoulder External Rotation,shoulderExternalRotation,Shoulder External Rot.,pending,pending
+1721,Banded Exercises,Shoulder Flexion To90 Degrees,shoulderFlexionTo90Degrees,Shoulder Flexion To90 Degrees,pending,pending
+1722,Banded Exercises,Side Plank Leg Lifts,sidePlankLegLifts,Side Plank Leg Lifts,pending,pending
+1723,Banded Exercises,Side Raise,sideRaise,Side Raise,pending,pending
+1724,Banded Exercises,Squat,squat,Squat,pending,pending
+1725,Banded Exercises,Squat To Press,squatToPress,Squat To Press,pending,pending
+1726,Banded Exercises,Tricep Extension,tricepExtension,Tricep Extension,pending,pending
+1727,Banded Exercises,Tricep Kickback,tricepKickback,Tricep Kickback,pending,pending
+1728,Banded Exercises,Upright Row,uprightRow,Upright Row,pending,pending
+1729,Banded Exercises,Wall Crawl With External Rotation,wallCrawlWithExternalRotation,Wall Crawl w/ External Rot.,pending,pending
+1730,Banded Exercises,Lateral Raise Wheelchair,lateralRaiseWheelchair,Lat. Raise Wheelchair,pending,pending
+1731,Banded Exercises,Triceps Extension Wheelchair,tricepsExtensionWheelchair,Triceps Extension Wheelchair,pending,pending
+1732,Banded Exercises,Chest Fly Incline Wheelchair,chestFlyInclineWheelchair,Chest Fly Incline Wheelchair,pending,pending
+1733,Banded Exercises,Chest Fly Decline Wheelchair,chestFlyDeclineWheelchair,Chest Fly Decline Wheelchair,pending,pending
+1734,Banded Exercises,Pull Down Wheelchair,pullDownWheelchair,Pull Down Wheelchair,pending,pending
+1735,Banded Exercises,Straight Arm Pull Down Wheelchair,straightArmPullDownWheelchair,Str. Arm Pull Down Wheelchair,pending,pending
+1736,Banded Exercises,Curl Wheelchair,curlWheelchair,Curl Wheelchair,pending,pending
+1737,Banded Exercises,Overhead Curl Wheelchair,overheadCurlWheelchair,OH Curl Wheelchair,pending,pending
+1738,Banded Exercises,Face Pull Wheelchair,facePullWheelchair,Face Pull Wheelchair,pending,pending
+1739,Banded Exercises,Around The World Wheelchair,aroundTheWorldWheelchair,Around The World Wheelchair,pending,pending
+1740,Banded Exercises,Pull Apart Wheelchair,pullApartWheelchair,Pull Apart Wheelchair,pending,pending
+1741,Banded Exercises,Side Curl Wheelchair,sideCurlWheelchair,Side Curl Wheelchair,pending,pending
+1742,Banded Exercises,Overhead Press Wheelchair,overheadPressWheelchair,OH Press Wheelchair,pending,pending
+1743,Battle Rope,Alternating Figure Eight,alternatingFigureEight,Alt Figure Eight,pending,pending
+1744,Battle Rope,Alternating Jump Wave,alternatingJumpWave,Alt Jump Wave,pending,pending
+1745,Battle Rope,Alternating Kneeling To Standing Wave,alternatingKneelingToStandingWave,Alt Kneeling To Standing Wave,pending,pending
+1746,Battle Rope,Alternating Lunge Wave,alternatingLungeWave,Alt Lunge Wave,pending,pending
+1747,Battle Rope,Alternating Squat Wave,alternatingSquatWave,Alt Squat Wave,pending,pending
+1748,Battle Rope,Alternating Wave,alternatingWave,Alternating Wave,pending,pending
+1749,Battle Rope,Alternating Wave With Lateral Shuffle,alternatingWaveWithLateralShuffle,Alt Wave w/ Lat. Shuffle,pending,pending
+1750,Battle Rope,Clap Wave,clapWave,Clap Wave,pending,pending
+1751,Battle Rope,Double Arm Figure Eight,doubleArmFigureEight,Double Arm Figure Eight,pending,pending
+1752,Battle Rope,Double Arm Side To Side Snake,doubleArmSideToSideSnake,Double Arm Side To Side Snake,pending,pending
+1753,Battle Rope,Double Arm Side Wave,doubleArmSideWave,Double Arm Side Wave,pending,pending
+1754,Battle Rope,Double Arm Slam,doubleArmSlam,Double Arm Slam,pending,pending
+1755,Battle Rope,Double Arm Wave,doubleArmWave,Double Arm Wave,pending,pending
+1756,Battle Rope,Grappler Toss,grapplerToss,Grappler Toss,pending,pending
+1757,Battle Rope,Hip Toss,hipToss,Hip Toss,pending,pending
+1758,Battle Rope,In And Out Wave,inAndOutWave,In And Out Wave,pending,pending
+1759,Battle Rope,Inside Circle,insideCircle,Inside Circle,pending,pending
+1760,Battle Rope,Jumping Jacks,jumpingJacks,Jumping Jacks,pending,pending
+1761,Battle Rope,Outside Circle,outsideCircle,Outside Circle,pending,pending
+1762,Battle Rope,Rainbow,rainbow,Rainbow,pending,pending
+1763,Battle Rope,Side Plank Wave,sidePlankWave,Side Plank Wave,pending,pending
+1764,Battle Rope,Sidewinder,sidewinder,Sidewinder,pending,pending
+1765,Battle Rope,Sitting Russian Twist,sittingRussianTwist,Sitting Russian Twist,pending,pending
+1766,Battle Rope,Snake Wave,snakeWave,Snake Wave,pending,pending
+1767,Battle Rope,Split Jack,splitJack,Split Jack,pending,pending
+1768,Battle Rope,Stage Coach,stageCoach,Stage Coach,pending,pending
+1769,Battle Rope,Ultimate Warrior,ultimateWarrior,Ultimate Warrior,pending,pending
+1770,Battle Rope,Upper Cuts,upperCuts,Upper Cuts,pending,pending
+1771,Elliptical,Elliptical,elliptical,Elliptical,pending,pending
+1772,Floor Climb,Floor Climb,floorClimb,Floor Climb,pending,pending
+1773,Indoor Bike,Air Bike,airBike,Air Bike,pending,pending
+1774,Indoor Bike,Assault Bike,assaultBike,Assault Bike,pending,pending
+1775,Indoor Bike,Stationary Bike,stationaryBike,Stationary Bike,pending,pending
+1776,Indoor Row,Rowing Machine,rowingMachine,Rowing Machine,pending,pending
+1777,Ladder,Agility,agility,Agility,pending,pending
+1778,Ladder,Speed,speed,Speed,pending,pending
+1779,Sandbag,Around The World,aroundTheWorld,Around The World,pending,pending
+1780,Sandbag,Back Squat,backSquat,Back Squat,pending,pending
+1781,Sandbag,Bear Crawl Pull Through,bearCrawlPullThrough,Bear Crawl Pull Through,pending,pending
+1782,Sandbag,Bear Hug Squat,bearHugSquat,Bear Hug Squat,pending,pending
+1783,Sandbag,Clean,clean,Clean,pending,pending
+1784,Sandbag,Clean And Press,cleanAndPress,Clean And Press,pending,pending
+1785,Sandbag,Curl,curl,Curl,pending,pending
+1786,Sandbag,Front Carry,frontCarry,Front Carry,pending,pending
+1787,Sandbag,Front Squat,frontSquat,Front Squat,pending,pending
+1788,Sandbag,Lunge,lunge,Lunge,pending,pending
+1789,Sandbag,Overhead Press,overheadPress,Overhead Press,pending,pending
+1790,Sandbag,Plank Pull Through,plankPullThrough,Plank Pull Through,pending,pending
+1791,Sandbag,Rotational Lunge,rotationalLunge,Rotational Lunge,pending,pending
+1792,Sandbag,Row,row,Row,pending,pending
+1793,Sandbag,Russian Twist,russianTwist,Russian Twist,pending,pending
+1794,Sandbag,Shouldering,shouldering,Shouldering,pending,pending
+1795,Sandbag,Shoveling,shoveling,Shoveling,pending,pending
+1796,Sandbag,Side Lunge,sideLunge,Side Lunge,pending,pending
+1797,Sandbag,Sprint,sprint,Sprint,pending,pending
+1798,Sandbag,Zercher Squat,zercherSquat,Zercher Squat,pending,pending
+1799,Sled,Backward Drag,backwardDrag,Backward Drag,pending,pending
+1800,Sled,Chest Press,chestPress,Chest Press,pending,pending
+1801,Sled,Forward Drag,forwardDrag,Forward Drag,pending,pending
+1802,Sled,Low Push,lowPush,Low Push,pending,pending
+1803,Sled,Push,push,Push,pending,pending
+1804,Sled,Row,row,Row,pending,pending
+1805,Sledge Hammer,Lateral Swing,lateralSwing,Lateral Swing,pending,pending
+1806,Sledge Hammer,Hammer Slam,hammerSlam,Hammer Slam,pending,pending
+1807,Stair Stepper,Stair Stepper,stairStepper,Stair Stepper,pending,pending
+1808,Suspension,Chest Fly,chestFly,Chest Fly,pending,pending
+1809,Suspension,Chest Press,chestPress,Chest Press,pending,pending
+1810,Suspension,Crunch,crunch,Crunch,pending,pending
+1811,Suspension,Curl,curl,Curl,pending,pending
+1812,Suspension,Dip,dip,Dip,pending,pending
+1813,Suspension,Face Pull,facePull,Face Pull,pending,pending
+1814,Suspension,Glute Bridge,gluteBridge,Glute Bridge,pending,pending
+1815,Suspension,Hamstring Curl,hamstringCurl,Hamstring Curl,pending,pending
+1816,Suspension,Hip Drop,hipDrop,Hip Drop,pending,pending
+1817,Suspension,Inverted Row,invertedRow,Inverted Row,pending,pending
+1818,Suspension,Knee Drive Jump,kneeDriveJump,Knee Drive Jump,pending,pending
+1819,Suspension,Knee To Chest,kneeToChest,Knee To Chest,pending,pending
+1820,Suspension,Lat Pullover,latPullover,Lat Pullover,pending,pending
+1821,Suspension,Lunge,lunge,Lunge,pending,pending
+1822,Suspension,Mountain Climber,mountainClimber,Mountain Climber,pending,pending
+1823,Suspension,Pendulum,pendulum,Pendulum,pending,pending
+1824,Suspension,Pike,pike,Pike,pending,pending
+1825,Suspension,Plank,plank,Plank,pending,pending
+1826,Suspension,Power Pull,powerPull,Power Pull,pending,pending
+1827,Suspension,Pull Up,pullUp,Pull Up,pending,pending
+1828,Suspension,Push Up,pushUp,Push Up,pending,pending
+1829,Suspension,Reverse Mountain Climber,reverseMountainClimber,Reverse Mountain Climber,pending,pending
+1830,Suspension,Reverse Plank,reversePlank,Reverse Plank,pending,pending
+1831,Suspension,Rollout,rollout,Rollout,pending,pending
+1832,Suspension,Row,row,Row,pending,pending
+1833,Suspension,Side Lunge,sideLunge,Side Lunge,pending,pending
+1834,Suspension,Side Plank,sidePlank,Side Plank,pending,pending
+1835,Suspension,Single Leg Deadlift,singleLegDeadlift,Single Leg Deadlift,pending,pending
+1836,Suspension,Single Leg Squat,singleLegSquat,Single Leg Squat,pending,pending
+1837,Suspension,Sit Up,sitUp,Sit Up,pending,pending
+1838,Suspension,Split,split,Split,pending,pending
+1839,Suspension,Squat,squat,Squat,pending,pending
+1840,Suspension,Squat Jump,squatJump,Squat Jump,pending,pending
+1841,Suspension,Tricep Press,tricepPress,Tricep Press,pending,pending
+1842,Suspension,Y Fly,yFly,Y Fly,pending,pending
+1843,Tire,Flip,flip,Flip,pending,pending
+1844,Bike Outdoor,Bike,bike,Bike,pending,pending
+1845,Run Indoor,Indoor Track Run,indoorTrackRun,Indoor Track Run,pending,pending
+1846,Run Indoor,Treadmill,treadmill,Treadmill,pending,pending

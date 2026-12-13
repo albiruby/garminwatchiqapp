@@ -1,0 +1,1847 @@
+No,Kategori,Gerakan,Nama FIT
+1,"Bench Press","Alternating Dumbbell Chest Press On Swiss Ball",alternatingDumbbellChestPressOnSwissBall
+2,"Bench Press","Barbell Bench Press",barbellBenchPress
+3,"Bench Press","Barbell Board Bench Press",barbellBoardBenchPress
+4,"Bench Press","Barbell Floor Press",barbellFloorPress
+5,"Bench Press","Close Grip Barbell Bench Press",closeGripBarbellBenchPress
+6,"Bench Press","Decline Dumbbell Bench Press",declineDumbbellBenchPress
+7,"Bench Press","Dumbbell Bench Press",dumbbellBenchPress
+8,"Bench Press","Dumbbell Floor Press",dumbbellFloorPress
+9,"Bench Press","Incline Barbell Bench Press",inclineBarbellBenchPress
+10,"Bench Press","Incline Dumbbell Bench Press",inclineDumbbellBenchPress
+11,"Bench Press","Incline Smith Machine Bench Press",inclineSmithMachineBenchPress
+12,"Bench Press","Isometric Barbell Bench Press",isometricBarbellBenchPress
+13,"Bench Press","Kettlebell Chest Press",kettlebellChestPress
+14,"Bench Press","Neutral Grip Dumbbell Bench Press",neutralGripDumbbellBenchPress
+15,"Bench Press","Neutral Grip Dumbbell Incline Bench Press",neutralGripDumbbellInclineBenchPress
+16,"Bench Press","One Arm Floor Press",oneArmFloorPress
+17,"Bench Press","Weighted One Arm Floor Press",weightedOneArmFloorPress
+18,"Bench Press","Partial Lockout",partialLockout
+19,"Bench Press","Reverse Grip Barbell Bench Press",reverseGripBarbellBenchPress
+20,"Bench Press","Reverse Grip Incline Bench Press",reverseGripInclineBenchPress
+21,"Bench Press","Single Arm Cable Chest Press",singleArmCableChestPress
+22,"Bench Press","Single Arm Dumbbell Bench Press",singleArmDumbbellBenchPress
+23,"Bench Press","Smith Machine Bench Press",smithMachineBenchPress
+24,"Bench Press","Swiss Ball Dumbbell Chest Press",swissBallDumbbellChestPress
+25,"Bench Press","Triple Stop Barbell Bench Press",tripleStopBarbellBenchPress
+26,"Bench Press","Wide Grip Barbell Bench Press",wideGripBarbellBenchPress
+27,"Bench Press","Alternating Dumbbell Chest Press",alternatingDumbbellChestPress
+28,"Calf Raise","3 Way Calf Raise",3WayCalfRaise
+29,"Calf Raise","3 Way Weighted Calf Raise",3WayWeightedCalfRaise
+30,"Calf Raise","3 Way Single Leg Calf Raise",3WaySingleLegCalfRaise
+31,"Calf Raise","3 Way Weighted Single Leg Calf Raise",3WayWeightedSingleLegCalfRaise
+32,"Calf Raise","Donkey Calf Raise",donkeyCalfRaise
+33,"Calf Raise","Weighted Donkey Calf Raise",weightedDonkeyCalfRaise
+34,"Calf Raise","Seated Calf Raise",seatedCalfRaise
+35,"Calf Raise","Weighted Seated Calf Raise",weightedSeatedCalfRaise
+36,"Calf Raise","Seated Dumbbell Toe Raise",seatedDumbbellToeRaise
+37,"Calf Raise","Single Leg Bent Knee Calf Raise",singleLegBentKneeCalfRaise
+38,"Calf Raise","Weighted Single Leg Bent Knee Calf Raise",weightedSingleLegBentKneeCalfRaise
+39,"Calf Raise","Single Leg Decline Push Up",singleLegDeclinePushUp
+40,"Calf Raise","Single Leg Donkey Calf Raise",singleLegDonkeyCalfRaise
+41,"Calf Raise","Weighted Single Leg Donkey Calf Raise",weightedSingleLegDonkeyCalfRaise
+42,"Calf Raise","Single Leg Hip Raise With Knee Hold",singleLegHipRaiseWithKneeHold
+43,"Calf Raise","Single Leg Standing Calf Raise",singleLegStandingCalfRaise
+44,"Calf Raise","Single Leg Standing Dumbbell Calf Raise",singleLegStandingDumbbellCalfRaise
+45,"Calf Raise","Standing Barbell Calf Raise",standingBarbellCalfRaise
+46,"Calf Raise","Standing Calf Raise",standingCalfRaise
+47,"Calf Raise","Weighted Standing Calf Raise",weightedStandingCalfRaise
+48,"Calf Raise","Standing Dumbbell Calf Raise",standingDumbbellCalfRaise
+49,"Cardio","Bob And Weave Circle",bobAndWeaveCircle
+50,"Cardio","Weighted Bob And Weave Circle",weightedBobAndWeaveCircle
+51,"Cardio","Cardio Core Crawl",cardioCoreCrawl
+52,"Cardio","Weighted Cardio Core Crawl",weightedCardioCoreCrawl
+53,"Cardio","Double Under",doubleUnder
+54,"Cardio","Weighted Double Under",weightedDoubleUnder
+55,"Cardio","Jump Rope",jumpRope
+56,"Cardio","Weighted Jump Rope",weightedJumpRope
+57,"Cardio","Jump Rope Crossover",jumpRopeCrossover
+58,"Cardio","Weighted Jump Rope Crossover",weightedJumpRopeCrossover
+59,"Cardio","Jump Rope Jog",jumpRopeJog
+60,"Cardio","Weighted Jump Rope Jog",weightedJumpRopeJog
+61,"Cardio","Jumping Jacks",jumpingJacks
+62,"Cardio","Weighted Jumping Jacks",weightedJumpingJacks
+63,"Cardio","Ski Moguls",skiMoguls
+64,"Cardio","Weighted Ski Moguls",weightedSkiMoguls
+65,"Cardio","Split Jacks",splitJacks
+66,"Cardio","Weighted Split Jacks",weightedSplitJacks
+67,"Cardio","Squat Jacks",squatJacks
+68,"Cardio","Weighted Squat Jacks",weightedSquatJacks
+69,"Cardio","Triple Under",tripleUnder
+70,"Cardio","Weighted Triple Under",weightedTripleUnder
+71,"Cardio","Elliptical",elliptical
+72,"Cardio","Spinning",spinning
+73,"Cardio","Pole Paddle Forward Wheelchair",polePaddleForwardWheelchair
+74,"Cardio","Pole Paddle Backward Wheelchair",polePaddleBackwardWheelchair
+75,"Cardio","Pole Handcycle Forward Wheelchair",poleHandcycleForwardWheelchair
+76,"Cardio","Pole Handcycle Backward Wheelchair",poleHandcycleBackwardWheelchair
+77,"Cardio","Pole Rainbow Wheelchair",poleRainbowWheelchair
+78,"Cardio","Double Punch Forward Wheelchair",doublePunchForwardWheelchair
+79,"Cardio","Double Punch Down Wheelchair",doublePunchDownWheelchair
+80,"Cardio","Double Punch Sideways Wheelchair",doublePunchSidewaysWheelchair
+81,"Cardio","Double Punch Up Wheelchair",doublePunchUpWheelchair
+82,"Cardio","Sit Ski Wheelchair",sitSkiWheelchair
+83,"Cardio","Sitting Jacks Wheelchair",sittingJacksWheelchair
+84,"Cardio","Punch Forward Wheelchair",punchForwardWheelchair
+85,"Cardio","Punch Down Wheelchair",punchDownWheelchair
+86,"Cardio","Punch Sideways Wheelchair",punchSidewaysWheelchair
+87,"Cardio","Punch Up Wheelchair",punchUpWheelchair
+88,"Cardio","Punch Bag Wheelchair",punchBagWheelchair
+89,"Cardio","Pole Dd Ff Uu Wheelchair",poleDdFfUuWheelchair
+90,"Cardio","Butterfly Arms Wheelchair",butterflyArmsWheelchair
+91,"Cardio","Punch",punch
+92,"Carry","Bar Holds",barHolds
+93,"Carry","Farmers Walk",farmersWalk
+94,"Carry","Farmers Walk On Toes",farmersWalkOnToes
+95,"Carry","Hex Dumbbell Hold",hexDumbbellHold
+96,"Carry","Overhead Carry",overheadCarry
+97,"Carry","Dumbbell Waiter Carry",dumbbellWaiterCarry
+98,"Carry","Farmers Carry Walk Lunge",farmersCarryWalkLunge
+99,"Carry","Farmers Carry",farmersCarry
+100,"Carry","Farmers Carry On Toes",farmersCarryOnToes
+101,"Chop","Cable Pull Through",cablePullThrough
+102,"Chop","Cable Rotational Lift",cableRotationalLift
+103,"Chop","Cable Woodchop",cableWoodchop
+104,"Chop","Cross Chop To Knee",crossChopToKnee
+105,"Chop","Weighted Cross Chop To Knee",weightedCrossChopToKnee
+106,"Chop","Dumbbell Chop",dumbbellChop
+107,"Chop","Half Kneeling Rotation",halfKneelingRotation
+108,"Chop","Weighted Half Kneeling Rotation",weightedHalfKneelingRotation
+109,"Chop","Half Kneeling Rotational Chop",halfKneelingRotationalChop
+110,"Chop","Half Kneeling Rotational Reverse Chop",halfKneelingRotationalReverseChop
+111,"Chop","Half Kneeling Stability Chop",halfKneelingStabilityChop
+112,"Chop","Half Kneeling Stability Reverse Chop",halfKneelingStabilityReverseChop
+113,"Chop","Kneeling Rotational Chop",kneelingRotationalChop
+114,"Chop","Kneeling Rotational Reverse Chop",kneelingRotationalReverseChop
+115,"Chop","Kneeling Stability Chop",kneelingStabilityChop
+116,"Chop","Kneeling Woodchopper",kneelingWoodchopper
+117,"Chop","Medicine Ball Wood Chops",medicineBallWoodChops
+118,"Chop","Power Squat Chops",powerSquatChops
+119,"Chop","Weighted Power Squat Chops",weightedPowerSquatChops
+120,"Chop","Standing Rotational Chop",standingRotationalChop
+121,"Chop","Standing Split Rotational Chop",standingSplitRotationalChop
+122,"Chop","Standing Split Rotational Reverse Chop",standingSplitRotationalReverseChop
+123,"Chop","Standing Stability Reverse Chop",standingStabilityReverseChop
+124,"Core","Abs Jabs",absJabs
+125,"Core","Weighted Abs Jabs",weightedAbsJabs
+126,"Core","Alternating Plate Reach",alternatingPlateReach
+127,"Core","Barbell Rollout",barbellRollout
+128,"Core","Weighted Barbell Rollout",weightedBarbellRollout
+129,"Core","Body Bar Oblique Twist",bodyBarObliqueTwist
+130,"Core","Cable Core Press",cableCorePress
+131,"Core","Cable Side Bend",cableSideBend
+132,"Core","Side Bend",sideBend
+133,"Core","Weighted Side Bend",weightedSideBend
+134,"Core","Crescent Circle",crescentCircle
+135,"Core","Weighted Crescent Circle",weightedCrescentCircle
+136,"Core","Cycling Russian Twist",cyclingRussianTwist
+137,"Core","Weighted Cycling Russian Twist",weightedCyclingRussianTwist
+138,"Core","Elevated Feet Russian Twist",elevatedFeetRussianTwist
+139,"Core","Weighted Elevated Feet Russian Twist",weightedElevatedFeetRussianTwist
+140,"Core","Half Turkish Get Up",halfTurkishGetUp
+141,"Core","Kettlebell Windmill",kettlebellWindmill
+142,"Core","Kneeling Ab Wheel",kneelingAbWheel
+143,"Core","Weighted Kneeling Ab Wheel",weightedKneelingAbWheel
+144,"Core","Modified Front Lever",modifiedFrontLever
+145,"Core","Open Knee Tucks",openKneeTucks
+146,"Core","Weighted Open Knee Tucks",weightedOpenKneeTucks
+147,"Core","Side Abs Leg Lift",sideAbsLegLift
+148,"Core","Weighted Side Abs Leg Lift",weightedSideAbsLegLift
+149,"Core","Swiss Ball Jackknife",swissBallJackknife
+150,"Core","Weighted Swiss Ball Jackknife",weightedSwissBallJackknife
+151,"Core","Swiss Ball Pike",swissBallPike
+152,"Core","Weighted Swiss Ball Pike",weightedSwissBallPike
+153,"Core","Swiss Ball Rollout",swissBallRollout
+154,"Core","Weighted Swiss Ball Rollout",weightedSwissBallRollout
+155,"Core","Triangle Hip Press",triangleHipPress
+156,"Core","Weighted Triangle Hip Press",weightedTriangleHipPress
+157,"Core","Trx Suspended Jackknife",trxSuspendedJackknife
+158,"Core","Weighted Trx Suspended Jackknife",weightedTrxSuspendedJackknife
+159,"Core","U Boat",uBoat
+160,"Core","Weighted U Boat",weightedUBoat
+161,"Core","Windmill Switches",windmillSwitches
+162,"Core","Weighted Windmill Switches",weightedWindmillSwitches
+163,"Core","Alternating Slide Out",alternatingSlideOut
+164,"Core","Weighted Alternating Slide Out",weightedAlternatingSlideOut
+165,"Core","Ghd Back Extensions",ghdBackExtensions
+166,"Core","Weighted Ghd Back Extensions",weightedGhdBackExtensions
+167,"Core","Overhead Walk",overheadWalk
+168,"Core","Inchworm",inchworm
+169,"Core","Weighted Modified Front Lever",weightedModifiedFrontLever
+170,"Core","Russian Twist",russianTwist
+171,"Core","Abdominal Leg Rotations",abdominalLegRotations
+172,"Core","Arm And Leg Extension On Knees",armAndLegExtensionOnKnees
+173,"Core","Bicycle",bicycle
+174,"Core","Bicep Curl With Leg Extension",bicepCurlWithLegExtension
+175,"Core","Cat Cow",catCow
+176,"Core","Corkscrew",corkscrew
+177,"Core","Criss Cross",crissCross
+178,"Core","Criss Cross With Ball",crissCrossWithBall
+179,"Core","Double Leg Stretch",doubleLegStretch
+180,"Core","Knee Folds",kneeFolds
+181,"Core","Lower Lift",lowerLift
+182,"Core","Neck Pull",neckPull
+183,"Core","Pelvic Clocks",pelvicClocks
+184,"Core","Roll Over",rollOver
+185,"Core","Roll Up",rollUp
+186,"Core","Rolling",rolling
+187,"Core","Rowing1",rowing1
+188,"Core","Rowing2",rowing2
+189,"Core","Scissors",scissors
+190,"Core","Single Leg Circles",singleLegCircles
+191,"Core","Single Leg Stretch",singleLegStretch
+192,"Core","Snake Twist1 And2",snakeTwist1And2
+193,"Core","Swan",swan
+194,"Core","Swimming",swimming
+195,"Core","Teaser",teaser
+196,"Core","The Hundred",theHundred
+197,"Core","Bicep Curl With Leg Extension With Weights",bicepCurlWithLegExtensionWithWeights
+198,"Core","Hanging L Sit",hangingLSit
+199,"Core","Lower Lift With Weights",lowerLiftWithWeights
+200,"Core","Ring L Sit",ringLSit
+201,"Core","Rowing1 With Weights",rowing1WithWeights
+202,"Core","Rowing2 With Weights",rowing2WithWeights
+203,"Core","Scissors With Weights",scissorsWithWeights
+204,"Core","Single Leg Stretch With Weights",singleLegStretchWithWeights
+205,"Core","Toes To Elbows",toesToElbows
+206,"Core","Weighted Criss Cross",weightedCrissCross
+207,"Core","Weighted Double Leg Stretch",weightedDoubleLegStretch
+208,"Core","Weighted The Hundred",weightedTheHundred
+209,"Core","L Sit",lSit
+210,"Core","Turkish Get Up",turkishGetUp
+211,"Core","Weighted Ring L Sit",weightedRingLSit
+212,"Core","Weighted Hanging L Sit",weightedHangingLSit
+213,"Core","Weighted L Sit",weightedLSit
+214,"Core","Side Bend Low Wheelchair",sideBendLowWheelchair
+215,"Core","Side Bend Mid Wheelchair",sideBendMidWheelchair
+216,"Core","Side Bend High Wheelchair",sideBendHighWheelchair
+217,"Core","Seated Side Bend",seatedSideBend
+218,"Crunch","Bicycle Crunch",bicycleCrunch
+219,"Crunch","Cable Crunch",cableCrunch
+220,"Crunch","Circular Arm Crunch",circularArmCrunch
+221,"Crunch","Crossed Arms Crunch",crossedArmsCrunch
+222,"Crunch","Weighted Crossed Arms Crunch",weightedCrossedArmsCrunch
+223,"Crunch","Cross Leg Reverse Crunch",crossLegReverseCrunch
+224,"Crunch","Weighted Cross Leg Reverse Crunch",weightedCrossLegReverseCrunch
+225,"Crunch","Crunch Chop",crunchChop
+226,"Crunch","Weighted Crunch Chop",weightedCrunchChop
+227,"Crunch","Double Crunch",doubleCrunch
+228,"Crunch","Weighted Double Crunch",weightedDoubleCrunch
+229,"Crunch","Elbow To Knee Crunch",elbowToKneeCrunch
+230,"Crunch","Weighted Elbow To Knee Crunch",weightedElbowToKneeCrunch
+231,"Crunch","Flutter Kicks",flutterKicks
+232,"Crunch","Weighted Flutter Kicks",weightedFlutterKicks
+233,"Crunch","Foam Roller Reverse Crunch On Bench",foamRollerReverseCrunchOnBench
+234,"Crunch","Weighted Foam Roller Reverse Crunch On Bench",weightedFoamRollerReverseCrunchOnBench
+235,"Crunch","Foam Roller Reverse Crunch With Dumbbell",foamRollerReverseCrunchWithDumbbell
+236,"Crunch","Foam Roller Reverse Crunch With Medicine Ball",foamRollerReverseCrunchWithMedicineBall
+237,"Crunch","Frog Press",frogPress
+238,"Crunch","Hanging Knee Raise Oblique Crunch",hangingKneeRaiseObliqueCrunch
+239,"Crunch","Weighted Hanging Knee Raise Oblique Crunch",weightedHangingKneeRaiseObliqueCrunch
+240,"Crunch","Hip Crossover",hipCrossover
+241,"Crunch","Weighted Hip Crossover",weightedHipCrossover
+242,"Crunch","Hollow Rock",hollowRock
+243,"Crunch","Weighted Hollow Rock",weightedHollowRock
+244,"Crunch","Incline Reverse Crunch",inclineReverseCrunch
+245,"Crunch","Weighted Incline Reverse Crunch",weightedInclineReverseCrunch
+246,"Crunch","Kneeling Cable Crunch",kneelingCableCrunch
+247,"Crunch","Kneeling Cross Crunch",kneelingCrossCrunch
+248,"Crunch","Weighted Kneeling Cross Crunch",weightedKneelingCrossCrunch
+249,"Crunch","Kneeling Oblique Cable Crunch",kneelingObliqueCableCrunch
+250,"Crunch","Knees To Elbow",kneesToElbow
+251,"Crunch","Leg Extensions",legExtensions
+252,"Crunch","Weighted Leg Extensions",weightedLegExtensions
+253,"Crunch","Leg Levers",legLevers
+254,"Crunch","Mcgill Curl Up",mcgillCurlUp
+255,"Crunch","Weighted Mcgill Curl Up",weightedMcgillCurlUp
+256,"Crunch","Modified Pilates Roll Up With Ball",modifiedPilatesRollUpWithBall
+257,"Crunch","Weighted Modified Pilates Roll Up With Ball",weightedModifiedPilatesRollUpWithBall
+258,"Crunch","Pilates Crunch",pilatesCrunch
+259,"Crunch","Weighted Pilates Crunch",weightedPilatesCrunch
+260,"Crunch","Pilates Roll Up With Ball",pilatesRollUpWithBall
+261,"Crunch","Weighted Pilates Roll Up With Ball",weightedPilatesRollUpWithBall
+262,"Crunch","Raised Legs Crunch",raisedLegsCrunch
+263,"Crunch","Weighted Raised Legs Crunch",weightedRaisedLegsCrunch
+264,"Crunch","Reverse Crunch",reverseCrunch
+265,"Crunch","Weighted Reverse Crunch",weightedReverseCrunch
+266,"Crunch","Reverse Crunch On A Bench",reverseCrunchOnABench
+267,"Crunch","Weighted Reverse Crunch On A Bench",weightedReverseCrunchOnABench
+268,"Crunch","Reverse Curl And Lift",reverseCurlAndLift
+269,"Crunch","Weighted Reverse Curl And Lift",weightedReverseCurlAndLift
+270,"Crunch","Rotational Lift",rotationalLift
+271,"Crunch","Weighted Rotational Lift",weightedRotationalLift
+272,"Crunch","Seated Alternating Reverse Crunch",seatedAlternatingReverseCrunch
+273,"Crunch","Weighted Seated Alternating Reverse Crunch",weightedSeatedAlternatingReverseCrunch
+274,"Crunch","Seated Leg U",seatedLegU
+275,"Crunch","Weighted Seated Leg U",weightedSeatedLegU
+276,"Crunch","Side To Side Crunch And Weave",sideToSideCrunchAndWeave
+277,"Crunch","Weighted Side To Side Crunch And Weave",weightedSideToSideCrunchAndWeave
+278,"Crunch","Single Leg Reverse Crunch",singleLegReverseCrunch
+279,"Crunch","Weighted Single Leg Reverse Crunch",weightedSingleLegReverseCrunch
+280,"Crunch","Skater Crunch Cross",skaterCrunchCross
+281,"Crunch","Weighted Skater Crunch Cross",weightedSkaterCrunchCross
+282,"Crunch","Standing Cable Crunch",standingCableCrunch
+283,"Crunch","Standing Side Crunch",standingSideCrunch
+284,"Crunch","Step Climb",stepClimb
+285,"Crunch","Weighted Step Climb",weightedStepClimb
+286,"Crunch","Swiss Ball Crunch",swissBallCrunch
+287,"Crunch","Swiss Ball Reverse Crunch",swissBallReverseCrunch
+288,"Crunch","Weighted Swiss Ball Reverse Crunch",weightedSwissBallReverseCrunch
+289,"Crunch","Swiss Ball Russian Twist",swissBallRussianTwist
+290,"Crunch","Weighted Swiss Ball Russian Twist",weightedSwissBallRussianTwist
+291,"Crunch","Swiss Ball Side Crunch",swissBallSideCrunch
+292,"Crunch","Weighted Swiss Ball Side Crunch",weightedSwissBallSideCrunch
+293,"Crunch","Thoracic Crunches On Foam Roller",thoracicCrunchesOnFoamRoller
+294,"Crunch","Weighted Thoracic Crunches On Foam Roller",weightedThoracicCrunchesOnFoamRoller
+295,"Crunch","Triceps Crunch",tricepsCrunch
+296,"Crunch","Weighted Bicycle Crunch",weightedBicycleCrunch
+297,"Crunch","Weighted Crunch",weightedCrunch
+298,"Crunch","Weighted Swiss Ball Crunch",weightedSwissBallCrunch
+299,"Crunch","Toes To Bar",toesToBar
+300,"Crunch","Weighted Toes To Bar",weightedToesToBar
+301,"Crunch","Crunch",crunch
+302,"Crunch","Straight Leg Crunch With Ball",straightLegCrunchWithBall
+303,"Crunch","Leg Climb Crunch",legClimbCrunch
+304,"Curl","Alternating Dumbbell Biceps Curl",alternatingDumbbellBicepsCurl
+305,"Curl","Alternating Dumbbell Biceps Curl On Swiss Ball",alternatingDumbbellBicepsCurlOnSwissBall
+306,"Curl","Alternating Incline Dumbbell Biceps Curl",alternatingInclineDumbbellBicepsCurl
+307,"Curl","Barbell Biceps Curl",barbellBicepsCurl
+308,"Curl","Barbell Reverse Wrist Curl",barbellReverseWristCurl
+309,"Curl","Barbell Wrist Curl",barbellWristCurl
+310,"Curl","Behind The Back Barbell Reverse Wrist Curl",behindTheBackBarbellReverseWristCurl
+311,"Curl","Behind The Back One Arm Cable Curl",behindTheBackOneArmCableCurl
+312,"Curl","Cable Biceps Curl",cableBicepsCurl
+313,"Curl","Cable Hammer Curl",cableHammerCurl
+314,"Curl","Cheating Barbell Biceps Curl",cheatingBarbellBicepsCurl
+315,"Curl","Close Grip Ez Bar Biceps Curl",closeGripEzBarBicepsCurl
+316,"Curl","Cross Body Dumbbell Hammer Curl",crossBodyDumbbellHammerCurl
+317,"Curl","Dead Hang Biceps Curl",deadHangBicepsCurl
+318,"Curl","Decline Hammer Curl",declineHammerCurl
+319,"Curl","Dumbbell Biceps Curl With Static Hold",dumbbellBicepsCurlWithStaticHold
+320,"Curl","Dumbbell Hammer Curl",dumbbellHammerCurl
+321,"Curl","Dumbbell Reverse Wrist Curl",dumbbellReverseWristCurl
+322,"Curl","Dumbbell Wrist Curl",dumbbellWristCurl
+323,"Curl","Ez Bar Preacher Curl",ezBarPreacherCurl
+324,"Curl","Forward Bend Biceps Curl",forwardBendBicepsCurl
+325,"Curl","Hammer Curl To Press",hammerCurlToPress
+326,"Curl","Incline Dumbbell Biceps Curl",inclineDumbbellBicepsCurl
+327,"Curl","Incline Offset Thumb Dumbbell Curl",inclineOffsetThumbDumbbellCurl
+328,"Curl","Kettlebell Biceps Curl",kettlebellBicepsCurl
+329,"Curl","Lying Concentration Cable Curl",lyingConcentrationCableCurl
+330,"Curl","One Arm Preacher Curl",oneArmPreacherCurl
+331,"Curl","Plate Pinch Curl",platePinchCurl
+332,"Curl","Preacher Curl With Cable",preacherCurlWithCable
+333,"Curl","Reverse Ez Bar Curl",reverseEzBarCurl
+334,"Curl","Reverse Grip Wrist Curl",reverseGripWristCurl
+335,"Curl","Reverse Grip Barbell Biceps Curl",reverseGripBarbellBicepsCurl
+336,"Curl","Seated Alternating Dumbbell Biceps Curl",seatedAlternatingDumbbellBicepsCurl
+337,"Curl","Seated Dumbbell Biceps Curl",seatedDumbbellBicepsCurl
+338,"Curl","Seated Reverse Dumbbell Curl",seatedReverseDumbbellCurl
+339,"Curl","Split Stance Offset Pinky Dumbbell Curl",splitStanceOffsetPinkyDumbbellCurl
+340,"Curl","Standing Alternating Dumbbell Curls",standingAlternatingDumbbellCurls
+341,"Curl","Standing Dumbbell Biceps Curl",standingDumbbellBicepsCurl
+342,"Curl","Standing Ez Bar Biceps Curl",standingEzBarBicepsCurl
+343,"Curl","Static Curl",staticCurl
+344,"Curl","Swiss Ball Dumbbell Overhead Triceps Extension",swissBallDumbbellOverheadTricepsExtension
+345,"Curl","Swiss Ball Ez Bar Preacher Curl",swissBallEzBarPreacherCurl
+346,"Curl","Twisting Standing Dumbbell Biceps Curl",twistingStandingDumbbellBicepsCurl
+347,"Curl","Wide Grip Ez Bar Biceps Curl",wideGripEzBarBicepsCurl
+348,"Curl","One Arm Concentration Curl",oneArmConcentrationCurl
+349,"Curl","Standing Zottman Biceps Curl",standingZottmanBicepsCurl
+350,"Curl","Dumbbell Biceps Curl",dumbbellBicepsCurl
+351,"Curl","Drag Curl Wheelchair",dragCurlWheelchair
+352,"Curl","Dumbbell Biceps Curl Wheelchair",dumbbellBicepsCurlWheelchair
+353,"Curl","Bottle Curl",bottleCurl
+354,"Curl","Seated Bottle Curl",seatedBottleCurl
+355,"Deadlift","Barbell Deadlift",barbellDeadlift
+356,"Deadlift","Barbell Straight Leg Deadlift",barbellStraightLegDeadlift
+357,"Deadlift","Dumbbell Deadlift",dumbbellDeadlift
+358,"Deadlift","Dumbbell Single Leg Deadlift To Row",dumbbellSingleLegDeadliftToRow
+359,"Deadlift","Dumbbell Straight Leg Deadlift",dumbbellStraightLegDeadlift
+360,"Deadlift","Kettlebell Floor To Shelf",kettlebellFloorToShelf
+361,"Deadlift","One Arm One Leg Deadlift",oneArmOneLegDeadlift
+362,"Deadlift","Rack Pull",rackPull
+363,"Deadlift","Rotational Dumbbell Straight Leg Deadlift",rotationalDumbbellStraightLegDeadlift
+364,"Deadlift","Single Arm Deadlift",singleArmDeadlift
+365,"Deadlift","Single Leg Barbell Deadlift",singleLegBarbellDeadlift
+366,"Deadlift","Single Leg Barbell Straight Leg Deadlift",singleLegBarbellStraightLegDeadlift
+367,"Deadlift","Single Leg Deadlift With Barbell",singleLegDeadliftWithBarbell
+368,"Deadlift","Single Leg Rdl Circuit",singleLegRdlCircuit
+369,"Deadlift","Single Leg Romanian Deadlift With Dumbbell",singleLegRomanianDeadliftWithDumbbell
+370,"Deadlift","Sumo Deadlift",sumoDeadlift
+371,"Deadlift","Sumo Deadlift High Pull",sumoDeadliftHighPull
+372,"Deadlift","Trap Bar Deadlift",trapBarDeadlift
+373,"Deadlift","Wide Grip Barbell Deadlift",wideGripBarbellDeadlift
+374,"Deadlift","Kettlebell Deadlift",kettlebellDeadlift
+375,"Deadlift","Kettlebell Sumo Deadlift",kettlebellSumoDeadlift
+376,"Deadlift","Romanian Deadlift",romanianDeadlift
+377,"Deadlift","Single Leg Romanian Deadlift Circuit",singleLegRomanianDeadliftCircuit
+378,"Deadlift","Straight Leg Deadlift",straightLegDeadlift
+379,"Flye","Cable Crossover",cableCrossover
+380,"Flye","Decline Dumbbell Flye",declineDumbbellFlye
+381,"Flye","Dumbbell Flye",dumbbellFlye
+382,"Flye","Incline Dumbbell Flye",inclineDumbbellFlye
+383,"Flye","Kettlebell Flye",kettlebellFlye
+384,"Flye","Kneeling Rear Flye",kneelingRearFlye
+385,"Flye","Single Arm Standing Cable Reverse Flye",singleArmStandingCableReverseFlye
+386,"Flye","Swiss Ball Dumbbell Flye",swissBallDumbbellFlye
+387,"Flye","Arm Rotations",armRotations
+388,"Flye","Hug A Tree",hugATree
+389,"Flye","Face Down Incline Reverse Flye",faceDownInclineReverseFlye
+390,"Flye","Incline Reverse Flye",inclineReverseFlye
+391,"Flye","Rear Delt Fly Wheelchair",rearDeltFlyWheelchair
+392,"Hip Raise","Barbell Hip Thrust On Floor",barbellHipThrustOnFloor
+393,"Hip Raise","Barbell Hip Thrust With Bench",barbellHipThrustWithBench
+394,"Hip Raise","Bent Knee Swiss Ball Reverse Hip Raise",bentKneeSwissBallReverseHipRaise
+395,"Hip Raise","Weighted Bent Knee Swiss Ball Reverse Hip Raise",weightedBentKneeSwissBallReverseHipRaise
+396,"Hip Raise","Bridge With Leg Extension",bridgeWithLegExtension
+397,"Hip Raise","Weighted Bridge With Leg Extension",weightedBridgeWithLegExtension
+398,"Hip Raise","Clam Bridge",clamBridge
+399,"Hip Raise","Front Kick Tabletop",frontKickTabletop
+400,"Hip Raise","Weighted Front Kick Tabletop",weightedFrontKickTabletop
+401,"Hip Raise","Hip Extension And Cross",hipExtensionAndCross
+402,"Hip Raise","Weighted Hip Extension And Cross",weightedHipExtensionAndCross
+403,"Hip Raise","Hip Raise",hipRaise
+404,"Hip Raise","Weighted Hip Raise",weightedHipRaise
+405,"Hip Raise","Hip Raise With Feet On Swiss Ball",hipRaiseWithFeetOnSwissBall
+406,"Hip Raise","Weighted Hip Raise With Feet On Swiss Ball",weightedHipRaiseWithFeetOnSwissBall
+407,"Hip Raise","Hip Raise With Head On Bosu Ball",hipRaiseWithHeadOnBosuBall
+408,"Hip Raise","Weighted Hip Raise With Head On Bosu Ball",weightedHipRaiseWithHeadOnBosuBall
+409,"Hip Raise","Hip Raise With Head On Swiss Ball",hipRaiseWithHeadOnSwissBall
+410,"Hip Raise","Weighted Hip Raise With Head On Swiss Ball",weightedHipRaiseWithHeadOnSwissBall
+411,"Hip Raise","Hip Raise With Knee Squeeze",hipRaiseWithKneeSqueeze
+412,"Hip Raise","Weighted Hip Raise With Knee Squeeze",weightedHipRaiseWithKneeSqueeze
+413,"Hip Raise","Incline Rear Leg Extension",inclineRearLegExtension
+414,"Hip Raise","Weighted Incline Rear Leg Extension",weightedInclineRearLegExtension
+415,"Hip Raise","Kettlebell Swing",kettlebellSwing
+416,"Hip Raise","Marching Hip Raise",marchingHipRaise
+417,"Hip Raise","Weighted Marching Hip Raise",weightedMarchingHipRaise
+418,"Hip Raise","Marching Hip Raise With Feet On A Swiss Ball",marchingHipRaiseWithFeetOnASwissBall
+419,"Hip Raise","Weighted Marching Hip Raise With Feet On A Swiss Ball",weightedMarchingHipRaiseWithFeetOnASwissBall
+420,"Hip Raise","Reverse Hip Raise",reverseHipRaise
+421,"Hip Raise","Weighted Reverse Hip Raise",weightedReverseHipRaise
+422,"Hip Raise","Single Leg Hip Raise",singleLegHipRaise
+423,"Hip Raise","Weighted Single Leg Hip Raise",weightedSingleLegHipRaise
+424,"Hip Raise","Single Leg Hip Raise With Foot On Bench",singleLegHipRaiseWithFootOnBench
+425,"Hip Raise","Weighted Single Leg Hip Raise With Foot On Bench",weightedSingleLegHipRaiseWithFootOnBench
+426,"Hip Raise","Single Leg Hip Raise With Foot On Bosu Ball",singleLegHipRaiseWithFootOnBosuBall
+427,"Hip Raise","Weighted Single Leg Hip Raise With Foot On Bosu Ball",weightedSingleLegHipRaiseWithFootOnBosuBall
+428,"Hip Raise","Single Leg Hip Raise With Foot On Foam Roller",singleLegHipRaiseWithFootOnFoamRoller
+429,"Hip Raise","Weighted Single Leg Hip Raise With Foot On Foam Roller",weightedSingleLegHipRaiseWithFootOnFoamRoller
+430,"Hip Raise","Single Leg Hip Raise With Foot On Medicine Ball",singleLegHipRaiseWithFootOnMedicineBall
+431,"Hip Raise","Weighted Single Leg Hip Raise With Foot On Medicine Ball",weightedSingleLegHipRaiseWithFootOnMedicineBall
+432,"Hip Raise","Single Leg Hip Raise With Head On Bosu Ball",singleLegHipRaiseWithHeadOnBosuBall
+433,"Hip Raise","Weighted Single Leg Hip Raise With Head On Bosu Ball",weightedSingleLegHipRaiseWithHeadOnBosuBall
+434,"Hip Raise","Weighted Clam Bridge",weightedClamBridge
+435,"Hip Raise","Single Leg Swiss Ball Hip Raise And Leg Curl",singleLegSwissBallHipRaiseAndLegCurl
+436,"Hip Raise","Clams",clams
+437,"Hip Raise","Inner Thigh Circles",innerThighCircles
+438,"Hip Raise","Inner Thigh Side Lift",innerThighSideLift
+439,"Hip Raise","Leg Circles",legCircles
+440,"Hip Raise","Leg Lift",legLift
+441,"Hip Raise","Leg Lift In External Rotation",legLiftInExternalRotation
+442,"Hip Stability","Band Side Lying Leg Raise",bandSideLyingLegRaise
+443,"Hip Stability","Dead Bug",deadBug
+444,"Hip Stability","Weighted Dead Bug",weightedDeadBug
+445,"Hip Stability","External Hip Raise",externalHipRaise
+446,"Hip Stability","Weighted External Hip Raise",weightedExternalHipRaise
+447,"Hip Stability","Fire Hydrant Kicks",fireHydrantKicks
+448,"Hip Stability","Weighted Fire Hydrant Kicks",weightedFireHydrantKicks
+449,"Hip Stability","Hip Circles",hipCircles
+450,"Hip Stability","Weighted Hip Circles",weightedHipCircles
+451,"Hip Stability","Inner Thigh Lift",innerThighLift
+452,"Hip Stability","Weighted Inner Thigh Lift",weightedInnerThighLift
+453,"Hip Stability","Lateral Walks With Band At Ankles",lateralWalksWithBandAtAnkles
+454,"Hip Stability","Pretzel Side Kick",pretzelSideKick
+455,"Hip Stability","Weighted Pretzel Side Kick",weightedPretzelSideKick
+456,"Hip Stability","Prone Hip Internal Rotation",proneHipInternalRotation
+457,"Hip Stability","Weighted Prone Hip Internal Rotation",weightedProneHipInternalRotation
+458,"Hip Stability","Quadruped",quadruped
+459,"Hip Stability","Quadruped Hip Extension",quadrupedHipExtension
+460,"Hip Stability","Weighted Quadruped Hip Extension",weightedQuadrupedHipExtension
+461,"Hip Stability","Quadruped With Leg Lift",quadrupedWithLegLift
+462,"Hip Stability","Weighted Quadruped With Leg Lift",weightedQuadrupedWithLegLift
+463,"Hip Stability","Side Lying Leg Raise",sideLyingLegRaise
+464,"Hip Stability","Weighted Side Lying Leg Raise",weightedSideLyingLegRaise
+465,"Hip Stability","Sliding Hip Adduction",slidingHipAdduction
+466,"Hip Stability","Weighted Sliding Hip Adduction",weightedSlidingHipAdduction
+467,"Hip Stability","Standing Adduction",standingAdduction
+468,"Hip Stability","Weighted Standing Adduction",weightedStandingAdduction
+469,"Hip Stability","Standing Cable Hip Abduction",standingCableHipAbduction
+470,"Hip Stability","Standing Hip Abduction",standingHipAbduction
+471,"Hip Stability","Weighted Standing Hip Abduction",weightedStandingHipAbduction
+472,"Hip Stability","Standing Rear Leg Raise",standingRearLegRaise
+473,"Hip Stability","Weighted Standing Rear Leg Raise",weightedStandingRearLegRaise
+474,"Hip Stability","Supine Hip Internal Rotation",supineHipInternalRotation
+475,"Hip Stability","Weighted Supine Hip Internal Rotation",weightedSupineHipInternalRotation
+476,"Hip Stability","Lying Abduction Stretch",lyingAbductionStretch
+477,"Hip Swing","Single Arm Kettlebell Swing",singleArmKettlebellSwing
+478,"Hip Swing","Single Arm Dumbbell Swing",singleArmDumbbellSwing
+479,"Hip Swing","Step Out Swing",stepOutSwing
+480,"Hip Swing","One Arm Swing",oneArmSwing
+481,"Hyperextension","Back Extension With Opposite Arm And Leg Reach",backExtensionWithOppositeArmAndLegReach
+482,"Hyperextension","Weighted Back Extension With Opposite Arm And Leg Reach",weightedBackExtensionWithOppositeArmAndLegReach
+483,"Hyperextension","Base Rotations",baseRotations
+484,"Hyperextension","Weighted Base Rotations",weightedBaseRotations
+485,"Hyperextension","Bent Knee Reverse Hyperextension",bentKneeReverseHyperextension
+486,"Hyperextension","Weighted Bent Knee Reverse Hyperextension",weightedBentKneeReverseHyperextension
+487,"Hyperextension","Hollow Hold And Roll",hollowHoldAndRoll
+488,"Hyperextension","Weighted Hollow Hold And Roll",weightedHollowHoldAndRoll
+489,"Hyperextension","Kicks",kicks
+490,"Hyperextension","Weighted Kicks",weightedKicks
+491,"Hyperextension","Knee Raises",kneeRaises
+492,"Hyperextension","Weighted Knee Raises",weightedKneeRaises
+493,"Hyperextension","Kneeling Superman",kneelingSuperman
+494,"Hyperextension","Weighted Kneeling Superman",weightedKneelingSuperman
+495,"Hyperextension","Lat Pull Down With Row",latPullDownWithRow
+496,"Hyperextension","Medicine Ball Deadlift To Reach",medicineBallDeadliftToReach
+497,"Hyperextension","One Arm One Leg Row",oneArmOneLegRow
+498,"Hyperextension","One Arm Row With Band",oneArmRowWithBand
+499,"Hyperextension","Overhead Lunge With Medicine Ball",overheadLungeWithMedicineBall
+500,"Hyperextension","Plank Knee Tucks",plankKneeTucks
+501,"Hyperextension","Weighted Plank Knee Tucks",weightedPlankKneeTucks
+502,"Hyperextension","Side Step",sideStep
+503,"Hyperextension","Weighted Side Step",weightedSideStep
+504,"Hyperextension","Single Leg Back Extension",singleLegBackExtension
+505,"Hyperextension","Weighted Single Leg Back Extension",weightedSingleLegBackExtension
+506,"Hyperextension","Spine Extension",spineExtension
+507,"Hyperextension","Weighted Spine Extension",weightedSpineExtension
+508,"Hyperextension","Static Back Extension",staticBackExtension
+509,"Hyperextension","Weighted Static Back Extension",weightedStaticBackExtension
+510,"Hyperextension","Superman From Floor",supermanFromFloor
+511,"Hyperextension","Weighted Superman From Floor",weightedSupermanFromFloor
+512,"Hyperextension","Swiss Ball Back Extension",swissBallBackExtension
+513,"Hyperextension","Weighted Swiss Ball Back Extension",weightedSwissBallBackExtension
+514,"Hyperextension","Swiss Ball Hyperextension",swissBallHyperextension
+515,"Hyperextension","Weighted Swiss Ball Hyperextension",weightedSwissBallHyperextension
+516,"Hyperextension","Swiss Ball Opposite Arm And Leg Lift",swissBallOppositeArmAndLegLift
+517,"Hyperextension","Weighted Swiss Ball Opposite Arm And Leg Lift",weightedSwissBallOppositeArmAndLegLift
+518,"Hyperextension","Superman On Swiss Ball",supermanOnSwissBall
+519,"Hyperextension","Cobra",cobra
+520,"Hyperextension","Supine Floor Barre",supineFloorBarre
+521,"Lateral Raise","45 Degree Cable External Rotation",45DegreeCableExternalRotation
+522,"Lateral Raise","Alternating Lateral Raise With Static Hold",alternatingLateralRaiseWithStaticHold
+523,"Lateral Raise","Bar Muscle Up",barMuscleUp
+524,"Lateral Raise","Bent Over Lateral Raise",bentOverLateralRaise
+525,"Lateral Raise","Cable Diagonal Raise",cableDiagonalRaise
+526,"Lateral Raise","Cable Front Raise",cableFrontRaise
+527,"Lateral Raise","Calorie Row",calorieRow
+528,"Lateral Raise","Combo Shoulder Raise",comboShoulderRaise
+529,"Lateral Raise","Dumbbell Diagonal Raise",dumbbellDiagonalRaise
+530,"Lateral Raise","Dumbbell V Raise",dumbbellVRaise
+531,"Lateral Raise","Front Raise",frontRaise
+532,"Lateral Raise","Leaning Dumbbell Lateral Raise",leaningDumbbellLateralRaise
+533,"Lateral Raise","Lying Dumbbell Raise",lyingDumbbellRaise
+534,"Lateral Raise","Muscle Up",muscleUp
+535,"Lateral Raise","One Arm Cable Lateral Raise",oneArmCableLateralRaise
+536,"Lateral Raise","Overhand Grip Rear Lateral Raise",overhandGripRearLateralRaise
+537,"Lateral Raise","Plate Raises",plateRaises
+538,"Lateral Raise","Ring Dip",ringDip
+539,"Lateral Raise","Weighted Ring Dip",weightedRingDip
+540,"Lateral Raise","Ring Muscle Up",ringMuscleUp
+541,"Lateral Raise","Weighted Ring Muscle Up",weightedRingMuscleUp
+542,"Lateral Raise","Rope Climb",ropeClimb
+543,"Lateral Raise","Weighted Rope Climb",weightedRopeClimb
+544,"Lateral Raise","Scaption",scaption
+545,"Lateral Raise","Seated Lateral Raise",seatedLateralRaise
+546,"Lateral Raise","Seated Rear Lateral Raise",seatedRearLateralRaise
+547,"Lateral Raise","Side Lying Lateral Raise",sideLyingLateralRaise
+548,"Lateral Raise","Standing Lift",standingLift
+549,"Lateral Raise","Suspended Row",suspendedRow
+550,"Lateral Raise","Underhand Grip Rear Lateral Raise",underhandGripRearLateralRaise
+551,"Lateral Raise","Wall Slide",wallSlide
+552,"Lateral Raise","Weighted Wall Slide",weightedWallSlide
+553,"Lateral Raise","Arm Circles",armCircles
+554,"Lateral Raise","Shaving The Head",shavingTheHead
+555,"Lateral Raise","Dumbbell Lateral Raise",dumbbellLateralRaise
+556,"Lateral Raise","Ring Dip Kipping",ringDipKipping
+557,"Lateral Raise","Wall Walk",wallWalk
+558,"Lateral Raise","Dumbbell Front Raise Wheelchair",dumbbellFrontRaiseWheelchair
+559,"Lateral Raise","Dumbbell Lateral Raise Wheelchair",dumbbellLateralRaiseWheelchair
+560,"Lateral Raise","Pole Double Arm Overhead And Forward Wheelchair",poleDoubleArmOverheadAndForwardWheelchair
+561,"Lateral Raise","Pole Straight Arm Overhead Wheelchair",poleStraightArmOverheadWheelchair
+562,"Leg Curl","Leg Curl",legCurl
+563,"Leg Curl","Weighted Leg Curl",weightedLegCurl
+564,"Leg Curl","Good Morning",goodMorning
+565,"Leg Curl","Seated Barbell Good Morning",seatedBarbellGoodMorning
+566,"Leg Curl","Single Leg Barbell Good Morning",singleLegBarbellGoodMorning
+567,"Leg Curl","Single Leg Sliding Leg Curl",singleLegSlidingLegCurl
+568,"Leg Curl","Sliding Leg Curl",slidingLegCurl
+569,"Leg Curl","Split Barbell Good Morning",splitBarbellGoodMorning
+570,"Leg Curl","Split Stance Extension",splitStanceExtension
+571,"Leg Curl","Staggered Stance Good Morning",staggeredStanceGoodMorning
+572,"Leg Curl","Swiss Ball Hip Raise And Leg Curl",swissBallHipRaiseAndLegCurl
+573,"Leg Curl","Zercher Good Morning",zercherGoodMorning
+574,"Leg Curl","Band Good Morning",bandGoodMorning
+575,"Leg Curl","Bar Good Morning",barGoodMorning
+576,"Leg Raise","Hanging Knee Raise",hangingKneeRaise
+577,"Leg Raise","Hanging Leg Raise",hangingLegRaise
+578,"Leg Raise","Weighted Hanging Leg Raise",weightedHangingLegRaise
+579,"Leg Raise","Hanging Single Leg Raise",hangingSingleLegRaise
+580,"Leg Raise","Weighted Hanging Single Leg Raise",weightedHangingSingleLegRaise
+581,"Leg Raise","Kettlebell Leg Raises",kettlebellLegRaises
+582,"Leg Raise","Leg Lowering Drill",legLoweringDrill
+583,"Leg Raise","Weighted Leg Lowering Drill",weightedLegLoweringDrill
+584,"Leg Raise","Lying Straight Leg Raise",lyingStraightLegRaise
+585,"Leg Raise","Weighted Lying Straight Leg Raise",weightedLyingStraightLegRaise
+586,"Leg Raise","Medicine Ball Leg Drops",medicineBallLegDrops
+587,"Leg Raise","Quadruped Leg Raise",quadrupedLegRaise
+588,"Leg Raise","Weighted Quadruped Leg Raise",weightedQuadrupedLegRaise
+589,"Leg Raise","Reverse Leg Raise",reverseLegRaise
+590,"Leg Raise","Weighted Reverse Leg Raise",weightedReverseLegRaise
+591,"Leg Raise","Reverse Leg Raise On Swiss Ball",reverseLegRaiseOnSwissBall
+592,"Leg Raise","Weighted Reverse Leg Raise On Swiss Ball",weightedReverseLegRaiseOnSwissBall
+593,"Leg Raise","Single Leg Lowering Drill",singleLegLoweringDrill
+594,"Leg Raise","Weighted Single Leg Lowering Drill",weightedSingleLegLoweringDrill
+595,"Leg Raise","Weighted Hanging Knee Raise",weightedHangingKneeRaise
+596,"Leg Raise","Lateral Stepover",lateralStepover
+597,"Leg Raise","Weighted Lateral Stepover",weightedLateralStepover
+598,"Lunge","Overhead Lunge",overheadLunge
+599,"Lunge","Lunge Matrix",lungeMatrix
+600,"Lunge","Weighted Lunge Matrix",weightedLungeMatrix
+601,"Lunge","Alternating Barbell Forward Lunge",alternatingBarbellForwardLunge
+602,"Lunge","Alternating Dumbbell Lunge With Reach",alternatingDumbbellLungeWithReach
+603,"Lunge","Back Foot Elevated Dumbbell Split Squat",backFootElevatedDumbbellSplitSquat
+604,"Lunge","Barbell Box Lunge",barbellBoxLunge
+605,"Lunge","Barbell Bulgarian Split Squat",barbellBulgarianSplitSquat
+606,"Lunge","Barbell Crossover Lunge",barbellCrossoverLunge
+607,"Lunge","Barbell Front Split Squat",barbellFrontSplitSquat
+608,"Lunge","Barbell Lunge",barbellLunge
+609,"Lunge","Barbell Reverse Lunge",barbellReverseLunge
+610,"Lunge","Barbell Side Lunge",barbellSideLunge
+611,"Lunge","Barbell Split Squat",barbellSplitSquat
+612,"Lunge","Core Control Rear Lunge",coreControlRearLunge
+613,"Lunge","Diagonal Lunge",diagonalLunge
+614,"Lunge","Drop Lunge",dropLunge
+615,"Lunge","Dumbbell Box Lunge",dumbbellBoxLunge
+616,"Lunge","Dumbbell Bulgarian Split Squat",dumbbellBulgarianSplitSquat
+617,"Lunge","Dumbbell Crossover Lunge",dumbbellCrossoverLunge
+618,"Lunge","Dumbbell Diagonal Lunge",dumbbellDiagonalLunge
+619,"Lunge","Dumbbell Lunge",dumbbellLunge
+620,"Lunge","Dumbbell Lunge And Rotation",dumbbellLungeAndRotation
+621,"Lunge","Dumbbell Overhead Bulgarian Split Squat",dumbbellOverheadBulgarianSplitSquat
+622,"Lunge","Dumbbell Reverse Lunge To High Knee And Press",dumbbellReverseLungeToHighKneeAndPress
+623,"Lunge","Dumbbell Side Lunge",dumbbellSideLunge
+624,"Lunge","Elevated Front Foot Barbell Split Squat",elevatedFrontFootBarbellSplitSquat
+625,"Lunge","Front Foot Elevated Dumbbell Split Squat",frontFootElevatedDumbbellSplitSquat
+626,"Lunge","Gunslinger Lunge",gunslingerLunge
+627,"Lunge","Lawnmower Lunge",lawnmowerLunge
+628,"Lunge","Low Lunge With Isometric Adduction",lowLungeWithIsometricAdduction
+629,"Lunge","Low Side To Side Lunge",lowSideToSideLunge
+630,"Lunge","Lunge",lunge
+631,"Lunge","Weighted Lunge",weightedLunge
+632,"Lunge","Lunge With Arm Reach",lungeWithArmReach
+633,"Lunge","Lunge With Diagonal Reach",lungeWithDiagonalReach
+634,"Lunge","Lunge With Side Bend",lungeWithSideBend
+635,"Lunge","Offset Dumbbell Lunge",offsetDumbbellLunge
+636,"Lunge","Offset Dumbbell Reverse Lunge",offsetDumbbellReverseLunge
+637,"Lunge","Overhead Bulgarian Split Squat",overheadBulgarianSplitSquat
+638,"Lunge","Overhead Dumbbell Reverse Lunge",overheadDumbbellReverseLunge
+639,"Lunge","Overhead Dumbbell Split Squat",overheadDumbbellSplitSquat
+640,"Lunge","Overhead Lunge With Rotation",overheadLungeWithRotation
+641,"Lunge","Reverse Barbell Box Lunge",reverseBarbellBoxLunge
+642,"Lunge","Reverse Box Lunge",reverseBoxLunge
+643,"Lunge","Reverse Dumbbell Box Lunge",reverseDumbbellBoxLunge
+644,"Lunge","Reverse Dumbbell Crossover Lunge",reverseDumbbellCrossoverLunge
+645,"Lunge","Reverse Dumbbell Diagonal Lunge",reverseDumbbellDiagonalLunge
+646,"Lunge","Reverse Lunge With Reach Back",reverseLungeWithReachBack
+647,"Lunge","Weighted Reverse Lunge With Reach Back",weightedReverseLungeWithReachBack
+648,"Lunge","Reverse Lunge With Twist And Overhead Reach",reverseLungeWithTwistAndOverheadReach
+649,"Lunge","Weighted Reverse Lunge With Twist And Overhead Reach",weightedReverseLungeWithTwistAndOverheadReach
+650,"Lunge","Reverse Sliding Box Lunge",reverseSlidingBoxLunge
+651,"Lunge","Weighted Reverse Sliding Box Lunge",weightedReverseSlidingBoxLunge
+652,"Lunge","Reverse Sliding Lunge",reverseSlidingLunge
+653,"Lunge","Weighted Reverse Sliding Lunge",weightedReverseSlidingLunge
+654,"Lunge","Runners Lunge To Balance",runnersLungeToBalance
+655,"Lunge","Weighted Runners Lunge To Balance",weightedRunnersLungeToBalance
+656,"Lunge","Shifting Side Lunge",shiftingSideLunge
+657,"Lunge","Side And Crossover Lunge",sideAndCrossoverLunge
+658,"Lunge","Weighted Side And Crossover Lunge",weightedSideAndCrossoverLunge
+659,"Lunge","Side Lunge",sideLunge
+660,"Lunge","Weighted Side Lunge",weightedSideLunge
+661,"Lunge","Side Lunge And Press",sideLungeAndPress
+662,"Lunge","Side Lunge Jump Off",sideLungeJumpOff
+663,"Lunge","Side Lunge Sweep",sideLungeSweep
+664,"Lunge","Weighted Side Lunge Sweep",weightedSideLungeSweep
+665,"Lunge","Side Lunge To Crossover Tap",sideLungeToCrossoverTap
+666,"Lunge","Weighted Side Lunge To Crossover Tap",weightedSideLungeToCrossoverTap
+667,"Lunge","Side To Side Lunge Chops",sideToSideLungeChops
+668,"Lunge","Weighted Side To Side Lunge Chops",weightedSideToSideLungeChops
+669,"Lunge","Siff Jump Lunge",siffJumpLunge
+670,"Lunge","Weighted Siff Jump Lunge",weightedSiffJumpLunge
+671,"Lunge","Single Arm Reverse Lunge And Press",singleArmReverseLungeAndPress
+672,"Lunge","Sliding Lateral Lunge",slidingLateralLunge
+673,"Lunge","Weighted Sliding Lateral Lunge",weightedSlidingLateralLunge
+674,"Lunge","Walking Barbell Lunge",walkingBarbellLunge
+675,"Lunge","Walking Dumbbell Lunge",walkingDumbbellLunge
+676,"Lunge","Walking Lunge",walkingLunge
+677,"Lunge","Weighted Walking Lunge",weightedWalkingLunge
+678,"Lunge","Wide Grip Overhead Barbell Split Squat",wideGripOverheadBarbellSplitSquat
+679,"Lunge","Alternating Dumbbell Lunge",alternatingDumbbellLunge
+680,"Lunge","Dumbbell Reverse Lunge",dumbbellReverseLunge
+681,"Lunge","Overhead Dumbbell Lunge",overheadDumbbellLunge
+682,"Lunge","Scissor Power Switch",scissorPowerSwitch
+683,"Lunge","Dumbbell Overhead Walking Lunge",dumbbellOverheadWalkingLunge
+684,"Lunge","Curtsy Lunge",curtsyLunge
+685,"Lunge","Weighted Curtsy Lunge",weightedCurtsyLunge
+686,"Lunge","Weighted Shifting Side Lunge",weightedShiftingSideLunge
+687,"Lunge","Weighted Side Lunge And Press",weightedSideLungeAndPress
+688,"Lunge","Weighted Side Lunge Jump Off",weightedSideLungeJumpOff
+689,"Olympic Lift","Barbell Hang Power Clean",barbellHangPowerClean
+690,"Olympic Lift","Barbell Hang Squat Clean",barbellHangSquatClean
+691,"Olympic Lift","Barbell Power Clean",barbellPowerClean
+692,"Olympic Lift","Barbell Power Snatch",barbellPowerSnatch
+693,"Olympic Lift","Barbell Squat Clean",barbellSquatClean
+694,"Olympic Lift","Clean And Jerk",cleanAndJerk
+695,"Olympic Lift","Barbell Hang Power Snatch",barbellHangPowerSnatch
+696,"Olympic Lift","Barbell Hang Pull",barbellHangPull
+697,"Olympic Lift","Barbell High Pull",barbellHighPull
+698,"Olympic Lift","Barbell Snatch",barbellSnatch
+699,"Olympic Lift","Barbell Split Jerk",barbellSplitJerk
+700,"Olympic Lift","Clean",clean
+701,"Olympic Lift","Dumbbell Clean",dumbbellClean
+702,"Olympic Lift","Dumbbell Hang Pull",dumbbellHangPull
+703,"Olympic Lift","One Hand Dumbbell Split Snatch",oneHandDumbbellSplitSnatch
+704,"Olympic Lift","Push Jerk",pushJerk
+705,"Olympic Lift","Single Arm Dumbbell Snatch",singleArmDumbbellSnatch
+706,"Olympic Lift","Single Arm Hang Snatch",singleArmHangSnatch
+707,"Olympic Lift","Single Arm Kettlebell Snatch",singleArmKettlebellSnatch
+708,"Olympic Lift","Split Jerk",splitJerk
+709,"Olympic Lift","Squat Clean And Jerk",squatCleanAndJerk
+710,"Olympic Lift","Dumbbell Hang Snatch",dumbbellHangSnatch
+711,"Olympic Lift","Dumbbell Power Clean And Jerk",dumbbellPowerCleanAndJerk
+712,"Olympic Lift","Dumbbell Power Clean And Push Press",dumbbellPowerCleanAndPushPress
+713,"Olympic Lift","Dumbbell Power Clean And Strict Press",dumbbellPowerCleanAndStrictPress
+714,"Olympic Lift","Dumbbell Snatch",dumbbellSnatch
+715,"Olympic Lift","Medicine Ball Clean",medicineBallClean
+716,"Olympic Lift","Clean And Press",cleanAndPress
+717,"Olympic Lift","Snatch",snatch
+718,"Plank","45 Degree Plank",45DegreePlank
+719,"Plank","Weighted45 Degree Plank",weighted45DegreePlank
+720,"Plank","90 Degree Static Hold",90DegreeStaticHold
+721,"Plank","Weighted90 Degree Static Hold",weighted90DegreeStaticHold
+722,"Plank","Bear Crawl",bearCrawl
+723,"Plank","Weighted Bear Crawl",weightedBearCrawl
+724,"Plank","Cross Body Mountain Climber",crossBodyMountainClimber
+725,"Plank","Weighted Cross Body Mountain Climber",weightedCrossBodyMountainClimber
+726,"Plank","Elbow Plank Pike Jacks",elbowPlankPikeJacks
+727,"Plank","Weighted Elbow Plank Pike Jacks",weightedElbowPlankPikeJacks
+728,"Plank","Elevated Feet Plank",elevatedFeetPlank
+729,"Plank","Weighted Elevated Feet Plank",weightedElevatedFeetPlank
+730,"Plank","Elevator Abs",elevatorAbs
+731,"Plank","Weighted Elevator Abs",weightedElevatorAbs
+732,"Plank","Extended Plank",extendedPlank
+733,"Plank","Weighted Extended Plank",weightedExtendedPlank
+734,"Plank","Full Plank Passe Twist",fullPlankPasseTwist
+735,"Plank","Weighted Full Plank Passe Twist",weightedFullPlankPasseTwist
+736,"Plank","Inching Elbow Plank",inchingElbowPlank
+737,"Plank","Weighted Inching Elbow Plank",weightedInchingElbowPlank
+738,"Plank","Inchworm To Side Plank",inchwormToSidePlank
+739,"Plank","Weighted Inchworm To Side Plank",weightedInchwormToSidePlank
+740,"Plank","Kneeling Plank",kneelingPlank
+741,"Plank","Weighted Kneeling Plank",weightedKneelingPlank
+742,"Plank","Kneeling Side Plank With Leg Lift",kneelingSidePlankWithLegLift
+743,"Plank","Weighted Kneeling Side Plank With Leg Lift",weightedKneelingSidePlankWithLegLift
+744,"Plank","Lateral Roll",lateralRoll
+745,"Plank","Weighted Lateral Roll",weightedLateralRoll
+746,"Plank","Lying Reverse Plank",lyingReversePlank
+747,"Plank","Weighted Lying Reverse Plank",weightedLyingReversePlank
+748,"Plank","Medicine Ball Mountain Climber",medicineBallMountainClimber
+749,"Plank","Weighted Medicine Ball Mountain Climber",weightedMedicineBallMountainClimber
+750,"Plank","Modified Mountain Climber And Extension",modifiedMountainClimberAndExtension
+751,"Plank","Weighted Modified Mountain Climber And Extension",weightedModifiedMountainClimberAndExtension
+752,"Plank","Mountain Climber",mountainClimber
+753,"Plank","Weighted Mountain Climber",weightedMountainClimber
+754,"Plank","Mountain Climber On Sliding Discs",mountainClimberOnSlidingDiscs
+755,"Plank","Weighted Mountain Climber On Sliding Discs",weightedMountainClimberOnSlidingDiscs
+756,"Plank","Mountain Climber With Feet On Bosu Ball",mountainClimberWithFeetOnBosuBall
+757,"Plank","Weighted Mountain Climber With Feet On Bosu Ball",weightedMountainClimberWithFeetOnBosuBall
+758,"Plank","Mountain Climber With Hands On Bench",mountainClimberWithHandsOnBench
+759,"Plank","Mountain Climber With Hands On Swiss Ball",mountainClimberWithHandsOnSwissBall
+760,"Plank","Weighted Mountain Climber With Hands On Swiss Ball",weightedMountainClimberWithHandsOnSwissBall
+761,"Plank","Plank",plank
+762,"Plank","Plank Jacks With Feet On Sliding Discs",plankJacksWithFeetOnSlidingDiscs
+763,"Plank","Weighted Plank Jacks With Feet On Sliding Discs",weightedPlankJacksWithFeetOnSlidingDiscs
+764,"Plank","Plank Knee Twist",plankKneeTwist
+765,"Plank","Weighted Plank Knee Twist",weightedPlankKneeTwist
+766,"Plank","Plank Pike Jumps",plankPikeJumps
+767,"Plank","Weighted Plank Pike Jumps",weightedPlankPikeJumps
+768,"Plank","Plank Pikes",plankPikes
+769,"Plank","Weighted Plank Pikes",weightedPlankPikes
+770,"Plank","Plank To Stand Up",plankToStandUp
+771,"Plank","Weighted Plank To Stand Up",weightedPlankToStandUp
+772,"Plank","Plank With Arm Raise",plankWithArmRaise
+773,"Plank","Weighted Plank With Arm Raise",weightedPlankWithArmRaise
+774,"Plank","Plank With Knee To Elbow",plankWithKneeToElbow
+775,"Plank","Weighted Plank With Knee To Elbow",weightedPlankWithKneeToElbow
+776,"Plank","Plank With Oblique Crunch",plankWithObliqueCrunch
+777,"Plank","Weighted Plank With Oblique Crunch",weightedPlankWithObliqueCrunch
+778,"Plank","Plyometric Side Plank",plyometricSidePlank
+779,"Plank","Weighted Plyometric Side Plank",weightedPlyometricSidePlank
+780,"Plank","Rolling Side Plank",rollingSidePlank
+781,"Plank","Weighted Rolling Side Plank",weightedRollingSidePlank
+782,"Plank","Side Kick Plank",sideKickPlank
+783,"Plank","Weighted Side Kick Plank",weightedSideKickPlank
+784,"Plank","Side Plank",sidePlank
+785,"Plank","Weighted Side Plank",weightedSidePlank
+786,"Plank","Side Plank And Row",sidePlankAndRow
+787,"Plank","Weighted Side Plank And Row",weightedSidePlankAndRow
+788,"Plank","Side Plank Lift",sidePlankLift
+789,"Plank","Weighted Side Plank Lift",weightedSidePlankLift
+790,"Plank","Side Plank With Elbow On Bosu Ball",sidePlankWithElbowOnBosuBall
+791,"Plank","Weighted Side Plank With Elbow On Bosu Ball",weightedSidePlankWithElbowOnBosuBall
+792,"Plank","Side Plank With Feet On Bench",sidePlankWithFeetOnBench
+793,"Plank","Weighted Side Plank With Feet On Bench",weightedSidePlankWithFeetOnBench
+794,"Plank","Side Plank With Knee Circle",sidePlankWithKneeCircle
+795,"Plank","Weighted Side Plank With Knee Circle",weightedSidePlankWithKneeCircle
+796,"Plank","Side Plank With Knee Tuck",sidePlankWithKneeTuck
+797,"Plank","Weighted Side Plank With Knee Tuck",weightedSidePlankWithKneeTuck
+798,"Plank","Side Plank With Leg Lift",sidePlankWithLegLift
+799,"Plank","Weighted Side Plank With Leg Lift",weightedSidePlankWithLegLift
+800,"Plank","Side Plank With Reach Under",sidePlankWithReachUnder
+801,"Plank","Weighted Side Plank With Reach Under",weightedSidePlankWithReachUnder
+802,"Plank","Single Leg Elevated Feet Plank",singleLegElevatedFeetPlank
+803,"Plank","Weighted Single Leg Elevated Feet Plank",weightedSingleLegElevatedFeetPlank
+804,"Plank","Single Leg Flex And Extend",singleLegFlexAndExtend
+805,"Plank","Weighted Single Leg Flex And Extend",weightedSingleLegFlexAndExtend
+806,"Plank","Single Leg Side Plank",singleLegSidePlank
+807,"Plank","Weighted Single Leg Side Plank",weightedSingleLegSidePlank
+808,"Plank","Spiderman Plank",spidermanPlank
+809,"Plank","Weighted Spiderman Plank",weightedSpidermanPlank
+810,"Plank","Straight Arm Plank",straightArmPlank
+811,"Plank","Weighted Straight Arm Plank",weightedStraightArmPlank
+812,"Plank","Straight Arm Plank With Shoulder Touch",straightArmPlankWithShoulderTouch
+813,"Plank","Weighted Straight Arm Plank With Shoulder Touch",weightedStraightArmPlankWithShoulderTouch
+814,"Plank","Swiss Ball Plank",swissBallPlank
+815,"Plank","Weighted Swiss Ball Plank",weightedSwissBallPlank
+816,"Plank","Swiss Ball Plank Leg Lift",swissBallPlankLegLift
+817,"Plank","Weighted Swiss Ball Plank Leg Lift",weightedSwissBallPlankLegLift
+818,"Plank","Swiss Ball Plank Leg Lift And Hold",swissBallPlankLegLiftAndHold
+819,"Plank","Swiss Ball Plank With Feet On Bench",swissBallPlankWithFeetOnBench
+820,"Plank","Weighted Swiss Ball Plank With Feet On Bench",weightedSwissBallPlankWithFeetOnBench
+821,"Plank","Swiss Ball Prone Jackknife",swissBallProneJackknife
+822,"Plank","Weighted Swiss Ball Prone Jackknife",weightedSwissBallProneJackknife
+823,"Plank","Swiss Ball Side Plank",swissBallSidePlank
+824,"Plank","Weighted Swiss Ball Side Plank",weightedSwissBallSidePlank
+825,"Plank","Three Way Plank",threeWayPlank
+826,"Plank","Weighted Three Way Plank",weightedThreeWayPlank
+827,"Plank","Towel Plank And Knee In",towelPlankAndKneeIn
+828,"Plank","Weighted Towel Plank And Knee In",weightedTowelPlankAndKneeIn
+829,"Plank","T Stabilization",tStabilization
+830,"Plank","Weighted T Stabilization",weightedTStabilization
+831,"Plank","Turkish Get Up To Side Plank",turkishGetUpToSidePlank
+832,"Plank","Weighted Turkish Get Up To Side Plank",weightedTurkishGetUpToSidePlank
+833,"Plank","Two Point Plank",twoPointPlank
+834,"Plank","Weighted Two Point Plank",weightedTwoPointPlank
+835,"Plank","Weighted Plank",weightedPlank
+836,"Plank","Wide Stance Plank With Diagonal Arm Lift",wideStancePlankWithDiagonalArmLift
+837,"Plank","Weighted Wide Stance Plank With Diagonal Arm Lift",weightedWideStancePlankWithDiagonalArmLift
+838,"Plank","Wide Stance Plank With Diagonal Leg Lift",wideStancePlankWithDiagonalLegLift
+839,"Plank","Weighted Wide Stance Plank With Diagonal Leg Lift",weightedWideStancePlankWithDiagonalLegLift
+840,"Plank","Wide Stance Plank With Leg Lift",wideStancePlankWithLegLift
+841,"Plank","Weighted Wide Stance Plank With Leg Lift",weightedWideStancePlankWithLegLift
+842,"Plank","Wide Stance Plank With Opposite Arm And Leg Lift",wideStancePlankWithOppositeArmAndLegLift
+843,"Plank","Weighted Mountain Climber With Hands On Bench",weightedMountainClimberWithHandsOnBench
+844,"Plank","Weighted Swiss Ball Plank Leg Lift And Hold",weightedSwissBallPlankLegLiftAndHold
+845,"Plank","Weighted Wide Stance Plank With Opposite Arm And Leg Lift",weightedWideStancePlankWithOppositeArmAndLegLift
+846,"Plank","Plank With Feet On Swiss Ball",plankWithFeetOnSwissBall
+847,"Plank","Side Plank To Plank With Reach Under",sidePlankToPlankWithReachUnder
+848,"Plank","Bridge With Glute Lower Lift",bridgeWithGluteLowerLift
+849,"Plank","Bridge One Leg Bridge",bridgeOneLegBridge
+850,"Plank","Plank With Arm Variations",plankWithArmVariations
+851,"Plank","Plank With Leg Lift",plankWithLegLift
+852,"Plank","Reverse Plank With Leg Pull",reversePlankWithLegPull
+853,"Plank","Ring Plank Sprawls",ringPlankSprawls
+854,"Plyo","Alternating Jump Lunge",alternatingJumpLunge
+855,"Plyo","Weighted Alternating Jump Lunge",weightedAlternatingJumpLunge
+856,"Plyo","Barbell Jump Squat",barbellJumpSquat
+857,"Plyo","Body Weight Jump Squat",bodyWeightJumpSquat
+858,"Plyo","Weighted Jump Squat",weightedJumpSquat
+859,"Plyo","Cross Knee Strike",crossKneeStrike
+860,"Plyo","Weighted Cross Knee Strike",weightedCrossKneeStrike
+861,"Plyo","Depth Jump",depthJump
+862,"Plyo","Weighted Depth Jump",weightedDepthJump
+863,"Plyo","Dumbbell Jump Squat",dumbbellJumpSquat
+864,"Plyo","Dumbbell Split Jump",dumbbellSplitJump
+865,"Plyo","Front Knee Strike",frontKneeStrike
+866,"Plyo","Weighted Front Knee Strike",weightedFrontKneeStrike
+867,"Plyo","High Box Jump",highBoxJump
+868,"Plyo","Weighted High Box Jump",weightedHighBoxJump
+869,"Plyo","Isometric Explosive Body Weight Jump Squat",isometricExplosiveBodyWeightJumpSquat
+870,"Plyo","Weighted Isometric Explosive Jump Squat",weightedIsometricExplosiveJumpSquat
+871,"Plyo","Lateral Leap And Hop",lateralLeapAndHop
+872,"Plyo","Weighted Lateral Leap And Hop",weightedLateralLeapAndHop
+873,"Plyo","Lateral Plyo Squats",lateralPlyoSquats
+874,"Plyo","Weighted Lateral Plyo Squats",weightedLateralPlyoSquats
+875,"Plyo","Lateral Slide",lateralSlide
+876,"Plyo","Weighted Lateral Slide",weightedLateralSlide
+877,"Plyo","Medicine Ball Overhead Throws",medicineBallOverheadThrows
+878,"Plyo","Medicine Ball Side Throw",medicineBallSideThrow
+879,"Plyo","Medicine Ball Slam",medicineBallSlam
+880,"Plyo","Side To Side Medicine Ball Throws",sideToSideMedicineBallThrows
+881,"Plyo","Side To Side Shuffle Jump",sideToSideShuffleJump
+882,"Plyo","Weighted Side To Side Shuffle Jump",weightedSideToSideShuffleJump
+883,"Plyo","Squat Jump Onto Box",squatJumpOntoBox
+884,"Plyo","Weighted Squat Jump Onto Box",weightedSquatJumpOntoBox
+885,"Plyo","Squat Jumps In And Out",squatJumpsInAndOut
+886,"Plyo","Weighted Squat Jumps In And Out",weightedSquatJumpsInAndOut
+887,"Plyo","Box Jump",boxJump
+888,"Plyo","Box Jump Overs",boxJumpOvers
+889,"Plyo","Box Jump Overs Over The Box",boxJumpOversOverTheBox
+890,"Plyo","Star Jump Squats",starJumpSquats
+891,"Plyo","Jump Squat",jumpSquat
+892,"Pull Up","Banded Pull Ups",bandedPullUps
+893,"Pull Up","30 Degree Lat Pulldown",30DegreeLatPulldown
+894,"Pull Up","Band Assisted Chin Up",bandAssistedChinUp
+895,"Pull Up","Close Grip Chin Up",closeGripChinUp
+896,"Pull Up","Weighted Close Grip Chin Up",weightedCloseGripChinUp
+897,"Pull Up","Close Grip Lat Pulldown",closeGripLatPulldown
+898,"Pull Up","Crossover Chin Up",crossoverChinUp
+899,"Pull Up","Weighted Crossover Chin Up",weightedCrossoverChinUp
+900,"Pull Up","Ez Bar Pullover",ezBarPullover
+901,"Pull Up","Hanging Hurdle",hangingHurdle
+902,"Pull Up","Weighted Hanging Hurdle",weightedHangingHurdle
+903,"Pull Up","Kneeling Lat Pulldown",kneelingLatPulldown
+904,"Pull Up","Kneeling Underhand Grip Lat Pulldown",kneelingUnderhandGripLatPulldown
+905,"Pull Up","Lat Pulldown",latPulldown
+906,"Pull Up","Mixed Grip Chin Up",mixedGripChinUp
+907,"Pull Up","Weighted Mixed Grip Chin Up",weightedMixedGripChinUp
+908,"Pull Up","Mixed Grip Pull Up",mixedGripPullUp
+909,"Pull Up","Weighted Mixed Grip Pull Up",weightedMixedGripPullUp
+910,"Pull Up","Reverse Grip Pulldown",reverseGripPulldown
+911,"Pull Up","Standing Cable Pullover",standingCablePullover
+912,"Pull Up","Straight Arm Pulldown",straightArmPulldown
+913,"Pull Up","Swiss Ball Ez Bar Pullover",swissBallEzBarPullover
+914,"Pull Up","Towel Pull Up",towelPullUp
+915,"Pull Up","Weighted Towel Pull Up",weightedTowelPullUp
+916,"Pull Up","Weighted Pull Up",weightedPullUp
+917,"Pull Up","Wide Grip Lat Pulldown",wideGripLatPulldown
+918,"Pull Up","Wide Grip Pull Up",wideGripPullUp
+919,"Pull Up","Weighted Wide Grip Pull Up",weightedWideGripPullUp
+920,"Pull Up","Burpee Pull Up",burpeePullUp
+921,"Pull Up","Weighted Burpee Pull Up",weightedBurpeePullUp
+922,"Pull Up","Jumping Pull Ups",jumpingPullUps
+923,"Pull Up","Weighted Jumping Pull Ups",weightedJumpingPullUps
+924,"Pull Up","Kipping Pull Up",kippingPullUp
+925,"Pull Up","Weighted Kipping Pull Up",weightedKippingPullUp
+926,"Pull Up","L Pull Up",lPullUp
+927,"Pull Up","Weighted L Pull Up",weightedLPullUp
+928,"Pull Up","Suspended Chin Up",suspendedChinUp
+929,"Pull Up","Weighted Suspended Chin Up",weightedSuspendedChinUp
+930,"Pull Up","Pull Up",pullUp
+931,"Pull Up","Chin Up",chinUp
+932,"Pull Up","Neutral Grip Chin Up",neutralGripChinUp
+933,"Pull Up","Weighted Chin Up",weightedChinUp
+934,"Pull Up","Band Assisted Pull Up",bandAssistedPullUp
+935,"Pull Up","Neutral Grip Pull Up",neutralGripPullUp
+936,"Pull Up","Weighted Neutral Grip Chin Up",weightedNeutralGripChinUp
+937,"Pull Up","Weighted Neutral Grip Pull Up",weightedNeutralGripPullUp
+938,"Push Up","Chest Press With Band",chestPressWithBand
+939,"Push Up","Alternating Staggered Push Up",alternatingStaggeredPushUp
+940,"Push Up","Weighted Alternating Staggered Push Up",weightedAlternatingStaggeredPushUp
+941,"Push Up","Alternating Hands Medicine Ball Push Up",alternatingHandsMedicineBallPushUp
+942,"Push Up","Weighted Alternating Hands Medicine Ball Push Up",weightedAlternatingHandsMedicineBallPushUp
+943,"Push Up","Bosu Ball Push Up",bosuBallPushUp
+944,"Push Up","Weighted Bosu Ball Push Up",weightedBosuBallPushUp
+945,"Push Up","Clapping Push Up",clappingPushUp
+946,"Push Up","Weighted Clapping Push Up",weightedClappingPushUp
+947,"Push Up","Close Grip Medicine Ball Push Up",closeGripMedicineBallPushUp
+948,"Push Up","Weighted Close Grip Medicine Ball Push Up",weightedCloseGripMedicineBallPushUp
+949,"Push Up","Close Hands Push Up",closeHandsPushUp
+950,"Push Up","Weighted Close Hands Push Up",weightedCloseHandsPushUp
+951,"Push Up","Decline Push Up",declinePushUp
+952,"Push Up","Weighted Decline Push Up",weightedDeclinePushUp
+953,"Push Up","Diamond Push Up",diamondPushUp
+954,"Push Up","Weighted Diamond Push Up",weightedDiamondPushUp
+955,"Push Up","Explosive Crossover Push Up",explosiveCrossoverPushUp
+956,"Push Up","Weighted Explosive Crossover Push Up",weightedExplosiveCrossoverPushUp
+957,"Push Up","Explosive Push Up",explosivePushUp
+958,"Push Up","Weighted Explosive Push Up",weightedExplosivePushUp
+959,"Push Up","Feet Elevated Side To Side Push Up",feetElevatedSideToSidePushUp
+960,"Push Up","Weighted Feet Elevated Side To Side Push Up",weightedFeetElevatedSideToSidePushUp
+961,"Push Up","Hand Release Push Up",handReleasePushUp
+962,"Push Up","Weighted Hand Release Push Up",weightedHandReleasePushUp
+963,"Push Up","Handstand Push Up",handstandPushUp
+964,"Push Up","Weighted Handstand Push Up",weightedHandstandPushUp
+965,"Push Up","Incline Push Up",inclinePushUp
+966,"Push Up","Weighted Incline Push Up",weightedInclinePushUp
+967,"Push Up","Isometric Explosive Push Up",isometricExplosivePushUp
+968,"Push Up","Weighted Isometric Explosive Push Up",weightedIsometricExplosivePushUp
+969,"Push Up","Judo Push Up",judoPushUp
+970,"Push Up","Weighted Judo Push Up",weightedJudoPushUp
+971,"Push Up","Kneeling Push Up",kneelingPushUp
+972,"Push Up","Weighted Kneeling Push Up",weightedKneelingPushUp
+973,"Push Up","Medicine Ball Chest Pass",medicineBallChestPass
+974,"Push Up","Medicine Ball Push Up",medicineBallPushUp
+975,"Push Up","Weighted Medicine Ball Push Up",weightedMedicineBallPushUp
+976,"Push Up","One Arm Push Up",oneArmPushUp
+977,"Push Up","Weighted One Arm Push Up",weightedOneArmPushUp
+978,"Push Up","Weighted Push Up",weightedPushUp
+979,"Push Up","Push Up And Row",pushUpAndRow
+980,"Push Up","Weighted Push Up And Row",weightedPushUpAndRow
+981,"Push Up","Push Up Plus",pushUpPlus
+982,"Push Up","Weighted Push Up Plus",weightedPushUpPlus
+983,"Push Up","Push Up With Feet On Swiss Ball",pushUpWithFeetOnSwissBall
+984,"Push Up","Weighted Push Up With Feet On Swiss Ball",weightedPushUpWithFeetOnSwissBall
+985,"Push Up","Push Up With One Hand On Medicine Ball",pushUpWithOneHandOnMedicineBall
+986,"Push Up","Weighted Push Up With One Hand On Medicine Ball",weightedPushUpWithOneHandOnMedicineBall
+987,"Push Up","Shoulder Push Up",shoulderPushUp
+988,"Push Up","Weighted Shoulder Push Up",weightedShoulderPushUp
+989,"Push Up","Single Arm Medicine Ball Push Up",singleArmMedicineBallPushUp
+990,"Push Up","Weighted Single Arm Medicine Ball Push Up",weightedSingleArmMedicineBallPushUp
+991,"Push Up","Spiderman Push Up",spidermanPushUp
+992,"Push Up","Weighted Spiderman Push Up",weightedSpidermanPushUp
+993,"Push Up","Stacked Feet Push Up",stackedFeetPushUp
+994,"Push Up","Weighted Stacked Feet Push Up",weightedStackedFeetPushUp
+995,"Push Up","Staggered Hands Push Up",staggeredHandsPushUp
+996,"Push Up","Weighted Staggered Hands Push Up",weightedStaggeredHandsPushUp
+997,"Push Up","Suspended Push Up",suspendedPushUp
+998,"Push Up","Weighted Suspended Push Up",weightedSuspendedPushUp
+999,"Push Up","Swiss Ball Push Up",swissBallPushUp
+1000,"Push Up","Weighted Swiss Ball Push Up",weightedSwissBallPushUp
+1001,"Push Up","Swiss Ball Push Up Plus",swissBallPushUpPlus
+1002,"Push Up","Weighted Swiss Ball Push Up Plus",weightedSwissBallPushUpPlus
+1003,"Push Up","T Push Up",tPushUp
+1004,"Push Up","Weighted T Push Up",weightedTPushUp
+1005,"Push Up","Triple Stop Push Up",tripleStopPushUp
+1006,"Push Up","Weighted Triple Stop Push Up",weightedTripleStopPushUp
+1007,"Push Up","Wide Hands Push Up",wideHandsPushUp
+1008,"Push Up","Weighted Wide Hands Push Up",weightedWideHandsPushUp
+1009,"Push Up","Parallette Handstand Push Up",paralletteHandstandPushUp
+1010,"Push Up","Weighted Parallette Handstand Push Up",weightedParalletteHandstandPushUp
+1011,"Push Up","Ring Handstand Push Up",ringHandstandPushUp
+1012,"Push Up","Weighted Ring Handstand Push Up",weightedRingHandstandPushUp
+1013,"Push Up","Ring Push Up",ringPushUp
+1014,"Push Up","Weighted Ring Push Up",weightedRingPushUp
+1015,"Push Up","Push Up",pushUp
+1016,"Push Up","Pilates Pushup",pilatesPushup
+1017,"Push Up","Dynamic Push Up",dynamicPushUp
+1018,"Push Up","Kipping Handstand Push Up",kippingHandstandPushUp
+1019,"Push Up","Shoulder Tapping Push Up",shoulderTappingPushUp
+1020,"Push Up","Biceps Push Up",bicepsPushUp
+1021,"Push Up","Hindu Push Up",hinduPushUp
+1022,"Push Up","Pike Push Up",pikePushUp
+1023,"Push Up","Wide Grip Push Up",wideGripPushUp
+1024,"Push Up","Weighted Biceps Push Up",weightedBicepsPushUp
+1025,"Push Up","Weighted Hindu Push Up",weightedHinduPushUp
+1026,"Push Up","Weighted Pike Push Up",weightedPikePushUp
+1027,"Push Up","Kipping Parallette Handstand Push Up",kippingParalletteHandstandPushUp
+1028,"Push Up","Wall Push Up",wallPushUp
+1029,"Row","Barbell Straight Leg Deadlift To Row",barbellStraightLegDeadliftToRow
+1030,"Row","Cable Row Standing",cableRowStanding
+1031,"Row","Dumbbell Row",dumbbellRow
+1032,"Row","Elevated Feet Inverted Row",elevatedFeetInvertedRow
+1033,"Row","Weighted Elevated Feet Inverted Row",weightedElevatedFeetInvertedRow
+1034,"Row","Face Pull",facePull
+1035,"Row","Face Pull With External Rotation",facePullWithExternalRotation
+1036,"Row","Inverted Row With Feet On Swiss Ball",invertedRowWithFeetOnSwissBall
+1037,"Row","Weighted Inverted Row With Feet On Swiss Ball",weightedInvertedRowWithFeetOnSwissBall
+1038,"Row","Kettlebell Row",kettlebellRow
+1039,"Row","Modified Inverted Row",modifiedInvertedRow
+1040,"Row","Weighted Modified Inverted Row",weightedModifiedInvertedRow
+1041,"Row","Neutral Grip Alternating Dumbbell Row",neutralGripAlternatingDumbbellRow
+1042,"Row","One Arm Bent Over Row",oneArmBentOverRow
+1043,"Row","One Legged Dumbbell Row",oneLeggedDumbbellRow
+1044,"Row","Renegade Row",renegadeRow
+1045,"Row","Reverse Grip Barbell Row",reverseGripBarbellRow
+1046,"Row","Rope Handle Cable Row",ropeHandleCableRow
+1047,"Row","Seated Cable Row",seatedCableRow
+1048,"Row","Seated Dumbbell Row",seatedDumbbellRow
+1049,"Row","Single Arm Cable Row",singleArmCableRow
+1050,"Row","Single Arm Cable Row And Rotation",singleArmCableRowAndRotation
+1051,"Row","Single Arm Inverted Row",singleArmInvertedRow
+1052,"Row","Weighted Single Arm Inverted Row",weightedSingleArmInvertedRow
+1053,"Row","Single Arm Neutral Grip Dumbbell Row",singleArmNeutralGripDumbbellRow
+1054,"Row","Single Arm Neutral Grip Dumbbell Row And Rotation",singleArmNeutralGripDumbbellRowAndRotation
+1055,"Row","Suspended Inverted Row",suspendedInvertedRow
+1056,"Row","Weighted Suspended Inverted Row",weightedSuspendedInvertedRow
+1057,"Row","T Bar Row",tBarRow
+1058,"Row","Towel Grip Inverted Row",towelGripInvertedRow
+1059,"Row","Weighted Towel Grip Inverted Row",weightedTowelGripInvertedRow
+1060,"Row","Underhand Grip Cable Row",underhandGripCableRow
+1061,"Row","V Grip Cable Row",vGripCableRow
+1062,"Row","Wide Grip Seated Cable Row",wideGripSeatedCableRow
+1063,"Row","Alternating Dumbbell Row",alternatingDumbbellRow
+1064,"Row","Inverted Row",invertedRow
+1065,"Row","Row",row
+1066,"Row","Weighted Row",weightedRow
+1067,"Row","Indoor Row",indoorRow
+1068,"Row","Banded Face Pulls",bandedFacePulls
+1069,"Row","Chest Supported Dumbbell Row",chestSupportedDumbbellRow
+1070,"Row","Decline Ring Row",declineRingRow
+1071,"Row","Elevated Ring Row",elevatedRingRow
+1072,"Row","Rdl Bent Over Row With Barbell Dumbbell",rdlBentOverRowWithBarbellDumbbell
+1073,"Row","Ring Row",ringRow
+1074,"Row","Barbell Row",barbellRow
+1075,"Row","Bent Over Row With Barbell",bentOverRowWithBarbell
+1076,"Row","Bent Over Row With Dumbell",bentOverRowWithDumbell
+1077,"Row","Seated Underhand Grip Cable Row",seatedUnderhandGripCableRow
+1078,"Row","Trx Inverted Row",trxInvertedRow
+1079,"Row","Weighted Inverted Row",weightedInvertedRow
+1080,"Row","Weighted Trx Inverted Row",weightedTrxInvertedRow
+1081,"Row","Dumbbell Row Wheelchair",dumbbellRowWheelchair
+1082,"Shoulder Press","Alternating Dumbbell Shoulder Press",alternatingDumbbellShoulderPress
+1083,"Shoulder Press","Arnold Press",arnoldPress
+1084,"Shoulder Press","Barbell Front Squat To Push Press",barbellFrontSquatToPushPress
+1085,"Shoulder Press","Barbell Push Press",barbellPushPress
+1086,"Shoulder Press","Barbell Shoulder Press",barbellShoulderPress
+1087,"Shoulder Press","Dead Curl Press",deadCurlPress
+1088,"Shoulder Press","Dumbbell Alternating Shoulder Press And Twist",dumbbellAlternatingShoulderPressAndTwist
+1089,"Shoulder Press","Dumbbell Hammer Curl To Lunge To Press",dumbbellHammerCurlToLungeToPress
+1090,"Shoulder Press","Dumbbell Push Press",dumbbellPushPress
+1091,"Shoulder Press","Floor Inverted Shoulder Press",floorInvertedShoulderPress
+1092,"Shoulder Press","Weighted Floor Inverted Shoulder Press",weightedFloorInvertedShoulderPress
+1093,"Shoulder Press","Inverted Shoulder Press",invertedShoulderPress
+1094,"Shoulder Press","Weighted Inverted Shoulder Press",weightedInvertedShoulderPress
+1095,"Shoulder Press","One Arm Push Press",oneArmPushPress
+1096,"Shoulder Press","Overhead Barbell Press",overheadBarbellPress
+1097,"Shoulder Press","Overhead Dumbbell Press",overheadDumbbellPress
+1098,"Shoulder Press","Seated Barbell Shoulder Press",seatedBarbellShoulderPress
+1099,"Shoulder Press","Seated Dumbbell Shoulder Press",seatedDumbbellShoulderPress
+1100,"Shoulder Press","Single Arm Dumbbell Shoulder Press",singleArmDumbbellShoulderPress
+1101,"Shoulder Press","Single Arm Step Up And Press",singleArmStepUpAndPress
+1102,"Shoulder Press","Smith Machine Overhead Press",smithMachineOverheadPress
+1103,"Shoulder Press","Split Stance Hammer Curl To Press",splitStanceHammerCurlToPress
+1104,"Shoulder Press","Swiss Ball Dumbbell Shoulder Press",swissBallDumbbellShoulderPress
+1105,"Shoulder Press","Weight Plate Front Raise",weightPlateFrontRaise
+1106,"Shoulder Press","Dumbbell Shoulder Press",dumbbellShoulderPress
+1107,"Shoulder Press","Military Press",militaryPress
+1108,"Shoulder Press","Strict Press",strictPress
+1109,"Shoulder Press","Dumbbell Front Raise",dumbbellFrontRaise
+1110,"Shoulder Press","Dumbbell Curl To Overhead Press Wheelchair",dumbbellCurlToOverheadPressWheelchair
+1111,"Shoulder Press","Arnold Press Wheelchair",arnoldPressWheelchair
+1112,"Shoulder Press","Overhead Dumbbell Press Wheelchair",overheadDumbbellPressWheelchair
+1113,"Shoulder Stability","90 Degree Cable External Rotation",90DegreeCableExternalRotation
+1114,"Shoulder Stability","Band External Rotation",bandExternalRotation
+1115,"Shoulder Stability","Band Internal Rotation",bandInternalRotation
+1116,"Shoulder Stability","Bent Arm Lateral Raise And External Rotation",bentArmLateralRaiseAndExternalRotation
+1117,"Shoulder Stability","Cable External Rotation",cableExternalRotation
+1118,"Shoulder Stability","Dumbbell Face Pull With External Rotation",dumbbellFacePullWithExternalRotation
+1119,"Shoulder Stability","Floor I Raise",floorIRaise
+1120,"Shoulder Stability","Weighted Floor I Raise",weightedFloorIRaise
+1121,"Shoulder Stability","Floor T Raise",floorTRaise
+1122,"Shoulder Stability","Weighted Floor T Raise",weightedFloorTRaise
+1123,"Shoulder Stability","Floor Y Raise",floorYRaise
+1124,"Shoulder Stability","Weighted Floor Y Raise",weightedFloorYRaise
+1125,"Shoulder Stability","Incline I Raise",inclineIRaise
+1126,"Shoulder Stability","Weighted Incline I Raise",weightedInclineIRaise
+1127,"Shoulder Stability","Incline L Raise",inclineLRaise
+1128,"Shoulder Stability","Weighted Incline L Raise",weightedInclineLRaise
+1129,"Shoulder Stability","Incline T Raise",inclineTRaise
+1130,"Shoulder Stability","Weighted Incline T Raise",weightedInclineTRaise
+1131,"Shoulder Stability","Incline W Raise",inclineWRaise
+1132,"Shoulder Stability","Weighted Incline W Raise",weightedInclineWRaise
+1133,"Shoulder Stability","Incline Y Raise",inclineYRaise
+1134,"Shoulder Stability","Weighted Incline Y Raise",weightedInclineYRaise
+1135,"Shoulder Stability","Lying External Rotation",lyingExternalRotation
+1136,"Shoulder Stability","Seated Dumbbell External Rotation",seatedDumbbellExternalRotation
+1137,"Shoulder Stability","Standing L Raise",standingLRaise
+1138,"Shoulder Stability","Swiss Ball I Raise",swissBallIRaise
+1139,"Shoulder Stability","Weighted Swiss Ball I Raise",weightedSwissBallIRaise
+1140,"Shoulder Stability","Swiss Ball T Raise",swissBallTRaise
+1141,"Shoulder Stability","Weighted Swiss Ball T Raise",weightedSwissBallTRaise
+1142,"Shoulder Stability","Swiss Ball W Raise",swissBallWRaise
+1143,"Shoulder Stability","Weighted Swiss Ball W Raise",weightedSwissBallWRaise
+1144,"Shoulder Stability","Swiss Ball Y Raise",swissBallYRaise
+1145,"Shoulder Stability","Weighted Swiss Ball Y Raise",weightedSwissBallYRaise
+1146,"Shoulder Stability","Cable Internal Rotation",cableInternalRotation
+1147,"Shoulder Stability","Lying Internal Rotation",lyingInternalRotation
+1148,"Shoulder Stability","Seated Dumbbell Internal Rotation",seatedDumbbellInternalRotation
+1149,"Shrug","Barbell Jump Shrug",barbellJumpShrug
+1150,"Shrug","Barbell Shrug",barbellShrug
+1151,"Shrug","Barbell Upright Row",barbellUprightRow
+1152,"Shrug","Behind The Back Smith Machine Shrug",behindTheBackSmithMachineShrug
+1153,"Shrug","Dumbbell Jump Shrug",dumbbellJumpShrug
+1154,"Shrug","Dumbbell Shrug",dumbbellShrug
+1155,"Shrug","Dumbbell Upright Row",dumbbellUprightRow
+1156,"Shrug","Incline Dumbbell Shrug",inclineDumbbellShrug
+1157,"Shrug","Overhead Barbell Shrug",overheadBarbellShrug
+1158,"Shrug","Overhead Dumbbell Shrug",overheadDumbbellShrug
+1159,"Shrug","Scaption And Shrug",scaptionAndShrug
+1160,"Shrug","Scapular Retraction",scapularRetraction
+1161,"Shrug","Serratus Chair Shrug",serratusChairShrug
+1162,"Shrug","Weighted Serratus Chair Shrug",weightedSerratusChairShrug
+1163,"Shrug","Serratus Shrug",serratusShrug
+1164,"Shrug","Weighted Serratus Shrug",weightedSerratusShrug
+1165,"Shrug","Wide Grip Jump Shrug",wideGripJumpShrug
+1166,"Shrug","Wide Grip Barbell Shrug",wideGripBarbellShrug
+1167,"Shrug","Behind The Back Shrug",behindTheBackShrug
+1168,"Shrug","Dumbbell Shrug Wheelchair",dumbbellShrugWheelchair
+1169,"Shrug","Shrug Wheelchair",shrugWheelchair
+1170,"Shrug","Shrug Arm Down Wheelchair",shrugArmDownWheelchair
+1171,"Shrug","Shrug Arm Mid Wheelchair",shrugArmMidWheelchair
+1172,"Shrug","Shrug Arm Up Wheelchair",shrugArmUpWheelchair
+1173,"Shrug","Upright Row",uprightRow
+1174,"Sit Up","Alternating Sit Up",alternatingSitUp
+1175,"Sit Up","Weighted Alternating Sit Up",weightedAlternatingSitUp
+1176,"Sit Up","Bent Knee V Up",bentKneeVUp
+1177,"Sit Up","Weighted Bent Knee V Up",weightedBentKneeVUp
+1178,"Sit Up","Butterfly Sit Up",butterflySitUp
+1179,"Sit Up","Weighted Butterfly Situp",weightedButterflySitup
+1180,"Sit Up","Cross Punch Roll Up",crossPunchRollUp
+1181,"Sit Up","Weighted Cross Punch Roll Up",weightedCrossPunchRollUp
+1182,"Sit Up","Crossed Arms Sit Up",crossedArmsSitUp
+1183,"Sit Up","Weighted Crossed Arms Sit Up",weightedCrossedArmsSitUp
+1184,"Sit Up","Get Up Sit Up",getUpSitUp
+1185,"Sit Up","Weighted Get Up Sit Up",weightedGetUpSitUp
+1186,"Sit Up","Hovering Sit Up",hoveringSitUp
+1187,"Sit Up","Weighted Hovering Sit Up",weightedHoveringSitUp
+1188,"Sit Up","Kettlebell Sit Up",kettlebellSitUp
+1189,"Sit Up","Medicine Ball Alternating V Up",medicineBallAlternatingVUp
+1190,"Sit Up","Medicine Ball Sit Up",medicineBallSitUp
+1191,"Sit Up","Medicine Ball V Up",medicineBallVUp
+1192,"Sit Up","Modified Sit Up",modifiedSitUp
+1193,"Sit Up","Negative Sit Up",negativeSitUp
+1194,"Sit Up","One Arm Full Sit Up",oneArmFullSitUp
+1195,"Sit Up","Reclining Circle",recliningCircle
+1196,"Sit Up","Weighted Reclining Circle",weightedRecliningCircle
+1197,"Sit Up","Reverse Curl Up",reverseCurlUp
+1198,"Sit Up","Weighted Reverse Curl Up",weightedReverseCurlUp
+1199,"Sit Up","Single Leg Swiss Ball Jackknife",singleLegSwissBallJackknife
+1200,"Sit Up","Weighted Single Leg Swiss Ball Jackknife",weightedSingleLegSwissBallJackknife
+1201,"Sit Up","The Teaser",theTeaser
+1202,"Sit Up","The Teaser Weighted",theTeaserWeighted
+1203,"Sit Up","Three Part Roll Down",threePartRollDown
+1204,"Sit Up","Weighted Three Part Roll Down",weightedThreePartRollDown
+1205,"Sit Up","V Up",vUp
+1206,"Sit Up","Weighted V Up",weightedVUp
+1207,"Sit Up","Weighted Russian Twist On Swiss Ball",weightedRussianTwistOnSwissBall
+1208,"Sit Up","Weighted Sit Up",weightedSitUp
+1209,"Sit Up","X Abs",xAbs
+1210,"Sit Up","Weighted X Abs",weightedXAbs
+1211,"Sit Up","Sit Up",sitUp
+1212,"Sit Up","Ghd Sit Ups",ghdSitUps
+1213,"Sit Up","Sit Up Turkish Get Up",sitUpTurkishGetUp
+1214,"Sit Up","Russian Twist On Swiss Ball",russianTwistOnSwissBall
+1215,"Squat","Leg Press",legPress
+1216,"Squat","Back Squat With Body Bar",backSquatWithBodyBar
+1217,"Squat","Back Squats",backSquats
+1218,"Squat","Weighted Back Squats",weightedBackSquats
+1219,"Squat","Balancing Squat",balancingSquat
+1220,"Squat","Weighted Balancing Squat",weightedBalancingSquat
+1221,"Squat","Barbell Back Squat",barbellBackSquat
+1222,"Squat","Barbell Box Squat",barbellBoxSquat
+1223,"Squat","Barbell Front Squat",barbellFrontSquat
+1224,"Squat","Barbell Hack Squat",barbellHackSquat
+1225,"Squat","Barbell Hang Squat Snatch",barbellHangSquatSnatch
+1226,"Squat","Barbell Lateral Step Up",barbellLateralStepUp
+1227,"Squat","Barbell Quarter Squat",barbellQuarterSquat
+1228,"Squat","Barbell Siff Squat",barbellSiffSquat
+1229,"Squat","Barbell Squat Snatch",barbellSquatSnatch
+1230,"Squat","Barbell Squat With Heels Raised",barbellSquatWithHeelsRaised
+1231,"Squat","Barbell Stepover",barbellStepover
+1232,"Squat","Barbell Step Up",barbellStepUp
+1233,"Squat","Bench Squat With Rotational Chop",benchSquatWithRotationalChop
+1234,"Squat","Weighted Bench Squat With Rotational Chop",weightedBenchSquatWithRotationalChop
+1235,"Squat","Body Weight Wall Squat",bodyWeightWallSquat
+1236,"Squat","Weighted Wall Squat",weightedWallSquat
+1237,"Squat","Box Step Squat",boxStepSquat
+1238,"Squat","Weighted Box Step Squat",weightedBoxStepSquat
+1239,"Squat","Braced Squat",bracedSquat
+1240,"Squat","Crossed Arm Barbell Front Squat",crossedArmBarbellFrontSquat
+1241,"Squat","Crossover Dumbbell Step Up",crossoverDumbbellStepUp
+1242,"Squat","Dumbbell Front Squat",dumbbellFrontSquat
+1243,"Squat","Dumbbell Split Squat",dumbbellSplitSquat
+1244,"Squat","Dumbbell Squat",dumbbellSquat
+1245,"Squat","Dumbbell Squat Clean",dumbbellSquatClean
+1246,"Squat","Dumbbell Stepover",dumbbellStepover
+1247,"Squat","Dumbbell Step Up",dumbbellStepUp
+1248,"Squat","Elevated Single Leg Squat",elevatedSingleLegSquat
+1249,"Squat","Weighted Elevated Single Leg Squat",weightedElevatedSingleLegSquat
+1250,"Squat","Figure Four Squats",figureFourSquats
+1251,"Squat","Weighted Figure Four Squats",weightedFigureFourSquats
+1252,"Squat","Goblet Squat",gobletSquat
+1253,"Squat","Kettlebell Squat",kettlebellSquat
+1254,"Squat","Kettlebell Swing Overhead",kettlebellSwingOverhead
+1255,"Squat","Kettlebell Swing With Flip To Squat",kettlebellSwingWithFlipToSquat
+1256,"Squat","Lateral Dumbbell Step Up",lateralDumbbellStepUp
+1257,"Squat","One Legged Squat",oneLeggedSquat
+1258,"Squat","Overhead Dumbbell Squat",overheadDumbbellSquat
+1259,"Squat","Overhead Squat",overheadSquat
+1260,"Squat","Partial Single Leg Squat",partialSingleLegSquat
+1261,"Squat","Weighted Partial Single Leg Squat",weightedPartialSingleLegSquat
+1262,"Squat","Pistol Squat",pistolSquat
+1263,"Squat","Weighted Pistol Squat",weightedPistolSquat
+1264,"Squat","Plie Slides",plieSlides
+1265,"Squat","Weighted Plie Slides",weightedPlieSlides
+1266,"Squat","Plie Squat",plieSquat
+1267,"Squat","Weighted Plie Squat",weightedPlieSquat
+1268,"Squat","Prisoner Squat",prisonerSquat
+1269,"Squat","Weighted Prisoner Squat",weightedPrisonerSquat
+1270,"Squat","Single Leg Bench Get Up",singleLegBenchGetUp
+1271,"Squat","Weighted Single Leg Bench Get Up",weightedSingleLegBenchGetUp
+1272,"Squat","Single Leg Bench Squat",singleLegBenchSquat
+1273,"Squat","Weighted Single Leg Bench Squat",weightedSingleLegBenchSquat
+1274,"Squat","Single Leg Squat On Swiss Ball",singleLegSquatOnSwissBall
+1275,"Squat","Weighted Single Leg Squat On Swiss Ball",weightedSingleLegSquatOnSwissBall
+1276,"Squat","Squat",squat
+1277,"Squat","Weighted Squat",weightedSquat
+1278,"Squat","Squats With Band",squatsWithBand
+1279,"Squat","Staggered Squat",staggeredSquat
+1280,"Squat","Weighted Staggered Squat",weightedStaggeredSquat
+1281,"Squat","Step Up",stepUp
+1282,"Squat","Weighted Step Up",weightedStepUp
+1283,"Squat","Suitcase Squats",suitcaseSquats
+1284,"Squat","Sumo Squat",sumoSquat
+1285,"Squat","Sumo Squat Slide In",sumoSquatSlideIn
+1286,"Squat","Weighted Sumo Squat Slide In",weightedSumoSquatSlideIn
+1287,"Squat","Sumo Squat To High Pull",sumoSquatToHighPull
+1288,"Squat","Sumo Squat To Stand",sumoSquatToStand
+1289,"Squat","Weighted Sumo Squat To Stand",weightedSumoSquatToStand
+1290,"Squat","Sumo Squat With Rotation",sumoSquatWithRotation
+1291,"Squat","Weighted Sumo Squat With Rotation",weightedSumoSquatWithRotation
+1292,"Squat","Swiss Ball Body Weight Wall Squat",swissBallBodyWeightWallSquat
+1293,"Squat","Weighted Swiss Ball Wall Squat",weightedSwissBallWallSquat
+1294,"Squat","Thrusters",thrusters
+1295,"Squat","Uneven Squat",unevenSquat
+1296,"Squat","Weighted Uneven Squat",weightedUnevenSquat
+1297,"Squat","Waist Slimming Squat",waistSlimmingSquat
+1298,"Squat","Wall Ball",wallBall
+1299,"Squat","Wide Stance Barbell Squat",wideStanceBarbellSquat
+1300,"Squat","Wide Stance Goblet Squat",wideStanceGobletSquat
+1301,"Squat","Zercher Squat",zercherSquat
+1302,"Squat","Kbs Overhead",kbsOverhead
+1303,"Squat","Squat And Side Kick",squatAndSideKick
+1304,"Squat","Squat Jumps In N Out",squatJumpsInNOut
+1305,"Squat","Pilates Plie Squats Parallel Turned Out Flat And Heels",pilatesPlieSquatsParallelTurnedOutFlatAndHeels
+1306,"Squat","Releve Straight Leg And Knee Bent With One Leg Variation",releveStraightLegAndKneeBentWithOneLegVariation
+1307,"Squat","Alternating Box Dumbbell Step Ups",alternatingBoxDumbbellStepUps
+1308,"Squat","Dumbbell Overhead Squat Single Arm",dumbbellOverheadSquatSingleArm
+1309,"Squat","Dumbbell Squat Snatch",dumbbellSquatSnatch
+1310,"Squat","Medicine Ball Squat",medicineBallSquat
+1311,"Squat","Wall Ball Squat And Press",wallBallSquatAndPress
+1312,"Squat","Squat American Swing",squatAmericanSwing
+1313,"Squat","Air Squat",airSquat
+1314,"Squat","Dumbbell Thrusters",dumbbellThrusters
+1315,"Squat","Overhead Barbell Squat",overheadBarbellSquat
+1316,"Total Body","Burpee",burpee
+1317,"Total Body","Weighted Burpee",weightedBurpee
+1318,"Total Body","Burpee Box Jump",burpeeBoxJump
+1319,"Total Body","Weighted Burpee Box Jump",weightedBurpeeBoxJump
+1320,"Total Body","High Pull Burpee",highPullBurpee
+1321,"Total Body","Man Makers",manMakers
+1322,"Total Body","One Arm Burpee",oneArmBurpee
+1323,"Total Body","Squat Thrusts",squatThrusts
+1324,"Total Body","Weighted Squat Thrusts",weightedSquatThrusts
+1325,"Total Body","Squat Plank Push Up",squatPlankPushUp
+1326,"Total Body","Weighted Squat Plank Push Up",weightedSquatPlankPushUp
+1327,"Total Body","Standing T Rotation Balance",standingTRotationBalance
+1328,"Total Body","Weighted Standing T Rotation Balance",weightedStandingTRotationBalance
+1329,"Total Body","Barbell Burpee",barbellBurpee
+1330,"Total Body","Burpee Box Jump Over Yes Literally Jumping Over The Box",burpeeBoxJumpOverYesLiterallyJumpingOverTheBox
+1331,"Total Body","Burpee Box Jump Step Up Over",burpeeBoxJumpStepUpOver
+1332,"Total Body","Lateral Barbell Burpee",lateralBarbellBurpee
+1333,"Total Body","Total Body Burpee Over Bar",totalBodyBurpeeOverBar
+1334,"Total Body","Burpee Box Jump Over",burpeeBoxJumpOver
+1335,"Total Body","Burpee Wheelchair",burpeeWheelchair
+1336,"Move","Arch And Curl",archAndCurl
+1337,"Move","Arm Circles With Ball Band And Weight",armCirclesWithBallBandAndWeight
+1338,"Move","Arm Stretch",armStretch
+1339,"Move","Back Massage",backMassage
+1340,"Move","Belly Breathing",bellyBreathing
+1341,"Move","Bridge With Ball",bridgeWithBall
+1342,"Move","Diamond Leg Crunch",diamondLegCrunch
+1343,"Move","Diamond Leg Lift",diamondLegLift
+1344,"Move","Eight Point Shoulder Opener",eightPointShoulderOpener
+1345,"Move","Foot Rolling",footRolling
+1346,"Move","Footwork",footwork
+1347,"Move","Footwork On Disc",footworkOnDisc
+1348,"Move","Forward Fold",forwardFold
+1349,"Move","Frog With Band",frogWithBand
+1350,"Move","Half Roll Up",halfRollUp
+1351,"Move","Hamstring Curl",hamstringCurl
+1352,"Move","Hamstring Stretch",hamstringStretch
+1353,"Move","Hip Stretch",hipStretch
+1354,"Move","Hug A Tree With Ball Band And Weight",hugATreeWithBallBandAndWeight
+1355,"Move","Knee Circles",kneeCircles
+1356,"Move","Knee Folds On Disc",kneeFoldsOnDisc
+1357,"Move","Lateral Flexion",lateralFlexion
+1358,"Move","Leg Stretch With Band",legStretchWithBand
+1359,"Move","Leg Stretch With Leg Circles",legStretchWithLegCircles
+1360,"Move","Lower Lift On Disc",lowerLiftOnDisc
+1361,"Move","Lunge Squat",lungeSquat
+1362,"Move","Lunges With Knee Lift",lungesWithKneeLift
+1363,"Move","Mermaid Stretch",mermaidStretch
+1364,"Move","Neutral Pelvic Position",neutralPelvicPosition
+1365,"Move","Pelvic Clocks On Disc",pelvicClocksOnDisc
+1366,"Move","Pilates Plie Squats Parallel Turned Out Flat And Heels With Chair",pilatesPlieSquatsParallelTurnedOutFlatAndHeelsWithChair
+1367,"Move","Piriformis Stretch",piriformisStretch
+1368,"Move","Plank Knee Crosses",plankKneeCrosses
+1369,"Move","Plank Knee Pulls",plankKneePulls
+1370,"Move","Plank Up Downs",plankUpDowns
+1371,"Move","Prayer Mudra",prayerMudra
+1372,"Move","Psoas Lunge Stretch",psoasLungeStretch
+1373,"Move","Ribcage Breathing",ribcageBreathing
+1374,"Move","Roll Down",rollDown
+1375,"Move","Roll Up With Weight And Band",rollUpWithWeightAndBand
+1376,"Move","Saw",saw
+1377,"Move","Scapular Stabilization",scapularStabilization
+1378,"Move","Scissors On Disc",scissorsOnDisc
+1379,"Move","Seated Hip Stretchup",seatedHipStretchup
+1380,"Move","Seated Twist",seatedTwist
+1381,"Move","Shaving The Head With Ball Band And Weight",shavingTheHeadWithBallBandAndWeight
+1382,"Move","Spinal Twist",spinalTwist
+1383,"Move","Spinal Twist Stretch",spinalTwistStretch
+1384,"Move","Spine Stretch Forward",spineStretchForward
+1385,"Move","Squat Open Arm Twist Pose",squatOpenArmTwistPose
+1386,"Move","Squats With Ball",squatsWithBall
+1387,"Move","Stand And Hang",standAndHang
+1388,"Move","Standing Side Stretch",standingSideStretch
+1389,"Move","Standing Single Leg Forward Bend With It Band Opener",standingSingleLegForwardBendWithItBandOpener
+1390,"Move","Straight Leg Crunch With Leg Lift",straightLegCrunchWithLegLift
+1391,"Move","Straight Leg Crunch With Leg Lift With Ball",straightLegCrunchWithLegLiftWithBall
+1392,"Move","Straight Leg Crunch With Legs Crossed",straightLegCrunchWithLegsCrossed
+1393,"Move","Straight Leg Crunch With Legs Crossed With Ball",straightLegCrunchWithLegsCrossedWithBall
+1394,"Move","Straight Leg Diagonal Crunch",straightLegDiagonalCrunch
+1395,"Move","Straight Leg Diagonal Crunch With Ball",straightLegDiagonalCrunchWithBall
+1396,"Move","Tailbone Curl",tailboneCurl
+1397,"Move","Throat Lock",throatLock
+1398,"Move","Tick Tock Side Roll",tickTockSideRoll
+1399,"Move","Twist",twist
+1400,"Move","V Leg Crunches",vLegCrunches
+1401,"Move","V Sit",vSit
+1402,"Move","Forward Fold Wheelchair",forwardFoldWheelchair
+1403,"Move","Forward Fold Plus Wheelchair",forwardFoldPlusWheelchair
+1404,"Move","Arm Circles Low Forward Wheelchair",armCirclesLowForwardWheelchair
+1405,"Move","Arm Circles Mid Forward Wheelchair",armCirclesMidForwardWheelchair
+1406,"Move","Arm Circles High Forward Wheelchair",armCirclesHighForwardWheelchair
+1407,"Move","Arm Circles Low Backward Wheelchair",armCirclesLowBackwardWheelchair
+1408,"Move","Arm Circles Mid Backward Wheelchair",armCirclesMidBackwardWheelchair
+1409,"Move","Arm Circles High Backward Wheelchair",armCirclesHighBackwardWheelchair
+1410,"Move","Core Twists Wheelchair",coreTwistsWheelchair
+1411,"Move","Arm Raise Wheelchair",armRaiseWheelchair
+1412,"Move","Chest Expand Wheelchair",chestExpandWheelchair
+1413,"Move","Arm Extend Wheelchair",armExtendWheelchair
+1414,"Move","Forward Bend Wheelchair",forwardBendWheelchair
+1415,"Move","Toe Touch Wheelchair",toeTouchWheelchair
+1416,"Move","Extended Toe Touch Wheelchair",extendedToeTouchWheelchair
+1417,"Move","Seated Arm Circles",seatedArmCircles
+1418,"Move","Trunk Rotations",trunkRotations
+1419,"Move","Seated Trunk Rotations",seatedTrunkRotations
+1420,"Move","Toe Touch",toeTouch
+1421,"Pose","All Fours",allFours
+1422,"Pose","Ankle To Knee",ankleToKnee
+1423,"Pose","Baby Cobra",babyCobra
+1424,"Pose","Boat",boat
+1425,"Pose","Bound Angle",boundAngle
+1426,"Pose","Bound Seated Single Leg Forward Bend",boundSeatedSingleLegForwardBend
+1427,"Pose","Bow",bow
+1428,"Pose","Bowed Half Moon",bowedHalfMoon
+1429,"Pose","Bridge",bridge
+1430,"Pose","Cat",cat
+1431,"Pose","Chair",chair
+1432,"Pose","Childs",childs
+1433,"Pose","Corpse",corpse
+1434,"Pose","Cow Face",cowFace
+1435,"Pose","Cow",cow
+1436,"Pose","Devotional Warrior",devotionalWarrior
+1437,"Pose","Dolphin Plank",dolphinPlank
+1438,"Pose","Dolphin",dolphin
+1439,"Pose","Down Dog Knee To Nose",downDogKneeToNose
+1440,"Pose","Down Dog Split",downDogSplit
+1441,"Pose","Down Dog Split Open Hip Bent Knee",downDogSplitOpenHipBentKnee
+1442,"Pose","Downward Facing Dog",downwardFacingDog
+1443,"Pose","Eagle",eagle
+1444,"Pose","Easy Seated",easySeated
+1445,"Pose","Extended Puppy",extendedPuppy
+1446,"Pose","Extended Side Angle",extendedSideAngle
+1447,"Pose","Fish",fish
+1448,"Pose","Four Limbed Staff",fourLimbedStaff
+1449,"Pose","Full Split",fullSplit
+1450,"Pose","Gate",gate
+1451,"Pose","Half Chair Half Ankle To Knee",halfChairHalfAnkleToKnee
+1452,"Pose","Half Moon",halfMoon
+1453,"Pose","Head To Knee",headToKnee
+1454,"Pose","Heron",heron
+1455,"Pose","Heros",heros
+1456,"Pose","High Lunge",highLunge
+1457,"Pose","Knees Chest Chin",kneesChestChin
+1458,"Pose","Lizard",lizard
+1459,"Pose","Locust",locust
+1460,"Pose","Low Lunge",lowLunge
+1461,"Pose","Low Lunge Twist",lowLungeTwist
+1462,"Pose","Low Lunge With Knee Down",lowLungeWithKneeDown
+1463,"Pose","Mermaid",mermaid
+1464,"Pose","Mountain",mountain
+1465,"Pose","One Legged Downward Facing Pose Open Hip Bent Knee",oneLeggedDownwardFacingPoseOpenHipBentKnee
+1466,"Pose","One Legged Pigeon",oneLeggedPigeon
+1467,"Pose","Peaceful Warrior",peacefulWarrior
+1468,"Pose","Plank",plank
+1469,"Pose","Plow",plow
+1470,"Pose","Reclined Hand To Foot",reclinedHandToFoot
+1471,"Pose","Revolved Half Moon",revolvedHalfMoon
+1472,"Pose","Revolved Head To Knee",revolvedHeadToKnee
+1473,"Pose","Revolved Triangle",revolvedTriangle
+1474,"Pose","Runners Lunge",runnersLunge
+1475,"Pose","Seated Easy Side Bend",seatedEasySideBend
+1476,"Pose","Seated Easy Twist",seatedEasyTwist
+1477,"Pose","Seated Long Leg Forward Bend",seatedLongLegForwardBend
+1478,"Pose","Seated Wide Leg Forward Bend",seatedWideLegForwardBend
+1479,"Pose","Shoulder Stand",shoulderStand
+1480,"Pose","Side Boat",sideBoat
+1481,"Pose","Side Plank",sidePlank
+1482,"Pose","Sphinx",sphinx
+1483,"Pose","Squat Open Arm Twist",squatOpenArmTwist
+1484,"Pose","Squat Palm Press",squatPalmPress
+1485,"Pose","Staff",staff
+1486,"Pose","Standing Arms Up",standingArmsUp
+1487,"Pose","Standing Forward Bend Halfway Up",standingForwardBendHalfwayUp
+1488,"Pose","Standing Forward Bend",standingForwardBend
+1489,"Pose","Standing Side Opener",standingSideOpener
+1490,"Pose","Standing Single Leg Forward Bend",standingSingleLegForwardBend
+1491,"Pose","Standing Split",standingSplit
+1492,"Pose","Standing Wide Leg Forward Bend",standingWideLegForwardBend
+1493,"Pose","Standing Wide Leg Forward Bend With Twist",standingWideLegForwardBendWithTwist
+1494,"Pose","Supine Spinal Twist",supineSpinalTwist
+1495,"Pose","Table Top",tableTop
+1496,"Pose","Thread The Needle",threadTheNeedle
+1497,"Pose","Thunderbolt",thunderbolt
+1498,"Pose","Thunderbolt Pose Both Sides Arm Stretch",thunderboltPoseBothSidesArmStretch
+1499,"Pose","Tree",tree
+1500,"Pose","Triangle",triangle
+1501,"Pose","Up Dog",upDog
+1502,"Pose","Upward Facing Plank",upwardFacingPlank
+1503,"Pose","Warrior One",warriorOne
+1504,"Pose","Warrior Three",warriorThree
+1505,"Pose","Warrior Two",warriorTwo
+1506,"Pose","Wheel",wheel
+1507,"Pose","Wide Side Lunge",wideSideLunge
+1508,"Pose","Deep Breathing Wheelchair",deepBreathingWheelchair
+1509,"Pose","Deep Breathing Low Wheelchair",deepBreathingLowWheelchair
+1510,"Pose","Deep Breathing Mid Wheelchair",deepBreathingMidWheelchair
+1511,"Pose","Deep Breathing High Wheelchair",deepBreathingHighWheelchair
+1512,"Pose","Prayer Wheelchair",prayerWheelchair
+1513,"Pose","Overhead Prayer Wheelchair",overheadPrayerWheelchair
+1514,"Pose","Cactus Wheelchair",cactusWheelchair
+1515,"Pose","Breathing Punches Wheelchair",breathingPunchesWheelchair
+1516,"Pose","Breathing Punches Extended Wheelchair",breathingPunchesExtendedWheelchair
+1517,"Pose","Breathing Punches Overhead Wheelchair",breathingPunchesOverheadWheelchair
+1518,"Pose","Breathing Punches Overhead And Down Wheelchair",breathingPunchesOverheadAndDownWheelchair
+1519,"Pose","Breathing Punches Side Wheelchair",breathingPunchesSideWheelchair
+1520,"Pose","Breathing Punches Extended Side Wheelchair",breathingPunchesExtendedSideWheelchair
+1521,"Pose","Breathing Punches Overhead Side Wheelchair",breathingPunchesOverheadSideWheelchair
+1522,"Pose","Breathing Punches Overhead And Down Side Wheelchair",breathingPunchesOverheadAndDownSideWheelchair
+1523,"Pose","Left Hand Back Wheelchair",leftHandBackWheelchair
+1524,"Pose","Triangle Wheelchair",triangleWheelchair
+1525,"Pose","Thread The Needle Wheelchair",threadTheNeedleWheelchair
+1526,"Pose","Neck Flexion And Extension Wheelchair",neckFlexionAndExtensionWheelchair
+1527,"Pose","Neck Lateral Flexion Wheelchair",neckLateralFlexionWheelchair
+1528,"Pose","Spine Flexion And Extension Wheelchair",spineFlexionAndExtensionWheelchair
+1529,"Pose","Spine Rotation Wheelchair",spineRotationWheelchair
+1530,"Pose","Spine Lateral Flexion Wheelchair",spineLateralFlexionWheelchair
+1531,"Pose","Alternative Skiing Wheelchair",alternativeSkiingWheelchair
+1532,"Pose","Reach Forward Wheelchair",reachForwardWheelchair
+1533,"Pose","Warrior Wheelchair",warriorWheelchair
+1534,"Pose","Reverse Warrior Wheelchair",reverseWarriorWheelchair
+1535,"Pose","Downward Facing Dog To Cobra",downwardFacingDogToCobra
+1536,"Pose","Seated Cat Cow",seatedCatCow
+1537,"Triceps Extension","Bench Dip",benchDip
+1538,"Triceps Extension","Weighted Bench Dip",weightedBenchDip
+1539,"Triceps Extension","Body Weight Dip",bodyWeightDip
+1540,"Triceps Extension","Cable Kickback",cableKickback
+1541,"Triceps Extension","Cable Lying Triceps Extension",cableLyingTricepsExtension
+1542,"Triceps Extension","Cable Overhead Triceps Extension",cableOverheadTricepsExtension
+1543,"Triceps Extension","Dumbbell Kickback",dumbbellKickback
+1544,"Triceps Extension","Dumbbell Lying Triceps Extension",dumbbellLyingTricepsExtension
+1545,"Triceps Extension","Ez Bar Overhead Triceps Extension",ezBarOverheadTricepsExtension
+1546,"Triceps Extension","Incline Dip",inclineDip
+1547,"Triceps Extension","Weighted Incline Dip",weightedInclineDip
+1548,"Triceps Extension","Incline Ez Bar Lying Triceps Extension",inclineEzBarLyingTricepsExtension
+1549,"Triceps Extension","Lying Dumbbell Pullover To Extension",lyingDumbbellPulloverToExtension
+1550,"Triceps Extension","Lying Ez Bar Triceps Extension",lyingEzBarTricepsExtension
+1551,"Triceps Extension","Lying Triceps Extension To Close Grip Bench Press",lyingTricepsExtensionToCloseGripBenchPress
+1552,"Triceps Extension","Overhead Dumbbell Triceps Extension",overheadDumbbellTricepsExtension
+1553,"Triceps Extension","Reclining Triceps Press",recliningTricepsPress
+1554,"Triceps Extension","Reverse Grip Pressdown",reverseGripPressdown
+1555,"Triceps Extension","Reverse Grip Triceps Pressdown",reverseGripTricepsPressdown
+1556,"Triceps Extension","Rope Pressdown",ropePressdown
+1557,"Triceps Extension","Seated Barbell Overhead Triceps Extension",seatedBarbellOverheadTricepsExtension
+1558,"Triceps Extension","Seated Dumbbell Overhead Triceps Extension",seatedDumbbellOverheadTricepsExtension
+1559,"Triceps Extension","Seated Ez Bar Overhead Triceps Extension",seatedEzBarOverheadTricepsExtension
+1560,"Triceps Extension","Seated Single Arm Overhead Dumbbell Extension",seatedSingleArmOverheadDumbbellExtension
+1561,"Triceps Extension","Single Arm Dumbbell Overhead Triceps Extension",singleArmDumbbellOverheadTricepsExtension
+1562,"Triceps Extension","Single Dumbbell Seated Overhead Triceps Extension",singleDumbbellSeatedOverheadTricepsExtension
+1563,"Triceps Extension","Single Leg Bench Dip And Kick",singleLegBenchDipAndKick
+1564,"Triceps Extension","Weighted Single Leg Bench Dip And Kick",weightedSingleLegBenchDipAndKick
+1565,"Triceps Extension","Single Leg Dip",singleLegDip
+1566,"Triceps Extension","Weighted Single Leg Dip",weightedSingleLegDip
+1567,"Triceps Extension","Static Lying Triceps Extension",staticLyingTricepsExtension
+1568,"Triceps Extension","Suspended Dip",suspendedDip
+1569,"Triceps Extension","Weighted Suspended Dip",weightedSuspendedDip
+1570,"Triceps Extension","Swiss Ball Dumbbell Lying Triceps Extension",swissBallDumbbellLyingTricepsExtension
+1571,"Triceps Extension","Swiss Ball Ez Bar Lying Triceps Extension",swissBallEzBarLyingTricepsExtension
+1572,"Triceps Extension","Swiss Ball Ez Bar Overhead Triceps Extension",swissBallEzBarOverheadTricepsExtension
+1573,"Triceps Extension","Tabletop Dip",tabletopDip
+1574,"Triceps Extension","Weighted Tabletop Dip",weightedTabletopDip
+1575,"Triceps Extension","Triceps Extension On Floor",tricepsExtensionOnFloor
+1576,"Triceps Extension","Triceps Pressdown",tricepsPressdown
+1577,"Triceps Extension","Weighted Dip",weightedDip
+1578,"Triceps Extension","Alternating Dumbbell Lying Triceps Extension",alternatingDumbbellLyingTricepsExtension
+1579,"Triceps Extension","Triceps Press",tricepsPress
+1580,"Triceps Extension","Dumbbell Kickback Wheelchair",dumbbellKickbackWheelchair
+1581,"Triceps Extension","Overhead Dumbbell Triceps Extension Wheelchair",overheadDumbbellTricepsExtensionWheelchair
+1582,"Warm Up","Quadruped Rocking",quadrupedRocking
+1583,"Warm Up","Neck Tilts",neckTilts
+1584,"Warm Up","Ankle Circles",ankleCircles
+1585,"Warm Up","Ankle Dorsiflexion With Band",ankleDorsiflexionWithBand
+1586,"Warm Up","Ankle Internal Rotation",ankleInternalRotation
+1587,"Warm Up","Arm Circles",armCircles
+1588,"Warm Up","Bent Over Reach To Sky",bentOverReachToSky
+1589,"Warm Up","Cat Camel",catCamel
+1590,"Warm Up","Elbow To Foot Lunge",elbowToFootLunge
+1591,"Warm Up","Forward And Backward Leg Swings",forwardAndBackwardLegSwings
+1592,"Warm Up","Groiners",groiners
+1593,"Warm Up","Inverted Hamstring Stretch",invertedHamstringStretch
+1594,"Warm Up","Lateral Duck Under",lateralDuckUnder
+1595,"Warm Up","Neck Rotations",neckRotations
+1596,"Warm Up","Opposite Arm And Leg Balance",oppositeArmAndLegBalance
+1597,"Warm Up","Reach Roll And Lift",reachRollAndLift
+1598,"Warm Up","Scorpion",scorpion
+1599,"Warm Up","Shoulder Circles",shoulderCircles
+1600,"Warm Up","Side To Side Leg Swings",sideToSideLegSwings
+1601,"Warm Up","Sleeper Stretch",sleeperStretch
+1602,"Warm Up","Slide Out",slideOut
+1603,"Warm Up","Swiss Ball Hip Crossover",swissBallHipCrossover
+1604,"Warm Up","Swiss Ball Reach Roll And Lift",swissBallReachRollAndLift
+1605,"Warm Up","Swiss Ball Windshield Wipers",swissBallWindshieldWipers
+1606,"Warm Up","Thoracic Rotation",thoracicRotation
+1607,"Warm Up","Walking High Kicks",walkingHighKicks
+1608,"Warm Up","Walking High Knees",walkingHighKnees
+1609,"Warm Up","Walking Knee Hugs",walkingKneeHugs
+1610,"Warm Up","Walking Leg Cradles",walkingLegCradles
+1611,"Warm Up","Walkout",walkout
+1612,"Warm Up","Walkout From Push Up Position",walkoutFromPushUpPosition
+1613,"Warm Up","Biceps Stretch",bicepsStretch
+1614,"Warm Up","Glutes Stretch",glutesStretch
+1615,"Warm Up","Standing Hamstring Stretch",standingHamstringStretch
+1616,"Warm Up","Stretch90_90",stretch90_90
+1617,"Warm Up","Stretch Abs",stretchAbs
+1618,"Warm Up","Stretch Butterfly",stretchButterfly
+1619,"Warm Up","Stretch Calf",stretchCalf
+1620,"Warm Up","Stretch Cat Cow",stretchCatCow
+1621,"Warm Up","Stretch Childs Pose",stretchChildsPose
+1622,"Warm Up","Stretch Cobra",stretchCobra
+1623,"Warm Up","Stretch Forearms",stretchForearms
+1624,"Warm Up","Stretch Forward Glutes",stretchForwardGlutes
+1625,"Warm Up","Stretch Front Split",stretchFrontSplit
+1626,"Warm Up","Stretch Hamstring",stretchHamstring
+1627,"Warm Up","Stretch Hip Flexor And Quad",stretchHipFlexorAndQuad
+1628,"Warm Up","Stretch Lat",stretchLat
+1629,"Warm Up","Stretch Levator Scapulae",stretchLevatorScapulae
+1630,"Warm Up","Stretch Lunge With Spinal Twist",stretchLungeWithSpinalTwist
+1631,"Warm Up","Stretch Lunging Hip Flexor",stretchLungingHipFlexor
+1632,"Warm Up","Stretch Lying Abduction",stretchLyingAbduction
+1633,"Warm Up","Stretch Lying It Band",stretchLyingItBand
+1634,"Warm Up","Stretch Lying Knee To Chest",stretchLyingKneeToChest
+1635,"Warm Up","Stretch Lying Piriformis",stretchLyingPiriformis
+1636,"Warm Up","Stretch Lying Spinal Twist",stretchLyingSpinalTwist
+1637,"Warm Up","Stretch Neck",stretchNeck
+1638,"Warm Up","Stretch Obliques",stretchObliques
+1639,"Warm Up","Stretch Over Under Shoulder",stretchOverUnderShoulder
+1640,"Warm Up","Stretch Pectoral",stretchPectoral
+1641,"Warm Up","Stretch Pigeon Pose",stretchPigeonPose
+1642,"Warm Up","Stretch Piriformis",stretchPiriformis
+1643,"Warm Up","Stretch Quad",stretchQuad
+1644,"Warm Up","Stretch Scorpion",stretchScorpion
+1645,"Warm Up","Stretch Shoulder",stretchShoulder
+1646,"Warm Up","Stretch Side",stretchSide
+1647,"Warm Up","Stretch Side Lunge",stretchSideLunge
+1648,"Warm Up","Stretch Side Split",stretchSideSplit
+1649,"Warm Up","Stretch Standing It Band",stretchStandingItBand
+1650,"Warm Up","Stretch Straddle",stretchStraddle
+1651,"Warm Up","Stretch Triceps",stretchTriceps
+1652,"Warm Up","Stretch Wall Chest And Shoulder",stretchWallChestAndShoulder
+1653,"Warm Up","Neck Rotations Wheelchair",neckRotationsWheelchair
+1654,"Warm Up","Half Kneeling Arm Rotation",halfKneelingArmRotation
+1655,"Warm Up","Three Way Ankle Mobilization",threeWayAnkleMobilization
+1656,"Warm Up","Ninety Ninety Hip Switch",ninetyNinetyHipSwitch
+1657,"Warm Up","Active Frog",activeFrog
+1658,"Warm Up","Shoulder Sweeps",shoulderSweeps
+1659,"Warm Up","Ankle Lunges",ankleLunges
+1660,"Warm Up","Back Roll Foam Roller",backRollFoamRoller
+1661,"Warm Up","Bear Crawl",bearCrawl
+1662,"Warm Up","Latissimus Dorsi Foam Roll",latissimusDorsiFoamRoll
+1663,"Warm Up","Reverse T Hip Opener",reverseTHipOpener
+1664,"Warm Up","Shoulder Rolls",shoulderRolls
+1665,"Warm Up","Chest Openers",chestOpeners
+1666,"Warm Up","Triceps Stretch",tricepsStretch
+1667,"Warm Up","Upper Back Stretch",upperBackStretch
+1668,"Warm Up","Hip Circles",hipCircles
+1669,"Warm Up","Ankle Stretch",ankleStretch
+1670,"Warm Up","Marching In Place",marchingInPlace
+1671,"Warm Up","Triceps Stretch Wheelchair",tricepsStretchWheelchair
+1672,"Warm Up","Upper Back Stretch Wheelchair",upperBackStretchWheelchair
+1673,"Run","Run",run
+1674,"Run","Walk",walk
+1675,"Run","Jog",jog
+1676,"Run","Sprint",sprint
+1677,"Run","Run Or Walk",runOrWalk
+1678,"Run","Speed Walk",speedWalk
+1679,"Run","Warm Up",warmUp
+1680,"Bike","Bike",bike
+1681,"Bike","Ride",ride
+1682,"Bike","Sprint",sprint
+1683,"Banded Exercises","Ab Twist",abTwist
+1684,"Banded Exercises","Back Extension",backExtension
+1685,"Banded Exercises","Bicycle Crunch",bicycleCrunch
+1686,"Banded Exercises","Calf Raises",calfRaises
+1687,"Banded Exercises","Chest Press",chestPress
+1688,"Banded Exercises","Clam Shells",clamShells
+1689,"Banded Exercises","Curl",curl
+1690,"Banded Exercises","Deadbug",deadbug
+1691,"Banded Exercises","Deadlift",deadlift
+1692,"Banded Exercises","Donkey Kick",donkeyKick
+1693,"Banded Exercises","External Rotation",externalRotation
+1694,"Banded Exercises","External Rotation At90 Degree Abduction",externalRotationAt90DegreeAbduction
+1695,"Banded Exercises","Face Pull",facePull
+1696,"Banded Exercises","Fire Hydrant",fireHydrant
+1697,"Banded Exercises","Fly",fly
+1698,"Banded Exercises","Front Raise",frontRaise
+1699,"Banded Exercises","Glute Bridge",gluteBridge
+1700,"Banded Exercises","Hamstring Curls",hamstringCurls
+1701,"Banded Exercises","High Plank Leg Lifts",highPlankLegLifts
+1702,"Banded Exercises","Hip Extension",hipExtension
+1703,"Banded Exercises","Internal Rotation",internalRotation
+1704,"Banded Exercises","Jumping Jack",jumpingJack
+1705,"Banded Exercises","Kneeling Crunch",kneelingCrunch
+1706,"Banded Exercises","Lateral Band Walks",lateralBandWalks
+1707,"Banded Exercises","Lateral Raise",lateralRaise
+1708,"Banded Exercises","Latpull",latpull
+1709,"Banded Exercises","Leg Abduction",legAbduction
+1710,"Banded Exercises","Leg Adduction",legAdduction
+1711,"Banded Exercises","Leg Extension",legExtension
+1712,"Banded Exercises","Lunge",lunge
+1713,"Banded Exercises","Plank",plank
+1714,"Banded Exercises","Pull Apart",pullApart
+1715,"Banded Exercises","Push Ups",pushUps
+1716,"Banded Exercises","Reverse Crunch",reverseCrunch
+1717,"Banded Exercises","Row",row
+1718,"Banded Exercises","Shoulder Abduction",shoulderAbduction
+1719,"Banded Exercises","Shoulder Extension",shoulderExtension
+1720,"Banded Exercises","Shoulder External Rotation",shoulderExternalRotation
+1721,"Banded Exercises","Shoulder Flexion To90 Degrees",shoulderFlexionTo90Degrees
+1722,"Banded Exercises","Side Plank Leg Lifts",sidePlankLegLifts
+1723,"Banded Exercises","Side Raise",sideRaise
+1724,"Banded Exercises","Squat",squat
+1725,"Banded Exercises","Squat To Press",squatToPress
+1726,"Banded Exercises","Tricep Extension",tricepExtension
+1727,"Banded Exercises","Tricep Kickback",tricepKickback
+1728,"Banded Exercises","Upright Row",uprightRow
+1729,"Banded Exercises","Wall Crawl With External Rotation",wallCrawlWithExternalRotation
+1730,"Banded Exercises","Lateral Raise Wheelchair",lateralRaiseWheelchair
+1731,"Banded Exercises","Triceps Extension Wheelchair",tricepsExtensionWheelchair
+1732,"Banded Exercises","Chest Fly Incline Wheelchair",chestFlyInclineWheelchair
+1733,"Banded Exercises","Chest Fly Decline Wheelchair",chestFlyDeclineWheelchair
+1734,"Banded Exercises","Pull Down Wheelchair",pullDownWheelchair
+1735,"Banded Exercises","Straight Arm Pull Down Wheelchair",straightArmPullDownWheelchair
+1736,"Banded Exercises","Curl Wheelchair",curlWheelchair
+1737,"Banded Exercises","Overhead Curl Wheelchair",overheadCurlWheelchair
+1738,"Banded Exercises","Face Pull Wheelchair",facePullWheelchair
+1739,"Banded Exercises","Around The World Wheelchair",aroundTheWorldWheelchair
+1740,"Banded Exercises","Pull Apart Wheelchair",pullApartWheelchair
+1741,"Banded Exercises","Side Curl Wheelchair",sideCurlWheelchair
+1742,"Banded Exercises","Overhead Press Wheelchair",overheadPressWheelchair
+1743,"Battle Rope","Alternating Figure Eight",alternatingFigureEight
+1744,"Battle Rope","Alternating Jump Wave",alternatingJumpWave
+1745,"Battle Rope","Alternating Kneeling To Standing Wave",alternatingKneelingToStandingWave
+1746,"Battle Rope","Alternating Lunge Wave",alternatingLungeWave
+1747,"Battle Rope","Alternating Squat Wave",alternatingSquatWave
+1748,"Battle Rope","Alternating Wave",alternatingWave
+1749,"Battle Rope","Alternating Wave With Lateral Shuffle",alternatingWaveWithLateralShuffle
+1750,"Battle Rope","Clap Wave",clapWave
+1751,"Battle Rope","Double Arm Figure Eight",doubleArmFigureEight
+1752,"Battle Rope","Double Arm Side To Side Snake",doubleArmSideToSideSnake
+1753,"Battle Rope","Double Arm Side Wave",doubleArmSideWave
+1754,"Battle Rope","Double Arm Slam",doubleArmSlam
+1755,"Battle Rope","Double Arm Wave",doubleArmWave
+1756,"Battle Rope","Grappler Toss",grapplerToss
+1757,"Battle Rope","Hip Toss",hipToss
+1758,"Battle Rope","In And Out Wave",inAndOutWave
+1759,"Battle Rope","Inside Circle",insideCircle
+1760,"Battle Rope","Jumping Jacks",jumpingJacks
+1761,"Battle Rope","Outside Circle",outsideCircle
+1762,"Battle Rope","Rainbow",rainbow
+1763,"Battle Rope","Side Plank Wave",sidePlankWave
+1764,"Battle Rope","Sidewinder",sidewinder
+1765,"Battle Rope","Sitting Russian Twist",sittingRussianTwist
+1766,"Battle Rope","Snake Wave",snakeWave
+1767,"Battle Rope","Split Jack",splitJack
+1768,"Battle Rope","Stage Coach",stageCoach
+1769,"Battle Rope","Ultimate Warrior",ultimateWarrior
+1770,"Battle Rope","Upper Cuts",upperCuts
+1771,"Elliptical","Elliptical",elliptical
+1772,"Floor Climb","Floor Climb",floorClimb
+1773,"Indoor Bike","Air Bike",airBike
+1774,"Indoor Bike","Assault Bike",assaultBike
+1775,"Indoor Bike","Stationary Bike",stationaryBike
+1776,"Indoor Row","Rowing Machine",rowingMachine
+1777,"Ladder","Agility",agility
+1778,"Ladder","Speed",speed
+1779,"Sandbag","Around The World",aroundTheWorld
+1780,"Sandbag","Back Squat",backSquat
+1781,"Sandbag","Bear Crawl Pull Through",bearCrawlPullThrough
+1782,"Sandbag","Bear Hug Squat",bearHugSquat
+1783,"Sandbag","Clean",clean
+1784,"Sandbag","Clean And Press",cleanAndPress
+1785,"Sandbag","Curl",curl
+1786,"Sandbag","Front Carry",frontCarry
+1787,"Sandbag","Front Squat",frontSquat
+1788,"Sandbag","Lunge",lunge
+1789,"Sandbag","Overhead Press",overheadPress
+1790,"Sandbag","Plank Pull Through",plankPullThrough
+1791,"Sandbag","Rotational Lunge",rotationalLunge
+1792,"Sandbag","Row",row
+1793,"Sandbag","Russian Twist",russianTwist
+1794,"Sandbag","Shouldering",shouldering
+1795,"Sandbag","Shoveling",shoveling
+1796,"Sandbag","Side Lunge",sideLunge
+1797,"Sandbag","Sprint",sprint
+1798,"Sandbag","Zercher Squat",zercherSquat
+1799,"Sled","Backward Drag",backwardDrag
+1800,"Sled","Chest Press",chestPress
+1801,"Sled","Forward Drag",forwardDrag
+1802,"Sled","Low Push",lowPush
+1803,"Sled","Push",push
+1804,"Sled","Row",row
+1805,"Sledge Hammer","Lateral Swing",lateralSwing
+1806,"Sledge Hammer","Hammer Slam",hammerSlam
+1807,"Stair Stepper","Stair Stepper",stairStepper
+1808,"Suspension","Chest Fly",chestFly
+1809,"Suspension","Chest Press",chestPress
+1810,"Suspension","Crunch",crunch
+1811,"Suspension","Curl",curl
+1812,"Suspension","Dip",dip
+1813,"Suspension","Face Pull",facePull
+1814,"Suspension","Glute Bridge",gluteBridge
+1815,"Suspension","Hamstring Curl",hamstringCurl
+1816,"Suspension","Hip Drop",hipDrop
+1817,"Suspension","Inverted Row",invertedRow
+1818,"Suspension","Knee Drive Jump",kneeDriveJump
+1819,"Suspension","Knee To Chest",kneeToChest
+1820,"Suspension","Lat Pullover",latPullover
+1821,"Suspension","Lunge",lunge
+1822,"Suspension","Mountain Climber",mountainClimber
+1823,"Suspension","Pendulum",pendulum
+1824,"Suspension","Pike",pike
+1825,"Suspension","Plank",plank
+1826,"Suspension","Power Pull",powerPull
+1827,"Suspension","Pull Up",pullUp
+1828,"Suspension","Push Up",pushUp
+1829,"Suspension","Reverse Mountain Climber",reverseMountainClimber
+1830,"Suspension","Reverse Plank",reversePlank
+1831,"Suspension","Rollout",rollout
+1832,"Suspension","Row",row
+1833,"Suspension","Side Lunge",sideLunge
+1834,"Suspension","Side Plank",sidePlank
+1835,"Suspension","Single Leg Deadlift",singleLegDeadlift
+1836,"Suspension","Single Leg Squat",singleLegSquat
+1837,"Suspension","Sit Up",sitUp
+1838,"Suspension","Split",split
+1839,"Suspension","Squat",squat
+1840,"Suspension","Squat Jump",squatJump
+1841,"Suspension","Tricep Press",tricepPress
+1842,"Suspension","Y Fly",yFly
+1843,"Tire","Flip",flip
+1844,"Bike Outdoor","Bike",bike
+1845,"Run Indoor","Indoor Track Run",indoorTrackRun
+1846,"Run Indoor","Treadmill",treadmill

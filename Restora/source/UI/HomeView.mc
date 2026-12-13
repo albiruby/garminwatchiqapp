@@ -23,6 +23,9 @@ module HomeMenu {
         var nRoutines = Routines.ready().size();
         menu.addItem(new RowItem(:routines, Tr.s(Rez.Strings.MyRoutines),
             (nRoutines == 0) ? Tr.s(Rez.Strings.RoutinesSub0) : Tr.f(Rez.Strings.RoutinesSubN, [nRoutines]), Icons.LIST, null));
+        var nWorkouts = WorkoutStore.count();
+        menu.addItem(new RowItem(:workouts, Tr.s(Rez.Strings.Workouts),
+            (nWorkouts == 0) ? Tr.s(Rez.Strings.WorkoutsSub0) : Tr.f(Rez.Strings.WorkoutsSubN, [nWorkouts]), Icons.DUMBBELL, null));
         for (var c = 0; c < Models.CAT_COUNT; c++) {
             menu.addItem(new RowItem(c, Models.categoryName(c), Models.categorySubtitle(c), c, null));
         }
@@ -56,6 +59,8 @@ class HomeMenuDelegate extends WatchUi.Menu2InputDelegate {
             WatchUi.pushView(sore, new SoreSpotDelegate(sore), WatchUi.SLIDE_LEFT);
         } else if (id == :routines) {
             WatchUi.pushView(RoutineMenu.build(), new RoutineMenuDelegate(), WatchUi.SLIDE_LEFT);
+        } else if (id == :workouts) {
+            WorkoutMenus.pushList();
         } else if (id == :progress) {
             var pv = new ProgressView();
             WatchUi.pushView(pv, new ProgressDelegate(pv), WatchUi.SLIDE_LEFT);

@@ -264,4 +264,48 @@
     <string id="GlancePick" scope="glance">$1$ · $2$ min</string>
     <string id="GlanceStreak" scope="glance">Streak: $1$ hari</string>
     <string id="GlanceNoStreak" scope="glance">Mulai streak hari ini</string>
+    <string id="Workouts">Workout</string>
+    <string id="WorkoutsSub0">Buat sendiri</string>
+    <string id="WorkoutsSubN">$1$ tersimpan</string>
+    <string id="WorkoutsCaps">WORKOUT SAYA</string>
+    <string id="NewWorkout">Workout baru</string>
+    <string id="NewWorkoutSub">Dari katalog Garmin</string>
+    <string id="WorkoutN">Workout $1$</string>
+    <string id="WorkoutSub">$1$ gerakan · $2$ set</string>
+    <string id="WorkoutEmpty">Belum ada gerakan</string>
+    <string id="AddMove">Tambah gerakan</string>
+    <string id="AddMoveSub">Katalog latihan Garmin</string>
+    <string id="Rename">Ganti nama</string>
+    <string id="DeleteWorkout">Hapus workout</string>
+    <string id="DeleteAsk">Hapus workout ini?</string>
+    <string id="CategoryCaps">KATEGORI</string>
+    <string id="CatMoves">$1$ gerakan · $2$ animasi</string>
+    <string id="CatMovesN">$1$ gerakan</string>
+    <string id="PageMore">Gerakan lain</string>
+    <string id="PagePrev">Gerakan sebelumnya</string>
+    <string id="PageSub">$1$-$2$ dari $3$</string>
+    <string id="Animated">Animasi sendiri</string>
+    <string id="Similar">Animasi mirip</string>
+    <string id="BasicFigure">Figur dasar</string>
+    <string id="StepSubReps">$1$ x $2$ · jeda $3$ dtk</string>
+    <string id="StepSubTime">$1$ x $2$ dtk · jeda $3$ dtk</string>
+    <string id="Sets">Set</string>
+    <string id="CountBy">Hitung</string>
+    <string id="ByReps">Repetisi</string>
+    <string id="ByTime">Waktu</string>
+    <string id="Secs">$1$ dtk</string>
+    <string id="MoveUp">Pindah ke atas</string>
+    <string id="MoveDown">Pindah ke bawah</string>
+    <string id="RemoveMove">Hapus gerakan</string>
+    <string id="MaxMoves">Maksimal $1$ gerakan</string>
+    <string id="MaxWorkouts">Maksimal $1$ workout</string>
+    <string id="Added">Ditambahkan</string>
+    <string id="SetOf">SET $1$/$2$</string>
+    <string id="RepsN">$1$ repetisi</string>
+    <string id="StartSetDone">START: set selesai</string>
+    <string id="StartSkipRest">START: lewati jeda</string>
+    <string id="WorkoutDone">Workout selesai</string>
+    <string id="WorkoutEnded">Workout diakhiri</string>
+    <string id="SetsDone">Set selesai</string>
+    <string id="EndWorkout">Akhiri workout?</string>
 </strings>

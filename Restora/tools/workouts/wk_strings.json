@@ -1,0 +1,434 @@
+{
+ "cats": [
+  [
+   "Bench Press",
+   "Bench Press"
+  ],
+  [
+   "Calf Raise",
+   "Angkat Betis"
+  ],
+  [
+   "Cardio",
+   "Kardio"
+  ],
+  [
+   "Carry",
+   "Bawa Beban"
+  ],
+  [
+   "Chop",
+   "Chop"
+  ],
+  [
+   "Core",
+   "Core"
+  ],
+  [
+   "Crunch",
+   "Crunch"
+  ],
+  [
+   "Curl",
+   "Curl"
+  ],
+  [
+   "Deadlift",
+   "Deadlift"
+  ],
+  [
+   "Flye",
+   "Fly"
+  ],
+  [
+   "Hip Raise",
+   "Angkat Pinggul"
+  ],
+  [
+   "Hip Stability",
+   "Stabilitas Pinggul"
+  ],
+  [
+   "Hip Swing",
+   "Ayun Pinggul"
+  ],
+  [
+   "Hyperextension",
+   "Hiperekstensi"
+  ],
+  [
+   "Lateral Raise",
+   "Angkat Samping"
+  ],
+  [
+   "Leg Curl",
+   "Leg Curl"
+  ],
+  [
+   "Leg Raise",
+   "Angkat Kaki"
+  ],
+  [
+   "Lunge",
+   "Lunge"
+  ],
+  [
+   "Olympic Lift",
+   "Angkat Olimpik"
+  ],
+  [
+   "Plank",
+   "Plank"
+  ],
+  [
+   "Plyo",
+   "Plyo"
+  ],
+  [
+   "Pull Up",
+   "Pull Up"
+  ],
+  [
+   "Push Up",
+   "Push Up"
+  ],
+  [
+   "Row",
+   "Row"
+  ],
+  [
+   "Shoulder Press",
+   "Press Bahu"
+  ],
+  [
+   "Shoulder Stability",
+   "Stabilitas Bahu"
+  ],
+  [
+   "Shrug",
+   "Shrug"
+  ],
+  [
+   "Sit Up",
+   "Sit Up"
+  ],
+  [
+   "Squat",
+   "Squat"
+  ],
+  [
+   "Total Body",
+   "Seluruh Tubuh"
+  ],
+  [
+   "Move",
+   "Gerak"
+  ],
+  [
+   "Pose",
+   "Pose"
+  ],
+  [
+   "Triceps Extension",
+   "Ekstensi Trisep"
+  ],
+  [
+   "Warm Up",
+   "Pemanasan"
+  ],
+  [
+   "Run",
+   "Lari"
+  ],
+  [
+   "Bike",
+   "Sepeda"
+  ],
+  [
+   "Banded Exercises",
+   "Latihan Band"
+  ],
+  [
+   "Battle Rope",
+   "Battle Rope"
+  ],
+  [
+   "Elliptical",
+   "Elliptical"
+  ],
+  [
+   "Floor Climb",
+   "Naik Lantai"
+  ],
+  [
+   "Indoor Bike",
+   "Sepeda Indoor"
+  ],
+  [
+   "Indoor Row",
+   "Row Indoor"
+  ],
+  [
+   "Ladder",
+   "Tangga"
+  ],
+  [
+   "Sandbag",
+   "Sandbag"
+  ],
+  [
+   "Sled",
+   "Sled"
+  ],
+  [
+   "Sledge Hammer",
+   "Palu"
+  ],
+  [
+   "Stair Stepper",
+   "Stair Stepper"
+  ],
+  [
+   "Suspension",
+   "Suspensi"
+  ],
+  [
+   "Tire",
+   "Ban"
+  ],
+  [
+   "Bike Outdoor",
+   "Sepeda Luar"
+  ],
+  [
+   "Run Indoor",
+   "Lari Indoor"
+  ]
+ ],
+ "cues": [
+  [
+   0,
+   "Animation coming soon",
+   "Animasi segera hadir"
+  ],
+  [
+   1,
+   "Chest up, knees out",
+   "Dada tegak, lutut keluar"
+  ],
+  [
+   2,
+   "Push the band up",
+   "Dorong band ke atas"
+  ],
+  [
+   3,
+   "Elbows open, chest up",
+   "Siku buka, dada tegak"
+  ],
+  [
+   4,
+   "Brace, sit between heels",
+   "Kencangkan, duduk rendah"
+  ],
+  [
+   5,
+   "Bar over mid-foot",
+   "Bar di atas tengah kaki"
+  ],
+  [
+   6,
+   "Short, fast drive",
+   "Pendek, dorong cepat"
+  ],
+  [
+   7,
+   "Heels up, knees forward",
+   "Tumit naik, lutut maju"
+  ],
+  [
+   8,
+   "Up on toes, knees travel",
+   "Jinjit, lutut maju"
+  ],
+  [
+   9,
+   "Stay tall on the toes",
+   "Tegak di ujung kaki"
+  ],
+  [
+   10,
+   "Elbows high, chest up",
+   "Siku tinggi, dada tegak"
+  ],
+  [
+   11,
+   "Elbows inside knees",
+   "Siku di dalam lutut"
+  ],
+  [
+   12,
+   "Hug the ball, sit deep",
+   "Peluk bola, duduk dalam"
+  ],
+  [
+   13,
+   "Push the bar to the sky",
+   "Dorong bar ke atas"
+  ],
+  [
+   14,
+   "Lock the arms out",
+   "Kunci lengan lurus"
+  ],
+  [
+   15,
+   "Lock the arm out",
+   "Kunci lengan lurus"
+  ],
+  [
+   16,
+   "Bar behind the legs",
+   "Bar di belakang kaki"
+  ],
+  [
+   17,
+   "Bar in the elbows",
+   "Bar di lipatan siku"
+  ],
+  [
+   18,
+   "Stay square, brace",
+   "Badan lurus, kencangkan"
+  ],
+  [
+   19,
+   "Knees over the toes",
+   "Lutut searah jari kaki"
+  ],
+  [
+   20,
+   "Tall spine, knees open",
+   "Punggung tegak, lutut buka"
+  ],
+  [
+   21,
+   "Rise high, lower slowly",
+   "Naik tinggi, turun pelan"
+  ],
+  [
+   22,
+   "Elbows high and wide",
+   "Siku tinggi dan lebar"
+  ],
+  [
+   23,
+   "Sit back, tap, stand",
+   "Duduk, sentuh, berdiri"
+  ],
+  [
+   24,
+   "Chop down, reach high",
+   "Tebas turun, raih atas"
+  ],
+  [
+   25,
+   "Back flat, knees at 90",
+   "Punggung rata, lutut 90"
+  ],
+  [
+   26,
+   "Roll the ball down",
+   "Gulirkan bola ke bawah"
+  ],
+  [
+   27,
+   "Drop the back knee",
+   "Turunkan lutut belakang"
+  ],
+  [
+   28,
+   "Weight on the front leg",
+   "Beban di kaki depan"
+  ],
+  [
+   29,
+   "Heel down, leg long",
+   "Tumit turun, kaki lurus"
+  ],
+  [
+   30,
+   "Knee over the toes",
+   "Lutut searah jari kaki"
+  ],
+  [
+   31,
+   "Hips back, knee steady",
+   "Pinggul mundur, lutut stabil"
+  ],
+  [
+   32,
+   "Sit to the bench",
+   "Duduk ke bangku"
+  ],
+  [
+   33,
+   "Ankle on the knee",
+   "Pergelangan di lutut"
+  ],
+  [
+   34,
+   "Drive through the heel",
+   "Dorong lewat tumit"
+  ],
+  [
+   35,
+   "Land soft, sink back",
+   "Mendarat lembut, turun"
+  ],
+  [
+   36,
+   "Drive and press",
+   "Dorong lalu tekan"
+  ],
+  [
+   37,
+   "Squat, drive, throw",
+   "Squat, dorong, lempar"
+  ],
+  [
+   38,
+   "Pull, drop, catch",
+   "Tarik, turun, tangkap"
+  ],
+  [
+   39,
+   "Pull, drop under the bar",
+   "Tarik, masuk ke bawah bar"
+  ],
+  [
+   40,
+   "Pull, drop, punch up",
+   "Tarik, turun, tinju atas"
+  ],
+  [
+   41,
+   "Snap the hips, arms long",
+   "Hentak pinggul, lengan lurus"
+  ],
+  [
+   42,
+   "Push the platform away",
+   "Dorong platform menjauh"
+  ]
+ ],
+ "phases": {
+  "JUMP": "LOMPAT",
+  "PRESS": "TEKAN",
+  "THROW": "LEMPAR",
+  "CATCH": "TANGKAP",
+  "STAND": "BERDIRI",
+  "PUSH": "DORONG",
+  "READY": "SIAP"
+ }
+}

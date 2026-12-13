@@ -130,7 +130,16 @@ module ActivityLogKit {
 
     //! Training + a sub sport that matches the module. Sub sports that an
     //! older firmware does not know fall back to generic.
+    //! Category id for custom strength workouts (not a RESTORA module).
+    const CAT_STRENGTH = -1;
+
     function subSportFor(cat as Number) {
+        if (cat == CAT_STRENGTH) {
+            if (Activity has :SUB_SPORT_STRENGTH_TRAINING) {
+                return Activity.SUB_SPORT_STRENGTH_TRAINING;
+            }
+            return Activity.SUB_SPORT_GENERIC;
+        }
         if (cat == Models.CAT_BREATHE || cat == Models.CAT_MIND) {
             if (Activity has :SUB_SPORT_BREATHING) {
                 return Activity.SUB_SPORT_BREATHING;

@@ -264,4 +264,48 @@
     <string id="GlancePick" scope="glance">$1$ · $2$ min</string>
     <string id="GlanceStreak" scope="glance">Streak: $1$ days</string>
     <string id="GlanceNoStreak" scope="glance">Start a streak today</string>
+    <string id="Workouts">Workouts</string>
+    <string id="WorkoutsSub0">Build your own</string>
+    <string id="WorkoutsSubN">$1$ saved</string>
+    <string id="WorkoutsCaps">MY WORKOUTS</string>
+    <string id="NewWorkout">New workout</string>
+    <string id="NewWorkoutSub">From Garmin's catalog</string>
+    <string id="WorkoutN">Workout $1$</string>
+    <string id="WorkoutSub">$1$ moves · $2$ sets</string>
+    <string id="WorkoutEmpty">No moves yet</string>
+    <string id="AddMove">Add move</string>
+    <string id="AddMoveSub">Garmin exercise catalog</string>
+    <string id="Rename">Rename</string>
+    <string id="DeleteWorkout">Delete workout</string>
+    <string id="DeleteAsk">Delete this workout?</string>
+    <string id="CategoryCaps">CATEGORY</string>
+    <string id="CatMoves">$1$ moves · $2$ animated</string>
+    <string id="CatMovesN">$1$ moves</string>
+    <string id="PageMore">More moves</string>
+    <string id="PagePrev">Previous moves</string>
+    <string id="PageSub">$1$-$2$ of $3$</string>
+    <string id="Animated">Own animation</string>
+    <string id="Similar">Similar animation</string>
+    <string id="BasicFigure">Basic figure</string>
+    <string id="StepSubReps">$1$ x $2$ · rest $3$ s</string>
+    <string id="StepSubTime">$1$ x $2$ s · rest $3$ s</string>
+    <string id="Sets">Sets</string>
+    <string id="CountBy">Count by</string>
+    <string id="ByReps">Reps</string>
+    <string id="ByTime">Time</string>
+    <string id="Secs">$1$ s</string>
+    <string id="MoveUp">Move up</string>
+    <string id="MoveDown">Move down</string>
+    <string id="RemoveMove">Remove move</string>
+    <string id="MaxMoves">Up to $1$ moves</string>
+    <string id="MaxWorkouts">Up to $1$ workouts</string>
+    <string id="Added">Added</string>
+    <string id="SetOf">SET $1$/$2$</string>
+    <string id="RepsN">$1$ reps</string>
+    <string id="StartSetDone">START: set done</string>
+    <string id="StartSkipRest">START: skip rest</string>
+    <string id="WorkoutDone">Workout done</string>
+    <string id="WorkoutEnded">Workout ended</string>
+    <string id="SetsDone">Sets done</string>
+    <string id="EndWorkout">End workout?</string>
 </strings>

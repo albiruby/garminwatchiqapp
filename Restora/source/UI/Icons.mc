@@ -21,6 +21,8 @@ module Icons {
     const TARGET = 28;    // sore spot
     const LIST = 29;      // my routines
     const TROPHY = 30;    // progress
+    const DUMBBELL = 31;  // custom workouts
+    const PLUS = 32;      // add
 
     function draw(dc as Graphics.Dc, id as Number, x as Number, y as Number, s as Number, color as Number) as Void {
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
@@ -196,6 +198,16 @@ module Icons {
             line(dc, x, y + h * 0.15, x, y + h * 0.6);
             line(dc, x - h * 0.45, y + h * 0.85, x + h * 0.45, y + h * 0.85);
             line(dc, x - h * 0.3, y + h * 0.6, x + h * 0.3, y + h * 0.6);
+        } else if (id == DUMBBELL) {
+            // Bar with two plates each side, seen from the front.
+            line(dc, x - h * 0.6, y, x + h * 0.6, y);
+            for (var sd = -1; sd <= 1; sd += 2) {
+                dc.fillRoundedRectangle(n(x + sd * h * 0.62 - h * 0.12), n(y - h * 0.55), n(h * 0.24), n(h * 1.1), 2);
+                dc.fillRoundedRectangle(n(x + sd * h * 0.88 - h * 0.1), n(y - h * 0.35), n(h * 0.2), n(h * 0.7), 2);
+            }
+        } else if (id == PLUS) {
+            line(dc, x - h * 0.7, y, x + h * 0.7, y);
+            line(dc, x, y - h * 0.7, x, y + h * 0.7);
         }
         dc.setPenWidth(1);
     }
