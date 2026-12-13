@@ -65,6 +65,8 @@
     <string id="XC_hip_mobility">Posisi angka 4, perlahan</string>
     <string id="XN_hollow_hold">Hollow Hold</string>
     <string id="XC_hollow_hold">Punggung bawah menempel</string>
+    <string id="XN_hr_paced">Pelatih Napas</string>
+    <string id="XC_hr_paced">Ritme ikut detak jantung</string>
     <string id="XN_knee_bends">Tekuk Lutut</string>
     <string id="XC_knee_bends">Geser tumit maju mundur</string>
     <string id="XN_knee_chest">Lutut ke Dada</string>
@@ -163,6 +165,8 @@
     <string id="SD_bodyscan_10">Perhatian dari kaki ke kepala</string>
     <string id="SN_box_5">Napas Kotak</string>
     <string id="SD_box_5">Napas terstruktur 4-4-4-4</string>
+    <string id="SN_breath_coach_8">Pelatih Napas</string>
+    <string id="SD_breath_coach_8">Ritme ikut detak jantung Anda</string>
     <string id="SN_circulation_8">Dorong Sirkulasi</string>
     <string id="SD_circulation_8">Kaki, ankle, elevasi</string>
     <string id="SN_cooldown_5">Pendinginan Latihan</string>

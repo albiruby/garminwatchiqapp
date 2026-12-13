@@ -28,7 +28,8 @@ The user writes in Indonesian; reply in Indonesian.
 |---|---|
 | Calculation Engine (`source/Calculation/`) | done; unit tests written |
 | Session Engine (`source/Engine/SessionEngine.mc`) | done; state machine driven by real time (`System.getTimer` deltas); unit tests written |
-| Content: 79 exercises (incl. custom breathing), 56 sessions, 3–7 per module (`source/Content/`) | done |
+| Content: 80 exercises (incl. custom breathing and Breath Coach), 57 sessions, 3–7 per module (`source/Content/`) | done |
+| Personal features (`source/Personal/`, December 2026): Today's pick (Body Battery, stress, recovery time, last run), Breath Coach (heart-rate paced breathing), sore-spot map, two custom routines set in Garmin Connect settings, streaks/badges/weekly summary, glance, adaptive sessions (Settings → Adaptive). New permissions SensorHistory and UserProfile. `tools/personal/gen_personal.py` regenerates `MuscleIndex.mc`, `RoutineCatalog.mc` and the routine settings (keep `routine_catalog.txt` append-only) | written, 14 unit tests in `PersonalTests.mc`; **not compiled**, needs a real watch for sensor history, Breath Coach and the glance |
 | UI: sport-tech style (Oswald, green accent, central ring HUD, RESTORA logo) | done; checked in the simulator (Home, module lists, session detail, breathing and Calf Stretch HUD) |
 | Motion: 49 animated exercise figures, natural shaded figure by default (X-ray style in Settings) | done; all poses pass `motion_model.py` validation |
 | Sensors: HR and HRV (RMSSD from Garmin beat intervals), optional; the sensor is switched on before the first read and off at the end | done; unit tests; **not yet verified on a real sensor** |
@@ -39,7 +40,7 @@ The user writes in Indonesian; reply in Indonesian.
 | Devices: fr165, fr165m, fr265, fr965, fr970, fr570 42/47 mm, epix Pro 42/47/51 mm, fēnix 8 43/47 mm AMOLED. Fonts scaled per screen size (`resources-round-416x416`, `-454x454`), launcher icons per device (`resources-icon60/65`) | done; **compile for every device** and check the fr970 / fr570 icon size warning |
 | History: weekly dashboard, last 20 sessions, detail page | done |
 | Store material (`docs/store/`: listing, privacy, release notes, screenshots), version 1.0.0 | done |
-| Build | compiled for fr165 and fr165m before the December 2026 changes (42/42 tests then). Everything from December 2026 is **not compiled yet**: rebuild for every device and run the 47 unit tests |
+| Build | compiled for fr165 and fr165m before the December 2026 changes (42/42 tests then). Everything from December 2026 is **not compiled yet**: rebuild for every device and run the 61 unit tests |
 | Physical FR165 test, battery measurement | **not done** |
 
 Animated: calf_stretch, cat_cow, ankle_pumps, heel_raises, knee_bends (heel slides), childs_pose, legs_wall, legs_chair, seated_march, walk_cool, hamstring, quad_stretch, hip_flexor, knee_chest, hip_mobility (figure four), transition, relax (savasana), supine_elev. Breathing exercises use the breathing ring instead of a figure. Every movement exercise is animated. neck_side and shoulder_rolls use the front-view bust (`view: 1`, outlines in `BUST_*`). Engine: optional rest between exercises (Settings → Rest). Custom breathing pattern in Settings → Custom. Running Drills, Core, Desk Break and Hip Opener moves are side views, except side_plank (front view rolled onto its side with `F_ROLL` about `:pivot`) and chin_tuck and wrist_stretch (upper-body close-ups with `:parts` and `:clip`).
@@ -49,7 +50,7 @@ Build notes: `monkey.jungle` pins `base.sourcePath`/`resourcePath`, because the 
 ## Next steps (in order)
 
 1. Build for every device in the manifest and run the unit tests (see `/mnt` guide `panduan-build-dan-uji-restora.md` or the commands below). Fix any compile error first.
-2. Sideload `bin\restora.prg` to a physical watch (copy to `GARMIN\APPS`), then check: the phase-edge vibration and tones, the activity appearing in Garmin Connect, HR before/after, readability on AMOLED, buttons and battery during a 20-minute session.
+2. Sideload `bin\restora.prg` to a physical watch (copy to `GARMIN\APPS`), then check: the phase-edge vibration and tones, the activity appearing in Garmin Connect, HR before/after, readability on AMOLED, buttons and battery during a 20-minute session. For the personal features also check: Today's pick readings (Body Battery, stress, last run), Breath Coach pace changes with real heart rate, the glance in the widget loop, the routine settings in the Garmin Connect app, and that the update asks for the new permissions.
 3. Set the simulator (and watch) to Bahasa Indonesia and walk through Home, a module, a session and History.
 4. Go through every session in the simulator once (all 41), using the QA checklist in `docs/DESIGN_SYSTEM.md`.
 5. Retake `01-home`, `02-module`, `03-detail`, `04-breathing` and `05-summary` in the simulator (the summary now says "Saved to Garmin Connect"). `07`, `08`, `09`, `11`, `12` are rendered from the motion model (`docs/store/screenshots`); replace them with simulator captures if the watch drawing differs. Then run `python tools/store/make_store_images.py`.

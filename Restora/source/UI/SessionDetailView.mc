@@ -4,7 +4,7 @@ import Toybox.WatchUi;
 
 module SessionDetail {
     function push(sessionId) as Void {
-        var def = SessionLibrary.get(sessionId);
+        var def = SessionLibrary.planned(sessionId);
         if (def == null) {
             return;
         }

@@ -17,4 +17,21 @@
     <property id="figXray" type="boolean">false</property>
     <property id="recordActivity" type="boolean">true</property>
     <property id="tones" type="boolean">false</property>
+    <property id="adaptive" type="boolean">true</property>
+    <!-- routines:begin (tools/personal/gen_personal.py) -->
+    <property id="r1n" type="string"></property>
+    <property id="r1m1" type="number">0</property>
+    <property id="r1m2" type="number">0</property>
+    <property id="r1m3" type="number">0</property>
+    <property id="r1m4" type="number">0</property>
+    <property id="r1m5" type="number">0</property>
+    <property id="r1s" type="number">45</property>
+    <property id="r2n" type="string"></property>
+    <property id="r2m1" type="number">0</property>
+    <property id="r2m2" type="number">0</property>
+    <property id="r2m3" type="number">0</property>
+    <property id="r2m4" type="number">0</property>
+    <property id="r2m5" type="number">0</property>
+    <property id="r2s" type="number">45</property>
+    <!-- routines:end -->
 </properties>

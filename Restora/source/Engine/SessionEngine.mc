@@ -30,6 +30,7 @@ class SessionEngine {
     static const OUT_NONE = 0;
     static const OUT_DONE = 1;
     static const OUT_SKIPPED = 2;
+    static const PACED_ID = "hr_paced";
 
     var sessionId;
     var def;
@@ -49,6 +50,7 @@ class SessionEngine {
     var _lastMs as Number = 0;
     var _stepAccounted as Boolean = false;
     var _outcome as Array;             // per step: OUT_NONE, OUT_DONE or OUT_SKIPPED
+    var pacer = null;                  // BreathPacer when the session has a Breath Coach step
 
     function initialize(sessionId, def, countdownSec as Number, autoAdvance as Boolean) {
         self.sessionId = sessionId;
@@ -58,6 +60,12 @@ class SessionEngine {
         self.autoAdvance = autoAdvance;
         self.tags = {};
         self._outcome = new [steps.size()];
+        for (var i = 0; i < steps.size(); i++) {
+            if (PACED_ID.equals(steps[i][0])) {
+                pacer = new BreathPacer();
+                break;
+            }
+        }
     }
 
     // ---- Queries ---------------------------------------------------------
@@ -113,7 +121,39 @@ class SessionEngine {
         if (ex == null || ex[ExerciseLibrary.F_TYPE] != Models.TYPE_BREATHING) {
             return null;
         }
-        return BreathingCalculator.phaseAt(ex[ExerciseLibrary.F_PATTERN], stepElapsedMs);
+        return BreathingCalculator.phaseAt(breathPattern(), breathElapsedMs());
+    }
+
+    //! True while the current step is paced by heart rate (Breath Coach).
+    function paced() as Boolean {
+        return pacer != null && stepIndex < steps.size() && PACED_ID.equals(steps[stepIndex][0]);
+    }
+
+    //! Breathing pattern in use now: the exercise's own, or the pacer's level.
+    function breathPattern() {
+        if (paced()) {
+            pacer.sync(stepIndex, stepElapsedMs);
+            return pacer.pattern();
+        }
+        var ex = currentExercise();
+        return (ex != null) ? ex[ExerciseLibrary.F_PATTERN] : null;
+    }
+
+    //! Time inside the breathing pattern: the step time, or for a paced step
+    //! the time since its current breath began (the pace can change between
+    //! breaths).
+    function breathElapsedMs() as Number {
+        return paced() ? pacer.localMs(stepIndex, stepElapsedMs) : stepElapsedMs;
+    }
+
+    //! Milliseconds left in the current breathing phase, or null.
+    function breathPhaseRemainingMs() {
+        return BreathingCalculator.phaseRemainingMs(breathPattern(), breathElapsedMs());
+    }
+
+    //! Per-step outcome: OUT_NONE, OUT_DONE or OUT_SKIPPED.
+    function outcomes() as Array {
+        return _outcome;
     }
 
     //! "L"/"R" for alternating steps, null otherwise.
@@ -416,7 +456,13 @@ class SessionEngine {
         addTag(ex[ExerciseLibrary.F_TAG], secs);
         var type = ex[ExerciseLibrary.F_TYPE];
         if (type == Models.TYPE_BREATHING) {
-            var c = BreathingCalculator.completedCycles(ex[ExerciseLibrary.F_PATTERN], stepElapsedMs);
+            var c = null;
+            if (paced()) {
+                pacer.sync(stepIndex, stepElapsedMs);
+                c = pacer.cycles;
+            } else {
+                c = BreathingCalculator.completedCycles(ex[ExerciseLibrary.F_PATTERN], stepElapsedMs);
+            }
             if (c != null) {
                 cycles += c;
             }

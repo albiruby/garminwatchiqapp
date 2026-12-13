@@ -28,6 +28,8 @@ class SessionPlayerView extends WatchUi.View {
     hidden var _hrPending as Boolean = true;    // "HR before" is read when the first exercise starts
     hidden var _edgeTimer = null;               // one-shot tick on the next breathing phase edge
     hidden var _edgeDueMs = null;
+    hidden var _pacerHrMs = null;              // last heart-rate sample given to the Breath Coach pacer
+    hidden var _pacerHr = null;
 
     function initialize(id, def) {
         View.initialize();
@@ -36,7 +38,7 @@ class SessionPlayerView extends WatchUi.View {
         // Sensor first: the optical HR needs a few seconds to lock on, so the
         // "HR before" value is read when the countdown ends, not here.
         _sensors = new SessionSensors();
-        _sensors.start();
+        _sensors.start(_engine.pacer != null);
         _log = new ActivityLog(def[SessionLibrary.F_CAT], def[SessionLibrary.F_NAME]);
         _startEpoch = Time.now().value();
         _weights = new [_engine.steps.size()];
@@ -81,7 +83,7 @@ class SessionPlayerView extends WatchUi.View {
         if (ex == null || ex[ExerciseLibrary.F_TYPE] != Models.TYPE_BREATHING) {
             return;
         }
-        var remain = BreathingCalculator.phaseRemainingMs(ex[ExerciseLibrary.F_PATTERN], _engine.stepElapsedMs);
+        var remain = _engine.breathPhaseRemainingMs();
         if (remain == null || remain >= _clock.intervalMs()) {
             return;
         }
@@ -121,8 +123,23 @@ class SessionPlayerView extends WatchUi.View {
     function onTick() as Void {
         if (_engine.state == SessionEngine.RUNNING) {
             _sensors.sampleHr();
+            feedPacer();
         }
         handle(_engine.tick(System.getTimer()));
+    }
+
+    //! Breath Coach: one heart-rate sample a second to the pacer.
+    hidden function feedPacer() as Void {
+        if (!_engine.paced()) {
+            return;
+        }
+        var now = System.getTimer();
+        if (_pacerHrMs != null && now - _pacerHrMs < 1000) {
+            return;
+        }
+        _pacerHrMs = now;
+        _pacerHr = HeartRateProvider.current();
+        _engine.pacer.feedHr(_pacerHr, _engine.stepElapsedMs);
     }
 
     //! Apply engine events: motion + haptics, redraw, and finish when done.
@@ -185,12 +202,17 @@ class SessionPlayerView extends WatchUi.View {
         _sensors.stop();
         _sensors.addTo(record, _engine.activeMs);
         var saved = false;
+        var badge = null;
         if (_engine.state == SessionEngine.COMPLETED || record.get(Models.K_DUR) >= MIN_SAVE_SECONDS) {
+            // progress first: on its first run it counts the history so far
+            badge = Progress.record(record);
             saved = HistoryRepository.append(record);
         }
+        // skips and finishes per move feed the adaptive sessions
+        Adapt.recordOutcomes(_engine.steps, _engine.outcomes());
         // Garmin Connect gets the same sessions as RESTORA history.
         var connect = _log.finish(saved);
-        var summary = new SessionSummaryView(record, _engine.def, saved, connect);
+        var summary = new SessionSummaryView(record, _engine.def, saved, connect, badge);
         WatchUi.switchToView(summary, new SessionSummaryDelegate(), WatchUi.SLIDE_LEFT);
     }
 
@@ -218,7 +240,7 @@ class SessionPlayerView extends WatchUi.View {
         var ringColor = paused ? Theme.AMBER : Theme.GREEN;
         var heroColor = paused ? Theme.GREY : Theme.WHITE;
         var breathing = !counting && ex != null && ex[ExerciseLibrary.F_TYPE] == Models.TYPE_BREATHING;
-        var pattern = breathing ? ex[ExerciseLibrary.F_PATTERN] : null;
+        var pattern = breathing ? _engine.breathPattern() : null;
         var stepDur = _engine.stepDurationMs();
         var stepPermille = (stepDur > 0 && !counting) ? _engine.stepElapsedMs * 1000 / stepDur : 0;
         var now = System.getTimer();
@@ -251,7 +273,7 @@ class SessionPlayerView extends WatchUi.View {
 
         if (breathing) {
             var phase = _engine.breathingPhase();
-            var remainMs = BreathingCalculator.phaseRemainingMs(pattern, _engine.stepElapsedMs);
+            var remainMs = _engine.breathPhaseRemainingMs();
             var phaseMs = (phase == null) ? 0 : pattern[phase] * 1000;
             var phasePermille = (phaseMs > 0 && remainMs != null) ? (phaseMs - remainMs) * 1000 / phaseMs : 0;
             Hud.segmentRing(dc, ringCy, pattern, (phase == null) ? 0 : phase, phasePermille,
@@ -270,7 +292,13 @@ class SessionPlayerView extends WatchUi.View {
             var phaseSec = ((remainMs == null) ? 0 : remainMs + 999) / 1000;
             Theme.centerText(dc, Theme.px(dc, 162), Theme.hero(), heroColor, phaseSec.toString());
             stateRow(dc, st, remainingStep, ex[ExerciseLibrary.F_CUE]);
-            infoRow(dc, Icons.LUNGS, pattern[0].toString() + "-" + pattern[1] + "-" + pattern[2] + "-" + pattern[3]);
+            var pat = pattern[0].toString() + "-" + pattern[1] + "-" + pattern[2] + "-" + pattern[3];
+            if (_engine.paced()) {
+                // Breath Coach: pace and the heart rate it follows
+                infoRow(dc, Icons.HEART, pat + " · " + ((_pacerHr != null) ? _pacerHr.toString() : "--"));
+            } else {
+                infoRow(dc, Icons.LUNGS, pat);
+            }
         } else if (_motion.sampler != null) {
             drawExercise(dc, st, ringCy, ringColor, heroColor, stepPermille, remainingStep, now);
             infoRow(dc, Icons.CLOCK, Hud.mmss(sessionLeft));

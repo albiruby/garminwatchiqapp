@@ -20,20 +20,20 @@
     <string id="HistorySub">Week and sessions</string>
     <string id="Settings">Settings</string>
     <string id="SettingsSub">Haptics, countdown</string>
-    <string id="Cat0">Breathe</string>
-    <string id="Cat1">Mind</string>
-    <string id="Cat2">Circulate</string>
-    <string id="Cat3">Mobility</string>
-    <string id="Cat4">Sleep</string>
-    <string id="Cat5">Recover</string>
-    <string id="Cat6">Warm Up</string>
-    <string id="Cat7">Prehab</string>
-    <string id="Cat8">Travel</string>
-    <string id="Cat9">Running Drills</string>
-    <string id="Cat10">Core</string>
-    <string id="Cat11">Desk Break</string>
-    <string id="Cat12">Hip Opener</string>
-    <string id="Cat13">Morning Wake-Up</string>
+    <string id="Cat0" scope="glance">Breathe</string>
+    <string id="Cat1" scope="glance">Mind</string>
+    <string id="Cat2" scope="glance">Circulate</string>
+    <string id="Cat3" scope="glance">Mobility</string>
+    <string id="Cat4" scope="glance">Sleep</string>
+    <string id="Cat5" scope="glance">Recover</string>
+    <string id="Cat6" scope="glance">Warm Up</string>
+    <string id="Cat7" scope="glance">Prehab</string>
+    <string id="Cat8" scope="glance">Travel</string>
+    <string id="Cat9" scope="glance">Running Drills</string>
+    <string id="Cat10" scope="glance">Core</string>
+    <string id="Cat11" scope="glance">Desk Break</string>
+    <string id="Cat12" scope="glance">Hip Opener</string>
+    <string id="Cat13" scope="glance">Morning Wake-Up</string>
     <string id="CatSub0">Calm your breath</string>
     <string id="CatSub1">Meditate &amp; focus</string>
     <string id="CatSub2">Legs &amp; circulation</string>
@@ -170,4 +170,98 @@
     <string id="HealthTitle">Health note</string>
     <string id="HealthBody">RESTORA is not medical advice. Stop if you feel pain, dizziness or shortness of breath. Ask a doctor first if you have a heart, circulation or eye condition, or are pregnant.</string>
     <string id="Understand">I understand</string>
+    <string id="SetAdaptive">Adaptive sessions</string>
+    <string id="RtNone">(none)</string>
+    <string id="SetRt1Name">Routine 1: name</string>
+    <string id="SetRt1Move1">Routine 1: move 1</string>
+    <string id="SetRt1Move2">Routine 1: move 2</string>
+    <string id="SetRt1Move3">Routine 1: move 3</string>
+    <string id="SetRt1Move4">Routine 1: move 4</string>
+    <string id="SetRt1Move5">Routine 1: move 5</string>
+    <string id="SetRt1Secs">Routine 1: seconds per move</string>
+    <string id="SetRt2Name">Routine 2: name</string>
+    <string id="SetRt2Move1">Routine 2: move 1</string>
+    <string id="SetRt2Move2">Routine 2: move 2</string>
+    <string id="SetRt2Move3">Routine 2: move 3</string>
+    <string id="SetRt2Move4">Routine 2: move 4</string>
+    <string id="SetRt2Move5">Routine 2: move 5</string>
+    <string id="SetRt2Secs">Routine 2: seconds per move</string>
+    <string id="TodaysPick">Today's pick</string>
+    <string id="PickCaps">TODAY'S PICK</string>
+    <string id="PickSub">$1$ min · $2$</string>
+    <string id="Why0">Long run of $1$ min, $2$ ago. Full leg reset.</string>
+    <string id="Why1">You ran $1$ min, $2$ ago. Ease your legs.</string>
+    <string id="Why2">Short run $1$ ago. A quick cool-down.</string>
+    <string id="Why3">Recovery time $1$ h. Keep it gentle.</string>
+    <string id="Why4">Stress is $1$. Slow breathing first.</string>
+    <string id="Why5">Stress $1$ before bed. Breathe down.</string>
+    <string id="Why6">Late evening. Wind down for sleep.</string>
+    <string id="Why7">Body Battery $1$. An easy day.</string>
+    <string id="Why8">Body Battery $1$. Warm up and move.</string>
+    <string id="Why9">Morning. Wake the body gently.</string>
+    <string id="Why10">Midday. A short break from sitting.</string>
+    <string id="Why11">Evening. Loosen the spine.</string>
+    <string id="BatteryCaps">BATTERY</string>
+    <string id="StressCaps">STRESS</string>
+    <string id="LastRunCaps">LAST RUN</string>
+    <string id="StepsHint">DOWN: STEPS</string>
+    <string id="AgoMin">$1$ min</string>
+    <string id="AgoHour">$1$ h</string>
+    <string id="AgoDay">$1$ d</string>
+    <string id="SoreSpot">Sore spot</string>
+    <string id="SoreSpotSub">Pick where it aches</string>
+    <string id="SoreCaps">SORE SPOT</string>
+    <string id="Sore0">Neck</string>
+    <string id="Sore1">Shoulders</string>
+    <string id="Sore2">Back</string>
+    <string id="Sore3">Hips</string>
+    <string id="Sore4">Glutes</string>
+    <string id="Sore5">Quads</string>
+    <string id="Sore6">Hamstrings</string>
+    <string id="Sore7">Calves</string>
+    <string id="Sore8">Feet &amp; ankles</string>
+    <string id="SoreSession">Ease: $1$</string>
+    <string id="SoreDesc">Gentle moves for this area</string>
+    <string id="SoreSub">$1$ moves · $2$ min</string>
+    <string id="MyRoutines">My routines</string>
+    <string id="RoutinesCaps">FROM GARMIN CONNECT</string>
+    <string id="RoutinesSub0">Set up in Connect app</string>
+    <string id="RoutinesSubN">$1$ ready</string>
+    <string id="RoutineN">Routine $1$</string>
+    <string id="RoutineDesc">Your moves from the Connect app</string>
+    <string id="NoRoutines">No routines yet</string>
+    <string id="NoRoutinesSub">Add moves in Connect app</string>
+    <string id="Progress">Progress</string>
+    <string id="ProgressSub0">Streaks and badges</string>
+    <string id="ProgressSubN">$1$-day streak</string>
+    <string id="ProgressCaps">PROGRESS</string>
+    <string id="DayStreak1">day streak</string>
+    <string id="DayStreakN">days in a row</string>
+    <string id="BestStreak">Best: $1$ days</string>
+    <string id="ThisWeekCaps">THIS WEEK</string>
+    <string id="LastWeekCaps">LAST WEEK</string>
+    <string id="WeekValue">$1$ · $2$ min</string>
+    <string id="Last7Days">LAST 7 DAYS</string>
+    <string id="BadgesCaps">BADGES</string>
+    <string id="BadgesEarned">$1$ of $2$ earned</string>
+    <string id="NextBadge">Next: $1$</string>
+    <string id="AllBadges">All badges earned</string>
+    <string id="NewBadge">New badge: $1$</string>
+    <string id="Badge0">First session</string>
+    <string id="Badge1">10 sessions</string>
+    <string id="Badge2">50 sessions</string>
+    <string id="Badge3">100 sessions</string>
+    <string id="Badge4">3-day streak</string>
+    <string id="Badge5">7-day streak</string>
+    <string id="Badge6">30-day streak</string>
+    <string id="Badge7">30 Mobility</string>
+    <string id="Badge8">20 Breathe</string>
+    <string id="Badge9">10 Core</string>
+    <string id="Badge10">10 hours</string>
+    <string id="Badge11">10 modules tried</string>
+    <string id="Adaptive">Adaptive</string>
+    <string id="AdaptiveSub">Learns from your skips</string>
+    <string id="GlancePick" scope="glance">$1$ · $2$ min</string>
+    <string id="GlanceStreak" scope="glance">Streak: $1$ days</string>
+    <string id="GlanceNoStreak" scope="glance">Start a streak today</string>
 </strings>

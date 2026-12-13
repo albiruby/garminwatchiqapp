@@ -1443,6 +1443,118 @@ class FigureRenderer {
         }
     }
 
+    // ---- Sore-spot body map ----------------------------------------------------
+    // The natural standing figure (front view with legs) with one area in the
+    // target-muscle red; areas behind the body turn the figure around (hair over
+    // the face). Mirrors body_map() in tools/motion/motion_model.py. Region order
+    // matches SoreMap.masks(): neck, shoulders & arms, back, hips, glutes, quads,
+    // hamstrings, calves, feet & ankles.
+    static const BM_POSE = [0.0, 0.0, 0.0, -97.6, -92.5, -82.4, -87.5, 0.0, 4.0, 0.0, 4.0, 0.0, 0.0, 0.0, 0.0];
+    static const BM_CAM = [-2.5, -3.2, 1.62];    // figure x / y at the centre, 390-grid px per figure unit
+    static const BM_CY = 176;                    // centre y on the 390 grid
+
+    //! True when the region is drawn from behind (back, glutes, hamstrings, calves).
+    static function bodyMapBack(region as Number) as Boolean {
+        return region == 2 || region == 4 || region == 6 || region == 7;
+    }
+
+    //! Draw the body map centred at (cx, cy); pxScale = screen px per 390-px unit.
+    function drawBodyMap(dc as Graphics.Dc, cx as Number, cy as Number, pxScale, region as Number) as Void {
+        var p = BM_POSE;
+        _camX = BM_CAM[0];
+        _camY = BM_CAM[1];
+        _scale = BM_CAM[2] * pxScale;
+        _px = pxScale;
+        _cx = cx;
+        _cy = cy;
+        _mirror = false;
+        _m = 1.0;
+        _legs = true;
+        _floorY = FL_FLOOR;
+        _lk = 0.0;
+        _roll = 0.0;
+        _muscle = (region == 0) ? M_NECK : ((region == 1) ? (M_SHLD_N | M_CHEST) : 0);
+        var aa = (dc has :setAntiAlias);
+        if (aa) {
+            dc.setAntiAlias(true);
+        }
+        nFrontLegs(dc, p);
+        drawBustNatural(dc, p);
+        if (bodyMapBack(region)) {
+            // seen from behind: hair over the whole skull
+            fSet(_q4a[0], -0.3, 42.5);
+            var hx = _q4a[0][0];
+            var hy = _q4a[0][1];
+            dc.setColor(N_HAIR, Graphics.COLOR_TRANSPARENT);
+            dc.fillCircle(hx, hy, nRad(6.5));
+            for (var i = 0; i < 4; i++) {
+                var a = Math.toRadians(110.0 + 25.0 * i);
+                _q4b[i][0] = (hx + 5.2 * _scale * Math.cos(a)).toNumber();
+                _q4b[i][1] = (hy - 5.2 * _scale * Math.sin(a)).toNumber();
+            }
+            nLines(dc, _q4b, 0, 3, N_HAIR_HI, 1);
+        }
+        for (var side = 1; side >= -1; side -= 2) {     // far side first
+            var mat = (side < 0) ? N_MUSCLE : N_MUSCLE_F;
+            frontLeg(p, side);
+            var hipX = _fl[0];
+            var hipY = _fl[1];
+            var knX = _fl[2];
+            var knY = _fl[3];
+            var anX = _fl[4];
+            var anY = _fl[5];
+            var toX = _fl[6];
+            var toY = _fl[7];
+            var ux = _fl[8];
+            var uy = _fl[9];
+            _lk = 0.0;
+            if (region == 1) {
+                // far deltoid (the near one is M_SHLD_N), forearms of both arms
+                if (side > 0) {
+                    fDot(dc, 10.6, 27.4, 10.6, 3.0, N_MUSCLE_F[1]);
+                }
+                var ua = Math.toRadians((side < 0) ? p[3] : p[5]);
+                var fa = Math.toRadians((side < 0) ? p[4] : p[6]);
+                var ex = side * 11.4 + F_UARM * Math.cos(ua);
+                var ey = 27.5 + F_UARM * Math.sin(ua);
+                fShade(dc, ex, ey, ex + F_FARM * 0.8 * Math.cos(fa), ey + F_FARM * 0.8 * Math.sin(fa), 1.8, 1.2, mat);
+            } else if (region == 2) {
+                // lats and the long back muscles beside the spine
+                fShade(dc, side * 4.6, 26.5, side * 2.6, 4.0, 3.0, 1.6, mat);
+            } else if (region == 3) {
+                // hip flexors in the hip crease, adductors on the inner thigh
+                fShade(dc, side * 6.2, -0.6, side * 2.2, -6.8, 1.9, 1.5, mat);
+                var ix = side * uy;                          // toward the midline
+                var iy = -side * ux;
+                legK(side);
+                fShade(dc, hipX + ux * FL_THIGH * 0.22 + ix * 1.9, hipY + uy * FL_THIGH * 0.22 + iy * 1.9,
+                    hipX + ux * FL_THIGH * 0.78 + ix * 1.3, hipY + uy * FL_THIGH * 0.78 + iy * 1.3, 2.0, 1.2, mat);
+            } else if (region == 4) {
+                fShade(dc, side * 3.7, -0.8, side * 4.3, -6.4, 3.4, 3.1, mat);
+            } else if (region == 5 || region == 6) {
+                var t0 = (region == 5) ? 0.25 : 0.3;
+                var t1 = (region == 5) ? 0.92 : 0.9;
+                legK(side);
+                fShade(dc, hipX + ux * FL_THIGH * t0, hipY + uy * FL_THIGH * t0,
+                    hipX + ux * FL_THIGH * t1, hipY + uy * FL_THIGH * t1, 3.0, 2.0, mat);
+            } else if (region == 7) {
+                legK(side);
+                fShade(dc, knX + ux * FL_SHIN * 0.12, knY + uy * FL_SHIN * 0.12,
+                    knX + ux * FL_SHIN * 0.62, knY + uy * FL_SHIN * 0.62, 2.6, 1.8, mat);
+            } else if (region == 8) {
+                legK(side);
+                fShade(dc, knX + ux * FL_SHIN * 0.6, knY + uy * FL_SHIN * 0.6, anX, anY, 1.6, 1.4, mat);
+                fShade(dc, anX, anY, toX, toY, FL_SHOE_W0, FL_SHOE_W1, mat);
+            }
+            _lk = 0.0;
+        }
+        _muscle = 0;
+        _legs = false;
+        if (aa) {
+            dc.setAntiAlias(false);
+        }
+    }
+
     hidden function color(part as Number, base as Number) as Number {
         return ((_highlight & part) != 0) ? Theme.GREEN : base;
     }

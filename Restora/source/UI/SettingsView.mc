@@ -14,6 +14,7 @@ module SettingsMenu {
         menu.addItem(cd);
         menu.addItem(valueRow(:restSec, Rez.Strings.Rest, Rez.Strings.RestSub, secText(SettingsRepository.restSec())));
         menu.addItem(toggle(:autoAdvance, Rez.Strings.AutoNext, Tr.s(Rez.Strings.AutoNextSub), SettingsRepository.autoAdvance()));
+        menu.addItem(toggle(:adaptive, Rez.Strings.Adaptive, Tr.s(Rez.Strings.AdaptiveSub), Adapt.enabled()));
         if (ActivityLogKit.supported()) {
             menu.addItem(toggle(:recordActivity, Rez.Strings.Connect, Tr.s(Rez.Strings.ConnectSub),
                 SettingsRepository.recordActivity()));
@@ -92,6 +93,8 @@ module SettingsMenu {
             return "tones";
         } else if (id == :recordActivity) {
             return "recordActivity";
+        } else if (id == :adaptive) {
+            return "adaptive";
         }
         return "hrSnapshot";
     }

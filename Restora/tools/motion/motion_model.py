@@ -2775,6 +2775,131 @@ def natural_front_legs(o, a, p, S, m, scale):
         o.add("circle", N_MUSCLE[2], g[0] + N_LIGHT[0] * 0.9 * scale, g[1] + N_LIGHT[1] * 0.9 * scale, 1.0 * scale)
 
 
+# ---------------------------------------------------------------------------
+# Sore-spot body map: the natural standing figure (front view with legs) with
+# one area in the target-muscle red. Areas behind the body (back, glutes,
+# hamstrings, calves) turn the figure around: hair over the face. Region order
+# matches SoreMap.masks(). FigureRenderer.drawBodyMap mirrors this.
+# ---------------------------------------------------------------------------
+BM_POSE = [0.0, 0.0, 0.0, F_ARM_DEFAULT_L[0], F_ARM_DEFAULT_L[1], F_ARM_DEFAULT_R[0], F_ARM_DEFAULT_R[1], 0.0,
+           4.0, 0.0, 4.0, 0.0, 0.0, 0.0, 0.0]
+BM_CAM = (-2.5, -3.2, 1.62)        # figure x / y at the box centre, px (390 grid) per figure unit
+BM_CY = 176.0                      # box centre y on the 390 grid
+BM_BACK = (2, 4, 6, 7)             # regions seen from behind
+BM_REGIONS = 9
+
+
+def body_map(region, box=(195.0, BM_CY), px=1.0):
+    """(ops) for the body map with `region` highlighted; px = screen px per 390 unit."""
+    camx, camy, sc = BM_CAM
+    scale = sc * px
+    cx, cy = box
+    p = BM_POSE
+
+    def S(pt):
+        return (cx + (pt[0] - camx) * scale, cy - (pt[1] - camy) * scale)
+    o = Ops()
+    mus = {0: M_NECK, 1: M_SHLD_N | M_CHEST}.get(region, 0)
+    a = {"muscle": mus}
+    natural_front_legs(o, a, p, S, 1.0, scale)
+    natural_bust(o, a, p, S, 1.0, scale)
+    back = region in BM_BACK
+
+    def mcap(ax, ay, bx, by, w0, w1, mat, k=None, rk=1.0):
+        # shaded muscle capsule (FigureRenderer.fShade): k None = bust projection
+        def P(x, y):
+            return list(S(f_proj(x, y) if k is None else (x * k, y)))
+
+        def R(x, r):
+            return r * ((F_FAR_K + 0.2 if x > 0 else 1.0) if k is None else rk) * scale
+        dx, dy = bx - ax, by - ay
+        ln = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / ln, dx / ln
+        sg = 1.0 if (nx * N_LIGHT[0] - ny * N_LIGHT[1]) > 0 else -1.0
+        lx, ly = sg * nx, sg * ny
+        for (qx, qy, w) in ((ax, ay, w0), (bx, by, w1)):
+            o.add("circle", mat[0], *P(qx, qy), R(qx, w))
+            o.add("circle", mat[1], *P(qx + lx * w * 0.3, qy + ly * w * 0.3), R(qx, w * 0.7))
+        o.add("poly", mat[0], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1, by - ly * w1), P(ax - lx * w0, ay - ly * w0)])
+        o.add("poly", mat[1], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1 * N_INNER, by - ly * w1 * N_INNER), P(ax - lx * w0 * N_INNER, ay - ly * w0 * N_INNER)])
+        o.add("poly", mat[2], [P(ax + lx * w0 * N_BAND1, ay + ly * w0 * N_BAND1), P(bx + lx * w1 * N_BAND1, by + ly * w1 * N_BAND1),
+                               P(bx + lx * w1 * N_BAND0, by + ly * w1 * N_BAND0), P(ax + lx * w0 * N_BAND0, ay + ly * w0 * N_BAND0)])
+
+    if back:
+        # seen from behind: hair over the whole skull
+        sk = S(f_proj(-0.3, 42.5))
+        o.add("circle", N_HAIR, sk[0], sk[1], 6.5 * scale)
+        hl = []
+        for i in range(4):
+            ang = d2r(110.0 + 25.0 * i)
+            hl.append([sk[0] + 5.2 * scale * math.cos(ang), sk[1] - 5.2 * scale * math.sin(ang)])
+        o.add("polyline", N_HAIR_HI, 1, hl)
+    for side in (1, -1):                              # far side first
+        mat = N_MUSCLE if side < 0 else N_MUSCLE_F
+        k, rk = fl_k(side)
+        hip, knee, ankle, toe, u = front_leg(p, side)
+        if region == 1:
+            # far deltoid (the near one is M_SHLD_N), forearms of both arms
+            if side > 0:
+                o.add("circle", N_MUSCLE_F[1], *S(f_proj(10.6, 27.4)), 3.0 * (F_FAR_K + 0.2) * scale)
+            ua, fa = (p[3], p[4]) if side < 0 else (p[5], p[6])
+            ex = side * 11.4 + F_UARM * math.cos(d2r(ua))
+            ey = 27.5 + F_UARM * math.sin(d2r(ua))
+            wx, wy = ex + F_FARM * 0.8 * math.cos(d2r(fa)), ey + F_FARM * 0.8 * math.sin(d2r(fa))
+            mcap(ex, ey, wx, wy, 1.8, 1.2, mat)
+        elif region == 2:
+            # lats and the long back muscles beside the spine
+            mcap(side * 4.6, 26.5, side * 2.6, 4.0, 3.0, 1.6, mat)
+        elif region == 3:
+            # hip flexors at the front of the hip, adductors on the inner thigh
+            mcap(side * 6.2, -0.6, side * 2.2, -6.8, 1.9, 1.5, mat)
+            ix, iy = -side * -u[1], -side * u[0]         # toward the midline
+            a0 = (hip[0] + u[0] * FL_THIGH * 0.22 + ix * 1.9, hip[1] + u[1] * FL_THIGH * 0.22 + iy * 1.9)
+            a1 = (hip[0] + u[0] * FL_THIGH * 0.78 + ix * 1.3, hip[1] + u[1] * FL_THIGH * 0.78 + iy * 1.3)
+            mcap(a0[0], a0[1], a1[0], a1[1], 2.0, 1.2, mat, k, rk)
+        elif region == 4:
+            mcap(side * 3.7, -0.8, side * 4.3, -6.4, 3.4, 3.1, mat)
+        elif region in (5, 6):
+            t0, t1 = (0.25, 0.92) if region == 5 else (0.3, 0.9)
+            mcap(hip[0] + u[0] * FL_THIGH * t0, hip[1] + u[1] * FL_THIGH * t0,
+                 hip[0] + u[0] * FL_THIGH * t1, hip[1] + u[1] * FL_THIGH * t1, 3.0, 2.0, mat, k, rk)
+        elif region == 7:
+            mcap(knee[0] + u[0] * FL_SHIN * 0.12, knee[1] + u[1] * FL_SHIN * 0.12,
+                 knee[0] + u[0] * FL_SHIN * 0.62, knee[1] + u[1] * FL_SHIN * 0.62, 2.6, 1.8, mat, k, rk)
+        elif region == 8:
+            mcap(knee[0] + u[0] * FL_SHIN * 0.6, knee[1] + u[1] * FL_SHIN * 0.6,
+                 ankle[0], ankle[1], 1.6, 1.4, mat, k, rk)
+            mcap(ankle[0], ankle[1], toe[0], toe[1], FL_SHOE_W0, FL_SHOE_W1, mat, k, rk)
+    return o.ops
+
+
+def check_body_map():
+    """Each body-map area stays in its box (y 88..262 at x 195 +- 96) and under the op budget."""
+    problems = []
+    for r in range(BM_REGIONS):
+        ops = body_map(r)
+        xs, ys = [], []
+        for op in ops:
+            if op[0] == "poly":
+                xs += [q[0] for q in op[2]]
+                ys += [q[1] for q in op[2]]
+            elif op[0] == "circle":
+                xs += [op[2] - op[4], op[2] + op[4]]
+                ys += [op[3] - op[4], op[3] + op[4]]
+            elif op[0] == "ellipse":
+                xs += [op[2] - op[4], op[2] + op[4]]
+                ys += [op[3] - op[5], op[3] + op[5]]
+        box = (min(xs), min(ys), max(xs), max(ys))
+        print("  body map %d: %d ops, x %.0f..%.0f, y %.0f..%.0f" % (r, len(ops), box[0], box[2], box[1], box[3]))
+        if box[1] < 88 or box[3] > 262 or box[0] < 195 - 96 or box[2] > 195 + 96:
+            problems.append("body map %d leaves its box: %s" % (r, [round(v) for v in box]))
+        if len(ops) > 160:
+            problems.append("body map %d: %d draw ops (limit 160)" % (r, len(ops)))
+    return problems
+
+
 def render(a, t_ms, box, mirror=False, reduced=False):
     """box = (cx, cy) screen centre of the figure area. Returns (ops, info)."""
     if a.get("view") == VIEW_BUST:
@@ -3252,6 +3377,8 @@ def main():
     for w in check_ring():
         print("  WARNING " + w)
     XRAY = style
+    print("body map check:")
+    problems += check_body_map()
     if problems:
         print("POSE VALIDATION FAILED:")
         for p in problems:

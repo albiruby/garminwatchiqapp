@@ -23,8 +23,10 @@ class SessionSensors {
     function initialize() {
     }
 
-    function start() as Void {
-        if (!SettingsRepository.hrSnapshot()) {
+    //! forceHr: the session needs heart rate itself (Breath Coach), so the
+    //! sensor runs even with "HR & HRV" off.
+    function start(forceHr as Boolean) as Void {
+        if (!SettingsRepository.hrSnapshot() && !forceHr) {
             return;
         }
         _active = true;

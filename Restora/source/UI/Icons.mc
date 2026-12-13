@@ -17,6 +17,10 @@ module Icons {
     const CHEVRON = 24;
     const UP = 25;
     const DOWN = 26;
+    const SPARK = 27;     // today's pick
+    const TARGET = 28;    // sore spot
+    const LIST = 29;      // my routines
+    const TROPHY = 30;    // progress
 
     function draw(dc as Graphics.Dc, id as Number, x as Number, y as Number, s as Number, color as Number) as Void {
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
@@ -160,6 +164,38 @@ module Icons {
             dc.fillPolygon([[x, n(y - h)], [n(x + h), n(y + h * 0.8)], [n(x - h), n(y + h * 0.8)]]);
         } else if (id == DOWN) {
             dc.fillPolygon([[x, n(y + h)], [n(x + h), n(y - h * 0.8)], [n(x - h), n(y - h * 0.8)]]);
+        } else if (id == SPARK) {
+            // Four-point star with a small one at the top right.
+            dc.fillPolygon([[n(x - h * 0.15), n(y - h * 0.05)], [n(x - h * 0.15 + h * 0.16), n(y - h * 0.21)],
+                [n(x - h * 0.15), n(y - h * 0.95)], [n(x - h * 0.15 - h * 0.16), n(y - h * 0.21)],
+                [n(x - h * 0.95), n(y - h * 0.05)], [n(x - h * 0.15 - h * 0.16), n(y + h * 0.11)],
+                [n(x - h * 0.15), n(y + h * 0.85)], [n(x - h * 0.15 + h * 0.16), n(y + h * 0.11)],
+                [n(x + h * 0.65), n(y - h * 0.05)]]);
+            line(dc, x + h * 0.62, y - h * 0.95, x + h * 0.62, y - h * 0.45);
+            line(dc, x + h * 0.37, y - h * 0.7, x + h * 0.87, y - h * 0.7);
+        } else if (id == TARGET) {
+            dc.drawCircle(x, y, n(h * 0.9));
+            dc.drawCircle(x, y, n(h * 0.5));
+            dc.fillCircle(x, y, n(h * 0.18));
+            line(dc, x, y - h, x, y - h * 0.65);
+            line(dc, x, y + h * 0.65, x, y + h);
+            line(dc, x - h, y, x - h * 0.65, y);
+            line(dc, x + h * 0.65, y, x + h, y);
+        } else if (id == LIST) {
+            for (var r = 0; r < 3; r++) {
+                var ry = y - h * 0.6 + r * h * 0.6;
+                dc.fillCircle(n(x - h * 0.75), n(ry), n(h * 0.13 + 1));
+                line(dc, x - h * 0.4, ry, x + h * 0.9, ry);
+            }
+        } else if (id == TROPHY) {
+            // Cup, handles, stem and base.
+            poly(dc, [[x - h * 0.55, y - h * 0.85], [x + h * 0.55, y - h * 0.85], [x + h * 0.45, y - h * 0.15],
+                [x, y + h * 0.15], [x - h * 0.45, y - h * 0.15], [x - h * 0.55, y - h * 0.85]]);
+            poly(dc, [[x - h * 0.55, y - h * 0.7], [x - h * 0.9, y - h * 0.7], [x - h * 0.8, y - h * 0.3], [x - h * 0.47, y - h * 0.25]]);
+            poly(dc, [[x + h * 0.55, y - h * 0.7], [x + h * 0.9, y - h * 0.7], [x + h * 0.8, y - h * 0.3], [x + h * 0.47, y - h * 0.25]]);
+            line(dc, x, y + h * 0.15, x, y + h * 0.6);
+            line(dc, x - h * 0.45, y + h * 0.85, x + h * 0.45, y + h * 0.85);
+            line(dc, x - h * 0.3, y + h * 0.6, x + h * 0.3, y + h * 0.6);
         }
         dc.setPenWidth(1);
     }

@@ -22,6 +22,16 @@ RESTORA is a wellness app, not a medical device. It does not diagnose, treat or 
 
 Module ids (`Models.CAT_*`) are stored in every history record, so new modules are appended (6 Warm Up, 7 Prehab, 8 Travel, 9 Running Drills, 10 Core, 11 Desk Break, 12 Hip Opener, 13 Morning Wake-Up) and existing ids never change. Home lists the modules in id order.
 
+## Personal features
+
+- **Today's pick** (`SmartPick`): a rule table over the time of day, Body Battery and stress (`SensorHistory`, API 3.3), recovery time (`ActivityMonitor.Info.timeToRecovery`) and the last run (`UserProfile.getUserActivityHistory`). Each reading is optional; the screen shows `--` and the rules fall back to the clock. A session already done today is swapped for its alternate.
+- **Breath Coach** (`hr_paced`, `BreathPacer`): starts at 4-5, takes a 20 s heart-rate baseline, and at the end of a breath moves to a slower, longer-exhale pace when heart rate settles (2 bpm below baseline) or back when it climbs (3 bpm above). Without heart rate it stays at 4-5.
+- **Sore-spot map** (`SoreMap`): nine areas, shown on the exercise figure in its natural style with the chosen area in the target-muscle red (`FigureRenderer.drawBodyMap`, mirrored by `body_map()` in the motion model; back, glutes, hamstrings and calves show the figure from behind); each session is a slow-breathing minute plus up to four gentle moves whose figure targets that area (`MuscleIndex`, generated from the motion model).
+- **Custom routines** (`Routines`): two routines in the Garmin Connect app settings, each a name, up to five moves and the seconds per move.
+- **Progress** (`Progress`, `ProgressStore`): streak (days in a row with a saved session, not reset until a full day is missed), 12 badges counting completed sessions, and this week vs last week.
+- **Glance** (`GlanceView`): today's pick and the streak, using glance-scoped code and strings only.
+- **Adaptive** (`Adapt`, Settings → Adaptive): moves skipped at least 3 times and twice as often as finished are left out of library sessions except every third day; holds, sides and repetitions grow 10 % after 6 completed sessions in 14 days and 20 % after 10. Routines are never changed.
+
 ## Architecture
 
 ```

@@ -20,20 +20,20 @@
     <string id="HistorySub">Minggu dan sesi</string>
     <string id="Settings">Pengaturan</string>
     <string id="SettingsSub">Getar, hitung mundur</string>
-    <string id="Cat0">Napas</string>
-    <string id="Cat1">Pikiran</string>
-    <string id="Cat2">Sirkulasi</string>
-    <string id="Cat3">Mobilitas</string>
-    <string id="Cat4">Tidur</string>
-    <string id="Cat5">Pemulihan</string>
-    <string id="Cat6">Pemanasan</string>
-    <string id="Cat7">Prehab</string>
-    <string id="Cat8">Perjalanan</string>
-    <string id="Cat9">Drill Lari</string>
-    <string id="Cat10">Core</string>
-    <string id="Cat11">Jeda Meja</string>
-    <string id="Cat12">Buka Pinggul</string>
-    <string id="Cat13">Bangun Pagi</string>
+    <string id="Cat0" scope="glance">Napas</string>
+    <string id="Cat1" scope="glance">Pikiran</string>
+    <string id="Cat2" scope="glance">Sirkulasi</string>
+    <string id="Cat3" scope="glance">Mobilitas</string>
+    <string id="Cat4" scope="glance">Tidur</string>
+    <string id="Cat5" scope="glance">Pemulihan</string>
+    <string id="Cat6" scope="glance">Pemanasan</string>
+    <string id="Cat7" scope="glance">Prehab</string>
+    <string id="Cat8" scope="glance">Perjalanan</string>
+    <string id="Cat9" scope="glance">Drill Lari</string>
+    <string id="Cat10" scope="glance">Core</string>
+    <string id="Cat11" scope="glance">Jeda Meja</string>
+    <string id="Cat12" scope="glance">Buka Pinggul</string>
+    <string id="Cat13" scope="glance">Bangun Pagi</string>
     <string id="CatSub0">Tenangkan napas</string>
     <string id="CatSub1">Meditasi &amp; fokus</string>
     <string id="CatSub2">Kaki &amp; sirkulasi</string>
@@ -170,4 +170,98 @@
     <string id="HealthTitle">Catatan kesehatan</string>
     <string id="HealthBody">RESTORA bukan saran medis. Berhenti jika terasa nyeri, pusing atau sesak napas. Tanya dokter dulu jika punya masalah jantung, sirkulasi atau mata, atau sedang hamil.</string>
     <string id="Understand">Saya paham</string>
+    <string id="SetAdaptive">Sesi adaptif</string>
+    <string id="RtNone">(kosong)</string>
+    <string id="SetRt1Name">Rutinitas 1: nama</string>
+    <string id="SetRt1Move1">Rutinitas 1: gerakan 1</string>
+    <string id="SetRt1Move2">Rutinitas 1: gerakan 2</string>
+    <string id="SetRt1Move3">Rutinitas 1: gerakan 3</string>
+    <string id="SetRt1Move4">Rutinitas 1: gerakan 4</string>
+    <string id="SetRt1Move5">Rutinitas 1: gerakan 5</string>
+    <string id="SetRt1Secs">Rutinitas 1: detik per gerakan</string>
+    <string id="SetRt2Name">Rutinitas 2: nama</string>
+    <string id="SetRt2Move1">Rutinitas 2: gerakan 1</string>
+    <string id="SetRt2Move2">Rutinitas 2: gerakan 2</string>
+    <string id="SetRt2Move3">Rutinitas 2: gerakan 3</string>
+    <string id="SetRt2Move4">Rutinitas 2: gerakan 4</string>
+    <string id="SetRt2Move5">Rutinitas 2: gerakan 5</string>
+    <string id="SetRt2Secs">Rutinitas 2: detik per gerakan</string>
+    <string id="TodaysPick">Pilihan hari ini</string>
+    <string id="PickCaps">PILIHAN HARI INI</string>
+    <string id="PickSub">$1$ min · $2$</string>
+    <string id="Why0">Lari jauh $1$ min, $2$ lalu. Pulihkan kaki.</string>
+    <string id="Why1">Lari $1$ min, $2$ lalu. Lemaskan kaki.</string>
+    <string id="Why2">Lari singkat $1$ lalu. Pendinginan cepat.</string>
+    <string id="Why3">Waktu pulih $1$ jam. Santai saja.</string>
+    <string id="Why4">Stres $1$. Napas pelan dulu.</string>
+    <string id="Why5">Stres $1$ jelang tidur. Tenangkan napas.</string>
+    <string id="Why6">Sudah malam. Bersiap untuk tidur.</string>
+    <string id="Why7">Body Battery $1$. Hari yang santai.</string>
+    <string id="Why8">Body Battery $1$. Pemanasan dan bergerak.</string>
+    <string id="Why9">Pagi. Bangunkan tubuh pelan-pelan.</string>
+    <string id="Why10">Siang. Jeda singkat dari duduk.</string>
+    <string id="Why11">Sore hari. Lemaskan punggung.</string>
+    <string id="BatteryCaps">BATERAI</string>
+    <string id="StressCaps">STRES</string>
+    <string id="LastRunCaps">LARI</string>
+    <string id="StepsHint">BAWAH: LANGKAH</string>
+    <string id="AgoMin">$1$ mnt</string>
+    <string id="AgoHour">$1$ jam</string>
+    <string id="AgoDay">$1$ hr</string>
+    <string id="SoreSpot">Area pegal</string>
+    <string id="SoreSpotSub">Pilih yang terasa pegal</string>
+    <string id="SoreCaps">AREA PEGAL</string>
+    <string id="Sore0">Leher</string>
+    <string id="Sore1">Bahu &amp; lengan</string>
+    <string id="Sore2">Punggung</string>
+    <string id="Sore3">Pinggul</string>
+    <string id="Sore4">Bokong</string>
+    <string id="Sore5">Paha depan</string>
+    <string id="Sore6">Paha belakang</string>
+    <string id="Sore7">Betis</string>
+    <string id="Sore8">Kaki &amp; pergelangan</string>
+    <string id="SoreSession">Lega: $1$</string>
+    <string id="SoreDesc">Gerakan ringan untuk area ini</string>
+    <string id="SoreSub">$1$ gerakan · $2$ min</string>
+    <string id="MyRoutines">Rutinitas saya</string>
+    <string id="RoutinesCaps">DARI GARMIN CONNECT</string>
+    <string id="RoutinesSub0">Atur di aplikasi Connect</string>
+    <string id="RoutinesSubN">$1$ siap</string>
+    <string id="RoutineN">Rutinitas $1$</string>
+    <string id="RoutineDesc">Gerakan Anda dari aplikasi Connect</string>
+    <string id="NoRoutines">Belum ada rutinitas</string>
+    <string id="NoRoutinesSub">Tambah di aplikasi Connect</string>
+    <string id="Progress">Kemajuan</string>
+    <string id="ProgressSub0">Streak dan lencana</string>
+    <string id="ProgressSubN">Streak $1$ hari</string>
+    <string id="ProgressCaps">KEMAJUAN</string>
+    <string id="DayStreak1">hari beruntun</string>
+    <string id="DayStreakN">hari beruntun</string>
+    <string id="BestStreak">Terbaik: $1$ hari</string>
+    <string id="ThisWeekCaps">MINGGU INI</string>
+    <string id="LastWeekCaps">MINGGU LALU</string>
+    <string id="WeekValue">$1$ · $2$ min</string>
+    <string id="Last7Days">7 HARI TERAKHIR</string>
+    <string id="BadgesCaps">LENCANA</string>
+    <string id="BadgesEarned">$1$ dari $2$ didapat</string>
+    <string id="NextBadge">Berikutnya: $1$</string>
+    <string id="AllBadges">Semua lencana didapat</string>
+    <string id="NewBadge">Lencana baru: $1$</string>
+    <string id="Badge0">Sesi pertama</string>
+    <string id="Badge1">10 sesi</string>
+    <string id="Badge2">50 sesi</string>
+    <string id="Badge3">100 sesi</string>
+    <string id="Badge4">Streak 3 hari</string>
+    <string id="Badge5">Streak 7 hari</string>
+    <string id="Badge6">Streak 30 hari</string>
+    <string id="Badge7">30 Mobilitas</string>
+    <string id="Badge8">20 Napas</string>
+    <string id="Badge9">10 Core</string>
+    <string id="Badge10">10 jam</string>
+    <string id="Badge11">Coba 10 modul</string>
+    <string id="Adaptive">Adaptif</string>
+    <string id="AdaptiveSub">Belajar dari yang dilewati</string>
+    <string id="GlancePick" scope="glance">$1$ · $2$ min</string>
+    <string id="GlanceStreak" scope="glance">Streak: $1$ hari</string>
+    <string id="GlanceNoStreak" scope="glance">Mulai streak hari ini</string>
 </strings>

@@ -65,6 +65,8 @@
     <string id="XC_hip_mobility">Figure four, ease into it</string>
     <string id="XN_hollow_hold">Hollow Hold</string>
     <string id="XC_hollow_hold">Low back pressed down</string>
+    <string id="XN_hr_paced">Breath Coach</string>
+    <string id="XC_hr_paced">Pace follows your heart</string>
     <string id="XN_knee_bends">Gentle Knee Bends</string>
     <string id="XC_knee_bends">Slide heel in and out</string>
     <string id="XN_knee_chest">Knee to Chest</string>
@@ -163,6 +165,8 @@
     <string id="SD_bodyscan_10">Feet to head awareness</string>
     <string id="SN_box_5">Box Breathing</string>
     <string id="SD_box_5">4-4-4-4 structured breathing</string>
+    <string id="SN_breath_coach_8">Breath Coach</string>
+    <string id="SD_breath_coach_8">Pace adapts to your heart rate</string>
     <string id="SN_circulation_8">Circulation Boost</string>
     <string id="SD_circulation_8">Feet, ankles, elevation</string>
     <string id="SN_cooldown_5">Workout Cooldown</string>

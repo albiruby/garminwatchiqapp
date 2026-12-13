@@ -58,6 +58,9 @@ module ExerciseLibrary {
             "equal" => ["Equal Breathing", B, Models.TAG_BREATH, "Same length in and out", [4, 0, 4, 0]],
             "extexh" => ["Extended Exhale", B, Models.TAG_BREATH, "Let the exhale be longer", [4, 0, 6, 0]],
             "resonance" => ["Resonance Breath", B, Models.TAG_BREATH, "Slow, smooth rhythm", [5, 0, 5, 0]],
+            // Breath Coach: the pattern is the starting level; BreathPacer slows or
+            // eases it from the heart rate during the session.
+            "hr_paced" => ["Breath Coach", B, Models.TAG_BREATH, "Pace follows your heart", [4, 0, 5, 0]],
             "diaphragm" => ["Belly Breathing", B, Models.TAG_BREATH, "Hand on belly, breathe low", [4, 0, 6, 0]],
             "slowbreath" => ["Slow Breathing", B, Models.TAG_BREATH, "Breathe gently and slowly", [4, 1, 6, 1]],
             // MIND

@@ -15,10 +15,18 @@ class SessionSummaryView extends WatchUi.View {
     hidden var _badge as Tween;
     hidden var _clock as FrameClock;
 
-    function initialize(record as Dictionary, def, saved as Boolean, connect as Boolean) {
+    hidden var _newBadge as Boolean = false;
+
+    //! badge: name of a badge this session unlocked, or null. It takes the
+    //! subtitle line (in green) for this one summary.
+    function initialize(record as Dictionary, def, saved as Boolean, connect as Boolean, badge) {
         View.initialize();
         _completed = RecordUtil.isCompleted(record);
         _subtitle = def[SessionLibrary.F_NAME] + " · " + Tr.s(saved ? (connect ? Rez.Strings.SavedConnect : Rez.Strings.RestoraCalc) : Rez.Strings.NotSaved);
+        if (badge != null) {
+            _subtitle = Tr.f(Rez.Strings.NewBadge, [badge]);
+            _newBadge = true;
+        }
         _rows = buildRows(CalculationEngine.summarizeSession(record), record);
         _badge = new Tween();
         _clock = new FrameClock(method(:onFrame));
@@ -95,7 +103,7 @@ class SessionSummaryView extends WatchUi.View {
             _badge.value(System.getTimer()));
         Theme.fitLine(dc, Theme.px(dc, 102), Tr.s(_completed ? Rez.Strings.SessionComplete : Rez.Strings.SessionEnded), Theme.title(), Theme.body(),
             safe, Theme.WHITE);
-        Theme.fitLine(dc, Theme.px(dc, 134), _subtitle, Theme.small(), null, safe, Theme.GREY);
+        Theme.fitLine(dc, Theme.px(dc, 134), _subtitle, Theme.small(), null, safe, _newBadge ? Theme.GREEN : Theme.GREY);
         Theme.divider(dc, Theme.px(dc, 164), safe, Theme.px(dc, Theme.SP_XXL));
 
         var iconS = Theme.px(dc, 18);

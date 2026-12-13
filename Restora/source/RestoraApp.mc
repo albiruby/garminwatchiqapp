@@ -17,6 +17,12 @@ class RestoraApp extends Application.AppBase {
         }
     }
 
+    //! Glance: today's pick and the streak (GlanceView).
+    (:glance)
+    function getGlanceView() {
+        return [new RestoraGlanceView()];
+    }
+
     function getInitialView() {
         if (Onboarding.needed()) {
             var view = new OnboardingView(0, true);

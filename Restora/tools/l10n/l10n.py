@@ -220,7 +220,113 @@ UI = [
      "napas. Tanya dokter dulu jika punya masalah jantung, sirkulasi atau mata, "
      "atau sedang hamil."),
     ("Understand", "I understand", "Saya paham"),
+    # ---- personal features
+    # phone settings
+    ("SetAdaptive", "Adaptive sessions", "Sesi adaptif"),
+    ("RtNone", "(none)", "(kosong)"),
+    ("SetRt1Name", "Routine 1: name", "Rutinitas 1: nama"),
+    ("SetRt1Move1", "Routine 1: move 1", "Rutinitas 1: gerakan 1"),
+    ("SetRt1Move2", "Routine 1: move 2", "Rutinitas 1: gerakan 2"),
+    ("SetRt1Move3", "Routine 1: move 3", "Rutinitas 1: gerakan 3"),
+    ("SetRt1Move4", "Routine 1: move 4", "Rutinitas 1: gerakan 4"),
+    ("SetRt1Move5", "Routine 1: move 5", "Rutinitas 1: gerakan 5"),
+    ("SetRt1Secs", "Routine 1: seconds per move", "Rutinitas 1: detik per gerakan"),
+    ("SetRt2Name", "Routine 2: name", "Rutinitas 2: nama"),
+    ("SetRt2Move1", "Routine 2: move 1", "Rutinitas 2: gerakan 1"),
+    ("SetRt2Move2", "Routine 2: move 2", "Rutinitas 2: gerakan 2"),
+    ("SetRt2Move3", "Routine 2: move 3", "Rutinitas 2: gerakan 3"),
+    ("SetRt2Move4", "Routine 2: move 4", "Rutinitas 2: gerakan 4"),
+    ("SetRt2Move5", "Routine 2: move 5", "Rutinitas 2: gerakan 5"),
+    ("SetRt2Secs", "Routine 2: seconds per move", "Rutinitas 2: detik per gerakan"),
+    # today's pick
+    ("TodaysPick", "Today's pick", "Pilihan hari ini"),
+    ("PickCaps", "TODAY'S PICK", "PILIHAN HARI INI"),
+    ("PickSub", "$1$ min · $2$", "$1$ min · $2$"),
+    ("Why0", "Long run of $1$ min, $2$ ago. Full leg reset.", "Lari jauh $1$ min, $2$ lalu. Pulihkan kaki."),
+    ("Why1", "You ran $1$ min, $2$ ago. Ease your legs.", "Lari $1$ min, $2$ lalu. Lemaskan kaki."),
+    ("Why2", "Short run $1$ ago. A quick cool-down.", "Lari singkat $1$ lalu. Pendinginan cepat."),
+    ("Why3", "Recovery time $1$ h. Keep it gentle.", "Waktu pulih $1$ jam. Santai saja."),
+    ("Why4", "Stress is $1$. Slow breathing first.", "Stres $1$. Napas pelan dulu."),
+    ("Why5", "Stress $1$ before bed. Breathe down.", "Stres $1$ jelang tidur. Tenangkan napas."),
+    ("Why6", "Late evening. Wind down for sleep.", "Sudah malam. Bersiap untuk tidur."),
+    ("Why7", "Body Battery $1$. An easy day.", "Body Battery $1$. Hari yang santai."),
+    ("Why8", "Body Battery $1$. Warm up and move.", "Body Battery $1$. Pemanasan dan bergerak."),
+    ("Why9", "Morning. Wake the body gently.", "Pagi. Bangunkan tubuh pelan-pelan."),
+    ("Why10", "Midday. A short break from sitting.", "Siang. Jeda singkat dari duduk."),
+    ("Why11", "Evening. Loosen the spine.", "Sore hari. Lemaskan punggung."),
+    ("BatteryCaps", "BATTERY", "BATERAI"),
+    ("StressCaps", "STRESS", "STRES"),
+    ("LastRunCaps", "LAST RUN", "LARI"),
+    ("StepsHint", "DOWN: STEPS", "BAWAH: LANGKAH"),
+    ("AgoMin", "$1$ min", "$1$ mnt"),
+    ("AgoHour", "$1$ h", "$1$ jam"),
+    ("AgoDay", "$1$ d", "$1$ hr"),
+    # sore spot
+    ("SoreSpot", "Sore spot", "Area pegal"),
+    ("SoreSpotSub", "Pick where it aches", "Pilih yang terasa pegal"),
+    ("SoreCaps", "SORE SPOT", "AREA PEGAL"),
+    ("Sore0", "Neck", "Leher"),
+    ("Sore1", "Shoulders", "Bahu & lengan"),
+    ("Sore2", "Back", "Punggung"),
+    ("Sore3", "Hips", "Pinggul"),
+    ("Sore4", "Glutes", "Bokong"),
+    ("Sore5", "Quads", "Paha depan"),
+    ("Sore6", "Hamstrings", "Paha belakang"),
+    ("Sore7", "Calves", "Betis"),
+    ("Sore8", "Feet & ankles", "Kaki & pergelangan"),
+    ("SoreSession", "Ease: $1$", "Lega: $1$"),
+    ("SoreDesc", "Gentle moves for this area", "Gerakan ringan untuk area ini"),
+    ("SoreSub", "$1$ moves · $2$ min", "$1$ gerakan · $2$ min"),
+    # my routines
+    ("MyRoutines", "My routines", "Rutinitas saya"),
+    ("RoutinesCaps", "FROM GARMIN CONNECT", "DARI GARMIN CONNECT"),
+    ("RoutinesSub0", "Set up in Connect app", "Atur di aplikasi Connect"),
+    ("RoutinesSubN", "$1$ ready", "$1$ siap"),
+    ("RoutineN", "Routine $1$", "Rutinitas $1$"),
+    ("RoutineDesc", "Your moves from the Connect app", "Gerakan Anda dari aplikasi Connect"),
+    ("NoRoutines", "No routines yet", "Belum ada rutinitas"),
+    ("NoRoutinesSub", "Add moves in Connect app", "Tambah di aplikasi Connect"),
+    # progress
+    ("Progress", "Progress", "Kemajuan"),
+    ("ProgressSub0", "Streaks and badges", "Streak dan lencana"),
+    ("ProgressSubN", "$1$-day streak", "Streak $1$ hari"),
+    ("ProgressCaps", "PROGRESS", "KEMAJUAN"),
+    ("DayStreak1", "day streak", "hari beruntun"),
+    ("DayStreakN", "days in a row", "hari beruntun"),
+    ("BestStreak", "Best: $1$ days", "Terbaik: $1$ hari"),
+    ("ThisWeekCaps", "THIS WEEK", "MINGGU INI"),
+    ("LastWeekCaps", "LAST WEEK", "MINGGU LALU"),
+    ("WeekValue", "$1$ · $2$ min", "$1$ · $2$ min"),
+    ("Last7Days", "LAST 7 DAYS", "7 HARI TERAKHIR"),
+    ("BadgesCaps", "BADGES", "LENCANA"),
+    ("BadgesEarned", "$1$ of $2$ earned", "$1$ dari $2$ didapat"),
+    ("NextBadge", "Next: $1$", "Berikutnya: $1$"),
+    ("AllBadges", "All badges earned", "Semua lencana didapat"),
+    ("NewBadge", "New badge: $1$", "Lencana baru: $1$"),
+    ("Badge0", "First session", "Sesi pertama"),
+    ("Badge1", "10 sessions", "10 sesi"),
+    ("Badge2", "50 sessions", "50 sesi"),
+    ("Badge3", "100 sessions", "100 sesi"),
+    ("Badge4", "3-day streak", "Streak 3 hari"),
+    ("Badge5", "7-day streak", "Streak 7 hari"),
+    ("Badge6", "30-day streak", "Streak 30 hari"),
+    ("Badge7", "30 Mobility", "30 Mobilitas"),
+    ("Badge8", "20 Breathe", "20 Napas"),
+    ("Badge9", "10 Core", "10 Core"),
+    ("Badge10", "10 hours", "10 jam"),
+    ("Badge11", "10 modules tried", "Coba 10 modul"),
+    # adaptive
+    ("Adaptive", "Adaptive", "Adaptif"),
+    ("AdaptiveSub", "Learns from your skips", "Belajar dari yang dilewati"),
+    # glance
+    ("GlancePick", "$1$ · $2$ min", "$1$ · $2$ min"),
+    ("GlanceStreak", "Streak: $1$ days", "Streak: $1$ hari"),
+    ("GlanceNoStreak", "Start a streak today", "Mulai streak hari ini"),
 ]
+
+# Strings the glance loads (resource scope "glance"; everything else stays
+# foreground only and costs the glance no memory).
+GLANCE = {"GlancePick", "GlanceStreak", "GlanceNoStreak"} | {"Cat%d" % i for i in range(14)}
 
 # ------------------------------------------------------------ content: ind
 # exercise id -> (name, cue). English comes from ExerciseLibrary.mc.
@@ -230,6 +336,7 @@ EX_ID = {
     "equal": ("Napas Seimbang", "Tarik dan hembus sama"),
     "extexh": ("Hembus Panjang", "Hembus lebih lama"),
     "resonance": ("Napas Resonansi", "Ritme pelan dan halus"),
+    "hr_paced": ("Pelatih Napas", "Ritme ikut detak jantung"),
     "diaphragm": ("Napas Perut", "Tangan di perut, napas dalam"),
     "slowbreath": ("Napas Pelan", "Bernapas pelan dan lembut"),
     "mindful": ("Napas Sadar", "Fokus pada napas"),
@@ -311,6 +418,7 @@ SES_ID = {
     "b478_4": ("4-7-8", "Ritme 4-7-8 menenangkan"),
     "extexh_5": ("Hembus Panjang", "Ritme 4-6 menurunkan tempo"),
     "resonance_10": ("Resonansi", "Napas pelan 5-5"),
+    "breath_coach_8": ("Pelatih Napas", "Ritme ikut detak jantung Anda"),
     "gratitude_5": ("Syukur", "Tenang, lalu tiga hal baik"),
     "unwind_8": ("Tenangkan Pikiran", "Lepaskan beban hari ini"),
     "mindful_5": ("Napas Sadar", "Sadari napas"),
@@ -543,7 +651,9 @@ def check(ex_en, ses_en):
     need("About", "title", chevron_right - 84, "settings row")
     need("AboutSub", "small", chevron_right - 84, "settings row")
     for k in ("Continue", "History", "Settings", "HistorySub", "SettingsSub", "ThisWeek", "TotalsStreak",
-              "NoSessions", "StartFromModule") + tuple("Cat%d" % i for i in range(9)) + tuple("CatSub%d" % i for i in range(9)):
+              "NoSessions", "StartFromModule") + tuple("Cat%d" % i for i in range(14)) + tuple("CatSub%d" % i for i in range(14)) + (
+              "TodaysPick", "SoreSpot", "SoreSpotSub", "MyRoutines", "RoutinesSub0", "RoutinesSubN", "Progress",
+              "ProgressSub0", "ProgressSubN", "NoRoutines", "NoRoutinesSub"):
         need(k, "small" if "Sub" in k or k in ("TotalsStreak", "StartFromModule") else "title", chevron_right - 116, "menu row")
     for i, (n, d) in SES_ID.items():
         if width("title", n) > chevron_right - 84:
@@ -561,6 +671,63 @@ def check(ex_en, ses_en):
     need("EndSession", "title", line_w(120, 34, 170) - 8, "end prompt")
     need("SourceLine", "label", line_w(296, 23, 170) - 8, "history footer")
     need("StartNext", "small", line_w(286, 25, 160) - 8, "HUD")
+
+    # ---- personal features
+    def wrap_need(key, font, maxw, lines, where):
+        for n in (1, 2):
+            t = re.sub(r"\$\d\$", "00", ui[key][n - 1])
+            if wrap(font, t, maxw, lines)[1]:
+                problems.append("%s cut (%s): %s" % (where, ("en", "id")[n - 1], t))
+    pick_w = line_w(174, 25, 170) - 24
+    for i in range(12):
+        # run reasons get "120" minutes and "23 h" ago at most
+        for n in (1, 2):
+            ago = ui["AgoHour"][n - 1].replace("$1$", "47")
+            t = ui["Why%d" % i][n - 1].replace("$1$", "120" if i < 2 else (ago if i == 2 else "100")).replace("$2$", ago)
+            if wrap("small", t, pick_w, 2)[1]:
+                problems.append("pick reason cut (%s): %s" % (("en", "id")[n - 1], t))
+    need("PickCaps", "label", line_w(66, 23, 170) - 8, "pick label")
+    for k in ("BatteryCaps", "StressCaps", "LastRunCaps"):
+        need(k, "label", 92, "pick stat label")
+    need("StepsHint", "label", line_w(270, 23, 170) - 8, "pick hint")
+    for k, v in (("AgoMin", "59"), ("AgoHour", "47"), ("AgoDay", "99")):
+        for n in (1, 2):
+            if width("body", ui[k][n - 1].replace("$1$", v)) > 92:
+                problems.append("pick stat value cut (%s): %s" % (("en", "id")[n - 1], k))
+    for i in range(14):
+        for n in (1, 2):
+            t = ui["PickSub"][n - 1].replace("$1$", "20").replace("$2$", ui["Cat%d" % i][n - 1])
+            if width("small", t) > line_w(113, 25, 170) - 8:
+                problems.append("pick subtitle cut: " + t)
+    for i in range(9):
+        need("Sore%d" % i, "title", line_w(272, 34, 170) - 8, "sore area name")
+        for n in (1, 2):
+            t = ui["SoreSession"][n - 1].replace("$1$", ui["Sore%d" % i][n - 1])
+            if width("body", t) > det:
+                problems.append("sore session name cut on detail: " + t)
+            if width("small", t + " · " + ui["SavedConnect"][n - 1]) > sub_w:
+                problems.append("summary subtitle cut: " + t)
+    need("SoreSub", "small", line_w(306, 25, 170) - 8, "sore subtitle")
+    need("SoreCaps", "label", line_w(64, 23, 170) - 8, "sore label")
+    for k in ("ProgressCaps", "BadgesCaps"):
+        need(k, "label", line_w(64, 23, 170) - 8, "progress label")
+    for k in ("DayStreak1", "DayStreakN", "BestStreak", "BadgesEarned"):
+        need(k, "small", line_w(188, 25, 170) - 8, "progress line")
+    for k in ("ThisWeekCaps", "LastWeekCaps"):
+        need(k, "label", 132, "week label")
+    need("WeekValue", "body", 132, "week value")
+    need("Last7Days", "label", line_w(306, 23, 170) - 8, "progress footer")
+    need("AllBadges", "small", line_w(272, 25, 170) - 8, "badges")
+    for i in range(12):
+        for n in (1, 2):
+            t = ui["NextBadge"][n - 1].replace("$1$", ui["Badge%d" % i][n - 1])
+            if width("small", t) > line_w(262, 25, 170) - 8:
+                problems.append("next badge cut: " + t)
+            t = ui["NewBadge"][n - 1].replace("$1$", ui["Badge%d" % i][n - 1])
+            if width("small", t) > sub_w:
+                problems.append("new badge line cut on summary: " + t)
+    need("Adaptive", "title", room, "settings row")
+    need("AdaptiveSub", "small", room, "settings row")
 
     # every id in the libraries must have been parsed
     for rel, found in (("source/Content/SessionLibrary.mc", ses_en), ("source/Content/ExerciseLibrary.mc", ex_en)):
@@ -583,7 +750,8 @@ def rid(prefix, key):
 def xml(entries):
     lines = ["<strings>"]
     for k, v in entries:
-        lines.append('    <string id="%s">%s</string>' % (k, escape(v)))
+        scope = ' scope="glance"' if k in GLANCE else ""
+        lines.append('    <string id="%s"%s>%s</string>' % (k, scope, escape(v)))
     lines.append("</strings>")
     return "\n".join(lines) + "\n"
 

@@ -73,7 +73,25 @@ module SessionLibrary {
         if (id.equals("custom_breath")) {
             return custom();
         }
-        return all().get(id);
+        var def = all().get(id);
+        if (def == null) {
+            def = SoreMap.session(id);
+        }
+        if (def == null) {
+            def = Routines.session(id);
+        }
+        return def;
+    }
+
+    //! The session as it will be played today: library and sore-spot
+    //! sessions go through the adaptive changes (when on); custom breathing
+    //! and the user's own routines play as set.
+    function planned(id) {
+        var def = get(id);
+        if (def == null || !Adapt.enabled() || id.equals("custom_breath") || Routines.numberOf(id) != null) {
+            return def;
+        }
+        return Adapt.apply(def);
     }
 
     //! Custom breathing session from the pattern and length in Settings.
@@ -88,7 +106,7 @@ module SessionLibrary {
     //! Session ids for a module, in display order.
     function idsFor(cat as Number) as Array {
         var order = [
-            ["box_5", "b478_4", "extexh_5", "resonance_10", "custom_breath"],
+            ["box_5", "b478_4", "extexh_5", "resonance_10", "breath_coach_8", "custom_breath"],
             ["mindful_5", "bodyscan_10", "focus_3", "unwind_8", "gratitude_5"],
             ["leg_reset_5", "leg_relief_10", "desk_break_5", "circulation_8"],
             ["lower_body_8", "spine_6", "neck_shoulder_5", "joint_mobility_6", "full_mobility_10", "upper_body_6"],
@@ -136,6 +154,7 @@ module SessionLibrary {
             "b478_4" => ["4-7-8", BR, [["b478", 240]], "Relaxing 4-7-8 rhythm", SAFETY_BREATH],
             "extexh_5" => ["Extended Exhale", BR, [["extexh", 300]], "4-6 gentle downshift", SAFETY_BREATH],
             "resonance_10" => ["Resonance", BR, [["resonance", 600]], "Slow 5-5 paced breathing", SAFETY_BREATH],
+            "breath_coach_8" => ["Breath Coach", BR, [["hr_paced", 480]], "Pace adapts to your heart rate", SAFETY_BREATH],
 
             "gratitude_5" => ["Gratitude", MI, [["slowbreath", 60], ["gratitude", 240]],
                 "Settle, then three good things", SAFETY_GENERAL],
