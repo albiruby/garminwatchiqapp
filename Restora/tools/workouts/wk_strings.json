@@ -755,6 +755,36 @@
    109,
    "Elbows still, curl up",
    "Siku diam, angkat"
+  ],
+  [
+   110,
+   "Ribs down, press straight up",
+   "Rusuk turun, dorong lurus ke atas"
+  ],
+  [
+   111,
+   "Dip, drive, press",
+   "Tekuk, dorong, angkat"
+  ],
+  [
+   112,
+   "Long arms, lift to eye level",
+   "Lengan lurus, angkat ke depan"
+  ],
+  [
+   113,
+   "Lead with the elbows",
+   "Siku memimpin"
+  ],
+  [
+   114,
+   "Elbows still, straighten",
+   "Siku diam, luruskan"
+  ],
+  [
+   115,
+   "Lower to 90, press up",
+   "Turun ke 90, dorong naik"
   ]
  ],
  "phases": {
@@ -769,6 +799,7 @@
   "TAP": "SENTUH",
   "WALK": "JALAN",
   "ROCK": "AYUN",
+  "DIP": "TEKUK",
   "ROLL": "GULIR",
   "ROUND": "BULATKAN",
   "ARCH": "LENGKUNG"

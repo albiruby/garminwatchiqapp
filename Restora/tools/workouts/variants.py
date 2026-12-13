@@ -770,3 +770,86 @@ CURL_MAP = _weighted({
     "bottleCurl": ("curl_db", True), "seatedBottleCurl": ("curl_seated", True),
 })
 CATEGORY_MAPS.update({"Row": ROW_MAP, "Curl": CURL_MAP})
+
+import patterns_g as pg  # noqa: E402
+OHP, RAISE, TRI = pg.ohp_anim, pg.raise_anim, pg.triceps_anim
+VARIANTS_G = {
+    "ohp_bb": V(OHP, equip=BB_HANDS, c="Ribs down, press straight up"),
+    "ohp_db": V(OHP, equip=DB_SIDES, c="Ribs down, press straight up"),
+    "ohp_db1": V(OHP, equip=DB_ONE, one=True, c="Ribs down, press straight up"),
+    "ohp_seated_db": V(OHP, kind="seated", equip=DB_SIDES, c="Ribs down, press straight up"),
+    "ohp_seated_bb": V(OHP, kind="seated", equip=BB_HANDS, c="Ribs down, press straight up"),
+    "push_press_bb": V(OHP, equip=BB_HANDS, push=True, c="Dip, drive, press"),
+    "push_press_db": V(OHP, equip=DB_SIDES, push=True, c="Dip, drive, press"),
+    "front_raise_db": V(RAISE, equip=DB_SIDES, c="Long arms, lift to eye level"),
+    "front_raise_plate": V(RAISE, equip=[mm.EQ_PLATE, 0, 0], c="Long arms, lift to eye level"),
+    "front_raise_seated": V(RAISE, equip=DB_SIDES, seated=True, c="Long arms, lift to eye level"),
+    "rear_raise_db": V(RAISE, kind="rear", equip=DB_SIDES, c="Lead with the elbows"),
+    "tri_oh_db": V(TRI, equip=DB_ONE, c="Elbows still, straighten"),
+    "tri_oh_seated": V(TRI, equip=DB_ONE, seated=True, c="Elbows still, straighten"),
+    "tri_lying": V(TRI, kind="lying", equip=BB_HANDS, c="Elbows still, straighten"),
+    "tri_lying_db": V(TRI, kind="lying", equip=DB_SIDES, c="Elbows still, straighten"),
+    "pressdown": V(TRI, kind="pressdown", equip=BAR, c="Elbows still, straighten"),
+    "kickback": V(TRI, kind="kickback", equip=DB_SIDES, c="Elbows still, straighten"),
+    "dip": V(pg.dip_anim, c="Lower to 90, press up"),
+    "dip_bench": V(pg.dip_anim, kind="bench", c="Lower to 90, press up"),
+}
+VARIANTS.update(VARIANTS_G)
+
+TRICEPS_MAP = _weighted({
+    "benchDip": ("dip_bench", False), "bodyWeightDip": ("dip", False), "cableKickback": ("kickback", True),
+    "cableLyingTricepsExtension": ("tri_lying", True), "cableOverheadTricepsExtension": ("tri_oh_db", True),
+    "dumbbellKickback": ("kickback", False), "dumbbellLyingTricepsExtension": ("tri_lying_db", False),
+    "ezBarOverheadTricepsExtension": ("tri_oh_db", True), "inclineDip": ("dip", True),
+    "inclineEzBarLyingTricepsExtension": ("tri_lying", True), "lyingDumbbellPulloverToExtension": ("tri_lying_db", True),
+    "lyingEzBarTricepsExtension": ("tri_lying", False), "lyingTricepsExtensionToCloseGripBenchPress": ("tri_lying", True),
+    "overheadDumbbellTricepsExtension": ("tri_oh_db", False), "recliningTricepsPress": ("tri_lying_db", True),
+    "reverseGripPressdown": ("pressdown", False), "reverseGripTricepsPressdown": ("pressdown", False),
+    "ropePressdown": ("pressdown", False), "seatedBarbellOverheadTricepsExtension": ("tri_oh_seated", True),
+    "seatedDumbbellOverheadTricepsExtension": ("tri_oh_seated", False),
+    "seatedEzBarOverheadTricepsExtension": ("tri_oh_seated", True),
+    "seatedSingleArmOverheadDumbbellExtension": ("tri_oh_seated", True),
+    "singleArmDumbbellOverheadTricepsExtension": ("tri_oh_db", True),
+    "singleDumbbellSeatedOverheadTricepsExtension": ("tri_oh_seated", False),
+    "singleLegBenchDipAndKick": ("dip_bench", True), "singleLegDip": ("dip_bench", True),
+    "staticLyingTricepsExtension": ("tri_lying", True), "suspendedDip": ("dip", True),
+    "swissBallDumbbellLyingTricepsExtension": ("tri_lying_db", True),
+    "swissBallEzBarLyingTricepsExtension": ("tri_lying", True),
+    "swissBallEzBarOverheadTricepsExtension": ("tri_oh_seated", True), "tabletopDip": ("dip_bench", True),
+    "tricepsExtensionOnFloor": ("tri_lying_db", True), "tricepsPressdown": ("pressdown", False),
+    "alternatingDumbbellLyingTricepsExtension": ("tri_lying_db", True), "tricepsPress": ("pressdown", True),
+    "dumbbellKickbackWheelchair": ("kickback", True), "overheadDumbbellTricepsExtensionWheelchair": ("tri_oh_seated", True),
+})
+LATERAL_RAISE_MAP = _weighted({
+    "alternatingLateralRaiseWithStaticHold": ("front_raise_db", True), "barMuscleUp": ("pullup", True),
+    "bentOverLateralRaise": ("rear_raise_db", False), "cableDiagonalRaise": ("front_raise_db", True),
+    "cableFrontRaise": ("front_raise_db", True), "comboShoulderRaise": ("front_raise_db", True),
+    "dumbbellDiagonalRaise": ("front_raise_db", True), "dumbbellVRaise": ("front_raise_db", True),
+    "frontRaise": ("front_raise_db", False), "leaningDumbbellLateralRaise": ("front_raise_db", True),
+    "muscleUp": ("pullup", True), "oneArmCableLateralRaise": ("front_raise_db", True),
+    "overhandGripRearLateralRaise": ("rear_raise_db", False), "plateRaises": ("front_raise_plate", False),
+    "ringDip": ("dip", True), "ringMuscleUp": ("pullup", True), "ropeClimb": ("pullup", True),
+    "scaption": ("front_raise_db", True), "seatedLateralRaise": ("front_raise_seated", True),
+    "seatedRearLateralRaise": ("rear_raise_db", True), "suspendedRow": ("row_inverted", True),
+    "underhandGripRearLateralRaise": ("rear_raise_db", False), "dumbbellLateralRaise": ("front_raise_db", True),
+    "ringDipKipping": ("dip", True), "dumbbellFrontRaiseWheelchair": ("front_raise_seated", True),
+    "dumbbellLateralRaiseWheelchair": ("front_raise_seated", True),
+})
+SHOULDER_PRESS_MAP = _weighted({
+    "alternatingDumbbellShoulderPress": ("ohp_db", True), "arnoldPress": ("ohp_seated_db", True),
+    "barbellFrontSquatToPushPress": ("push_press_bb", True), "barbellPushPress": ("push_press_bb", False),
+    "barbellShoulderPress": ("ohp_bb", False), "deadCurlPress": ("ohp_db", True),
+    "dumbbellAlternatingShoulderPressAndTwist": ("ohp_db", True), "dumbbellHammerCurlToLungeToPress": ("ohp_db", True),
+    "dumbbellPushPress": ("push_press_db", False), "oneArmPushPress": ("push_press_db", True),
+    "overheadBarbellPress": ("ohp_bb", False), "overheadDumbbellPress": ("ohp_db", False),
+    "seatedBarbellShoulderPress": ("ohp_seated_bb", False), "seatedDumbbellShoulderPress": ("ohp_seated_db", False),
+    "singleArmDumbbellShoulderPress": ("ohp_db1", False), "singleArmStepUpAndPress": ("ohp_db1", True),
+    "smithMachineOverheadPress": ("ohp_bb", True), "splitStanceHammerCurlToPress": ("ohp_db", True),
+    "swissBallDumbbellShoulderPress": ("ohp_seated_db", True), "weightPlateFrontRaise": ("front_raise_plate", False),
+    "dumbbellShoulderPress": ("ohp_db", False), "militaryPress": ("ohp_bb", False), "strictPress": ("ohp_bb", False),
+    "dumbbellFrontRaise": ("front_raise_db", False), "dumbbellCurlToOverheadPressWheelchair": ("ohp_seated_db", True),
+    "arnoldPressWheelchair": ("ohp_seated_db", True), "overheadDumbbellPressWheelchair": ("ohp_seated_db", True),
+    "floorInvertedShoulderPress": ("pushup_pike", True), "invertedShoulderPress": ("pushup_pike", True),
+})
+CATEGORY_MAPS.update({"Triceps Extension": TRICEPS_MAP, "Lateral Raise": LATERAL_RAISE_MAP,
+                      "Shoulder Press": SHOULDER_PRESS_MAP})

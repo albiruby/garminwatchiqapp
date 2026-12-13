@@ -520,44 +520,44 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 519,Hyperextension,Cobra,cobra,Cobra,superman,approximate
 520,Hyperextension,Supine Floor Barre,supineFloorBarre,Supine Floor Barre,pending,pending
 521,Lateral Raise,45 Degree Cable External Rotation,45DegreeCableExternalRotation,45 Degree Cable External Rot.,pending,pending
-522,Lateral Raise,Alternating Lateral Raise With Static Hold,alternatingLateralRaiseWithStaticHold,Alt Lat. Raise w/ Static Hold,pending,pending
-523,Lateral Raise,Bar Muscle Up,barMuscleUp,Bar Muscle Up,pending,pending
-524,Lateral Raise,Bent Over Lateral Raise,bentOverLateralRaise,Bent Over Lat. Raise,pending,pending
-525,Lateral Raise,Cable Diagonal Raise,cableDiagonalRaise,Cable Diagonal Raise,pending,pending
-526,Lateral Raise,Cable Front Raise,cableFrontRaise,Cable Front Raise,pending,pending
+522,Lateral Raise,Alternating Lateral Raise With Static Hold,alternatingLateralRaiseWithStaticHold,Alt Lat. Raise w/ Static Hold,front_raise_db,approximate
+523,Lateral Raise,Bar Muscle Up,barMuscleUp,Bar Muscle Up,pullup,approximate
+524,Lateral Raise,Bent Over Lateral Raise,bentOverLateralRaise,Bent Over Lat. Raise,rear_raise_db,exact
+525,Lateral Raise,Cable Diagonal Raise,cableDiagonalRaise,Cable Diagonal Raise,front_raise_db,approximate
+526,Lateral Raise,Cable Front Raise,cableFrontRaise,Cable Front Raise,front_raise_db,approximate
 527,Lateral Raise,Calorie Row,calorieRow,Calorie Row,pending,pending
-528,Lateral Raise,Combo Shoulder Raise,comboShoulderRaise,Combo Shoulder Raise,pending,pending
-529,Lateral Raise,Dumbbell Diagonal Raise,dumbbellDiagonalRaise,DB Diagonal Raise,pending,pending
-530,Lateral Raise,Dumbbell V Raise,dumbbellVRaise,Dumbbell V Raise,pending,pending
-531,Lateral Raise,Front Raise,frontRaise,Front Raise,pending,pending
-532,Lateral Raise,Leaning Dumbbell Lateral Raise,leaningDumbbellLateralRaise,Leaning DB Lat. Raise,pending,pending
+528,Lateral Raise,Combo Shoulder Raise,comboShoulderRaise,Combo Shoulder Raise,front_raise_db,approximate
+529,Lateral Raise,Dumbbell Diagonal Raise,dumbbellDiagonalRaise,DB Diagonal Raise,front_raise_db,approximate
+530,Lateral Raise,Dumbbell V Raise,dumbbellVRaise,Dumbbell V Raise,front_raise_db,approximate
+531,Lateral Raise,Front Raise,frontRaise,Front Raise,front_raise_db,exact
+532,Lateral Raise,Leaning Dumbbell Lateral Raise,leaningDumbbellLateralRaise,Leaning DB Lat. Raise,front_raise_db,approximate
 533,Lateral Raise,Lying Dumbbell Raise,lyingDumbbellRaise,Lying DB Raise,pending,pending
-534,Lateral Raise,Muscle Up,muscleUp,Muscle Up,pending,pending
-535,Lateral Raise,One Arm Cable Lateral Raise,oneArmCableLateralRaise,One Arm Cable Lat. Raise,pending,pending
-536,Lateral Raise,Overhand Grip Rear Lateral Raise,overhandGripRearLateralRaise,Overhand Grip Rear Lat. Raise,pending,pending
-537,Lateral Raise,Plate Raises,plateRaises,Plate Raises,pending,pending
-538,Lateral Raise,Ring Dip,ringDip,Ring Dip,pending,pending
-539,Lateral Raise,Weighted Ring Dip,weightedRingDip,Weighted Ring Dip,pending,pending
-540,Lateral Raise,Ring Muscle Up,ringMuscleUp,Ring Muscle Up,pending,pending
-541,Lateral Raise,Weighted Ring Muscle Up,weightedRingMuscleUp,W. Ring Muscle Up,pending,pending
-542,Lateral Raise,Rope Climb,ropeClimb,Rope Climb,pending,pending
-543,Lateral Raise,Weighted Rope Climb,weightedRopeClimb,W. Rope Climb,pending,pending
-544,Lateral Raise,Scaption,scaption,Scaption,pending,pending
-545,Lateral Raise,Seated Lateral Raise,seatedLateralRaise,Seated Lat. Raise,pending,pending
-546,Lateral Raise,Seated Rear Lateral Raise,seatedRearLateralRaise,Seated Rear Lat. Raise,pending,pending
+534,Lateral Raise,Muscle Up,muscleUp,Muscle Up,pullup,approximate
+535,Lateral Raise,One Arm Cable Lateral Raise,oneArmCableLateralRaise,One Arm Cable Lat. Raise,front_raise_db,approximate
+536,Lateral Raise,Overhand Grip Rear Lateral Raise,overhandGripRearLateralRaise,Overhand Grip Rear Lat. Raise,rear_raise_db,exact
+537,Lateral Raise,Plate Raises,plateRaises,Plate Raises,front_raise_plate,exact
+538,Lateral Raise,Ring Dip,ringDip,Ring Dip,dip,approximate
+539,Lateral Raise,Weighted Ring Dip,weightedRingDip,Weighted Ring Dip,dip,approximate
+540,Lateral Raise,Ring Muscle Up,ringMuscleUp,Ring Muscle Up,pullup,approximate
+541,Lateral Raise,Weighted Ring Muscle Up,weightedRingMuscleUp,W. Ring Muscle Up,pullup,approximate
+542,Lateral Raise,Rope Climb,ropeClimb,Rope Climb,pullup,approximate
+543,Lateral Raise,Weighted Rope Climb,weightedRopeClimb,W. Rope Climb,pullup,approximate
+544,Lateral Raise,Scaption,scaption,Scaption,front_raise_db,approximate
+545,Lateral Raise,Seated Lateral Raise,seatedLateralRaise,Seated Lat. Raise,front_raise_seated,approximate
+546,Lateral Raise,Seated Rear Lateral Raise,seatedRearLateralRaise,Seated Rear Lat. Raise,rear_raise_db,approximate
 547,Lateral Raise,Side Lying Lateral Raise,sideLyingLateralRaise,Side Lying Lat. Raise,pending,pending
 548,Lateral Raise,Standing Lift,standingLift,Standing Lift,pending,pending
-549,Lateral Raise,Suspended Row,suspendedRow,Suspended Row,pending,pending
-550,Lateral Raise,Underhand Grip Rear Lateral Raise,underhandGripRearLateralRaise,Underhand Grip Rear Lat. Raise,pending,pending
+549,Lateral Raise,Suspended Row,suspendedRow,Suspended Row,row_inverted,approximate
+550,Lateral Raise,Underhand Grip Rear Lateral Raise,underhandGripRearLateralRaise,Underhand Grip Rear Lat. Raise,rear_raise_db,exact
 551,Lateral Raise,Wall Slide,wallSlide,Wall Slide,pending,pending
 552,Lateral Raise,Weighted Wall Slide,weightedWallSlide,Weighted Wall Slide,pending,pending
 553,Lateral Raise,Arm Circles,armCircles,Arm Circles,pending,pending
 554,Lateral Raise,Shaving The Head,shavingTheHead,Shaving The Head,pending,pending
-555,Lateral Raise,Dumbbell Lateral Raise,dumbbellLateralRaise,DB Lateral Raise,pending,pending
-556,Lateral Raise,Ring Dip Kipping,ringDipKipping,Ring Dip Kipping,pending,pending
+555,Lateral Raise,Dumbbell Lateral Raise,dumbbellLateralRaise,DB Lateral Raise,front_raise_db,approximate
+556,Lateral Raise,Ring Dip Kipping,ringDipKipping,Ring Dip Kipping,dip,approximate
 557,Lateral Raise,Wall Walk,wallWalk,Wall Walk,pending,pending
-558,Lateral Raise,Dumbbell Front Raise Wheelchair,dumbbellFrontRaiseWheelchair,DB Front Raise Wheelchair,pending,pending
-559,Lateral Raise,Dumbbell Lateral Raise Wheelchair,dumbbellLateralRaiseWheelchair,DB Lat. Raise Wheelchair,pending,pending
+558,Lateral Raise,Dumbbell Front Raise Wheelchair,dumbbellFrontRaiseWheelchair,DB Front Raise Wheelchair,front_raise_seated,approximate
+559,Lateral Raise,Dumbbell Lateral Raise Wheelchair,dumbbellLateralRaiseWheelchair,DB Lat. Raise Wheelchair,front_raise_seated,approximate
 560,Lateral Raise,Pole Double Arm Overhead And Forward Wheelchair,poleDoubleArmOverheadAndForwardWheelchair,Pole Double Arm OH & Forward Wheelchair,pending,pending
 561,Lateral Raise,Pole Straight Arm Overhead Wheelchair,poleStraightArmOverheadWheelchair,Pole Str. Arm OH Wheelchair,pending,pending
 562,Leg Curl,Leg Curl,legCurl,Leg Curl,pending,pending
@@ -1080,37 +1080,37 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1079,Row,Weighted Inverted Row,weightedInvertedRow,W. Inverted Row,row_inverted,exact
 1080,Row,Weighted Trx Inverted Row,weightedTrxInvertedRow,W. Trx Inverted Row,row_inverted,approximate
 1081,Row,Dumbbell Row Wheelchair,dumbbellRowWheelchair,DB Row Wheelchair,row_seated_db,approximate
-1082,Shoulder Press,Alternating Dumbbell Shoulder Press,alternatingDumbbellShoulderPress,Alt DB Shoulder Press,pending,pending
-1083,Shoulder Press,Arnold Press,arnoldPress,Arnold Press,pending,pending
-1084,Shoulder Press,Barbell Front Squat To Push Press,barbellFrontSquatToPushPress,BB Front Squat To Push Press,pending,pending
-1085,Shoulder Press,Barbell Push Press,barbellPushPress,Barbell Push Press,pending,pending
-1086,Shoulder Press,Barbell Shoulder Press,barbellShoulderPress,BB Shoulder Press,pending,pending
-1087,Shoulder Press,Dead Curl Press,deadCurlPress,Dead Curl Press,pending,pending
-1088,Shoulder Press,Dumbbell Alternating Shoulder Press And Twist,dumbbellAlternatingShoulderPressAndTwist,DB Alt Shoulder Press & Twist,pending,pending
-1089,Shoulder Press,Dumbbell Hammer Curl To Lunge To Press,dumbbellHammerCurlToLungeToPress,DB Hammer Curl To Lunge To Press,pending,pending
-1090,Shoulder Press,Dumbbell Push Press,dumbbellPushPress,DB Push Press,pending,pending
-1091,Shoulder Press,Floor Inverted Shoulder Press,floorInvertedShoulderPress,Floor Inverted Shoulder Press,pending,pending
-1092,Shoulder Press,Weighted Floor Inverted Shoulder Press,weightedFloorInvertedShoulderPress,W. Floor Inverted Shoulder Press,pending,pending
-1093,Shoulder Press,Inverted Shoulder Press,invertedShoulderPress,Inverted Shoulder Press,pending,pending
-1094,Shoulder Press,Weighted Inverted Shoulder Press,weightedInvertedShoulderPress,W. Inverted Shoulder Press,pending,pending
-1095,Shoulder Press,One Arm Push Press,oneArmPushPress,One Arm Push Press,pending,pending
-1096,Shoulder Press,Overhead Barbell Press,overheadBarbellPress,Overhead BB Press,pending,pending
-1097,Shoulder Press,Overhead Dumbbell Press,overheadDumbbellPress,Overhead DB Press,pending,pending
-1098,Shoulder Press,Seated Barbell Shoulder Press,seatedBarbellShoulderPress,Seated BB Shoulder Press,pending,pending
-1099,Shoulder Press,Seated Dumbbell Shoulder Press,seatedDumbbellShoulderPress,Seated DB Shoulder Press,pending,pending
-1100,Shoulder Press,Single Arm Dumbbell Shoulder Press,singleArmDumbbellShoulderPress,1-Arm DB Shoulder Press,pending,pending
-1101,Shoulder Press,Single Arm Step Up And Press,singleArmStepUpAndPress,1-Arm Step Up & Press,pending,pending
-1102,Shoulder Press,Smith Machine Overhead Press,smithMachineOverheadPress,Smith Machine OH Press,pending,pending
-1103,Shoulder Press,Split Stance Hammer Curl To Press,splitStanceHammerCurlToPress,Split Stance Hammer Curl To Press,pending,pending
-1104,Shoulder Press,Swiss Ball Dumbbell Shoulder Press,swissBallDumbbellShoulderPress,Swiss DB Shoulder Press,pending,pending
-1105,Shoulder Press,Weight Plate Front Raise,weightPlateFrontRaise,Weight Plate Front Raise,pending,pending
-1106,Shoulder Press,Dumbbell Shoulder Press,dumbbellShoulderPress,DB Shoulder Press,pending,pending
-1107,Shoulder Press,Military Press,militaryPress,Military Press,pending,pending
-1108,Shoulder Press,Strict Press,strictPress,Strict Press,pending,pending
-1109,Shoulder Press,Dumbbell Front Raise,dumbbellFrontRaise,DB Front Raise,pending,pending
-1110,Shoulder Press,Dumbbell Curl To Overhead Press Wheelchair,dumbbellCurlToOverheadPressWheelchair,DB Curl To OH Press Wheelchair,pending,pending
-1111,Shoulder Press,Arnold Press Wheelchair,arnoldPressWheelchair,Arnold Press Wheelchair,pending,pending
-1112,Shoulder Press,Overhead Dumbbell Press Wheelchair,overheadDumbbellPressWheelchair,OH DB Press Wheelchair,pending,pending
+1082,Shoulder Press,Alternating Dumbbell Shoulder Press,alternatingDumbbellShoulderPress,Alt DB Shoulder Press,ohp_db,approximate
+1083,Shoulder Press,Arnold Press,arnoldPress,Arnold Press,ohp_seated_db,approximate
+1084,Shoulder Press,Barbell Front Squat To Push Press,barbellFrontSquatToPushPress,BB Front Squat To Push Press,push_press_bb,approximate
+1085,Shoulder Press,Barbell Push Press,barbellPushPress,Barbell Push Press,push_press_bb,exact
+1086,Shoulder Press,Barbell Shoulder Press,barbellShoulderPress,BB Shoulder Press,ohp_bb,exact
+1087,Shoulder Press,Dead Curl Press,deadCurlPress,Dead Curl Press,ohp_db,approximate
+1088,Shoulder Press,Dumbbell Alternating Shoulder Press And Twist,dumbbellAlternatingShoulderPressAndTwist,DB Alt Shoulder Press & Twist,ohp_db,approximate
+1089,Shoulder Press,Dumbbell Hammer Curl To Lunge To Press,dumbbellHammerCurlToLungeToPress,DB Hammer Curl To Lunge To Press,ohp_db,approximate
+1090,Shoulder Press,Dumbbell Push Press,dumbbellPushPress,DB Push Press,push_press_db,exact
+1091,Shoulder Press,Floor Inverted Shoulder Press,floorInvertedShoulderPress,Floor Inverted Shoulder Press,pushup_pike,approximate
+1092,Shoulder Press,Weighted Floor Inverted Shoulder Press,weightedFloorInvertedShoulderPress,W. Floor Inverted Shoulder Press,pushup_pike,approximate
+1093,Shoulder Press,Inverted Shoulder Press,invertedShoulderPress,Inverted Shoulder Press,pushup_pike,approximate
+1094,Shoulder Press,Weighted Inverted Shoulder Press,weightedInvertedShoulderPress,W. Inverted Shoulder Press,pushup_pike,approximate
+1095,Shoulder Press,One Arm Push Press,oneArmPushPress,One Arm Push Press,push_press_db,approximate
+1096,Shoulder Press,Overhead Barbell Press,overheadBarbellPress,Overhead BB Press,ohp_bb,exact
+1097,Shoulder Press,Overhead Dumbbell Press,overheadDumbbellPress,Overhead DB Press,ohp_db,exact
+1098,Shoulder Press,Seated Barbell Shoulder Press,seatedBarbellShoulderPress,Seated BB Shoulder Press,ohp_seated_bb,exact
+1099,Shoulder Press,Seated Dumbbell Shoulder Press,seatedDumbbellShoulderPress,Seated DB Shoulder Press,ohp_seated_db,exact
+1100,Shoulder Press,Single Arm Dumbbell Shoulder Press,singleArmDumbbellShoulderPress,1-Arm DB Shoulder Press,ohp_db1,exact
+1101,Shoulder Press,Single Arm Step Up And Press,singleArmStepUpAndPress,1-Arm Step Up & Press,ohp_db1,approximate
+1102,Shoulder Press,Smith Machine Overhead Press,smithMachineOverheadPress,Smith Machine OH Press,ohp_bb,approximate
+1103,Shoulder Press,Split Stance Hammer Curl To Press,splitStanceHammerCurlToPress,Split Stance Hammer Curl To Press,ohp_db,approximate
+1104,Shoulder Press,Swiss Ball Dumbbell Shoulder Press,swissBallDumbbellShoulderPress,Swiss DB Shoulder Press,ohp_seated_db,approximate
+1105,Shoulder Press,Weight Plate Front Raise,weightPlateFrontRaise,Weight Plate Front Raise,front_raise_plate,exact
+1106,Shoulder Press,Dumbbell Shoulder Press,dumbbellShoulderPress,DB Shoulder Press,ohp_db,exact
+1107,Shoulder Press,Military Press,militaryPress,Military Press,ohp_bb,exact
+1108,Shoulder Press,Strict Press,strictPress,Strict Press,ohp_bb,exact
+1109,Shoulder Press,Dumbbell Front Raise,dumbbellFrontRaise,DB Front Raise,front_raise_db,exact
+1110,Shoulder Press,Dumbbell Curl To Overhead Press Wheelchair,dumbbellCurlToOverheadPressWheelchair,DB Curl To OH Press Wheelchair,ohp_seated_db,approximate
+1111,Shoulder Press,Arnold Press Wheelchair,arnoldPressWheelchair,Arnold Press Wheelchair,ohp_seated_db,approximate
+1112,Shoulder Press,Overhead Dumbbell Press Wheelchair,overheadDumbbellPressWheelchair,OH DB Press Wheelchair,ohp_seated_db,approximate
 1113,Shoulder Stability,90 Degree Cable External Rotation,90DegreeCableExternalRotation,90 Degree Cable External Rot.,pending,pending
 1114,Shoulder Stability,Band External Rotation,bandExternalRotation,Band External Rot.,pending,pending
 1115,Shoulder Stability,Band Internal Rotation,bandInternalRotation,Band Internal Rot.,pending,pending
@@ -1535,51 +1535,51 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1534,Pose,Reverse Warrior Wheelchair,reverseWarriorWheelchair,Reverse Warrior Wheelchair,pending,pending
 1535,Pose,Downward Facing Dog To Cobra,downwardFacingDogToCobra,Downward Facing Dog To Cobra,pending,pending
 1536,Pose,Seated Cat Cow,seatedCatCow,Seated Cat Cow,pending,pending
-1537,Triceps Extension,Bench Dip,benchDip,Bench Dip,pending,pending
-1538,Triceps Extension,Weighted Bench Dip,weightedBenchDip,W. Bench Dip,pending,pending
-1539,Triceps Extension,Body Weight Dip,bodyWeightDip,Body Weight Dip,pending,pending
-1540,Triceps Extension,Cable Kickback,cableKickback,Cable Kickback,pending,pending
-1541,Triceps Extension,Cable Lying Triceps Extension,cableLyingTricepsExtension,Cable Lying Triceps Extension,pending,pending
-1542,Triceps Extension,Cable Overhead Triceps Extension,cableOverheadTricepsExtension,Cable OH Triceps Extension,pending,pending
-1543,Triceps Extension,Dumbbell Kickback,dumbbellKickback,Dumbbell Kickback,pending,pending
-1544,Triceps Extension,Dumbbell Lying Triceps Extension,dumbbellLyingTricepsExtension,DB Lying Triceps Extension,pending,pending
-1545,Triceps Extension,Ez Bar Overhead Triceps Extension,ezBarOverheadTricepsExtension,Ez Bar OH Triceps Extension,pending,pending
-1546,Triceps Extension,Incline Dip,inclineDip,Incline Dip,pending,pending
-1547,Triceps Extension,Weighted Incline Dip,weightedInclineDip,W. Incline Dip,pending,pending
-1548,Triceps Extension,Incline Ez Bar Lying Triceps Extension,inclineEzBarLyingTricepsExtension,Incline Ez Bar Lying Triceps Extension,pending,pending
-1549,Triceps Extension,Lying Dumbbell Pullover To Extension,lyingDumbbellPulloverToExtension,Lying DB Pullover To Extension,pending,pending
-1550,Triceps Extension,Lying Ez Bar Triceps Extension,lyingEzBarTricepsExtension,Lying Ez Bar Triceps Extension,pending,pending
-1551,Triceps Extension,Lying Triceps Extension To Close Grip Bench Press,lyingTricepsExtensionToCloseGripBenchPress,Lying Triceps Extension To Close Grip Bench Press,pending,pending
-1552,Triceps Extension,Overhead Dumbbell Triceps Extension,overheadDumbbellTricepsExtension,OH DB Triceps Extension,pending,pending
-1553,Triceps Extension,Reclining Triceps Press,recliningTricepsPress,Reclining Triceps Press,pending,pending
-1554,Triceps Extension,Reverse Grip Pressdown,reverseGripPressdown,Reverse Grip Pressdown,pending,pending
-1555,Triceps Extension,Reverse Grip Triceps Pressdown,reverseGripTricepsPressdown,Reverse Grip Triceps Pressdown,pending,pending
-1556,Triceps Extension,Rope Pressdown,ropePressdown,Rope Pressdown,pending,pending
-1557,Triceps Extension,Seated Barbell Overhead Triceps Extension,seatedBarbellOverheadTricepsExtension,Seated BB OH Triceps Extension,pending,pending
-1558,Triceps Extension,Seated Dumbbell Overhead Triceps Extension,seatedDumbbellOverheadTricepsExtension,Seated DB OH Triceps Extension,pending,pending
-1559,Triceps Extension,Seated Ez Bar Overhead Triceps Extension,seatedEzBarOverheadTricepsExtension,Seated Ez Bar OH Triceps Extension,pending,pending
-1560,Triceps Extension,Seated Single Arm Overhead Dumbbell Extension,seatedSingleArmOverheadDumbbellExtension,Seated 1-Arm OH DB Extension,pending,pending
-1561,Triceps Extension,Single Arm Dumbbell Overhead Triceps Extension,singleArmDumbbellOverheadTricepsExtension,1-Arm DB OH Triceps Extension,pending,pending
-1562,Triceps Extension,Single Dumbbell Seated Overhead Triceps Extension,singleDumbbellSeatedOverheadTricepsExtension,Single DB Seated OH Triceps Extension,pending,pending
-1563,Triceps Extension,Single Leg Bench Dip And Kick,singleLegBenchDipAndKick,1-Leg Bench Dip & Kick,pending,pending
-1564,Triceps Extension,Weighted Single Leg Bench Dip And Kick,weightedSingleLegBenchDipAndKick,W. 1-Leg Bench Dip & Kick,pending,pending
-1565,Triceps Extension,Single Leg Dip,singleLegDip,Single Leg Dip,pending,pending
-1566,Triceps Extension,Weighted Single Leg Dip,weightedSingleLegDip,W. Single Leg Dip,pending,pending
-1567,Triceps Extension,Static Lying Triceps Extension,staticLyingTricepsExtension,Static Lying Triceps Extension,pending,pending
-1568,Triceps Extension,Suspended Dip,suspendedDip,Suspended Dip,pending,pending
-1569,Triceps Extension,Weighted Suspended Dip,weightedSuspendedDip,W. Suspended Dip,pending,pending
-1570,Triceps Extension,Swiss Ball Dumbbell Lying Triceps Extension,swissBallDumbbellLyingTricepsExtension,Swiss DB Lying Triceps Extension,pending,pending
-1571,Triceps Extension,Swiss Ball Ez Bar Lying Triceps Extension,swissBallEzBarLyingTricepsExtension,Swiss Ez Bar Lying Triceps Extension,pending,pending
-1572,Triceps Extension,Swiss Ball Ez Bar Overhead Triceps Extension,swissBallEzBarOverheadTricepsExtension,Swiss Ez Bar OH Triceps Extension,pending,pending
-1573,Triceps Extension,Tabletop Dip,tabletopDip,Tabletop Dip,pending,pending
-1574,Triceps Extension,Weighted Tabletop Dip,weightedTabletopDip,W. Tabletop Dip,pending,pending
-1575,Triceps Extension,Triceps Extension On Floor,tricepsExtensionOnFloor,Triceps Extension On Floor,pending,pending
-1576,Triceps Extension,Triceps Pressdown,tricepsPressdown,Triceps Pressdown,pending,pending
+1537,Triceps Extension,Bench Dip,benchDip,Bench Dip,dip_bench,exact
+1538,Triceps Extension,Weighted Bench Dip,weightedBenchDip,W. Bench Dip,dip_bench,exact
+1539,Triceps Extension,Body Weight Dip,bodyWeightDip,Body Weight Dip,dip,exact
+1540,Triceps Extension,Cable Kickback,cableKickback,Cable Kickback,kickback,approximate
+1541,Triceps Extension,Cable Lying Triceps Extension,cableLyingTricepsExtension,Cable Lying Triceps Extension,tri_lying,approximate
+1542,Triceps Extension,Cable Overhead Triceps Extension,cableOverheadTricepsExtension,Cable OH Triceps Extension,tri_oh_db,approximate
+1543,Triceps Extension,Dumbbell Kickback,dumbbellKickback,Dumbbell Kickback,kickback,exact
+1544,Triceps Extension,Dumbbell Lying Triceps Extension,dumbbellLyingTricepsExtension,DB Lying Triceps Extension,tri_lying_db,exact
+1545,Triceps Extension,Ez Bar Overhead Triceps Extension,ezBarOverheadTricepsExtension,Ez Bar OH Triceps Extension,tri_oh_db,approximate
+1546,Triceps Extension,Incline Dip,inclineDip,Incline Dip,dip,approximate
+1547,Triceps Extension,Weighted Incline Dip,weightedInclineDip,W. Incline Dip,dip,approximate
+1548,Triceps Extension,Incline Ez Bar Lying Triceps Extension,inclineEzBarLyingTricepsExtension,Incline Ez Bar Lying Triceps Extension,tri_lying,approximate
+1549,Triceps Extension,Lying Dumbbell Pullover To Extension,lyingDumbbellPulloverToExtension,Lying DB Pullover To Extension,tri_lying_db,approximate
+1550,Triceps Extension,Lying Ez Bar Triceps Extension,lyingEzBarTricepsExtension,Lying Ez Bar Triceps Extension,tri_lying,exact
+1551,Triceps Extension,Lying Triceps Extension To Close Grip Bench Press,lyingTricepsExtensionToCloseGripBenchPress,Lying Triceps Extension To Close Grip Bench Press,tri_lying,approximate
+1552,Triceps Extension,Overhead Dumbbell Triceps Extension,overheadDumbbellTricepsExtension,OH DB Triceps Extension,tri_oh_db,exact
+1553,Triceps Extension,Reclining Triceps Press,recliningTricepsPress,Reclining Triceps Press,tri_lying_db,approximate
+1554,Triceps Extension,Reverse Grip Pressdown,reverseGripPressdown,Reverse Grip Pressdown,pressdown,exact
+1555,Triceps Extension,Reverse Grip Triceps Pressdown,reverseGripTricepsPressdown,Reverse Grip Triceps Pressdown,pressdown,exact
+1556,Triceps Extension,Rope Pressdown,ropePressdown,Rope Pressdown,pressdown,exact
+1557,Triceps Extension,Seated Barbell Overhead Triceps Extension,seatedBarbellOverheadTricepsExtension,Seated BB OH Triceps Extension,tri_oh_seated,approximate
+1558,Triceps Extension,Seated Dumbbell Overhead Triceps Extension,seatedDumbbellOverheadTricepsExtension,Seated DB OH Triceps Extension,tri_oh_seated,exact
+1559,Triceps Extension,Seated Ez Bar Overhead Triceps Extension,seatedEzBarOverheadTricepsExtension,Seated Ez Bar OH Triceps Extension,tri_oh_seated,approximate
+1560,Triceps Extension,Seated Single Arm Overhead Dumbbell Extension,seatedSingleArmOverheadDumbbellExtension,Seated 1-Arm OH DB Extension,tri_oh_seated,approximate
+1561,Triceps Extension,Single Arm Dumbbell Overhead Triceps Extension,singleArmDumbbellOverheadTricepsExtension,1-Arm DB OH Triceps Extension,tri_oh_db,approximate
+1562,Triceps Extension,Single Dumbbell Seated Overhead Triceps Extension,singleDumbbellSeatedOverheadTricepsExtension,Single DB Seated OH Triceps Extension,tri_oh_seated,exact
+1563,Triceps Extension,Single Leg Bench Dip And Kick,singleLegBenchDipAndKick,1-Leg Bench Dip & Kick,dip_bench,approximate
+1564,Triceps Extension,Weighted Single Leg Bench Dip And Kick,weightedSingleLegBenchDipAndKick,W. 1-Leg Bench Dip & Kick,dip_bench,approximate
+1565,Triceps Extension,Single Leg Dip,singleLegDip,Single Leg Dip,dip_bench,approximate
+1566,Triceps Extension,Weighted Single Leg Dip,weightedSingleLegDip,W. Single Leg Dip,dip_bench,approximate
+1567,Triceps Extension,Static Lying Triceps Extension,staticLyingTricepsExtension,Static Lying Triceps Extension,tri_lying,approximate
+1568,Triceps Extension,Suspended Dip,suspendedDip,Suspended Dip,dip,approximate
+1569,Triceps Extension,Weighted Suspended Dip,weightedSuspendedDip,W. Suspended Dip,dip,approximate
+1570,Triceps Extension,Swiss Ball Dumbbell Lying Triceps Extension,swissBallDumbbellLyingTricepsExtension,Swiss DB Lying Triceps Extension,tri_lying_db,approximate
+1571,Triceps Extension,Swiss Ball Ez Bar Lying Triceps Extension,swissBallEzBarLyingTricepsExtension,Swiss Ez Bar Lying Triceps Extension,tri_lying,approximate
+1572,Triceps Extension,Swiss Ball Ez Bar Overhead Triceps Extension,swissBallEzBarOverheadTricepsExtension,Swiss Ez Bar OH Triceps Extension,tri_oh_seated,approximate
+1573,Triceps Extension,Tabletop Dip,tabletopDip,Tabletop Dip,dip_bench,approximate
+1574,Triceps Extension,Weighted Tabletop Dip,weightedTabletopDip,W. Tabletop Dip,dip_bench,approximate
+1575,Triceps Extension,Triceps Extension On Floor,tricepsExtensionOnFloor,Triceps Extension On Floor,tri_lying_db,approximate
+1576,Triceps Extension,Triceps Pressdown,tricepsPressdown,Triceps Pressdown,pressdown,exact
 1577,Triceps Extension,Weighted Dip,weightedDip,Weighted Dip,pending,pending
-1578,Triceps Extension,Alternating Dumbbell Lying Triceps Extension,alternatingDumbbellLyingTricepsExtension,Alt DB Lying Triceps Extension,pending,pending
-1579,Triceps Extension,Triceps Press,tricepsPress,Triceps Press,pending,pending
-1580,Triceps Extension,Dumbbell Kickback Wheelchair,dumbbellKickbackWheelchair,DB Kickback Wheelchair,pending,pending
-1581,Triceps Extension,Overhead Dumbbell Triceps Extension Wheelchair,overheadDumbbellTricepsExtensionWheelchair,OH DB Triceps Extension Wheelchair,pending,pending
+1578,Triceps Extension,Alternating Dumbbell Lying Triceps Extension,alternatingDumbbellLyingTricepsExtension,Alt DB Lying Triceps Extension,tri_lying_db,approximate
+1579,Triceps Extension,Triceps Press,tricepsPress,Triceps Press,pressdown,approximate
+1580,Triceps Extension,Dumbbell Kickback Wheelchair,dumbbellKickbackWheelchair,DB Kickback Wheelchair,kickback,approximate
+1581,Triceps Extension,Overhead Dumbbell Triceps Extension Wheelchair,overheadDumbbellTricepsExtensionWheelchair,OH DB Triceps Extension Wheelchair,tri_oh_seated,approximate
 1582,Warm Up,Quadruped Rocking,quadrupedRocking,Quadruped Rocking,pending,pending
 1583,Warm Up,Neck Tilts,neckTilts,Neck Tilts,pending,pending
 1584,Warm Up,Ankle Circles,ankleCircles,Ankle Circles,pending,pending

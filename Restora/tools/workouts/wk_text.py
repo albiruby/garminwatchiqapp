@@ -130,6 +130,12 @@ CUE_ID = {
     "Pull to the face, elbows high": "Tarik ke wajah, siku tinggi",
     "Body straight, chest to the bar": "Badan lurus, dada ke palang",
     "Elbows still, curl up": "Siku diam, angkat",
+    "Ribs down, press straight up": "Rusuk turun, dorong lurus ke atas",
+    "Dip, drive, press": "Tekuk, dorong, angkat",
+    "Long arms, lift to eye level": "Lengan lurus, angkat ke depan",
+    "Lead with the elbows": "Siku memimpin",
+    "Elbows still, straighten": "Siku diam, luruskan",
+    "Lower to 90, press up": "Turun ke 90, dorong naik",
     "Elbows down, chest up": "Siku turun, dada naik",
     "Long arms, sweep down": "Lengan lurus, sapu ke bawah",
     "Long arms, sweep over": "Lengan lurus, ayun ke atas",
@@ -139,7 +145,7 @@ CUE_ID = {
 PHASE_ID = {
     "JUMP": "LOMPAT", "PRESS": "TEKAN", "THROW": "LEMPAR", "CATCH": "TANGKAP", "STAND": "BERDIRI",
     "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
-    "ROCK": "AYUN", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
+    "ROCK": "AYUN", "DIP": "TEKUK", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
 }
 
 # ------------------------------------------------------------ short names

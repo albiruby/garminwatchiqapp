@@ -294,6 +294,7 @@
     <string id="PL_CROSS">CROSS</string>
     <string id="PL_CURL">CURL</string>
     <string id="PL_CURL_UP">CURL UP</string>
+    <string id="PL_DIP">DIP</string>
     <string id="PL_DOWN">DOWN</string>
     <string id="PL_DRAW_IN">DRAW IN</string>
     <string id="PL_DRIVE">DRIVE</string>
@@ -528,4 +529,10 @@
     <string id="WkQ107">Pull to the face, elbows high</string>
     <string id="WkQ108">Body straight, chest to the bar</string>
     <string id="WkQ109">Elbows still, curl up</string>
+    <string id="WkQ110">Ribs down, press straight up</string>
+    <string id="WkQ111">Dip, drive, press</string>
+    <string id="WkQ112">Long arms, lift to eye level</string>
+    <string id="WkQ113">Lead with the elbows</string>
+    <string id="WkQ114">Elbows still, straighten</string>
+    <string id="WkQ115">Lower to 90, press up</string>
 </strings>

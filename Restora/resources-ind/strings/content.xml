@@ -294,6 +294,7 @@
     <string id="PL_CROSS">SILANG</string>
     <string id="PL_CURL">TEKUK</string>
     <string id="PL_CURL_UP">ANGKAT</string>
+    <string id="PL_DIP">TEKUK</string>
     <string id="PL_DOWN">TURUN</string>
     <string id="PL_DRAW_IN">TARIK</string>
     <string id="PL_DRIVE">DORONG</string>
@@ -528,4 +529,10 @@
     <string id="WkQ107">Tarik ke wajah, siku tinggi</string>
     <string id="WkQ108">Badan lurus, dada ke palang</string>
     <string id="WkQ109">Siku diam, angkat</string>
+    <string id="WkQ110">Rusuk turun, dorong lurus ke atas</string>
+    <string id="WkQ111">Tekuk, dorong, angkat</string>
+    <string id="WkQ112">Lengan lurus, angkat ke depan</string>
+    <string id="WkQ113">Siku memimpin</string>
+    <string id="WkQ114">Siku diam, luruskan</string>
+    <string id="WkQ115">Turun ke 90, dorong naik</string>
 </strings>

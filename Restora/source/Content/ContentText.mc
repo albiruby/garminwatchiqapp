@@ -186,6 +186,7 @@ module ContentText {
             "CROSS" => Rez.Strings.PL_CROSS,
             "CURL" => Rez.Strings.PL_CURL,
             "CURL UP" => Rez.Strings.PL_CURL_UP,
+            "DIP" => Rez.Strings.PL_DIP,
             "DOWN" => Rez.Strings.PL_DOWN,
             "DRAW IN" => Rez.Strings.PL_DRAW_IN,
             "DRIVE" => Rez.Strings.PL_DRIVE,
