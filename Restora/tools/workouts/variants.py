@@ -389,3 +389,148 @@ BENCH_MAP = {
 }
 
 CATEGORY_MAPS.update({"Lunge": LUNGE_MAP, "Deadlift": DEADLIFT_MAP, "Bench Press": BENCH_MAP})
+
+import patterns_c as pc  # noqa: E402
+PL, PLM, MC, PU = pc.plank_anim, pc.plank_move_anim, pc.mountain_climber_anim, pc.pushup_anim
+C_PLANK, C_PU = "Straight line, brace", "Chest to the floor"
+
+VARIANTS_C = {
+    "plank_elbow": V(PL, "elbow", c=C_PLANK),
+    "plank_hand": V(PL, "hand", c=C_PLANK),
+    "plank_knee": V(PL, "elbow", "knees", c=C_PLANK),
+    "plank_feet_up": V(PL, "elbow", feet_y=16.0, c=C_PLANK),
+    "plank_ball": V(PL, "elbow", ball="hands_swiss", c=C_PLANK),
+    "plank_feet_ball": V(PL, "hand", ball="feet_swiss", c=C_PLANK),
+    "plank_ext": V(PL, "hand", extended=True, c=C_PLANK),
+    "plank_leg": V(PLM, "leg_lift", "hand", c="Hips square, leg long"),
+    "plank_arm": V(PLM, "arm_raise", "hand", c="Hips square, reach long"),
+    "plank_opp": V(PLM, "opposite", "hand", c="Hips square, reach long"),
+    "plank_tap": V(PLM, "shoulder_tap", "hand", c="Hips still, tap"),
+    "plank_knee_elbow": V(PLM, "knee_tuck", "hand", c="Knee to the elbow"),
+    "climber": V(MC, c="Drive the knees fast"),
+    "climber_ball": V(MC, ball="swiss", c="Drive the knees fast"),
+    "pike": V(pc.pike_anim, c="Hips high, arms long"),
+    "pike_ball": V(pc.pike_anim, ball=True, c="Hips high, arms long"),
+    "pushup": V(PU, c=C_PU),
+    "pushup_knee": V(PU, support="knees", c=C_PU),
+    "pushup_incline": V(PU, hand_y=16.0, c=C_PU),
+    "pushup_decline": V(PU, toe_y=16.0, c=C_PU),
+    "pushup_one": V(PU, one=True, c=C_PU),
+    "pushup_clap": V(PU, explode=True, c="Push hard, land soft"),
+    "pushup_row": V(PU, hand_y=2.2, equip=DB_ENDS, row=True, c="Pull to the hip"),
+    "pushup_wall": V(pc.wall_pushup_anim, c=C_PU),
+    "pushup_pike": V(pc.pike_pushup_anim, c="Head between the hands"),
+    "pushup_dive": V(pc.dive_pushup_anim, c="Swoop low, chest up"),
+    "pushup_spider": V(PU, knee=True, c="Knee to the elbow"),
+    "pushup_ball": V(PU, hand_y=2 * pc.R_SWISS, ball="hands_swiss", c=C_PU),
+    "bear": V(pc.bear_anim, c="Knees low, back flat"),
+    "inchworm": V(pc.inchworm_anim, c="Walk the hands out"),
+    "rev_plank": V(pc.reverse_plank_anim, c="Hips up, straight line"),
+    "bridge": V(pc.bridge_anim, c="Squeeze the glutes"),
+    "bridge_1": V(pc.bridge_anim, single=True, c="Squeeze the glutes"),
+    "bridge_ball": V(pc.bridge_anim, feet_ball="swiss", c="Squeeze the glutes"),
+    "hip_thrust_bb": V(pc.bridge_anim, equip=BB_HANDS, shoulders_bench=True, c="Squeeze the glutes"),
+    "pushup_pause": V(PU, pause=True, c=C_PU),
+    "pushup_t": V(PU, raise_arm=True, c="Rotate, reach high"),
+    "pushup_med": V(PU, hand_y=2 * pc.R_MED, ball="hands_med", c=C_PU),
+    "pushup_bosu": V(PU, hand_y=pc.R_BOSU, ball="hands_bosu", c=C_PU),
+    "pushup_feet_ball": V(PU, toe_y=2 * pc.R_SWISS - 1.0, ball="feet_swiss", c=C_PU),
+    "pushup_pike_feet": V(pc.pike_pushup_anim, feet_y=16.0, c="Head between the hands"),
+    "climber_cross": V(MC, cross=True, c="Knee to the opposite elbow"),
+    "climber_bench": V(MC, hands_y=16.0, c="Drive the knees fast"),
+    "climber_bosu": V(MC, feet_ball=True, c="Drive the knees fast"),
+    "pike_jump": V(pc.pike_anim, jump=True, c="Hips high, arms long"),
+    "plank_hand_ball": V(PL, "hand", ball="hands_swiss", c=C_PLANK),
+    "plank_bosu": V(PL, "elbow", ball="hands_bosu", c=C_PLANK),
+    "plank_feet_bosu": V(PL, "hand", ball="feet_bosu", c=C_PLANK),
+    "rev_plank_leg": V(pc.reverse_plank_anim, leg_pull=True, c="Hips up, straight line"),
+    "bridge_march": V(pc.bridge_anim, march=True, c="Squeeze the glutes"),
+    "bridge_lower": V(pc.bridge_anim, lower=True, c="Squeeze the glutes"),
+    "bridge_bench": V(pc.bridge_anim, feet_bench=True, c="Squeeze the glutes"),
+}
+VARIANTS.update(VARIANTS_C)
+
+
+def _weighted(base):
+    """Add the catalog's weightedX twin of every X, mapped the same way."""
+    import csv
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "garmin-fit-exercises.csv")
+    names = {r["Nama FIT"] for r in csv.DictReader(open(path, encoding="utf-8"))}
+    out = dict(base)
+    for k, v in base.items():
+        w = "weighted" + k[0].upper() + k[1:]
+        if w in names and w not in out:
+            out[w] = v
+    return out
+
+
+SIDE = ("plank_elbow", True)      # side planks: no profile view, shown as a forearm plank
+PLANK_MAP = _weighted({
+    "45DegreePlank": ("plank_hand", True), "90DegreeStaticHold": ("plank_hand", True),
+    "bearCrawl": ("bear", False), "crossBodyMountainClimber": ("climber_cross", False),
+    "elbowPlankPikeJacks": ("pike", True), "elevatedFeetPlank": ("plank_feet_up", False),
+    "elevatorAbs": ("plank_elbow", True), "extendedPlank": ("plank_ext", False),
+    "fullPlankPasseTwist": ("plank_knee_elbow", True), "inchingElbowPlank": ("plank_elbow", True),
+    "inchwormToSidePlank": ("inchworm", True), "kneelingPlank": ("plank_knee", False),
+    "kneelingSidePlankWithLegLift": ("plank_knee", True), "lateralRoll": SIDE,
+    "lyingReversePlank": ("rev_plank", False), "medicineBallMountainClimber": ("climber", True),
+    "modifiedMountainClimberAndExtension": ("climber", True), "mountainClimber": ("climber", False),
+    "mountainClimberOnSlidingDiscs": ("climber", True), "mountainClimberWithFeetOnBosuBall": ("climber_bosu", False),
+    "mountainClimberWithHandsOnBench": ("climber_bench", False),
+    "mountainClimberWithHandsOnSwissBall": ("climber_ball", False),
+    "plank": ("plank_elbow", False), "plankJacksWithFeetOnSlidingDiscs": ("plank_hand", True),
+    "plankKneeTwist": ("plank_knee_elbow", True), "plankPikeJumps": ("pike_jump", False),
+    "plankPikes": ("pike", False), "plankToStandUp": ("inchworm", True),
+    "plankWithArmRaise": ("plank_arm", False), "plankWithKneeToElbow": ("plank_knee_elbow", False),
+    "plankWithObliqueCrunch": ("plank_knee_elbow", True),
+    "plyometricSidePlank": SIDE, "rollingSidePlank": SIDE, "sideKickPlank": SIDE, "sidePlank": SIDE,
+    "sidePlankAndRow": SIDE, "sidePlankLift": SIDE, "sidePlankWithElbowOnBosuBall": ("plank_bosu", True),
+    "sidePlankWithFeetOnBench": ("plank_feet_up", True), "sidePlankWithKneeCircle": SIDE,
+    "sidePlankWithKneeTuck": SIDE, "sidePlankWithLegLift": SIDE, "sidePlankWithReachUnder": SIDE,
+    "singleLegElevatedFeetPlank": ("plank_feet_up", True), "singleLegFlexAndExtend": ("plank_leg", True),
+    "singleLegSidePlank": SIDE, "spidermanPlank": ("plank_knee_elbow", True),
+    "straightArmPlank": ("plank_hand", False), "straightArmPlankWithShoulderTouch": ("plank_tap", False),
+    "swissBallPlank": ("plank_ball", False), "swissBallPlankLegLift": ("plank_ball", True),
+    "swissBallPlankLegLiftAndHold": ("plank_ball", True), "swissBallPlankWithFeetOnBench": ("plank_ball", True),
+    "swissBallProneJackknife": ("plank_feet_ball", True), "swissBallSidePlank": ("plank_ball", True),
+    "threeWayPlank": ("plank_hand", True), "towelPlankAndKneeIn": ("climber", True),
+    "tStabilization": ("plank_hand", True), "turkishGetUpToSidePlank": SIDE,
+    "twoPointPlank": ("plank_opp", False), "weightedPlank": ("plank_elbow", False),
+    "wideStancePlankWithDiagonalArmLift": ("plank_arm", True),
+    "wideStancePlankWithDiagonalLegLift": ("plank_leg", True),
+    "wideStancePlankWithLegLift": ("plank_leg", False),
+    "wideStancePlankWithOppositeArmAndLegLift": ("plank_opp", False),
+    "plankWithFeetOnSwissBall": ("plank_feet_ball", False), "sidePlankToPlankWithReachUnder": ("plank_hand", True),
+    "bridgeWithGluteLowerLift": ("bridge_lower", False), "bridgeOneLegBridge": ("bridge_1", False),
+    "plankWithArmVariations": ("plank_arm", True), "plankWithLegLift": ("plank_leg", False),
+    "reversePlankWithLegPull": ("rev_plank_leg", False), "ringPlankSprawls": ("plank_hand", True),
+})
+
+HSPU = ("pushup_pike_feet", True)  # handstand push-ups: shown as a feet-up pike push-up
+PUSHUP_MAP = _weighted({
+    "chestPressWithBand": ("cable_press", True), "alternatingStaggeredPushUp": ("pushup", True),
+    "alternatingHandsMedicineBallPushUp": ("pushup_med", True), "bosuBallPushUp": ("pushup_bosu", False),
+    "clappingPushUp": ("pushup_clap", False), "closeGripMedicineBallPushUp": ("pushup_med", True),
+    "closeHandsPushUp": ("pushup", False), "declinePushUp": ("pushup_decline", False),
+    "diamondPushUp": ("pushup", False), "explosiveCrossoverPushUp": ("pushup_clap", True),
+    "explosivePushUp": ("pushup_clap", False), "feetElevatedSideToSidePushUp": ("pushup_decline", True),
+    "handReleasePushUp": ("pushup", True), "handstandPushUp": HSPU, "inclinePushUp": ("pushup_incline", False),
+    "isometricExplosivePushUp": ("pushup_clap", True), "judoPushUp": ("pushup_dive", False),
+    "kneelingPushUp": ("pushup_knee", False), "medicineBallChestPass": ("cable_press", True),
+    "medicineBallPushUp": ("pushup_med", False), "oneArmPushUp": ("pushup_one", False),
+    "weightedPushUp": ("pushup", False), "pushUpAndRow": ("pushup_row", False), "pushUpPlus": ("pushup", True),
+    "pushUpWithFeetOnSwissBall": ("pushup_feet_ball", False),
+    "pushUpWithOneHandOnMedicineBall": ("pushup_med", False), "shoulderPushUp": ("pushup_pike", True),
+    "singleArmMedicineBallPushUp": ("pushup_med", True), "spidermanPushUp": ("pushup_spider", False),
+    "stackedFeetPushUp": ("pushup", True), "staggeredHandsPushUp": ("pushup", True),
+    "suspendedPushUp": ("pushup", True), "swissBallPushUp": ("pushup_ball", False),
+    "swissBallPushUpPlus": ("pushup_ball", True), "tPushUp": ("pushup_t", False),
+    "tripleStopPushUp": ("pushup_pause", False), "wideHandsPushUp": ("pushup", False),
+    "paralletteHandstandPushUp": HSPU, "ringHandstandPushUp": HSPU, "ringPushUp": ("pushup", True),
+    "pushUp": ("pushup", False), "pilatesPushup": ("pushup", True), "dynamicPushUp": ("pushup_clap", True),
+    "kippingHandstandPushUp": HSPU, "shoulderTappingPushUp": ("plank_tap", True), "bicepsPushUp": ("pushup", True),
+    "hinduPushUp": ("pushup_dive", False), "pikePushUp": ("pushup_pike", False), "wideGripPushUp": ("pushup", False),
+    "kippingParalletteHandstandPushUp": HSPU, "wallPushUp": ("pushup_wall", False),
+})
+CATEGORY_MAPS.update({"Plank": PLANK_MAP, "Push Up": PUSHUP_MAP})

@@ -87,12 +87,29 @@ CUE_ID = {
     "Elbows touch, press up": "Siku sentuh, dorong naik",
     "Hips up, press up": "Pinggul naik, dorong",
     "Press straight ahead": "Dorong lurus ke depan",
+    "Straight line, brace": "Badan lurus, perut kencang",
+    "Chest to the floor": "Dada ke lantai",
+    "Hips square, leg long": "Pinggul rata, kaki panjang",
+    "Hips square, reach long": "Pinggul rata, raih jauh",
+    "Hips still, tap": "Pinggul diam, sentuh",
+    "Knee to the elbow": "Lutut ke siku",
+    "Knee to the opposite elbow": "Lutut ke siku seberang",
+    "Drive the knees fast": "Dorong lutut cepat",
+    "Hips high, arms long": "Pinggul tinggi, lengan lurus",
+    "Push hard, land soft": "Dorong kuat, mendarat lembut",
+    "Head between the hands": "Kepala di antara tangan",
+    "Swoop low, chest up": "Menukik rendah, dada naik",
+    "Knees low, back flat": "Lutut rendah, punggung rata",
+    "Walk the hands out": "Jalankan tangan ke depan",
+    "Hips up, straight line": "Pinggul naik, badan lurus",
+    "Squeeze the glutes": "Kencangkan bokong",
+    "Rotate, reach high": "Putar, raih ke atas",
 }
 
 # phase labels used only by workout animations -> Indonesian
 PHASE_ID = {
     "JUMP": "LOMPAT", "PRESS": "TEKAN", "THROW": "LEMPAR", "CATCH": "TANGKAP", "STAND": "BERDIRI",
-    "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK",
+    "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
 }
 
 # ------------------------------------------------------------ short names

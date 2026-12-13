@@ -246,13 +246,15 @@ module ContentText {
             "STEP IN" => Rez.Strings.PL_STEP_IN,
             "STRIDE" => Rez.Strings.PL_STRIDE,
             "SWING" => Rez.Strings.PL_SWING,
+            "TAP" => Rez.Strings.PL_TAP,
             "THREAD" => Rez.Strings.PL_THREAD,
             "THROW" => Rez.Strings.PL_THROW,
             "TILT" => Rez.Strings.PL_TILT,
             "TOES UP" => Rez.Strings.PL_TOES_UP,
             "TUCK" => Rez.Strings.PL_TUCK,
             "TWIST" => Rez.Strings.PL_TWIST,
-            "UP" => Rez.Strings.PL_UP
+            "UP" => Rez.Strings.PL_UP,
+            "WALK" => Rez.Strings.PL_WALK
         };
     }
 }

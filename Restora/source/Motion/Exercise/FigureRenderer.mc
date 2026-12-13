@@ -1831,6 +1831,29 @@ class FigureRenderer {
                 }
             }
         }
+        // Balls on the floor or a bench: [x, y, r, kind, ...] centre and radius;
+        // kind 0 swiss ball, 1 bosu (dome up), 2 medicine ball
+        if ((props & 16) != 0 && def[:balls] != null) {
+            var bl = def[:balls];
+            for (var i = 0; i + 3 < bl.size(); i += 4) {
+                var kind = bl[i + 3].toNumber();
+                if (kind == 1) {
+                    var pts = [];
+                    for (var q = 0; q <= 12; q++) {
+                        var ang = Math.PI * q / 12.0;
+                        pts.add([sx(bl[i] + bl[i + 2] * Math.cos(ang)), sy(bl[i + 1] + bl[i + 2] * Math.sin(ang))]);
+                    }
+                    dc.setColor(EQ_BALL_SW[1], Graphics.COLOR_TRANSPARENT);
+                    dc.fillPolygon(pts);
+                    dc.setColor(xr ? X_SCENE : C_PROP, Graphics.COLOR_TRANSPARENT);
+                    dc.setPenWidth(3);
+                    dc.drawLine(sx(bl[i] - bl[i + 2]).toNumber(), sy(bl[i + 1]).toNumber(),
+                        sx(bl[i] + bl[i + 2]).toNumber(), sy(bl[i + 1]).toNumber());
+                } else {
+                    eqDisc(dc, bl[i], bl[i + 1], bl[i + 2], kind == 0 ? EQ_BALL_SW : EQ_LEATHER, false);
+                }
+            }
+        }
         dc.setPenWidth(1);
     }
 

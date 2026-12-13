@@ -354,6 +354,7 @@
     <string id="PL_STEP_IN">MAJU</string>
     <string id="PL_STRIDE">LANGKAH</string>
     <string id="PL_SWING">AYUN</string>
+    <string id="PL_TAP">SENTUH</string>
     <string id="PL_THREAD">SELIP</string>
     <string id="PL_THROW">LEMPAR</string>
     <string id="PL_TILT">MIRING</string>
@@ -361,6 +362,7 @@
     <string id="PL_TUCK">TARIK</string>
     <string id="PL_TWIST">PUNTIR</string>
     <string id="PL_UP">NAIK</string>
+    <string id="PL_WALK">JALAN</string>
     <string id="WkCat0">Bench Press</string>
     <string id="WkCat1">Angkat Betis</string>
     <string id="WkCat2">Kardio</string>
@@ -475,4 +477,21 @@
     <string id="WkQ60">Siku sentuh, dorong naik</string>
     <string id="WkQ61">Pinggul naik, dorong</string>
     <string id="WkQ62">Dorong lurus ke depan</string>
+    <string id="WkQ63">Badan lurus, perut kencang</string>
+    <string id="WkQ64">Pinggul rata, kaki panjang</string>
+    <string id="WkQ65">Pinggul rata, raih jauh</string>
+    <string id="WkQ66">Pinggul diam, sentuh</string>
+    <string id="WkQ67">Lutut ke siku</string>
+    <string id="WkQ68">Dorong lutut cepat</string>
+    <string id="WkQ69">Pinggul tinggi, lengan lurus</string>
+    <string id="WkQ70">Dada ke lantai</string>
+    <string id="WkQ71">Dorong kuat, mendarat lembut</string>
+    <string id="WkQ72">Kepala di antara tangan</string>
+    <string id="WkQ73">Menukik rendah, dada naik</string>
+    <string id="WkQ74">Lutut rendah, punggung rata</string>
+    <string id="WkQ75">Jalankan tangan ke depan</string>
+    <string id="WkQ76">Pinggul naik, badan lurus</string>
+    <string id="WkQ77">Kencangkan bokong</string>
+    <string id="WkQ78">Putar, raih ke atas</string>
+    <string id="WkQ79">Lutut ke siku seberang</string>
 </strings>

@@ -354,6 +354,7 @@
     <string id="PL_STEP_IN">STEP IN</string>
     <string id="PL_STRIDE">STRIDE</string>
     <string id="PL_SWING">SWING</string>
+    <string id="PL_TAP">TAP</string>
     <string id="PL_THREAD">THREAD</string>
     <string id="PL_THROW">THROW</string>
     <string id="PL_TILT">TILT</string>
@@ -361,6 +362,7 @@
     <string id="PL_TUCK">TUCK</string>
     <string id="PL_TWIST">TWIST</string>
     <string id="PL_UP">UP</string>
+    <string id="PL_WALK">WALK</string>
     <string id="WkCat0">Bench Press</string>
     <string id="WkCat1">Calf Raise</string>
     <string id="WkCat2">Cardio</string>
@@ -475,4 +477,21 @@
     <string id="WkQ60">Elbows touch, press up</string>
     <string id="WkQ61">Hips up, press up</string>
     <string id="WkQ62">Press straight ahead</string>
+    <string id="WkQ63">Straight line, brace</string>
+    <string id="WkQ64">Hips square, leg long</string>
+    <string id="WkQ65">Hips square, reach long</string>
+    <string id="WkQ66">Hips still, tap</string>
+    <string id="WkQ67">Knee to the elbow</string>
+    <string id="WkQ68">Drive the knees fast</string>
+    <string id="WkQ69">Hips high, arms long</string>
+    <string id="WkQ70">Chest to the floor</string>
+    <string id="WkQ71">Push hard, land soft</string>
+    <string id="WkQ72">Head between the hands</string>
+    <string id="WkQ73">Swoop low, chest up</string>
+    <string id="WkQ74">Knees low, back flat</string>
+    <string id="WkQ75">Walk the hands out</string>
+    <string id="WkQ76">Hips up, straight line</string>
+    <string id="WkQ77">Squeeze the glutes</string>
+    <string id="WkQ78">Rotate, reach high</string>
+    <string id="WkQ79">Knee to the opposite elbow</string>
 </strings>

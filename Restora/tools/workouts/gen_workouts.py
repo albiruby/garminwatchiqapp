@@ -82,7 +82,7 @@ def compact(a):
     for k, j in (("wallX", "wx"), ("floorHalf", "f"), ("handBend", "hb")):
         if k in a:
             o[j] = r1(a[k])
-    for k, j in (("wallY", "wy"), ("chair", "ch"), ("bench", "bn"), ("benchLegs", "bk")):
+    for k, j in (("wallY", "wy"), ("chair", "ch"), ("bench", "bn"), ("benchLegs", "bk"), ("balls", "bl")):
         if k in a:
             o[j] = [r1(v) for v in a[k]]
     if a.get("muscle"):

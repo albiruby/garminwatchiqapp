@@ -1330,7 +1330,7 @@ EASE_LINEAR, EASE_IN_OUT_SINE, EASE_OUT_CUBIC, EASE_IN_OUT_QUAD = 0, 1, 2, 3
 A_STATIC, A_HOLD, A_REPETITION, A_SEQUENCE, A_BREATH_SYNC = 0, 1, 2, 3, 4
 
 # Props
-PROP_FLOOR, PROP_WALL, PROP_CHAIR, PROP_BENCH = 1, 2, 4, 8
+PROP_FLOOR, PROP_WALL, PROP_CHAIR, PROP_BENCH, PROP_BALL = 1, 2, 4, 8, 16
 VIEW_SIDE, VIEW_BUST = 0, 1          # side figure / front-view bust
 
 # Arrow kinds: straight (x0,y0,x1,y1) / arc (cx,cy,r,a0,a1). The last field
@@ -3079,6 +3079,27 @@ def render(a, t_ms, box, mirror=False, reduced=False):
         for k in range(0, len(lg) - 1, 2):
             l0, l1 = S((lg[k], lg[k + 1])), S((lg[k], 0))
             o.add("line", PROP, 2, l0[0], l0[1], l1[0], l1[1])
+
+    if a["props"] & PROP_BALL:
+        # balls resting on the floor or a bench: [x, y, r, kind, ...] centre and radius;
+        # kind 0 swiss ball, 1 bosu (dome up, flat side on the floor), 2 medicine ball
+        bl = a["balls"]
+        for k in range(0, len(bl) - 3, 4):
+            c, r, kind = (bl[k], bl[k + 1]), bl[k + 2], int(bl[k + 3])
+            if kind == 1:
+                pts = [S((c[0] + r * math.cos(math.pi * q / 12.0), c[1] + r * math.sin(math.pi * q / 12.0)))
+                       for q in range(13)]
+                o.add("poly", EQ_BALL_SW[1], pts)
+                p0, p1 = S((c[0] - r, c[1])), S((c[0] + r, c[1]))
+                o.add("line", PROP, 3, p0[0], p0[1], p1[0], p1[1])
+                continue
+            mat = EQ_BALL_SW if kind == 0 else EQ_LEATHER
+            C = S(c)
+            o.add("circle", mat[0], C[0], C[1], r * scale)
+            o.add("circle", mat[1], C[0] + N_LIGHT[0] * r * 0.14 * scale, C[1] + N_LIGHT[1] * r * 0.14 * scale,
+                  r * 0.8 * scale)
+            o.add("circle", mat[2], C[0] + N_LIGHT[0] * r * 0.42 * scale, C[1] + N_LIGHT[1] * r * 0.42 * scale,
+                  r * 0.22 * scale)
 
     hl = a["highlight"]
     parts = a.get("parts", ALL_PARTS)
