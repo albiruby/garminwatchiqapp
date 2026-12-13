@@ -15,7 +15,12 @@ module Models {
     const CAT_WARMUP = 6;
     const CAT_PREHAB = 7;
     const CAT_TRAVEL = 8;
-    const CAT_COUNT = 9;     // ids are stored in history records: append, never renumber
+    const CAT_DRILLS = 9;
+    const CAT_CORE = 10;
+    const CAT_DESK = 11;
+    const CAT_HIPS = 12;
+    const CAT_MORNING = 13;
+    const CAT_COUNT = 14;    // ids are stored in history records: append, never renumber
 
     // ---- Exercise instruction types (Session Engine) ----------------------
     const TYPE_BREATHING = 0;   // inhale / hold / exhale / pause phases
@@ -65,7 +70,8 @@ module Models {
 
     function categoryName(cat as Number) as String {
         var ids = [Rez.Strings.Cat0, Rez.Strings.Cat1, Rez.Strings.Cat2, Rez.Strings.Cat3, Rez.Strings.Cat4,
-            Rez.Strings.Cat5, Rez.Strings.Cat6, Rez.Strings.Cat7, Rez.Strings.Cat8];
+            Rez.Strings.Cat5, Rez.Strings.Cat6, Rez.Strings.Cat7, Rez.Strings.Cat8, Rez.Strings.Cat9,
+            Rez.Strings.Cat10, Rez.Strings.Cat11, Rez.Strings.Cat12, Rez.Strings.Cat13];
         if (cat >= 0 && cat < ids.size()) {
             return Tr.s(ids[cat]);
         }
@@ -74,7 +80,8 @@ module Models {
 
     function categorySubtitle(cat as Number) as String {
         var ids = [Rez.Strings.CatSub0, Rez.Strings.CatSub1, Rez.Strings.CatSub2, Rez.Strings.CatSub3,
-            Rez.Strings.CatSub4, Rez.Strings.CatSub5, Rez.Strings.CatSub6, Rez.Strings.CatSub7, Rez.Strings.CatSub8];
+            Rez.Strings.CatSub4, Rez.Strings.CatSub5, Rez.Strings.CatSub6, Rez.Strings.CatSub7, Rez.Strings.CatSub8,
+            Rez.Strings.CatSub9, Rez.Strings.CatSub10, Rez.Strings.CatSub11, Rez.Strings.CatSub12, Rez.Strings.CatSub13];
         if (cat >= 0 && cat < ids.size()) {
             return Tr.s(ids[cat]);
         }

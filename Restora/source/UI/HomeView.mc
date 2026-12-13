@@ -1,7 +1,7 @@
 import Toybox.Lang;
 import Toybox.WatchUi;
 
-//! Home: continue last session, nine modules, history, settings.
+//! Home: continue last session, fourteen modules, history, settings.
 //! Any session is reachable in <= 3 presses: module -> session -> START.
 module HomeMenu {
     function build() as WatchUi.CustomMenu {

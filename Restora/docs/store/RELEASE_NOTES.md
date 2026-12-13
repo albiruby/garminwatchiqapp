@@ -2,7 +2,7 @@
 
 ## 1.0.0 — first release
 
-- Nine modules (Breathe, Mind, Circulate, Mobility, Sleep, Recover, Warm Up, Prehab, Travel) with 41 guided sessions and 64 exercises, including a custom breathing pattern.
+- Fourteen modules (Breathe, Mind, Circulate, Mobility, Sleep, Recover, Warm Up, Prehab, Travel, Running Drills, Core, Desk Break, Hip Opener, Morning Wake-Up) with 56 guided sessions and 79 exercises, including a custom breathing pattern.
 - Session engine driven by real time: countdown, optional rest between exercises, pause/resume, skip (DOWN), previous/restart (UP), manual or automatic advance, early end with confirmation.
 - Animated anatomical exercise figures for all 49 movement exercises (side view, close-ups, a 3/4 front view for neck, shoulder and chest work, and a full-body front view for side leg swings); breathing pacer for breathing exercises; a natural, shaded figure with each exercise's target muscles drawn in red (Anatomy X-Ray style in Settings); reduced-motion and low-detail options.
 - Haptic cues for new exercise, side change and completion, and a short pulse exactly on each breathing phase change (inhale, hold, exhale); optional sound cues.

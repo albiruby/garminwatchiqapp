@@ -120,6 +120,25 @@ module ExerciseLibrary {
             // TRAVEL (in a seat)
             "seated_heel_toe" => ["Seated Heel-Toe", P, Models.TAG_ANKLE, "Rock heels, then toes", null],
             "seated_knee_hug" => ["Seated Knee Hug", A, Models.TAG_STRETCH, "Sit tall, hug the knee", null],
+            // RUNNING DRILLS (after an easy jog)
+            "a_skip" => ["A-Skip", P, Models.TAG_MOVE, "Knee up, quick hop", null],
+            "b_skip" => ["B-Skip", P, Models.TAG_MOVE, "Knee up, extend, paw back", null],
+            "straight_leg_bounds" => ["Straight-Leg Bound", P, Models.TAG_MOVE, "Legs long, light contacts", null],
+            "quick_feet" => ["Quick Feet", P, Models.TAG_MOVE, "Tiny fast steps on toes", null],
+            "strides" => ["Strides", P, Models.TAG_MOVE, "Relaxed, fast, tall", null],
+            // CORE
+            "plank" => ["Plank", H, Models.TAG_MOVE, "Body in one straight line", null],
+            "dead_bug" => ["Dead Bug", P, Models.TAG_MOVE, "Low back stays down", null],
+            "hollow_hold" => ["Hollow Hold", H, Models.TAG_MOVE, "Low back pressed down", null],
+            "reverse_crunch" => ["Reverse Crunch", P, Models.TAG_MOVE, "Curl hips up, lower slow", null],
+            "side_plank" => ["Side Plank", A, Models.TAG_MOVE, "Hips high, body in line", null],
+            // DESK BREAK
+            "chin_tuck" => ["Chin Tuck", P, Models.TAG_STRETCH, "Chin back, eyes level", null],
+            "back_extension" => ["Standing Backbend", P, Models.TAG_STRETCH, "Hips forward, lift chest", null],
+            "wrist_stretch" => ["Wrist Stretch", A, Models.TAG_STRETCH, "Fingers back, arm long", null],
+            // HIP OPENER
+            "pigeon" => ["Pigeon Stretch", A, Models.TAG_STRETCH, "Square hips, fold forward", null],
+            "frog" => ["Frog Stretch", P, Models.TAG_STRETCH, "Knees wide, rock hips back", null],
             // REST / TRANSITION
             "relax" => ["Relaxation", R, Models.TAG_REST, "Lie still, soften the body", null],
             "transition" => ["Slow Transition", T, Models.TAG_TRANS, "Exit the position slowly", null]

@@ -16,6 +16,9 @@ module SessionLibrary {
     const SAFETY_WARMUP = "Start easy, hold a wall if needed. Stop if anything hurts.";
     const SAFETY_STRENGTH = "Slow and controlled. Skip any move that hurts a joint.";
     const SAFETY_TRAVEL = "Move often on long trips. Ask a doctor about clot risk.";
+    const SAFETY_DRILLS = "Do these after an easy jog. Stop if anything hurts.";
+    const SAFETY_CORE = "Keep breathing. Stop if your back hurts.";
+    const SAFETY_HIP = "Ease in slowly. Skip any pose that strains a knee.";
 
     var _all = null;
 
@@ -93,7 +96,12 @@ module SessionLibrary {
             ["cooldown_5", "lower_reset_10", "easy_day_12", "post_run_15", "full_recovery_15", "long_run_20"],
             ["warmup_5", "warmup_mobile_6", "prerun_8"],
             ["prehab_feet_7", "prehab_hips_8", "prehab_runner_12"],
-            ["travel_seat_5", "travel_after_8", "travel_long_10"]
+            ["travel_seat_5", "travel_after_8", "travel_long_10"],
+            ["drills_5", "drills_speed_6", "drills_form_8"],
+            ["core_quick_3", "core_5", "core_runner_8"],
+            ["desk_reset_3", "desk_standup_5", "desk_full_6"],
+            ["hips_open_6", "hips_post_run_8", "hips_deep_10"],
+            ["morning_3", "morning_flow_6", "morning_runner_8"]
         ];
         return (cat >= 0 && cat < order.size()) ? order[cat] : [];
     }
@@ -118,6 +126,11 @@ module SessionLibrary {
         var WU = Models.CAT_WARMUP;
         var PR = Models.CAT_PREHAB;
         var TR = Models.CAT_TRAVEL;
+        var DR = Models.CAT_DRILLS;
+        var CO = Models.CAT_CORE;
+        var DE = Models.CAT_DESK;
+        var HI = Models.CAT_HIPS;
+        var MW = Models.CAT_MORNING;
         return {
             "box_5" => ["Box Breathing", BR, [["box", 300]], "4-4-4-4 structured breathing", SAFETY_BREATH],
             "b478_4" => ["4-7-8", BR, [["b478", 240]], "Relaxing 4-7-8 rhythm", SAFETY_BREATH],
@@ -209,7 +222,48 @@ module SessionLibrary {
                 ["chest_opener", 60], ["thoracic_ext", 60]], "Loosen up after long sitting", SAFETY_GENERAL],
             "travel_long_10" => ["Long Trip Routine", TR, [["seated_heel_toe", 90], ["seated_march", 90],
                 ["seated_knee_hug", 120], ["ankle_circles", 60], ["shoulder_rolls", 60], ["neck_side", 60],
-                ["cross_body", 60], ["slowbreath", 60]], "Every hour or two in your seat", SAFETY_TRAVEL]
+                ["cross_body", 60], ["slowbreath", 60]], "Every hour or two in your seat", SAFETY_TRAVEL],
+
+            "drills_5" => ["Drill Primer", DR, [["walk_cool", 60], ["a_skip", 45], ["b_skip", 45], ["quick_feet", 30],
+                ["straight_leg_bounds", 45], ["strides", 75]], "Form drills after an easy jog", SAFETY_DRILLS],
+            "drills_speed_6" => ["Speed Prep", DR, [["walk_cool", 60], ["leg_swings_side", 45], ["ankle_bounce", 30],
+                ["quick_feet", 45], ["a_skip", 45], ["straight_leg_bounds", 45], ["strides", 90]],
+                "Quick feet before faster running", SAFETY_DRILLS],
+            "drills_form_8" => ["Running Form Drills", DR, [["walk_cool", 60], ["leg_swings", 60], ["high_knees", 45],
+                ["a_skip", 60], ["b_skip", 60], ["butt_kicks", 45], ["straight_leg_bounds", 45], ["quick_feet", 30],
+                ["strides", 75]], "Skips, bounds and strides", SAFETY_DRILLS],
+
+            "core_quick_3" => ["Core Express", CO, [["plank", 45], ["dead_bug", 60], ["hollow_hold", 30],
+                ["side_plank", 45]], "Three-minute core check", SAFETY_CORE],
+            "core_5" => ["Runner Core", CO, [["dead_bug", 60], ["glute_bridge", 60], ["plank", 45], ["side_plank", 45],
+                ["bird_dog", 60], ["reverse_crunch", 30]], "A steady trunk for better form", SAFETY_CORE],
+            "core_runner_8" => ["Core Strength", CO, [["dead_bug", 90], ["plank", 60], ["side_plank", 90],
+                ["reverse_crunch", 60], ["hollow_hold", 45], ["bird_dog", 90], ["glute_bridge", 45]],
+                "Planks, dead bug, bird dog", SAFETY_CORE],
+
+            "desk_reset_3" => ["Desk Reset", DE, [["chin_tuck", 45], ["shoulder_rolls", 45], ["wrist_stretch", 45],
+                ["back_extension", 45]], "Neck, shoulders and wrists", SAFETY_GENERAL],
+            "desk_standup_5" => ["Stand-Up Break", DE, [["back_extension", 45], ["hip_flexor", 90], ["chest_opener", 45],
+                ["cross_body", 60], ["walk_cool", 60]], "Open the hips and chest", SAFETY_GENERAL],
+            "desk_full_6" => ["Keyboard Unwind", DE, [["chin_tuck", 60], ["shoulder_rolls", 45], ["neck_side", 60],
+                ["wrist_stretch", 60], ["back_extension", 45], ["hip_flexor", 90]], "Undo hours at the keyboard",
+                SAFETY_GENERAL],
+
+            "hips_open_6" => ["Hip Opener", HI, [["hip_circles", 60], ["hip_9090", 90], ["pigeon", 120], ["frog", 90]],
+                "90/90, pigeon and frog", SAFETY_HIP],
+            "hips_post_run_8" => ["Post-Run Hips", HI, [["walk_cool", 60], ["hip_flexor", 120], ["pigeon", 120],
+                ["frog", 60], ["hip_mobility", 120]], "Release tight hips after a run", SAFETY_HIP],
+            "hips_deep_10" => ["Deep Hip Release", HI, [["hip_circles", 60], ["hip_flexor", 120], ["hip_9090", 90],
+                ["pigeon", 120], ["frog", 90], ["reclined_butterfly", 120]], "Long holds for stiff hips", SAFETY_HIP],
+
+            "morning_3" => ["Quick Wake-Up", MW, [["slowbreath", 30], ["cat_cow", 45], ["shoulder_rolls", 30],
+                ["hip_circles", 30], ["knee_raise", 45]], "Breathe, move, start the day", SAFETY_GENERAL],
+            "morning_flow_6" => ["Morning Flow", MW, [["diaphragm", 60], ["cat_cow", 60], ["worlds_greatest", 60],
+                ["chest_opener", 45], ["hip_circles", 45], ["high_knees", 45], ["slowbreath", 45]],
+                "Gentle full-body wake-up", SAFETY_GENERAL],
+            "morning_runner_8" => ["Pre-Run Morning", MW, [["cat_cow", 60], ["hip_flexor", 90], ["leg_swings", 60],
+                ["calf_stretch", 90], ["worlds_greatest", 60], ["ankle_mob", 60], ["high_knees", 60]],
+                "Loosen up before an early run", SAFETY_GENERAL]
         };
     }
 }

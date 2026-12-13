@@ -135,11 +135,11 @@ module ActivityLogKit {
             if (Activity has :SUB_SPORT_BREATHING) {
                 return Activity.SUB_SPORT_BREATHING;
             }
-        } else if (cat == Models.CAT_PREHAB) {
+        } else if (cat == Models.CAT_PREHAB || cat == Models.CAT_CORE) {
             if (Activity has :SUB_SPORT_STRENGTH_TRAINING) {
                 return Activity.SUB_SPORT_STRENGTH_TRAINING;
             }
-        } else if (cat == Models.CAT_WARMUP) {
+        } else if (cat == Models.CAT_WARMUP || cat == Models.CAT_DRILLS) {
             if (Activity has :SUB_SPORT_CARDIO_TRAINING) {
                 return Activity.SUB_SPORT_CARDIO_TRAINING;
             }

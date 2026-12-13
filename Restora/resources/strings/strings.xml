@@ -29,6 +29,11 @@
     <string id="Cat6">Warm Up</string>
     <string id="Cat7">Prehab</string>
     <string id="Cat8">Travel</string>
+    <string id="Cat9">Running Drills</string>
+    <string id="Cat10">Core</string>
+    <string id="Cat11">Desk Break</string>
+    <string id="Cat12">Hip Opener</string>
+    <string id="Cat13">Morning Wake-Up</string>
     <string id="CatSub0">Calm your breath</string>
     <string id="CatSub1">Meditate &amp; focus</string>
     <string id="CatSub2">Legs &amp; circulation</string>
@@ -38,6 +43,11 @@
     <string id="CatSub6">Before a run</string>
     <string id="CatSub7">Strength for runners</string>
     <string id="CatSub8">Long trips &amp; sitting</string>
+    <string id="CatSub9">Form &amp; speed</string>
+    <string id="CatSub10">Stable trunk</string>
+    <string id="CatSub11">Neck, back &amp; wrists</string>
+    <string id="CatSub12">Tight hips</string>
+    <string id="CatSub13">Start the day</string>
     <string id="SessionsN">$1$ SESSIONS</string>
     <string id="Sessions1">1 SESSION</string>
     <string id="StepsMinN">$1$ steps · $2$ min</string>

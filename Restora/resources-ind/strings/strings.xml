@@ -29,6 +29,11 @@
     <string id="Cat6">Pemanasan</string>
     <string id="Cat7">Prehab</string>
     <string id="Cat8">Perjalanan</string>
+    <string id="Cat9">Drill Lari</string>
+    <string id="Cat10">Core</string>
+    <string id="Cat11">Jeda Meja</string>
+    <string id="Cat12">Buka Pinggul</string>
+    <string id="Cat13">Bangun Pagi</string>
     <string id="CatSub0">Tenangkan napas</string>
     <string id="CatSub1">Meditasi &amp; fokus</string>
     <string id="CatSub2">Kaki &amp; sirkulasi</string>
@@ -38,6 +43,11 @@
     <string id="CatSub6">Sebelum lari</string>
     <string id="CatSub7">Kekuatan pelari</string>
     <string id="CatSub8">Perjalanan &amp; duduk lama</string>
+    <string id="CatSub9">Teknik &amp; kecepatan</string>
+    <string id="CatSub10">Batang tubuh stabil</string>
+    <string id="CatSub11">Leher, punggung, pergelangan</string>
+    <string id="CatSub12">Pinggul kaku</string>
+    <string id="CatSub13">Awali hari</string>
     <string id="SessionsN">$1$ SESI</string>
     <string id="Sessions1">1 SESI</string>
     <string id="StepsMinN">$1$ langkah · $2$ min</string>

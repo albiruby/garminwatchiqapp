@@ -6,7 +6,7 @@ Context for continuing RESTORA in a new session, for example Claude Code running
 
 RESTORA is a Garmin Connect IQ **watch app** for 5-button round AMOLED watches: **Forerunner 165 / 165 Music** (the base, 390×390), Forerunner 265 / 965 / 970 / 570, epix Pro (Gen 2) and fēnix 8 AMOLED (416×416 and 454×454), API 5.x. It is an offline-first guided recovery companion. Tagline: *Breathe. Move. Restore.*
 
-It has nine modules: BREATHE, MIND, CIRCULATE (lymphatic-support movement and leg elevation), MOBILITY, SLEEP, RECOVER, WARM UP, PREHAB and TRAVEL. The app is in English and Bahasa Indonesia (follows the watch language).
+It has fourteen modules: BREATHE, MIND, CIRCULATE (lymphatic-support movement and leg elevation), MOBILITY, SLEEP, RECOVER, WARM UP, PREHAB, TRAVEL, RUNNING DRILLS, CORE, DESK BREAK, HIP OPENER and MORNING WAKE-UP. The app is in English and Bahasa Indonesia (follows the watch language).
 
 It is **not** a medical app:
 - no detox or lymphatic-drainage claims,
@@ -28,7 +28,7 @@ The user writes in Indonesian; reply in Indonesian.
 |---|---|
 | Calculation Engine (`source/Calculation/`) | done; unit tests written |
 | Session Engine (`source/Engine/SessionEngine.mc`) | done; state machine driven by real time (`System.getTimer` deltas); unit tests written |
-| Content: 64 exercises (incl. custom breathing), 41 sessions, 3–7 per module (`source/Content/`) | done |
+| Content: 79 exercises (incl. custom breathing), 56 sessions, 3–7 per module (`source/Content/`) | done |
 | UI: sport-tech style (Oswald, green accent, central ring HUD, RESTORA logo) | done; checked in the simulator (Home, module lists, session detail, breathing and Calf Stretch HUD) |
 | Motion: 49 animated exercise figures, natural shaded figure by default (X-ray style in Settings) | done; all poses pass `motion_model.py` validation |
 | Sensors: HR and HRV (RMSSD from Garmin beat intervals), optional; the sensor is switched on before the first read and off at the end | done; unit tests; **not yet verified on a real sensor** |
@@ -42,7 +42,7 @@ The user writes in Indonesian; reply in Indonesian.
 | Build | compiled for fr165 and fr165m before the December 2026 changes (42/42 tests then). Everything from December 2026 is **not compiled yet**: rebuild for every device and run the 47 unit tests |
 | Physical FR165 test, battery measurement | **not done** |
 
-Animated: calf_stretch, cat_cow, ankle_pumps, heel_raises, knee_bends (heel slides), childs_pose, legs_wall, legs_chair, seated_march, walk_cool, hamstring, quad_stretch, hip_flexor, knee_chest, hip_mobility (figure four), transition, relax (savasana), supine_elev. Breathing exercises use the breathing ring instead of a figure. Every movement exercise is animated. neck_side and shoulder_rolls use the front-view bust (`view: 1`, outlines in `BUST_*`). Engine: optional rest between exercises (Settings → Rest). Custom breathing pattern in Settings → Custom.
+Animated: calf_stretch, cat_cow, ankle_pumps, heel_raises, knee_bends (heel slides), childs_pose, legs_wall, legs_chair, seated_march, walk_cool, hamstring, quad_stretch, hip_flexor, knee_chest, hip_mobility (figure four), transition, relax (savasana), supine_elev. Breathing exercises use the breathing ring instead of a figure. Every movement exercise is animated. neck_side and shoulder_rolls use the front-view bust (`view: 1`, outlines in `BUST_*`). Engine: optional rest between exercises (Settings → Rest). Custom breathing pattern in Settings → Custom. Running Drills, Core, Desk Break and Hip Opener moves are side views, except side_plank (front view rolled onto its side with `F_ROLL` about `:pivot`) and chin_tuck and wrist_stretch (upper-body close-ups with `:parts` and `:clip`).
 
 Build notes: `monkey.jungle` pins `base.sourcePath`/`resourcePath`, because the repo also holds other watch projects under `projects/`. Python 3.12 + Pillow is installed for the generators. `developer_key.der` is a local test key; use your permanent key for store uploads.
 

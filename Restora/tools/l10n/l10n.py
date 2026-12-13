@@ -63,6 +63,11 @@ UI = [
     ("Cat6", "Warm Up", "Pemanasan"),
     ("Cat7", "Prehab", "Prehab"),
     ("Cat8", "Travel", "Perjalanan"),
+    ("Cat9", "Running Drills", "Drill Lari"),
+    ("Cat10", "Core", "Core"),
+    ("Cat11", "Desk Break", "Jeda Meja"),
+    ("Cat12", "Hip Opener", "Buka Pinggul"),
+    ("Cat13", "Morning Wake-Up", "Bangun Pagi"),
     ("CatSub0", "Calm your breath", "Tenangkan napas"),
     ("CatSub1", "Meditate & focus", "Meditasi & fokus"),
     ("CatSub2", "Legs & circulation", "Kaki & sirkulasi"),
@@ -72,6 +77,11 @@ UI = [
     ("CatSub6", "Before a run", "Sebelum lari"),
     ("CatSub7", "Strength for runners", "Kekuatan pelari"),
     ("CatSub8", "Long trips & sitting", "Perjalanan & duduk lama"),
+    ("CatSub9", "Form & speed", "Teknik & kecepatan"),
+    ("CatSub10", "Stable trunk", "Batang tubuh stabil"),
+    ("CatSub11", "Neck, back & wrists", "Leher, punggung, pergelangan"),
+    ("CatSub12", "Tight hips", "Pinggul kaku"),
+    ("CatSub13", "Start the day", "Awali hari"),
     ("SessionsN", "$1$ SESSIONS", "$1$ SESI"),
     ("Sessions1", "1 SESSION", "1 SESI"),
     ("StepsMinN", "$1$ steps · $2$ min", "$1$ langkah · $2$ min"),
@@ -278,6 +288,21 @@ EX_ID = {
     "seated_knee_hug": ("Peluk Lutut Duduk", "Duduk tegak, peluk lutut"),
     "relax": ("Relaksasi", "Berbaring diam, lemaskan"),
     "transition": ("Transisi Pelan", "Keluar posisi perlahan"),
+    "a_skip": ("A-Skip", "Lutut naik, lompat cepat"),
+    "b_skip": ("B-Skip", "Lutut naik, luruskan, tarik"),
+    "straight_leg_bounds": ("Lompat Kaki Lurus", "Kaki lurus, pijak ringan"),
+    "quick_feet": ("Kaki Cepat", "Langkah kecil cepat, jinjit"),
+    "strides": ("Strides", "Rileks, cepat, tegak"),
+    "plank": ("Plank", "Tubuh satu garis lurus"),
+    "dead_bug": ("Dead Bug", "Punggung bawah tetap rapat"),
+    "hollow_hold": ("Hollow Hold", "Punggung bawah menempel"),
+    "reverse_crunch": ("Crunch Terbalik", "Angkat pinggul, turun pelan"),
+    "side_plank": ("Side Plank", "Pinggul tinggi, tubuh lurus"),
+    "chin_tuck": ("Tarik Dagu", "Dagu mundur, mata lurus"),
+    "back_extension": ("Lenting Berdiri", "Pinggul maju, dada naik"),
+    "wrist_stretch": ("Regang Tangan", "Jari ke belakang, lengan lurus"),
+    "pigeon": ("Pigeon Stretch", "Pinggul lurus, condong maju"),
+    "frog": ("Frog Stretch", "Lutut lebar, pinggul mundur"),
 }
 
 # session id -> (name, description)
@@ -323,6 +348,21 @@ SES_ID = {
     "travel_seat_5": ("Reset di Kursi", "Kaki dan leher di kursi Anda"),
     "travel_after_8": ("Setelah Perjalanan", "Lemaskan badan usai lama duduk"),
     "travel_long_10": ("Rutinitas Perjalanan Jauh", "Tiap satu-dua jam di kursi"),
+    "drills_5": ("Drill Pembuka", "Drill teknik usai jogging ringan"),
+    "drills_speed_6": ("Persiapan Cepat", "Kaki cepat sebelum lari kencang"),
+    "drills_form_8": ("Drill Teknik Lari", "Skip, bound dan strides"),
+    "core_quick_3": ("Core Kilat", "Cek core tiga menit"),
+    "core_5": ("Core Pelari", "Batang tubuh stabil, teknik lebih baik"),
+    "core_runner_8": ("Kekuatan Core", "Plank, dead bug, bird dog"),
+    "desk_reset_3": ("Reset Meja", "Leher, bahu dan pergelangan"),
+    "desk_standup_5": ("Jeda Berdiri", "Buka pinggul dan dada"),
+    "desk_full_6": ("Lepas Penat Keyboard", "Atasi jam-jam di depan keyboard"),
+    "hips_open_6": ("Buka Pinggul", "90/90, pigeon dan frog"),
+    "hips_post_run_8": ("Pinggul Usai Lari", "Lepas pinggul kaku usai lari"),
+    "hips_deep_10": ("Pinggul Dalam", "Tahan lama untuk pinggul kaku"),
+    "morning_3": ("Bangun Kilat", "Napas, gerak, mulai hari"),
+    "morning_flow_6": ("Alur Pagi", "Bangun lembut seluruh tubuh"),
+    "morning_runner_8": ("Pagi Sebelum Lari", "Lemaskan badan sebelum lari pagi"),
 }
 
 # SessionLibrary safety constant -> Indonesian
@@ -333,6 +373,9 @@ SAFETY_ID = {
     "SAFETY_WARMUP": "Mulai ringan, pegang dinding bila perlu. Berhenti jika ada yang sakit.",
     "SAFETY_STRENGTH": "Pelan dan terkontrol. Lewati gerakan yang membuat sendi sakit.",
     "SAFETY_TRAVEL": "Sering bergerak di perjalanan jauh. Tanya dokter soal risiko trombosis.",
+    "SAFETY_DRILLS": "Lakukan usai jogging ringan. Berhenti jika ada yang sakit.",
+    "SAFETY_CORE": "Tetap bernapas. Berhenti jika punggung terasa sakit.",
+    "SAFETY_HIP": "Masuk perlahan. Lewati pose yang membebani lutut.",
 }
 
 # animation phase label -> Indonesian (labels are drawn in capitals)
@@ -350,6 +393,9 @@ PHASE_ID = {
     "SLIDE IN": "GESER MASUK", "SLIDE OUT": "GESER KELUAR", "SPREAD": "BUKA", "SQUEEZE": "KENCANGKAN",
     "STEP": "LANGKAH", "STEP BACK": "MUNDUR", "STEP IN": "MAJU", "SWING": "AYUN", "THREAD": "SELIP",
     "TILT": "MIRING", "TOES UP": "JARI NAIK", "TWIST": "PUNTIR", "UP": "NAIK",
+    "SKIP": "SKIP", "PAW BACK": "TARIK", "BOUND": "LOMPAT", "QUICK": "CEPAT", "STRIDE": "LANGKAH",
+    "CURL UP": "ANGKAT", "TUCK": "TARIK", "RELEASE": "LEPAS", "LEAN BACK": "CONDONG", "PULL": "TARIK",
+    "FOLD": "LIPAT", "SINK": "TURUN", "ROCK BACK": "MUNDUR", "FORWARD": "MAJU",
 }
 
 

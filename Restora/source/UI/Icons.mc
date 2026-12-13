@@ -3,12 +3,13 @@ import Toybox.Lang;
 import Toybox.Math;
 
 //! Minimal line icons drawn with primitives (no bitmaps). Each fits a box of
-//! size s centred on (x, y). Module ids 0..8 match Models.CAT_*.
+//! size s centred on (x, y). Module ids 0..13 match Models.CAT_*; other icons
+//! use ids from 20 up so they never collide with a module id.
 module Icons {
 
-    const PLAY = 10;
-    const HISTORY = 11;
-    const SETTINGS = 12;
+    const PLAY = 40;
+    const HISTORY = 41;
+    const SETTINGS = 42;
     const LUNGS = 20;
     const CLOCK = 21;
     const HEART = 22;
@@ -84,6 +85,38 @@ module Icons {
             rel(dc, x, y, h, 45, [[0.0, -1.0], [0.12, -0.8], [0.12, -0.25], [0.9, 0.15], [0.9, 0.28], [0.12, 0.12],
                 [0.12, 0.6], [0.35, 0.8], [0.35, 0.92], [0.0, 0.82], [-0.35, 0.92], [-0.35, 0.8], [-0.12, 0.6],
                 [-0.12, 0.12], [-0.9, 0.28], [-0.9, 0.15], [-0.12, -0.25], [-0.12, -0.8], [0.0, -1.0]]);
+        } else if (id == Models.CAT_DRILLS) {
+            // Agility ladder in perspective: rails narrow toward the top, four rungs.
+            line(dc, x - h * 0.75, y + h * 0.95, x - h * 0.35, y - h * 0.95);
+            line(dc, x + h * 0.75, y + h * 0.95, x + h * 0.35, y - h * 0.95);
+            for (var r2 = 0; r2 < 4; r2++) {
+                var f = 0.95 - r2 * 0.6;
+                var w = 0.75 - (0.95 - f) * 0.4 / 1.9;
+                line(dc, x - h * w, y + h * f, x + h * w, y + h * f);
+            }
+        } else if (id == Models.CAT_CORE) {
+            // Trunk with abdominal segments.
+            dc.drawRoundedRectangle(n(x - h * 0.55), n(y - h * 0.9), n(h * 1.1), n(h * 1.8), n(h * 0.35));
+            line(dc, x, y - h * 0.55, x, y + h * 0.65);
+            line(dc, x - h * 0.4, y - h * 0.2, x + h * 0.4, y - h * 0.2);
+            line(dc, x - h * 0.4, y + h * 0.2, x + h * 0.4, y + h * 0.2);
+        } else if (id == Models.CAT_DESK) {
+            // Laptop: screen and base.
+            dc.drawRoundedRectangle(n(x - h * 0.7), n(y - h * 0.75), n(h * 1.4), n(h * 1.05), 2);
+            poly(dc, [[x - h * 0.7, y + h * 0.3], [x - h, y + h * 0.7], [x + h, y + h * 0.7], [x + h * 0.7, y + h * 0.3]]);
+        } else if (id == Models.CAT_HIPS) {
+            // Hip joint opening: two legs from one point and the arc between them.
+            dc.fillCircle(x, n(y - h * 0.6), n(h * 0.2));
+            line(dc, x, y - h * 0.6, x - h * 0.85, y + h * 0.75);
+            line(dc, x, y - h * 0.6, x + h * 0.85, y + h * 0.75);
+            dc.drawArc(x, n(y - h * 0.6), n(h * 0.9), Graphics.ARC_COUNTER_CLOCKWISE, 238, 302);
+        } else if (id == Models.CAT_MORNING) {
+            // Sunrise: half sun on the horizon with three rays.
+            line(dc, x - h, y + h * 0.45, x + h, y + h * 0.45);
+            dc.drawArc(x, n(y + h * 0.45), n(h * 0.5), Graphics.ARC_COUNTER_CLOCKWISE, 0, 180);
+            line(dc, x, y - h * 0.3, x, y - h * 0.75);
+            line(dc, x - h * 0.55, y - h * 0.05, x - h * 0.85, y - h * 0.35);
+            line(dc, x + h * 0.55, y - h * 0.05, x + h * 0.85, y - h * 0.35);
         } else if (id == PLAY) {
             dc.fillPolygon([[n(x - h / 2), n(y - h * 2 / 3)], [n(x + h * 2 / 3), y], [n(x - h / 2), n(y + h * 2 / 3)]]);
         } else if (id == HISTORY) {

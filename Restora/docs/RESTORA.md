@@ -20,7 +20,7 @@ RESTORA is a wellness app, not a medical device. It does not diagnose, treat or 
 | PREHAB | Foot & Ankle Strength, Hip & Glute Strength, Runner Prehab (glute bridge, bird dog, slow calf raises, single-leg balance, wall sit) |
 | TRAVEL | In-Seat Reset, Long Trip Routine, After the Trip (seated heel-toe, seated knee hug, plus Circulate and Mobility moves) |
 
-Module ids (`Models.CAT_*`) are stored in every history record, so new modules are appended (6 Warm Up, 7 Prehab, 8 Travel) and existing ids never change. Home lists the modules in id order.
+Module ids (`Models.CAT_*`) are stored in every history record, so new modules are appended (6 Warm Up, 7 Prehab, 8 Travel, 9 Running Drills, 10 Core, 11 Desk Break, 12 Hip Opener, 13 Morning Wake-Up) and existing ids never change. Home lists the modules in id order.
 
 ## Architecture
 

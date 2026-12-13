@@ -141,7 +141,10 @@ function testContentFitsHud(logger as Logger) as Boolean {
 //! an animated figure for every movement that is not breathing or meditation.
 (:test)
 function testEveryModuleHasSessions(logger as Logger) as Boolean {
-    Test.assertEqual(Models.CAT_COUNT, 9);
+    Test.assertEqual(Models.CAT_COUNT, 14);
+    // icon ids share Icons.draw with the module ids: they must never overlap
+    Test.assert(Icons.LUNGS >= Models.CAT_COUNT && Icons.PLAY >= Models.CAT_COUNT);
+    Test.assert(Icons.HISTORY >= Models.CAT_COUNT && Icons.SETTINGS >= Models.CAT_COUNT);
     for (var c = 0; c < Models.CAT_COUNT; c++) {
         Test.assert(!Models.categoryName(c).equals("?"));
         Test.assert(Models.categorySubtitle(c).length() > 0);

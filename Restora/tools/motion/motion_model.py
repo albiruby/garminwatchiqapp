@@ -38,6 +38,9 @@ FL_THIGH, FL_SHIN = 23.0, 22.0
 FL_SHOE_DROP, FL_SHOE_W0, FL_SHOE_W1 = 1.8, 2.0, 2.4
 FL_FLOOR = FL_HIP_Y - FL_THIGH - FL_SHIN - FL_SHOE_DROP - FL_SHOE_W1
 FL_SHORTS = 0.5
+F_ROLL = 12                        # front view: whole-figure roll (deg, CCW) about the anim's pivot
+F_NEAR_K, F_FAR_K = 0.95, 0.62
+F_UARM, F_FARM, F_HAND = 15.1, 14.0, 4.5
 
 # Pose vector layout (shared with Monkey C, Skeleton.mc):
 P_X, P_Y, P_SPINE, P_TORSO, P_HEAD = 0, 1, 2, 3, 4
@@ -940,6 +943,384 @@ def seated_knee_hug_poses():
 
 
 # Figure centre in the HUD ring (390-px units), shared with SessionPlayerView.
+# ---- Running Drills ---------------------------------------------------------
+def _arms_swing(p, fwd_side, fwd=(-50.0, 30.0), back=(-125.0, -60.0)):
+    """Opposite arm drive: fwd_side's arm forward, the other back."""
+    (p[P_UAN], p[P_FAN]), (p[P_UAF], p[P_FAF]) = (fwd, back) if fwd_side == "n" else (back, fwd)
+
+
+def _leg(p, side, thigh, shin, foot_rel):
+    th, sh, ft = (P_THN, P_SHN, P_FTN) if side == "n" else (P_THF, P_SHF, P_FTF)
+    p[th], p[sh], p[ft] = thigh, shin, shin + NEUTRAL_ANKLE + foot_rel
+
+
+def _on_toes(p, side, toe, foot):
+    """Stance leg on the ball of the foot: toe point and foot angle."""
+    ankle = (toe[0] - FOOT * math.cos(d2r(foot)), toe[1] - FOOT * math.sin(d2r(foot)))
+    with_leg(p, side, ankle, bend=1)
+    p[P_FTN if side == "n" else P_FTF] = foot
+
+
+def _other(side):
+    return "f" if side == "n" else "n"
+
+
+def a_skip_poses():
+    # Skip on the spot: land flat on the stance leg with the other knee at hip
+    # height (toes up), then a small hop off that same foot; switch sides.
+    # The opposite arm drives forward.
+    def land(sup):
+        p = pose(x=0, y=STAND_HIP_Y - 2.0, torso=88, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        with_leg(p, sup, (0.5, ANKLE_H), bend=1)
+        _leg(p, _other(sup), 0.0, -92.0, 10.0)
+        _arms_swing(p, sup)
+        return p
+
+    def hop(sup):
+        p = pose(x=0, y=STAND_HIP_Y + 4.5, torso=88, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, sup, (5.5, 1.2), -60.0)
+        _leg(p, _other(sup), 4.0, -90.0, 10.0)
+        _arms_swing(p, sup, (-42.0, 40.0), (-132.0, -66.0))
+        return p
+    return [[round(v, 1) for v in q] for q in (land("n"), hop("n"), land("f"), hop("f"))]
+
+
+def b_skip_poses():
+    # As the A-skip, then the lifted leg extends forward and paws down and
+    # back under the hip before the next skip.
+    def lift(sup):
+        p = pose(x=0, y=STAND_HIP_Y - 2.0, torso=88, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        with_leg(p, sup, (0.5, ANKLE_H), bend=1)
+        _leg(p, _other(sup), 0.0, -92.0, 8.0)
+        _arms_swing(p, sup)
+        return p
+
+    def extend(sup):
+        p = pose(x=0, y=STAND_HIP_Y + 4.0, torso=88, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, sup, (5.5, 1.2), -58.0)
+        _leg(p, _other(sup), -6.0, -22.0, 0.0)
+        _arms_swing(p, sup, (-42.0, 40.0), (-132.0, -66.0))
+        return p
+
+    def paw(sup):
+        p = pose(x=0, y=STAND_HIP_Y + 1.0, torso=88, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, sup, (6.0, 0.8), -48.0)
+        _leg(p, _other(sup), -78.0, -86.0, -6.0)
+        _arms_swing(p, sup, (-70.0, 0.0), (-110.0, -40.0))
+        return p
+    return [[round(v, 1) for v in q] for q in
+            (lift("n"), extend("n"), paw("n"), lift("f"), extend("f"), paw("f"))]
+
+
+def straight_leg_bound_poses():
+    # Straight-leg run on the spot: land on a long leg under the hip while the
+    # other straight leg swings forward, short flight, scissor and switch.
+    # Arms swing long and opposite.
+    def contact(sup):
+        p = pose(x=0, y=STAND_HIP_Y - 0.6, torso=86, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, sup, (11.8, 1.0), FLAT_FOOT - 10.0)
+        _leg(p, _other(sup), -56.0, -70.0, -5.0)
+        _arms_swing(p, sup, (-52.0, -36.0), (-128.0, -116.0))
+        return p
+
+    def flight(sup):
+        p = pose(x=0, y=STAND_HIP_Y + 6.0, torso=86, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _leg(p, sup, -114.0, -128.0, -25.0)
+        _leg(p, _other(sup), -74.0, -84.0, -5.0)
+        _arms_swing(p, sup, (-62.0, -48.0), (-118.0, -106.0))
+        return p
+    return [[round(v, 1) for v in q] for q in (contact("n"), flight("n"), contact("f"), flight("f"))]
+
+
+def quick_feet_poses():
+    # Tiny, fast steps on the balls of the feet; arms bent and quick.
+    def step(up):
+        p = pose(x=1.0, y=54.0, torso=86, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, _other(up), (9.6, 1.0), FLAT_FOOT - 20.0)
+        _leg(p, up, -72.0, -128.0, -15.0)
+        _arms_swing(p, _other(up), (-66.0, 20.0), (-112.0, -30.0))
+        return p
+    return [[round(v, 1) for v in q] for q in (step("n"), step("f"))]
+
+
+def stride_poses():
+    # Relaxed fast running on the spot: mid-stance with the swing heel under
+    # the hip, then toe-off behind with the other knee driving forward.
+    def mid(sup):
+        p = pose(x=0, y=STAND_HIP_Y - 3.0, torso=84, head=87, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        with_leg(p, sup, (1.0, ANKLE_H), bend=1)
+        _leg(p, _other(sup), -58.0, -150.0, -6.0)
+        _arms_swing(p, _other(sup), (-75.0, 15.0), (-105.0, -35.0))
+        return p
+
+    def toe_off(sup):
+        p = pose(x=0, y=STAND_HIP_Y + 0.5, torso=84, head=87, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        _on_toes(p, sup, (-11.0, 1.8), -52.0)
+        _leg(p, _other(sup), -22.0, -98.0, 0.0)
+        _arms_swing(p, _other(sup), (-40.0, 42.0), (-132.0, -72.0))
+        return p
+    return [[round(v, 1) for v in q] for q in (mid("n"), toe_off("n"), mid("f"), toe_off("f"))]
+
+
+# ---- Core -------------------------------------------------------------------
+def plank_poses():
+    # Forearm plank: elbows under the shoulders, forearms on the floor, on the
+    # toes with the body in one straight line. Starts from the knees.
+    elbow_y = 2.6
+    sh_y = elbow_y + UARM
+    toe_y = 0.3
+    foot_drop = FOOT * math.sin(d2r(80.0))
+    s = (sh_y - toe_y - foot_drop) / (TORSO + THIGH + SHIN)
+    th = math.degrees(math.asin(s))
+    hip_y = toe_y + foot_drop + (THIGH + SHIN) * s
+    plank = pose(x=0, y=round(hip_y, 2), torso=round(th, 1), head=round(th - 6, 1), spine=0,
+                 thn=round(180 + th, 1), shn=round(180 + th, 1), ftn=280.0,
+                 thf=round(180 + th, 1), shf=round(180 + th, 1), ftf=280.0)
+    sh = shoulder_of(plank)
+    plank[P_UAN], plank[P_FAN], plank[P_UAF], plank[P_FAF] = -90.0, 0.0, -90.0, 0.0
+    # knees down: same shoulders, hips lower, shins on the floor
+    kh = 14.0
+    kt = math.degrees(math.asin((sh_y - kh) / TORSO))
+    hx = sh[0] - TORSO * math.cos(d2r(kt))
+    kthigh = 180.0 + math.degrees(math.asin((kh - 2.9) / THIGH))
+    knees = pose(x=round(hx, 2), y=kh, torso=round(kt, 1), head=round(kt - 8, 1),
+                 thn=round(kthigh, 1), shn=163.0, ftn=264.0, thf=round(kthigh, 1), shf=163.0, ftf=264.0)
+    knees[P_UAN], knees[P_FAN], knees[P_UAF], knees[P_FAF] = -90.0, 0.0, -90.0, 0.0
+    return [knees, plank]
+
+
+def dead_bug_poses():
+    # On the back, arms up, knees over hips (tabletop). Lower the near arm
+    # overhead and the far leg long, just off the floor; return; switch.
+    def frame(arm_side, leg_side):
+        p = pose(x=0, **SUPINE)
+        p[P_UAN] = p[P_FAN] = p[P_UAF] = p[P_FAF] = 90.0
+        _leg(p, "n", 90.0, 0.0, 0.0)
+        _leg(p, "f", 90.0, 0.0, 0.0)
+        if arm_side:
+            ua, fa = (P_UAN, P_FAN) if arm_side == "n" else (P_UAF, P_FAF)
+            p[ua], p[fa] = 168.0, 170.0
+        if leg_side:
+            _leg(p, leg_side, 12.0, 8.0, -14.0)
+        return p
+    return [frame(None, None), frame("n", "f"), frame("f", "n")]
+
+
+def hollow_hold_poses():
+    # Lying flat, then lift shoulders, arms and straight legs off the floor
+    # with the low back pressed down, and hold.
+    flat = pose(x=0, y=SUPINE["y"], torso=180, head=178, uan=-4, fan=-2, uaf=-4, faf=-2)
+    _leg(flat, "n", 0.0, 0.0, 0.0)
+    _leg(flat, "f", 0.0, 0.0, 0.0)
+    hold = pose(x=0, y=SUPINE["y"], torso=163, head=160, spine=2.0, uan=166, fan=168, uaf=165, faf=167)
+    _leg(hold, "n", 20.0, 20.0, -30.0)
+    _leg(hold, "f", 19.0, 19.0, -30.0)
+    return [flat, hold]
+
+
+def reverse_crunch_poses():
+    # On the back, knees bent over the hips; curl the hips off the floor,
+    # knees toward the chest, then lower slowly. Hands stay on the floor.
+    arms = dict(uan=-4.0, fan=-2.0, uaf=-4.0, faf=-2.0)
+    table = pose(x=0, y=SUPINE["y"], torso=180, head=178, **arms)
+    _leg(table, "n", 90.0, 0.0, 0.0)
+    _leg(table, "f", 89.0, -1.0, 0.0)
+    sh = shoulder_of(table)
+    hy, hx = SUPINE["y"] + 4.5, -2.5
+    t = 180.0 + math.degrees(math.asin((hy - sh[1]) / TORSO))
+    curl = pose(x=round(sh[0] - TORSO * math.cos(d2r(t)), 2), y=hy, torso=round(t, 1), head=180)
+    _leg(curl, "n", 128.0, 44.0, 0.0)
+    _leg(curl, "f", 127.0, 43.0, 0.0)
+    j = fk(table)
+    with_arms(curl, j[J_WRIST_N], j[J_WRIST_F], bend=1)
+    return [table, curl]
+
+
+def _side_plank_world(p, pivot, pt, x_far):
+    """Projected (3/4) then rolled point of the front view, figure units."""
+    x, y = pt[0] * (F_FAR_K if pt[0] > 0 else F_NEAR_K), pt[1]
+    rc, rs = math.cos(d2r(p[F_ROLL])), math.sin(d2r(p[F_ROLL]))
+    dx, dy = x - pivot[0], y - pivot[1]
+    return (pivot[0] + dx * rc - dy * rs, pivot[1] + dx * rs + dy * rc)
+
+
+def _far_hand(p, ua, fa):
+    sh = (11.4, 27.5 + p[2])
+    el = (sh[0] + F_UARM * math.cos(d2r(ua)), sh[1] + F_UARM * math.sin(d2r(ua)))
+    wr = (el[0] + F_FARM * math.cos(d2r(fa)), el[1] + F_FARM * math.sin(d2r(fa)))
+    tip = (wr[0] + F_HAND * math.cos(d2r(fa)), wr[1] + F_HAND * math.sin(d2r(fa)))
+    return sh, el, wr, tip
+
+
+SIDE_PLANK_ABD = -5.0
+
+
+def side_plank_pivot():
+    # far (lower) shoe toe, projected: the roll keeps it on the floor
+    th = d2r(-90.0 + SIDE_PLANK_ABD)
+    x = FL_HIP_X + (FL_THIGH + FL_SHIN) * math.cos(th)
+    y = FL_HIP_Y + (FL_THIGH + FL_SHIN) * math.sin(th) - FL_SHOE_DROP
+    return (round(x * F_FAR_K, 2), round(y, 2))
+
+
+def side_plank_poses():
+    # Front view, rolled onto the far side: straight support arm under the
+    # shoulder, feet stacked. From hips low (hand on the hip) lift into a
+    # straight line and reach the top arm to the sky.
+    pivot = side_plank_pivot()
+    floor = FL_FLOOR + 0.4
+
+    def solve(roll, vertical):
+        best = None
+        for i in range(0, 1201):
+            a = -60.0 + i * 0.1
+            p = bust_pose()
+            p[8], p[10], p[F_ROLL] = SIDE_PLANK_ABD, SIDE_PLANK_ABD, roll
+            sh, _el, _wr, tip = _far_hand(p, a, a)
+            ws, wt = _side_plank_world(p, pivot, sh, True), _side_plank_world(p, pivot, tip, True)
+            err = abs(wt[1] - floor)
+            if vertical:
+                err += 0.3 * abs(wt[0] - ws[0])
+            if best is None or err < best[0]:
+                best = (err, a)
+        return best
+
+    def frame(roll, top_arm, vertical):
+        best = None
+        if vertical:
+            for r10 in range(-820, -600, 2):
+                e, a = solve(r10 / 10.0, True)
+                if best is None or e < best[0]:
+                    best = (e, a, r10 / 10.0)
+            _e, a, roll = best
+        else:
+            _e, a = solve(roll, False)
+        p = bust_pose(la=top_arm(roll), ra=(round(a, 1), round(a, 1)))
+        p[8], p[10], p[F_ROLL] = SIDE_PLANK_ABD, SIDE_PLANK_ABD, round(roll, 1)
+        return p
+    # start: down on the forearm (upper arm straight down, forearm along the
+    # floor toward the head), hips low; the roll puts the elbow on the floor
+    low = None
+    for r10 in range(-880, -650, 2):
+        roll = r10 / 10.0
+        p = bust_pose(la=(-120.0, -48.0), ra=(round(-90.0 - roll, 1), round(-roll, 1)))
+        p[8], p[10], p[F_ROLL] = SIDE_PLANK_ABD, SIDE_PLANK_ABD, roll
+        _sh, el, _wr, _tip = _far_hand(p, p[5], p[6])
+        err = abs(_side_plank_world(p, pivot, el, True)[1] - (floor + 1.4))
+        if low is None or err < low[0]:
+            low = (err, p)
+    low = low[1]
+    high = frame(None, lambda r: (round(90.0 - r, 1), round(90.0 - r, 1)), True)
+    return [low, high]
+
+
+# ---- Desk Break -------------------------------------------------------------
+UPPER_BODY = PART_TORSO | PART_HEAD | PART_ARM_N | PART_ARM_F
+
+
+def chin_tuck_poses():
+    # Sitting tall (upper-body close-up): from a forward head, glide the chin
+    # straight back so the ears sit over the shoulders; hold, release.
+    def seated(head):
+        p = pose(x=0, y=ANKLE_H + SHIN, torso=92, head=head, thn=0, shn=-90, thf=0, shf=-90,
+                 ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-94, fan=-84, uaf=-92, faf=-82)
+        return p
+    return [seated(78.0), seated(95.0)]
+
+
+def back_extension_poses():
+    # Standing, hands on the low back; hips press forward and the chest lifts
+    # into a gentle back bend, then return.
+    def stand(torso, head, hip_dx, spine):
+        p = pose(x=hip_dx, y=STAND_HIP_Y - 1.0, torso=torso, head=head, spine=spine, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+        with_leg(p, "n", (0.0, ANKLE_H), bend=1)
+        with_leg(p, "f", (0.5, ANKLE_H), bend=1)
+        hip = (p[P_X], p[P_Y])
+        tb = dirv(torso)
+        back = (hip[0] + 7.0 * tb[0] - 7.0 * tb[1], hip[1] + 7.0 * tb[1] + 7.0 * tb[0])
+        with_arms(p, back, (back[0] + 0.8, back[1]), bend=1)
+        return p
+    return [stand(90.0, 90.0, 0.0, 0.0), stand(106.0, 108.0, 2.5, -2.5)]
+
+
+def wrist_stretch_poses():
+    # Standing (upper-body close-up): near arm straight ahead, palm away and
+    # fingers up; the other hand draws the fingers gently back.
+    start = pose(x=0, y=STAND_HIP_Y, torso=90, head=90, thn=-90, shn=-90, thf=-90, shf=-90,
+                 ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-55, fan=-25, uaf=-70, faf=-35)
+    hold = pose(x=0, y=STAND_HIP_Y, torso=90, head=88, thn=-90, shn=-90, thf=-90, shf=-90,
+                ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-2, fan=-2)
+    j = fk(hold)
+    tip = (j[J_WRIST_N][0] + 3.0, j[J_WRIST_N][1] + 4.6)
+    sh = shoulder_of(hold)
+    hold[P_UAF], hold[P_FAF] = ik(sh, (tip[0] + 1.2, tip[1] + 0.6), UARM, FARM, -1)
+    return [start, hold]
+
+
+# ---- Hip Opener -------------------------------------------------------------
+def pigeon_poses():
+    # Near shin folded across in front (the foot sits near the other hip, so
+    # from the side the shin points back under the body), far leg long
+    # behind. Sit tall with the hands on the front leg, then fold forward
+    # onto the forearms.
+    hy = 10.0
+    front_th = -math.degrees(math.asin((hy - 2.7) / THIGH))
+    back_th = 180.0 + math.degrees(math.asin((hy - 2.9) / THIGH))
+
+    def base(torso, head, spine):
+        p = pose(x=0, y=hy, torso=torso, head=head, spine=spine)
+        p[P_THN], p[P_SHN], p[P_FTN] = round(front_th, 1), 178.0, 190.0
+        p[P_THF], p[P_SHF], p[P_FTF] = round(back_th - 360.0, 1), -180.0, -168.0
+        return p
+    tall = base(82.0, 86.0, 0.0)
+    with_arms(tall, (16.0, 9.5), (15.0, 9.5), bend=-1)
+    fold = base(15.0, 10.0, 1.5)
+    sh = shoulder_of(fold)
+    el = (sh[0] + 2.0, 2.6)
+    fold[P_UAN] = fold[P_UAF] = round(math.degrees(math.atan2(el[1] - sh[1], el[0] - sh[0])), 1)
+    fold[P_FAN] = fold[P_FAF] = 0.0
+    return [tall, fold]
+
+
+FROG_STEPS = 5
+
+
+def frog_poses():
+    # On forearms and knees with the knees wide (seen from the side: knees
+    # under the hips, shins back on the floor). Rock the hips back toward the
+    # heels to open the inner thighs, then forward again. Keyframes follow
+    # the hip's arc around the knee (cosine spaced); elbows and forearms stay
+    # planted, so the torso angle keeps the shoulder one upper arm from the
+    # elbow.
+    elbow_y = 2.6
+    knee = (0.0, 2.9)
+    out, elbow = [], None
+    for i in range(FROG_STEPS):
+        u = 0.5 - 0.5 * math.cos(math.pi * i / (FROG_STEPS - 1))
+        ang = d2r(90.0 + 20.0 * u)
+        hip = (knee[0] + THIGH * math.cos(ang), knee[1] + THIGH * math.sin(ang))
+        th = math.degrees(math.atan2(knee[1] - hip[1], knee[0] - hip[0]))
+        if elbow is None:
+            t = math.degrees(math.asin((elbow_y + UARM - hip[1]) / TORSO))
+            elbow = (hip[0] + TORSO * math.cos(d2r(t)), elbow_y)
+        else:
+            lo, hi = -45.0, 25.0            # shoulder distance to the elbow grows with t
+            for _ in range(50):
+                t = 0.5 * (lo + hi)
+                sh = (hip[0] + TORSO * math.cos(d2r(t)), hip[1] + TORSO * math.sin(d2r(t)))
+                if math.hypot(sh[0] - elbow[0], sh[1] - elbow[1]) > UARM:
+                    hi = t
+                else:
+                    lo = t
+        p = pose(x=round(hip[0], 2), y=round(hip[1], 2), torso=round(t, 1), head=round(t - 10 + 4 * u, 1),
+                 thn=round(th, 1), shn=180.0, ftn=192.0, thf=round(th, 1), shf=180.0, ftf=192.0)
+        sh = shoulder_of(p)
+        ua = round(math.degrees(math.atan2(elbow[1] - sh[1], elbow[0] - sh[0])), 1)
+        p[P_UAN], p[P_FAN], p[P_UAF], p[P_FAF] = ua, 0.0, ua, 0.0
+        out.append(p)
+    return out
+
+
 FIG_CY = 150.0
 
 # Easing ids (shared with Easing.mc)
@@ -1310,6 +1691,107 @@ ANIMS = {
         cam=[6.0, 42.0, 0.95], props=PROP_FLOOR | PROP_CHAIR, chair=[-11.0, 10.0, SEAT_Y, -11.0, 54.0],
         floorHalf=34.0, highlight=PART_THIGH_N, cue="Sit tall, hug the knee",
     ),
+    # ---- Running Drills -------------------------------------------------
+    "a_skip": dict(
+        type=A_REPETITION, poses=a_skip_poses(), handBend=10.0,
+        seq=[[0, 1, 170, EASE_OUT_CUBIC, "SKIP"], [1, 2, 230, EASE_IN_OUT_SINE, "SKIP"],
+             [2, 3, 170, EASE_OUT_CUBIC, "SKIP"], [3, 0, 230, EASE_IN_OUT_SINE, "SKIP"]], loop=True,
+        cam=[4.0, 54.0, 0.72], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Knee up, quick hop",
+    ),
+    "b_skip": dict(
+        type=A_REPETITION, poses=b_skip_poses(), handBend=10.0,
+        seq=[[0, 1, 190, EASE_OUT_CUBIC, "EXTEND"], [1, 2, 190, EASE_IN_OUT_QUAD, "PAW BACK"],
+             [2, 3, 220, EASE_IN_OUT_SINE, "SKIP"], [3, 4, 190, EASE_OUT_CUBIC, "EXTEND"],
+             [4, 5, 190, EASE_IN_OUT_QUAD, "PAW BACK"], [5, 0, 220, EASE_IN_OUT_SINE, "SKIP"]], loop=True,
+        cam=[6.0, 54.0, 0.72], props=PROP_FLOOR, floorHalf=28.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Knee up, extend, paw back",
+    ),
+    "straight_leg_bounds": dict(
+        type=A_REPETITION, poses=straight_leg_bound_poses(), handBend=0.0,
+        seq=[[0, 1, 180, EASE_OUT_CUBIC, "BOUND"], [1, 2, 200, EASE_IN_OUT_SINE, "BOUND"],
+             [2, 3, 180, EASE_OUT_CUBIC, "BOUND"], [3, 0, 200, EASE_IN_OUT_SINE, "BOUND"]], loop=True,
+        cam=[6.0, 50.0, 0.7], props=PROP_FLOOR, floorHalf=30.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Legs long, light contacts",
+    ),
+    "quick_feet": dict(
+        type=A_REPETITION, poses=quick_feet_poses(), handBend=20.0,
+        seq=[[0, 1, 130, EASE_IN_OUT_SINE, "QUICK"], [1, 0, 130, EASE_IN_OUT_SINE, "QUICK"]], loop=True,
+        cam=[6.0, 54.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_SHIN_N | PART_SHIN_F, cue="Tiny fast steps on toes",
+    ),
+    "strides": dict(
+        type=A_REPETITION, poses=stride_poses(), handBend=10.0,
+        seq=[[0, 1, 160, EASE_IN_OUT_SINE, "STRIDE"], [1, 2, 180, EASE_IN_OUT_SINE, "STRIDE"],
+             [2, 3, 160, EASE_IN_OUT_SINE, "STRIDE"], [3, 0, 180, EASE_IN_OUT_SINE, "STRIDE"]], loop=True,
+        cam=[2.0, 52.0, 0.72], props=PROP_FLOOR, floorHalf=30.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Relaxed, fast, tall",
+    ),
+    # ---- Core -----------------------------------------------------------
+    "plank": dict(
+        type=A_HOLD, poses=plank_poses(), handBend=0.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "LIFT"]], loop=False, holdLabel="HOLD",
+        cam=[-6.0, 18.0, 0.86], props=PROP_FLOOR, floorHalf=48.0,
+        highlight=PART_TORSO, cue="Body in one straight line",
+    ),
+    "dead_bug": dict(
+        type=A_REPETITION, poses=dead_bug_poses(), handBend=0.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "REACH"], [1, 0, 1300, EASE_IN_OUT_SINE, "RETURN"],
+             [0, 2, 1500, EASE_IN_OUT_SINE, "REACH"], [2, 0, 1300, EASE_IN_OUT_SINE, "RETURN"]], loop=True,
+        cam=[2.0, 18.0, 0.92], props=PROP_FLOOR, floorHalf=46.0,
+        highlight=PART_TORSO, cue="Low back stays down",
+    ),
+    "hollow_hold": dict(
+        type=A_HOLD, poses=hollow_hold_poses(), handBend=0.0,
+        seq=[[0, 1, 1800, EASE_IN_OUT_SINE, "CURL UP"]], loop=False, holdLabel="HOLD",
+        cam=[0.0, 14.0, 0.88], props=PROP_FLOOR, floorHalf=50.0,
+        highlight=PART_TORSO, cue="Low back pressed down",
+    ),
+    "reverse_crunch": dict(
+        type=A_REPETITION, poses=reverse_crunch_poses(), handBend=0.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "CURL"], [1, 0, 2200, EASE_IN_OUT_SINE, "LOWER"]], loop=True,
+        cam=[2.0, 18.0, 0.95], props=PROP_FLOOR, floorHalf=44.0,
+        highlight=PART_TORSO, cue="Curl hips up, lower slow",
+    ),
+    "side_plank": dict(
+        type=A_HOLD, view=VIEW_BUST, legs=True, poses=side_plank_poses(), pivot=side_plank_pivot(),
+        seq=[[0, 1, 1800, EASE_IN_OUT_SINE, "LIFT"]], loop=False, holdLabel="HOLD",
+        cam=[40.0, -34.0, 0.69], props=PROP_FLOOR, floorHalf=56.0,
+        highlight=0, cue="Hips high, body in line",
+    ),
+    # ---- Desk Break -----------------------------------------------------
+    "chin_tuck": dict(
+        type=A_REPETITION, poses=chin_tuck_poses(), handBend=-10.0, parts=UPPER_BODY,
+        seq=[[0, 1, 1200, EASE_IN_OUT_SINE, "TUCK"], [1, 1, 1500, EASE_LINEAR, "HOLD"],
+             [1, 0, 1200, EASE_IN_OUT_SINE, "RELEASE"]], loop=True,
+        cam=[6.0, 56.0, 1.8], props=0, highlight=PART_HEAD, cue="Chin back, eyes level", clip=[-120, -130, 240, 175],
+        arrows=[[ARROW_LINE, 16.0, 66.0, 9.0, 66.0, 0]],
+    ),
+    "back_extension": dict(
+        type=A_REPETITION, poses=back_extension_poses(), handBend=20.0,
+        seq=[[0, 1, 1800, EASE_IN_OUT_SINE, "LEAN BACK"], [1, 0, 1800, EASE_IN_OUT_SINE, "RETURN"]], loop=True,
+        cam=[0.0, 52.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_TORSO, cue="Hips forward, lift chest",
+    ),
+    "wrist_stretch": dict(
+        type=A_HOLD, poses=wrist_stretch_poses(), handBend=70.0, parts=UPPER_BODY,
+        seq=[[0, 1, 1800, EASE_IN_OUT_SINE, "PULL"]], loop=False, holdLabel="HOLD",
+        cam=[12.0, 76.0, 1.5], props=0, highlight=PART_ARM_N, cue="Fingers back, arm long", clip=[-130, -130, 260, 150],
+    ),
+    # ---- Hip Opener -----------------------------------------------------
+    "pigeon": dict(
+        type=A_HOLD, poses=pigeon_poses(), handBend=0.0,
+        seq=[[0, 1, 2500, EASE_IN_OUT_SINE, "FOLD"]], loop=False, holdLabel="SINK",
+        cam=[0.0, 20.0, 0.9], props=PROP_FLOOR, floorHalf=48.0,
+        highlight=PART_THIGH_N, cue="Square hips, fold forward",
+    ),
+    "frog": dict(
+        type=A_REPETITION, poses=frog_poses(), handBend=0.0,
+        seq=[[i, i + 1, 500, EASE_LINEAR, "ROCK BACK"] for i in range(FROG_STEPS - 1)]
+            + [[FROG_STEPS - 1 - i, FROG_STEPS - 2 - i, 500, EASE_LINEAR, "FORWARD"] for i in range(FROG_STEPS - 1)],
+        loop=True, cam=[2.0, 18.0, 0.95], props=PROP_FLOOR, floorHalf=44.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Knees wide, rock hips back",
+    ),
 }
 
 # Which content exercises use which animation (ExerciseLibrary ids).
@@ -1370,8 +1852,25 @@ def validate():
                         if not (-30 <= abd <= 50) or not (0 <= bend <= 90):
                             problems.append("%s: front leg out of range (%.1f, %.1f)" % (name, abd, bend))
                         sole = front_leg(p, side)[3][1] - FL_SHOE_W1
+                        if abs(p[F_ROLL]) > 0.01:
+                            sole = FL_FLOOR      # rolled: checked on the whole outline below
                         if sole < FL_FLOOR - 0.6:
                             problems.append("%s: shoe %.1f below the floor at %d ms" % (name, FL_FLOOR - sole, t))
+                    if abs(p[F_ROLL]) > 0.01:
+                        pv = a.get("pivot", (0.0, FL_FLOOR))
+                        c, sn = math.cos(d2r(p[F_ROLL])), math.sin(d2r(p[F_ROLL]))
+                        low = 1e9
+                        for _key, kind, data in front_shapes(p, legs=True):
+                            if kind == "poly":
+                                pts = [(x, y, 0.0) for x, y in data]
+                            elif kind == "circle" and data:
+                                pts = [(data[0], data[1], data[2])]
+                            else:
+                                continue
+                            for x, y, r in pts:
+                                low = min(low, pv[1] + (x - pv[0]) * sn + (y - pv[1]) * c - r)
+                        if low < FL_FLOOR - 0.9:
+                            problems.append("%s: rolled figure %.1f below the floor at %d ms" % (name, FL_FLOOR - low, t))
             continue
         frames = [sample(a, t)[0] for t in range(0, cycle_ms(a) + 1, 50)] + a["poses"]
         for p in frames:
@@ -1443,7 +1942,9 @@ def xray_ops(ops, groups):
         if kind == "plain":
             for op in part:
                 op = list(op)
-                if op[0] == "line":
+                if op[0] in ("clip", "unclip"):
+                    pass
+                elif op[0] == "line":
                     op[1] = X_SCENE
                 elif op[1] == GREEN:
                     op[1] = X_RED
@@ -1513,8 +2014,6 @@ class Ops:
 # Pose reuse: [0] head tilt (deg, + = toward screen left), [1] left / [2] right
 # shoulder lift. 3/4 view: the figure's right side (x > 0) is foreshortened
 # and drawn darker. FigureRenderer.drawFront mirrors this line for line.
-F_NEAR_K, F_FAR_K = 0.95, 0.62
-F_UARM, F_FARM, F_HAND = 15.1, 14.0, 4.5
 F_GAP = 0.7                       # outline width around arms in front of the torso
 F_TORSO_Y = [0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 29.0]
 F_TORSO_W = [7.4, 6.9, 6.5, 6.8, 7.9, 8.9, 9.0]
@@ -1622,15 +2121,25 @@ def render_bust(a, t_ms, box, mirror, reduced):
     m = -1.0 if mirror else 1.0
     cx, cy = box
 
-    def S(pt):
+    def S0(pt):
         return (cx + m * (pt[0] - camx) * scale, cy - (pt[1] - camy) * scale)
+    S = S0
+    roll = p[F_ROLL]
+    if abs(roll) > 0.01:
+        # whole figure rolled about the pivot (projected figure units), e.g. side plank
+        pvx, pvy = a.get("pivot", (0.0, FL_FLOOR))
+        rc, rs = math.cos(d2r(roll)), math.sin(d2r(roll))
+
+        def S(pt):
+            dx, dy = pt[0] - pvx, pt[1] - pvy
+            return S0((pvx + dx * rc - dy * rs, pvy + dx * rs + dy * rc))
     o = Ops()
     hl = a["highlight"]
     legs = a.get("legs", False)
     shapes = front_shapes(p, legs)
     if legs:
         fh = a.get("floorHalf", 40.0)
-        x0, x1 = S((camx - fh, FL_FLOOR)), S((camx + fh, FL_FLOOR))
+        x0, x1 = S0((camx - fh, FL_FLOOR)), S0((camx + fh, FL_FLOOR))
         o.add("line", X_SCENE if XRAY else PROP, 2, x0[0], x0[1], x1[0], x1[1])
     if not XRAY:
         if legs:
@@ -1750,6 +2259,7 @@ M_QUAD_N, M_QUAD_F, M_HAM_N, M_HAM_F = 8, 16, 32, 64
 M_GLUTE_N, M_GLUTE_F, M_HIPF_N, M_HIPF_F = 128, 256, 512, 1024
 M_BACK, M_CHEST, M_SHLD_N, M_FOOT_N = 2048, 4096, 8192, 16384
 M_ADD_N, M_ADD_F, M_NECK = 32768, 65536, 131072
+M_ABS, M_FARM_N = 262144, 524288          # abdominals / obliques, near forearm (wrist flexors)
 MUSCLES = {
     "calf_stretch": M_CALF_N, "cat_cow": M_BACK, "ankle_pumps": M_CALF_N | M_TIB_N,
     "heel_raises": M_CALF_N | M_CALF_F, "knee_bends": M_QUAD_N | M_CALF_N, "childs_pose": M_BACK,
@@ -1767,6 +2277,12 @@ MUSCLES = {
     "glute_bridge": M_GLUTE_N | M_GLUTE_F | M_HAM_N, "bird_dog": M_BACK | M_GLUTE_F,
     "slow_calf_raise": M_CALF_N | M_CALF_F, "single_leg_balance": M_CALF_F | M_GLUTE_F,
     "wall_sit": M_QUAD_N | M_QUAD_F, "seated_heel_toe": M_CALF_N | M_TIB_N, "seated_knee_hug": M_GLUTE_N,
+    "a_skip": M_HIPF_N | M_HIPF_F | M_CALF_N, "b_skip": M_HAM_N | M_HAM_F | M_HIPF_N,
+    "straight_leg_bounds": M_HAM_N | M_HAM_F | M_GLUTE_N, "quick_feet": M_CALF_N | M_CALF_F,
+    "strides": M_QUAD_N | M_HAM_F | M_CALF_N,
+    "plank": M_ABS, "dead_bug": M_ABS, "hollow_hold": M_ABS, "reverse_crunch": M_ABS, "side_plank": M_ABS,
+    "chin_tuck": M_NECK, "back_extension": M_BACK, "wrist_stretch": M_FARM_N,
+    "pigeon": M_GLUTE_N | M_HIPF_F, "frog": M_ADD_N | M_ADD_F,
 }
 for _k, _v in MUSCLES.items():
     ANIMS[_k]["muscle"] = _v
@@ -1916,6 +2432,8 @@ def natural_figure(o, a, p, j, S, m, scale):
         seg(j[J_SHOULDER], j[el], UARM_L, UARM_R, N_SHIRT if near else N_SHIRT_F, 0.0, N_SLEEVE, 1.12, caps=False)
         if near and mus & M_SHLD_N:
             belly(j[J_SHOULDER], j[el], UARM_L, UARM_R, 0, 0.0, 0.45, N_ROOT, N_MUSCLE)
+        if near and mus & M_FARM_N:
+            belly(j[el], j[wr], FARM_L, FARM_R, 0, 0.05, 0.6, N_ROOT, N_MUSCLE)
 
     # contact shadows under the feet that touch the floor (not in close-ups)
     if a["props"] & PROP_FLOOR and not bare:
@@ -1967,7 +2485,8 @@ def natural_figure(o, a, p, j, S, m, scale):
         o.add("poly", N_SHORTS[1], back[:nw + 1] + front[:nw + 1][::-1])
         o.add("line", N_SHORTS[2], 1, back[nw][0], back[nw][1], front[nw][0], front[nw][1])
         # back muscles (erector spinae / lats) along the back, chest along the front
-        for flag, sgn, i0, prof, bulge in ((M_BACK, 1, 1, TORSO_BACK, N_SYM), (M_CHEST, -1, 2, TORSO_FRONT, N_CHEST_B)):
+        for flag, sgn, i0, prof, bulge in ((M_BACK, 1, 1, TORSO_BACK, N_SYM), (M_CHEST, -1, 2, TORSO_FRONT, N_CHEST_B),
+                                           (M_ABS, -1, 1, TORSO_FRONT, N_SYM)):
             if not mus & flag:
                 continue
             outer, innr, hi = [], [], []
@@ -2109,6 +2628,11 @@ def natural_bust(o, a, p, S, m, scale):
             pts = [(side * (4.6 + 3.4 * math.cos(d2r(k * 45))), 23.2 + 2.6 * math.sin(d2r(k * 45))) for k in range(8)]
             o.add("poly", N_MUSCLE[1] if side < 0 else N_MUSCLE_F[1], [P(*q) for q in pts])
             o.add("line", N_MUSCLE[2], 1, *P(side * 2.4, 24.6), *P(side * 6.6, 24.2))
+    if mus & M_ABS:
+        for side in (-1, 1):
+            pts = [(side * (2.7 + 1.9 * math.cos(d2r(k * 45))), 12.5 + 6.5 * math.sin(d2r(k * 45))) for k in range(8)]
+            o.add("poly", N_MUSCLE[1] if side < 0 else N_MUSCLE_F[1], [P(*q) for q in pts])
+            o.add("line", N_MUSCLE[2], 1, *P(side * 1.6, 12.5), *P(side * 3.8, 12.5))
     if mus & M_NECK:
         for side, lift in ((-1, ll), (1, lr)):
             trap = [(side * 2.5, 33.4 + shrug), (side * 5.6, 32.6 + 0.6 * shrug), (side * 9.0, 31.4 + lift),
@@ -2223,7 +2747,7 @@ def natural_front_legs(o, a, p, S, m, scale):
     for side in (1, -1):
         k, rk = fl_k(side)
         toe = front_leg(p, side)[3]
-        if toe[1] - FL_SHOE_W1 < FL_FLOOR + 1.5:
+        if abs(p[F_ROLL]) < 0.01 and toe[1] - FL_SHOE_W1 < FL_FLOOR + 1.5:
             c = S((toe[0] * k, FL_FLOOR))
             o.add("ellipse", N_GROUND, c[0], c[1] + 0.6 * scale, (FL_SHOE_W1 + 1.2) * rk * scale, 1.4 * scale)
     for side in (1, -1):                              # far leg first, near leg in front
@@ -2471,6 +2995,8 @@ def gen_monkeyc():
             out.append("            :view => %d," % a["view"])
         if a.get("legs"):
             out.append("            :legs => true,")
+        if "pivot" in a:
+            out.append("            :pivot => %s," % mc_arr(a["pivot"]))
         if "wallX" in a:
             out.append("            :wallX => %s," % mc_num(a["wallX"]))
         if "wallY" in a:

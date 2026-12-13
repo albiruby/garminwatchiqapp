@@ -95,6 +95,11 @@ class FigureRenderer {
     hidden var _lk = 0.0;                 // > 0: fixed depth factor of the leg being drawn
     hidden var _lr = 1.0;                 // radius factor of that leg
     hidden var _floorY = 0.0;             // floor height in figure units
+    hidden var _roll = 0.0;               // front view: whole-figure roll (deg) about the pivot (pose[12])
+    hidden var _rc = 1.0;
+    hidden var _rs = 0.0;
+    hidden var _pvX = 0.0;
+    hidden var _pvY = 0.0;
     hidden var _fl as Array = new [10];   // front leg: hip, knee, ankle, toe x/y, direction x/y
     hidden var _flc as Array = new [32];  // front leg capsules: 4 x (ax, ay, bx, by, w0, w1, part, ends)
 
@@ -222,7 +227,18 @@ class FigureRenderer {
         _legs = (def[:legs] != null) && def[:legs];
         _floorY = 0.0;
         _lk = 0.0;
+        _roll = 0.0;
         if (def[:view] != null && def[:view] == VIEW_BUST) {
+            _roll = p[12];
+            if (_roll > 0.01 || _roll < -0.01) {
+                var pv = (def[:pivot] != null) ? def[:pivot] : [0.0, FL_FLOOR];
+                _pvX = pv[0];
+                _pvY = pv[1];
+                _rc = Math.cos(_roll * Skeleton.DEG);
+                _rs = Math.sin(_roll * Skeleton.DEG);
+            } else {
+                _roll = 0.0;
+            }
             var aaB = (dc has :setAntiAlias);
             if (aaB) {
                 dc.setAntiAlias(true);
@@ -378,6 +394,8 @@ class FigureRenderer {
     static const M_ADD_N = 32768;
     static const M_ADD_F = 65536;
     static const M_NECK = 131072;
+    static const M_ABS = 262144;          // abdominals / obliques
+    static const M_FARM_N = 524288;       // near forearm (wrist flexors)
 
     //! Half-width of a profile at t (linear between PROFILE_T samples).
     hidden function nWidth(prof as Array, t) as Float {
@@ -637,6 +655,10 @@ class FigureRenderer {
             nBelly(dc, sx0, sy0, _j[2 * el], _j[2 * el + 1], FigureShapes.UARM_L, FigureShapes.UARM_R,
                 0, 0.0, 0.45, N_ROOT, N_MUSCLE);
         }
+        if (near && (_muscle & M_FARM_N) != 0) {
+            nBelly(dc, _j[2 * el], _j[2 * el + 1], wx, wy, FigureShapes.FARM_L, FigureShapes.FARM_R,
+                0, 0.05, 0.6, N_ROOT, N_MUSCLE);
+        }
     }
 
     //! Shirt along the spine curve in three tones, shorts over the pelvis,
@@ -702,15 +724,16 @@ class FigureRenderer {
         dc.fillPolygon(_nWaist);
         dc.setColor(N_SHORTS[2], Graphics.COLOR_TRANSPARENT);
         dc.drawLine(_nWaist[2][0], _nWaist[2][1], _nWaist[3][0], _nWaist[3][1]);
-        // back muscles along the back (samples 1..5), chest along the front (2..6)
-        for (var g = 0; g < 2; g++) {
-            if ((_muscle & ((g == 0) ? M_BACK : M_CHEST)) == 0) {
+        // back muscles along the back (samples 1..5), chest along the front (2..6),
+        // abdominals along the front (1..5)
+        for (var g = 0; g < 3; g++) {
+            if ((_muscle & ((g == 0) ? M_BACK : ((g == 1) ? M_CHEST : M_ABS))) == 0) {
                 continue;
             }
             var sgn = (g == 0) ? 1.0 : -1.0;
-            var i0 = (g == 0) ? 1 : 2;
+            var i0 = (g == 1) ? 2 : 1;
             var prof = (g == 0) ? back : front;
-            var bulge = (g == 0) ? N_SYM : N_CHEST_B;
+            var bulge = (g == 1) ? N_CHEST_B : N_SYM;
             for (var k = 0; k < 5; k++) {
                 var s = i0 + k;
                 var fx = _tf[4 * s];
@@ -826,7 +849,14 @@ class FigureRenderer {
     //! 3/4 projection (figure's right side foreshortened) to screen px.
     hidden function fp(x, y) as Array {
         var k = (_lk > 0) ? _lk : ((x > 0) ? F_FAR_K : F_NEAR_K);
-        return [sx(x * k).toNumber(), sy(y).toNumber()];
+        var px = x * k;
+        if (_roll != 0.0) {
+            var dx = px - _pvX;
+            var dy = y - _pvY;
+            px = _pvX + dx * _rc - dy * _rs;
+            y = _pvY + dx * _rs + dy * _rc;
+        }
+        return [sx(px).toNumber(), sy(y).toNumber()];
     }
 
     hidden function fCircle(dc as Graphics.Dc, x, y, r) as Void {
@@ -972,7 +1002,14 @@ class FigureRenderer {
     //! fp() into a preallocated point.
     hidden function fSet(pt as Array, x, y) as Void {
         var k = (_lk > 0) ? _lk : ((x > 0) ? F_FAR_K : F_NEAR_K);
-        pt[0] = sx(x * k).toNumber();
+        var px = x * k;
+        if (_roll != 0.0) {
+            var dx = px - _pvX;
+            var dy = y - _pvY;
+            px = _pvX + dx * _rc - dy * _rs;
+            y = _pvY + dx * _rs + dy * _rc;
+        }
+        pt[0] = sx(px).toNumber();
         pt[1] = sy(y).toNumber();
     }
 
@@ -1229,7 +1266,7 @@ class FigureRenderer {
         for (var side = 1; side >= -1; side -= 2) {
             frontLeg(p, side);
             legK(side);
-            if (_fl[7] - FL_SHOE_W1 < FL_FLOOR + 1.5) {
+            if (_roll == 0.0 && _fl[7] - FL_SHOE_W1 < FL_FLOOR + 1.5) {
                 dc.fillEllipse(sx(_fl[6] * _lk).toNumber(), (sy(FL_FLOOR) + 0.6 * _scale).toNumber(),
                     ((FL_SHOE_W1 + 1.2) * _lr * _scale).toNumber(), nRad(1.4));
             }
@@ -1327,6 +1364,20 @@ class FigureRenderer {
                 dc.fillPolygon(_q8);
                 fSet(_q4a[0], sd * 2.4, 24.6);
                 fSet(_q4a[1], sd * 6.6, 24.2);
+                dc.setColor(N_MUSCLE[2], Graphics.COLOR_TRANSPARENT);
+                dc.drawLine(_q4a[0][0], _q4a[0][1], _q4a[1][0], _q4a[1][1]);
+            }
+        }
+        if ((_muscle & M_ABS) != 0) {
+            for (var sd = -1; sd <= 1; sd += 2) {
+                for (var k = 0; k < 8; k++) {
+                    var a = Math.toRadians(k * 45.0);
+                    fSet(_q8[k], sd * (2.7 + 1.9 * Math.cos(a)), 12.5 + 6.5 * Math.sin(a));
+                }
+                dc.setColor((sd < 0) ? N_MUSCLE[1] : N_MUSCLE_F[1], Graphics.COLOR_TRANSPARENT);
+                dc.fillPolygon(_q8);
+                fSet(_q4a[0], sd * 1.6, 12.5);
+                fSet(_q4a[1], sd * 3.8, 12.5);
                 dc.setColor(N_MUSCLE[2], Graphics.COLOR_TRANSPARENT);
                 dc.drawLine(_q4a[0][0], _q4a[0][1], _q4a[1][0], _q4a[1][1]);
             }
