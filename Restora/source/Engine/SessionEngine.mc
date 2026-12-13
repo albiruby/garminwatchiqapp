@@ -27,6 +27,9 @@ class SessionEngine {
     static const EVT_STEP_DONE = 16;
 
     static const PREV_RESTART_MS = 3000;
+    static const OUT_NONE = 0;
+    static const OUT_DONE = 1;
+    static const OUT_SKIPPED = 2;
 
     var sessionId;
     var def;
@@ -45,6 +48,7 @@ class SessionEngine {
     var tags;
     var _lastMs as Number = 0;
     var _stepAccounted as Boolean = false;
+    var _outcome as Array;             // per step: OUT_NONE, OUT_DONE or OUT_SKIPPED
 
     function initialize(sessionId, def, countdownSec as Number, autoAdvance as Boolean) {
         self.sessionId = sessionId;
@@ -53,6 +57,7 @@ class SessionEngine {
         self.countdownMs = countdownSec * 1000;
         self.autoAdvance = autoAdvance;
         self.tags = {};
+        self._outcome = new [steps.size()];
     }
 
     // ---- Queries ---------------------------------------------------------
@@ -175,6 +180,7 @@ class SessionEngine {
         }
         accountStep();
         skippedCount++;
+        _outcome[stepIndex] = OUT_SKIPPED;
         evt |= advance();
         if (wasPaused && state == RUNNING) {
             state = PAUSED;
@@ -202,9 +208,7 @@ class SessionEngine {
             countdownMs = 0;
             if (stepIndex > 0) {
                 stepIndex--;
-                if (completedCount > 0) {
-                    completedCount--;
-                }
+                undoOutcome(stepIndex);
             }
             stepElapsedMs = 0;
             _stepAccounted = false;
@@ -225,8 +229,9 @@ class SessionEngine {
         accountStep();
         if (state != AWAITING_NEXT && stepElapsedMs < PREV_RESTART_MS && stepIndex > 0) {
             stepIndex--;
-        } else if (state == AWAITING_NEXT && completedCount > 0) {
-            completedCount--;   // finished step is replayed; it counts once when it ends again
+            undoOutcome(stepIndex);   // the step is replayed; it counts once when it ends again
+        } else if (state == AWAITING_NEXT) {
+            undoOutcome(stepIndex);   // finished step is replayed; it counts once when it ends again
         }
         stepElapsedMs = 0;
         _stepAccounted = false;
@@ -293,6 +298,7 @@ class SessionEngine {
             } else {
                 accountStep();
                 completedCount++;
+                _outcome[stepIndex] = OUT_DONE;
                 evt |= EVT_STEP_DONE;
                 if (autoAdvance || stepIndex + 1 >= steps.size()) {
                     var a = advance();
@@ -357,6 +363,20 @@ class SessionEngine {
     }
 
     // ---- Internals -------------------------------------------------------
+
+    //! A step that is replayed after previous() loses its done/skipped count,
+    //! so done + skipped never exceeds the number of steps.
+    hidden function undoOutcome(i as Number) as Void {
+        if (i < 0 || i >= _outcome.size()) {
+            return;
+        }
+        if (_outcome[i] == OUT_DONE && completedCount > 0) {
+            completedCount--;
+        } else if (_outcome[i] == OUT_SKIPPED && skippedCount > 0) {
+            skippedCount--;
+        }
+        _outcome[i] = OUT_NONE;
+    }
 
     hidden function beginRunning() as Number {
         state = RUNNING;

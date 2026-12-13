@@ -1,3 +1,4 @@
+import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.Test;
 
@@ -127,8 +128,38 @@ function testContentFitsHud(logger as Logger) as Boolean {
             for (var j = 0; j < steps.size(); j++) {
                 var ex = ExerciseLibrary.get(steps[j][0]);
                 Test.assertMessage(ex != null, "missing exercise " + steps[j][0]);
-                Test.assertMessage(ex[ExerciseLibrary.F_NAME].length() <= 22, "name too long: " + ex[ExerciseLibrary.F_NAME]);
+                Test.assertMessage(ex[ExerciseLibrary.F_NAME].length() <= 18, "name too long for the HUD title: " + ex[ExerciseLibrary.F_NAME]);
                 Test.assertMessage(ex[ExerciseLibrary.F_CUE].length() <= 26, "cue too long: " + ex[ExerciseLibrary.F_CUE]);
+            }
+        }
+    }
+    return true;
+}
+
+//! Every module (Home shows CAT_COUNT of them) has a name, an icon id and at
+//! least one session, and each listed session belongs to that module and has
+//! an animated figure for every movement that is not breathing or meditation.
+(:test)
+function testEveryModuleHasSessions(logger as Logger) as Boolean {
+    Test.assertEqual(Models.CAT_COUNT, 9);
+    for (var c = 0; c < Models.CAT_COUNT; c++) {
+        Test.assert(!Models.categoryName(c).equals("?"));
+        Test.assert(Models.categorySubtitle(c).length() > 0);
+        var ids = SessionLibrary.idsFor(c);
+        Test.assertMessage(ids.size() > 0, "no sessions in module " + c.toString());
+        for (var i = 0; i < ids.size(); i++) {
+            var def = SessionLibrary.get(ids[i]);
+            Test.assertMessage(def != null, "missing session " + ids[i]);
+            Test.assertEqual(def[SessionLibrary.F_CAT], c);
+            if (c >= Models.CAT_WARMUP) {
+                var steps = def[SessionLibrary.F_STEPS];
+                for (var j = 0; j < steps.size(); j++) {
+                    var ex = ExerciseLibrary.get(steps[j][0]);
+                    if (ex[ExerciseLibrary.F_TYPE] != Models.TYPE_BREATHING) {
+                        Test.assertMessage(ExercisePoseData.forExercise(steps[j][0]) != null,
+                            "no figure for " + steps[j][0]);
+                    }
+                }
             }
         }
     }
@@ -157,6 +188,46 @@ function testEnginePrevious(logger as Logger) as Boolean {
     Test.assertEqual(e.state, SessionEngine.PAUSED);
     // active time already done is kept
     Test.assert(e.activeMs >= 131000);
+    return true;
+}
+
+//! Every exercise name fits the HUD title line (y54, safe circle r160) in at
+//! least the smaller font, measured with the real fonts, so Theme.fitLine
+//! never has to cut it with a dot.
+(:test)
+function testExerciseNamesFitHudWidth(logger as Logger) as Boolean {
+    var bmp = Graphics.createBufferedBitmap({:width => 390, :height => 390}).get() as Graphics.BufferedBitmap;
+    var dc = bmp.getDc();
+    var y = Theme.px(dc, 54);
+    var w = Theme.lineWidth(dc, y, dc.getFontHeight(Theme.title()), Theme.SAFE_HUD) - Theme.px(dc, Theme.SP_M);
+    var all = ExerciseLibrary.build();
+    var ids = all.keys();
+    for (var i = 0; i < ids.size(); i++) {
+        var name = all.get(ids[i])[ExerciseLibrary.F_NAME] as String;
+        Test.assertMessage(dc.getTextWidthInPixels(name, Theme.body()) <= w, "name cut on the HUD: " + name);
+    }
+    return true;
+}
+
+//! Going back to a finished or skipped step must not count it twice.
+(:test)
+function testEnginePreviousCountsOnce(logger as Logger) as Boolean {
+    var e = newEngine("leg_relief_10", 0, true);
+    var n = e.steps.size();
+    e.start(0);
+    e.tick(121000);                        // step 0 done, 1 s into step 1
+    Test.assertEqual(e.completedCount, 1);
+    e.previous(121000);                    // within 3 s: back to step 0
+    Test.assertEqual(e.stepIndex, 0);
+    Test.assertEqual(e.completedCount, 0);
+    e.skip(122000);                        // skip step 0 this time
+    Test.assertEqual(e.skippedCount, 1);
+    e.previous(123000);                    // back again: the skip is undone
+    Test.assertEqual(e.skippedCount, 0);
+    e.tick(10000000);                      // run to the end
+    Test.assertEqual(e.state, SessionEngine.COMPLETED);
+    Test.assertEqual(e.completedCount, n);
+    Test.assertEqual(e.skippedCount, 0);
     return true;
 }
 

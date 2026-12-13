@@ -33,6 +33,7 @@ module ExercisePoseData {
             :props => 3,
             :wallX => 41.5,
             :highlight => 32,
+            :muscle => 1,
             :handBend => 45.0,
             :cue => "Keep heel down",
             :holdLabel => "HOLD",
@@ -46,9 +47,10 @@ module ExercisePoseData {
             ],
             :seq => [[0, 1, 4000, 1, "COW"], [1, 0, 4000, 1, "CAT"]],
             :loop => true,
-            :cam => [2.0, 22.0, 1.2],
+            :cam => [2.0, 23.0, 1.2],
             :props => 1,
             :highlight => 1,
+            :muscle => 2048,
             :handBend => 90.0,
             :cue => "Flow with breath",
             :arrows => [[1, 14.0, 30.0, 17.0, 66.0, 114.0, 0], [1, 14.0, 30.0, 17.0, 114.0, 66.0, 1]]
@@ -64,6 +66,7 @@ module ExercisePoseData {
             :cam => [42.0, 6.0, 3.0],
             :props => 1,
             :highlight => 96,
+            :muscle => 5,
             :parts => 96,
             :floorHalf => 18.0,
             :cue => "Keep moving",
@@ -82,6 +85,7 @@ module ExercisePoseData {
             :cam => [3.0, 52.0, 0.74],
             :props => 1,
             :highlight => 288,
+            :muscle => 3,
             :handBend => 10.0,
             :floorHalf => 26.0,
             :cue => "Up on toes, lower slowly",
@@ -101,6 +105,7 @@ module ExercisePoseData {
             :cam => [7.0, 14.0, 0.98],
             :props => 1,
             :highlight => 48,
+            :muscle => 9,
             :floorHalf => 52.0,
             :cue => "Heel stays on the floor",
             :arrows => [[0, 50.0, -5.0, 34.0, -5.0, 0], [0, 50.0, -5.0, 34.0, -5.0, 1], [0, 50.0, -5.0, 34.0, -5.0, 2], [0, 50.0, -5.0, 34.0, -5.0, 3], [0, 34.0, -5.0, 50.0, -5.0, 4], [0, 34.0, -5.0, 50.0, -5.0, 5], [0, 34.0, -5.0, 50.0, -5.0, 6], [0, 34.0, -5.0, 50.0, -5.0, 7]]
@@ -121,6 +126,7 @@ module ExercisePoseData {
             :cam => [8.0, 16.0, 1.2],
             :props => 1,
             :highlight => 1,
+            :muscle => 2048,
             :handBend => 80.0,
             :floorHalf => 46.0,
             :cue => "Breathe into the back",
@@ -140,6 +146,7 @@ module ExercisePoseData {
             :wallX => 6.0,
             :wallY => [0.0, 60.0],
             :highlight => 48,
+            :muscle => 33,
             :floorHalf => 36.0,
             :cue => "Let the legs rest",
             :holdLabel => "RELAX",
@@ -156,6 +163,7 @@ module ExercisePoseData {
             :props => 5,
             :chair => [14.0, 44.0, 21.0, 0.0, 0.0],
             :highlight => 32,
+            :muscle => 1,
             :floorHalf => 50.0,
             :cue => "Calves rest on the seat",
             :holdLabel => "REST",
@@ -172,6 +180,7 @@ module ExercisePoseData {
             :props => 5,
             :chair => [24.2, 50.2, 12.0, 0.0, 0.0],
             :highlight => 32,
+            :muscle => 1,
             :floorHalf => 50.0,
             :cue => "Legs on pillows, relax",
             :holdLabel => "REST",
@@ -190,6 +199,7 @@ module ExercisePoseData {
             :props => 5,
             :chair => [-11.0, 10.0, 23.0, -11.0, 54.0],
             :highlight => 144,
+            :muscle => 1536,
             :handBend => -20.0,
             :floorHalf => 34.0,
             :cue => "Lift knees, alternate",
@@ -208,6 +218,7 @@ module ExercisePoseData {
             :cam => [0.0, 50.0, 0.74],
             :props => 1,
             :highlight => 48,
+            :muscle => 9,
             :handBend => 8.0,
             :floorHalf => 30.0,
             :cue => "Easy pace, loose arms",
@@ -224,6 +235,7 @@ module ExercisePoseData {
             :cam => [22.0, 20.0, 1.12],
             :props => 1,
             :highlight => 144,
+            :muscle => 96,
             :handBend => 0.0,
             :floorHalf => 36.0,
             :cue => "Hinge at hips, back long",
@@ -244,6 +256,7 @@ module ExercisePoseData {
             :wallX => 26.0,
             :wallY => [50.0, 98.0],
             :highlight => 16,
+            :muscle => 8,
             :handBend => 20.0,
             :floorHalf => 28.0,
             :cue => "Heel to glute, knees close",
@@ -261,6 +274,7 @@ module ExercisePoseData {
             :cam => [6.0, 35.0, 0.98],
             :props => 1,
             :highlight => 16,
+            :muscle => 512,
             :handBend => 40.0,
             :floorHalf => 38.0,
             :cue => "Tuck pelvis, shift forward",
@@ -278,6 +292,7 @@ module ExercisePoseData {
             :cam => [-12.0, 16.0, 1.0],
             :props => 1,
             :highlight => 16,
+            :muscle => 128,
             :handBend => 40.0,
             :floorHalf => 40.0,
             :cue => "Hug knee in, back relaxed",
@@ -295,6 +310,7 @@ module ExercisePoseData {
             :cam => [-6.0, 16.0, 1.05],
             :props => 1,
             :highlight => 16,
+            :muscle => 128,
             :floorHalf => 44.0,
             :cue => "Figure four, ease into it",
             :holdLabel => "HOLD",
@@ -312,6 +328,7 @@ module ExercisePoseData {
             :cam => [-6.0, 18.0, 1.0],
             :props => 1,
             :highlight => 1,
+            :muscle => 2048,
             :handBend => 0.0,
             :floorHalf => 46.0,
             :cue => "Exit the position slowly",
@@ -330,6 +347,7 @@ module ExercisePoseData {
             :props => 0,
             :view => 1,
             :highlight => 2,
+            :muscle => 131072,
             :cue => "Ear toward shoulder, soft",
             :holdLabel => "HOLD",
             :arrows => [[1, 0.0, 31.0, 19.0, 72.0, 104.0, 0]]
@@ -347,6 +365,7 @@ module ExercisePoseData {
             :props => 0,
             :view => 1,
             :highlight => 2,
+            :muscle => 131072,
             :cue => "Roll shoulders back slowly",
             :arrows => [[1, -14.5, 28.5, 4.5, 270.0, 90.0, 0], [1, -14.5, 28.5, 4.5, 90.0, 0.0, 1], [1, -14.5, 28.5, 4.5, 0.0, -90.0, 2]]
         });
@@ -363,6 +382,7 @@ module ExercisePoseData {
             :cam => [42.0, 6.0, 2.7],
             :props => 1,
             :highlight => 64,
+            :muscle => 5,
             :parts => 96,
             :floorHalf => 18.0,
             :cue => "Circle the ankle slowly",
@@ -382,6 +402,7 @@ module ExercisePoseData {
             :cam => [2.0, 35.0, 0.98],
             :props => 1,
             :highlight => 768,
+            :muscle => 2,
             :handBend => 40.0,
             :floorHalf => 36.0,
             :cue => "Knee over toes, heel down",
@@ -399,6 +420,7 @@ module ExercisePoseData {
             :cam => [6.0, 28.0, 0.95],
             :props => 1,
             :highlight => 5,
+            :muscle => 12288,
             :handBend => 90.0,
             :floorHalf => 40.0,
             :cue => "Open the chest to the side",
@@ -418,6 +440,7 @@ module ExercisePoseData {
             :cam => [3.0, 58.0, 0.66],
             :props => 1,
             :highlight => 4,
+            :muscle => 8192,
             :handBend => 0.0,
             :floorHalf => 26.0,
             :cue => "Slow circles, easy range",
@@ -434,6 +457,7 @@ module ExercisePoseData {
             :cam => [44.0, 6.0, 3.2],
             :props => 1,
             :highlight => 64,
+            :muscle => 16384,
             :parts => 96,
             :floorHalf => 16.0,
             :cue => "Curl, then spread the toes",
@@ -451,6 +475,7 @@ module ExercisePoseData {
             :cam => [6.0, 18.0, 1.15],
             :props => 1,
             :highlight => 144,
+            :muscle => 384,
             :handBend => 60.0,
             :floorHalf => 40.0,
             :cue => "Knees side to side, slow",
@@ -467,6 +492,7 @@ module ExercisePoseData {
             :cam => [2.0, 32.0, 0.68],
             :props => 1,
             :highlight => 17,
+            :muscle => 4608,
             :handBend => 80.0,
             :floorHalf => 46.0,
             :cue => "Lunge, hand down, reach up",
@@ -485,6 +511,7 @@ module ExercisePoseData {
             :cam => [1.0, 52.0, 0.74],
             :props => 1,
             :highlight => 1,
+            :muscle => 2048,
             :handBend => 20.0,
             :floorHalf => 24.0,
             :cue => "Slow circles, knees soft",
@@ -502,6 +529,7 @@ module ExercisePoseData {
             :cam => [6.0, 52.0, 0.74],
             :props => 1,
             :highlight => 144,
+            :muscle => 1536,
             :handBend => 10.0,
             :floorHalf => 26.0,
             :cue => "Lift knee, stand tall",
@@ -519,6 +547,7 @@ module ExercisePoseData {
             :props => 0,
             :view => 1,
             :highlight => 0,
+            :muscle => 8192,
             :cue => "Arm across, gentle hold",
             :holdLabel => "HOLD",
             :arrows => []
@@ -535,6 +564,7 @@ module ExercisePoseData {
             :props => 0,
             :view => 1,
             :highlight => 0,
+            :muscle => 4096,
             :cue => "Open arms, lift the chest",
             :holdLabel => "HOLD",
             :arrows => []
@@ -551,6 +581,7 @@ module ExercisePoseData {
             :props => 5,
             :chair => [-11.0, 10.0, 23.0, -11.0, 46.0],
             :highlight => 1,
+            :muscle => 4096,
             :handBend => 40.0,
             :floorHalf => 34.0,
             :cue => "Lean back over the chair",
@@ -567,6 +598,7 @@ module ExercisePoseData {
             :cam => [-4.0, 14.0, 1.1],
             :props => 1,
             :highlight => 144,
+            :muscle => 98304,
             :floorHalf => 44.0,
             :cue => "Soles together, knees open",
             :holdLabel => "REST",
@@ -583,6 +615,7 @@ module ExercisePoseData {
             :cam => [-4.0, 14.0, 1.1],
             :props => 1,
             :highlight => 1,
+            :muscle => 2048,
             :floorHalf => 44.0,
             :cue => "Knees to one side, breathe",
             :holdLabel => "HOLD",
@@ -600,6 +633,7 @@ module ExercisePoseData {
             :cam => [-4.0, 40.0, 0.95],
             :props => 0,
             :highlight => 5,
+            :muscle => 12288,
             :handBend => 0.0,
             :cue => "Top arm opens behind you",
             :arrows => []
@@ -633,6 +667,258 @@ module ExercisePoseData {
             :floorHalf => 52.0,
             :cue => "Lie still, soften the body",
             :holdLabel => "REST",
+            :arrows => []
+        });
+        d.put("leg_swings", {
+            :type => 2,
+            :poses => [
+                [0.0, 53.0, 0.0, 91.5, 90.0, -64.0, -42.0, -116.0, -104.0, -132.0, -140.0, -101.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 91.3, 90.0, -67.5, -46.8, -112.5, -100.5, -124.2, -145.2, -109.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 90.8, 90.0, -77.0, -60.0, -103.0, -91.0, -102.8, -149.8, -112.0, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 90.0, 90.0, -90.0, -78.0, -90.0, -78.0, -73.5, -133.5, -89.1, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 89.2, 90.0, -103.0, -91.0, -77.0, -60.0, -44.3, -91.3, -45.5, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 88.7, 90.0, -112.5, -100.5, -67.5, -46.8, -22.8, -43.8, 5.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 88.5, 90.0, -116.0, -104.0, -64.0, -42.0, -15.0, -23.0, 31.4, -90.0, -90.0, -23.6]
+            ],
+            :seq => [[0, 1, 90, 0, "SWING"], [1, 2, 90, 0, "SWING"], [2, 3, 90, 0, "SWING"], [3, 4, 90, 0, "SWING"], [4, 5, 90, 0, "SWING"], [5, 6, 90, 0, "SWING"], [6, 5, 90, 0, "SWING"], [5, 4, 90, 0, "SWING"], [4, 3, 90, 0, "SWING"], [3, 2, 90, 0, "SWING"], [2, 1, 90, 0, "SWING"], [1, 0, 90, 0, "SWING"]],
+            :loop => true,
+            :cam => [4.0, 50.0, 0.72],
+            :props => 1,
+            :highlight => 16,
+            :muscle => 544,
+            :handBend => 10.0,
+            :floorHalf => 30.0,
+            :cue => "Swing through, hold a wall",
+            :arrows => []
+        });
+        d.put("leg_swings_side", {
+            :type => 2,
+            :poses => [
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, -22.0, 10.1, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, -17.8, 14.1, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, -6.5, 25.4, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, 9.0, 23.5, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, 24.5, 8.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, 35.8, 4.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                [0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0, 40.0, 4.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+            ],
+            :seq => [[0, 1, 90, 0, "SWING"], [1, 2, 90, 0, "SWING"], [2, 3, 90, 0, "SWING"], [3, 4, 90, 0, "SWING"], [4, 5, 90, 0, "SWING"], [5, 6, 90, 0, "SWING"], [6, 5, 90, 0, "SWING"], [5, 4, 90, 0, "SWING"], [4, 3, 90, 0, "SWING"], [3, 2, 90, 0, "SWING"], [2, 1, 90, 0, "SWING"], [1, 0, 90, 0, "SWING"]],
+            :loop => true,
+            :cam => [-6.0, -3.0, 0.7],
+            :props => 1,
+            :view => 1,
+            :legs => true,
+            :highlight => 16,
+            :muscle => 32896,
+            :floorHalf => 30.0,
+            :cue => "Swing out and across",
+            :arrows => []
+        });
+        d.put("high_knees", {
+            :type => 2,
+            :poses => [
+                [0.0, 53.0, 0.0, 90.0, 90.0, -92.0, -80.0, -88.0, -76.0, -90.0, -90.0, -23.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 90.0, 90.0, -118.0, -60.0, -62.0, 20.0, 5.0, -88.0, -35.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 90.0, 90.0, -62.0, 20.0, -118.0, -60.0, -90.0, -90.0, -23.6, 5.0, -88.0, -35.6]
+            ],
+            :seq => [[0, 1, 500, 1, "KNEE UP"], [1, 0, 500, 1, "DOWN"], [0, 2, 500, 1, "KNEE UP"], [2, 0, 500, 1, "DOWN"]],
+            :loop => true,
+            :cam => [6.0, 52.0, 0.74],
+            :props => 1,
+            :highlight => 144,
+            :muscle => 1536,
+            :handBend => 10.0,
+            :floorHalf => 26.0,
+            :cue => "Brisk march, arms drive",
+            :arrows => []
+        });
+        d.put("butt_kicks", {
+            :type => 2,
+            :poses => [
+                [0.0, 51.0, 0.0, 85.0, 88.0, -60.0, 20.0, -118.0, -40.0, -73.0, -105.8, -23.6, -102.0, -238.0, -211.6],
+                [0.0, 54.0, 0.0, 85.0, 88.0, -72.0, 8.0, -106.8, -28.0, -62.0, -107.1, -58.0, -96.0, -200.0, -167.6],
+                [0.0, 60.0, 0.0, 86.0, 88.0, -90.0, -10.0, -90.0, -10.0, -97.0, -130.0, -89.6, -86.0, -142.0, -103.6],
+                [0.0, 53.6, 0.0, 85.0, 88.0, -106.8, -28.0, -72.0, 8.0, -99.0, -168.0, -137.6, -65.5, -107.2, -48.0],
+                [0.0, 51.0, 0.0, 85.0, 88.0, -118.0, -40.0, -60.0, 20.0, -102.0, -238.0, -211.6, -73.0, -105.8, -23.6],
+                [0.0, 54.0, 0.0, 85.0, 88.0, -106.8, -28.0, -72.0, 8.0, -96.0, -200.0, -167.6, -62.0, -107.1, -58.0],
+                [0.0, 60.0, 0.0, 86.0, 88.0, -90.0, -10.0, -90.0, -10.0, -86.0, -142.0, -103.6, -97.0, -130.0, -89.6],
+                [0.0, 53.6, 0.0, 85.0, 88.0, -72.0, 8.0, -106.8, -28.0, -65.5, -107.2, -48.0, -99.0, -168.0, -137.6]
+            ],
+            :seq => [[0, 1, 70, 0, "KICK"], [1, 2, 100, 2, "HOP"], [2, 3, 90, 0, "HOP"], [3, 4, 80, 2, "KICK"], [4, 5, 70, 0, "KICK"], [5, 6, 100, 2, "HOP"], [6, 7, 90, 0, "HOP"], [7, 0, 80, 2, "KICK"]],
+            :loop => true,
+            :cam => [-2.0, 56.0, 0.74],
+            :props => 1,
+            :highlight => 288,
+            :muscle => 96,
+            :handBend => 20.0,
+            :floorHalf => 26.0,
+            :cue => "Light hops, heels up fast",
+            :arrows => []
+        });
+        d.put("reverse_lunge", {
+            :type => 2,
+            :poses => [
+                [0.0, 53.0, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -90.0, -90.0, -23.6, -78.5, -78.5, -23.6],
+                [-0.75, 51.88, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -68.8, -128.8, -38.2, -77.3, -77.4, -23.6],
+                [-1.5, 50.75, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -72.1, -145.2, -52.8, -65.7, -87.1, -23.6],
+                [-2.25, 49.62, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -83.2, -150.9, -67.4, -59.9, -90.7, -23.6],
+                [-3.0, 48.5, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -99.3, -146.3, -82.0, -55.2, -93.0, -23.6],
+                [-3.67, 42.83, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -91.1, -162.2, -84.7, -38.5, -104.2, -23.6],
+                [-4.33, 37.17, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -87.1, -175.9, -87.3, -25.2, -110.2, -23.6],
+                [-5.0, 31.5, 0.0, 90.0, 90.0, -95.0, -60.0, -85.0, -50.0, -86.2, -189.5, -90.0, -12.5, -113.1, -23.6]
+            ],
+            :seq => [[0, 1, 220, 0, "STEP BACK"], [1, 2, 220, 0, "STEP BACK"], [2, 3, 220, 0, "STEP BACK"], [3, 4, 220, 0, "STEP BACK"], [4, 5, 330, 0, "LOWER"], [5, 6, 330, 0, "LOWER"], [6, 7, 330, 0, "LOWER"], [7, 6, 330, 0, "PUSH UP"], [6, 5, 330, 0, "PUSH UP"], [5, 4, 330, 0, "PUSH UP"], [4, 3, 220, 0, "STEP IN"], [3, 2, 220, 0, "STEP IN"], [2, 1, 220, 0, "STEP IN"], [1, 0, 220, 0, "STEP IN"]],
+            :loop => true,
+            :cam => [-8.0, 44.0, 0.72],
+            :props => 1,
+            :highlight => 128,
+            :muscle => 272,
+            :handBend => 20.0,
+            :floorHalf => 36.0,
+            :cue => "Front knee over the ankle",
+            :arrows => []
+        });
+        d.put("ankle_bounce", {
+            :type => 2,
+            :poses => [
+                [1.69, 55.54, 0.0, 90.0, 90.0, -92.0, -60.0, -88.0, -56.0, -88.0, -92.0, -41.6, -88.0, -92.0, -41.6],
+                [3.81, 60.34, 0.0, 90.0, 90.0, -92.0, -60.0, -88.0, -56.0, -88.0, -92.0, -57.6, -88.0, -92.0, -57.6]
+            ],
+            :seq => [[0, 1, 260, 2, "BOUNCE"], [1, 0, 260, 3, "LAND"]],
+            :loop => true,
+            :cam => [4.0, 54.0, 0.72],
+            :props => 1,
+            :highlight => 288,
+            :muscle => 3,
+            :handBend => 30.0,
+            :floorHalf => 26.0,
+            :cue => "Small, quick and light",
+            :arrows => [[0, -9.0, 8.0, -9.0, 18.0, 0], [0, -9.0, 18.0, -9.0, 8.0, 1]]
+        });
+        d.put("glute_bridge", {
+            :type => 2,
+            :poses => [
+                [0.0, 5.6, 0.0, 180.0, 178.0, -4.0, -2.0, -4.0, -2.0, 56.8, -69.7, -23.6, 56.3, -68.9, -23.6],
+                [-5.28, 22.6, 0.0, 214.5, 181.0, -2.7, -3.4, -2.7, -3.4, 12.1, -83.2, -23.6, 11.9, -82.0, -23.6]
+            ],
+            :seq => [[0, 1, 1500, 1, "LIFT"], [1, 1, 1000, 0, "SQUEEZE"], [1, 0, 1800, 1, "LOWER"]],
+            :loop => true,
+            :cam => [-4.0, 16.0, 1.05],
+            :props => 1,
+            :highlight => 144,
+            :muscle => 416,
+            :handBend => 0.0,
+            :floorHalf => 44.0,
+            :cue => "Squeeze glutes, ribs down",
+            :arrows => [[0, -2.0, 30.0, -2.0, 40.0, 0], [0, -2.0, 40.0, -2.0, 30.0, 2]]
+        });
+        d.put("bird_dog", {
+            :type => 2,
+            :poses => [
+                [0.0, 27.9, 0.0, 9.8, -10.0, -90.0, -90.0, -91.8, -91.9, -90.0, 180.0, 192.0, -90.0, -180.0, -168.0],
+                [0.0, 27.9, 0.0, 9.8, -4.0, 4.0, 4.0, -91.8, -91.9, -90.0, 180.0, 192.0, -176.0, -180.0, -123.6]
+            ],
+            :seq => [[0, 1, 1500, 1, "REACH"], [1, 1, 1500, 0, "HOLD"], [1, 0, 1500, 1, "RETURN"]],
+            :loop => true,
+            :cam => [2.0, 24.0, 0.86],
+            :props => 1,
+            :highlight => 129,
+            :muscle => 2304,
+            :handBend => 90.0,
+            :floorHalf => 46.0,
+            :cue => "Back level, reach long",
+            :arrows => []
+        });
+        d.put("slow_calf_raise", {
+            :type => 2,
+            :poses => [
+                [0.0, 53.0, 0.0, 90.0, 90.0, -92.0, -86.0, -90.0, -84.0, -90.0, -90.0, -23.6, -90.0, -90.0, -23.6],
+                [3.23, 57.05, 0.0, 90.0, 90.0, -92.0, -86.0, -90.0, -84.0, -90.0, -90.0, -53.6, -90.0, -90.0, -53.6]
+            ],
+            :seq => [[0, 1, 1000, 1, "RISE"], [1, 1, 500, 0, "PAUSE"], [1, 0, 3000, 0, "LOWER SLOWLY"]],
+            :loop => true,
+            :cam => [3.0, 52.0, 0.74],
+            :props => 1,
+            :highlight => 288,
+            :muscle => 3,
+            :handBend => 10.0,
+            :floorHalf => 26.0,
+            :cue => "Up in 1, down in 3",
+            :arrows => [[0, -9.0, 6.0, -9.0, 20.0, 0], [0, -9.0, 20.0, -9.0, 6.0, 2]]
+        });
+        d.put("single_leg_balance", {
+            :type => 1,
+            :poses => [
+                [0.0, 53.0, 0.0, 90.0, 90.0, -84.0, -70.0, -98.0, -84.0, -90.0, -90.0, -23.6, -90.0, -90.0, -23.6],
+                [0.0, 53.0, 0.0, 90.0, 90.0, -72.0, -58.0, -108.0, -96.0, -48.0, -104.0, -33.6, -90.0, -90.0, -23.6]
+            ],
+            :seq => [[0, 1, 1500, 1, "LIFT"]],
+            :loop => false,
+            :cam => [4.0, 52.0, 0.74],
+            :props => 1,
+            :highlight => 768,
+            :muscle => 258,
+            :handBend => 10.0,
+            :floorHalf => 26.0,
+            :cue => "Soft knee, eyes ahead",
+            :holdLabel => "BALANCE",
+            :arrows => []
+        });
+        d.put("wall_sit", {
+            :type => 1,
+            :poses => [
+                [0.0, 38.99, 0.0, 90.0, 90.0, -92.0, -86.0, -88.0, -84.0, -26.4, -83.7, -23.6, -26.6, -82.5, -23.6],
+                [0.0, 28.0, 0.0, 90.0, 90.0, -68.1, -48.1, -74.0, -45.1, 0.0, -90.0, -23.6, 0.0, -88.8, -23.6]
+            ],
+            :seq => [[0, 1, 2200, 1, "SLIDE DOWN"]],
+            :loop => false,
+            :cam => [10.0, 37.0, 0.8],
+            :props => 3,
+            :wallX => -6.5,
+            :wallY => [0.0, 82.0],
+            :highlight => 144,
+            :muscle => 24,
+            :handBend => 10.0,
+            :floorHalf => 40.0,
+            :cue => "Knees over ankles, breathe",
+            :holdLabel => "HOLD",
+            :arrows => []
+        });
+        d.put("seated_heel_toe", {
+            :type => 2,
+            :poses => [
+                [0.0, 28.0, 0.0, 90.0, 90.0, -74.1, -39.3, -78.7, -37.8, 1.4, -94.0, -1.6, 1.1, -96.4, -1.6],
+                [0.0, 28.0, 0.0, 90.0, 90.0, -82.4, -24.4, -86.2, -24.0, 7.9, -83.0, -49.6, 8.1, -85.4, -49.6]
+            ],
+            :seq => [[0, 1, 1000, 1, "HEELS UP"], [1, 0, 1000, 1, "TOES UP"]],
+            :loop => true,
+            :cam => [6.0, 42.0, 0.95],
+            :props => 5,
+            :chair => [-11.0, 10.0, 23.0, -11.0, 54.0],
+            :highlight => 96,
+            :muscle => 5,
+            :handBend => -20.0,
+            :floorHalf => 34.0,
+            :cue => "Rock heels, then toes",
+            :arrows => []
+        });
+        d.put("seated_knee_hug", {
+            :type => 1,
+            :poses => [
+                [0.0, 28.0, 0.0, 90.0, 90.0, -71.3, -43.6, -76.3, -41.6, 0.0, -90.0, -23.6, 0.0, -90.0, -23.6],
+                [0.0, 28.0, 0.0, 94.0, 92.0, -77.5, 13.2, -81.0, 13.9, 56.0, -82.0, -35.6, 0.0, -90.0, -23.6]
+            ],
+            :seq => [[0, 1, 2000, 1, "DRAW IN"]],
+            :loop => false,
+            :cam => [6.0, 42.0, 0.95],
+            :props => 5,
+            :chair => [-11.0, 10.0, 23.0, -11.0, 54.0],
+            :highlight => 16,
+            :muscle => 128,
+            :handBend => 30.0,
+            :floorHalf => 34.0,
+            :cue => "Sit tall, hug the knee",
+            :holdLabel => "HOLD",
             :arrows => []
         });
         return d;

@@ -2,8 +2,9 @@ import Toybox.Lang;
 
 //! Exercise definitions. Each entry:
 //! [name, type, tag, cue, breathingPattern [in, hold, out, pause] or null]
-//! Names <= 22 chars and cues <= 26 chars so they fit the round HUD without
-//! truncation (enforced by testContentFitsHud).
+//! Names <= 18 chars and cues <= 26 chars so they fit the round HUD without
+//! truncation (testContentFitsHud; testExerciseNamesFitHudWidth measures the
+//! names with the real fonts).
 module ExerciseLibrary {
 
     const F_NAME = 0;
@@ -39,8 +40,8 @@ module ExerciseLibrary {
             "b478" => ["4-7-8 Breathing", B, Models.TAG_BREATH, "Slow exhale through mouth", [4, 7, 8, 0]],
             "equal" => ["Equal Breathing", B, Models.TAG_BREATH, "Same length in and out", [4, 0, 4, 0]],
             "extexh" => ["Extended Exhale", B, Models.TAG_BREATH, "Let the exhale be longer", [4, 0, 6, 0]],
-            "resonance" => ["Resonance Breathing", B, Models.TAG_BREATH, "Slow, smooth rhythm", [5, 0, 5, 0]],
-            "diaphragm" => ["Diaphragm Breathing", B, Models.TAG_BREATH, "Hand on belly, breathe low", [4, 0, 6, 0]],
+            "resonance" => ["Resonance Breath", B, Models.TAG_BREATH, "Slow, smooth rhythm", [5, 0, 5, 0]],
+            "diaphragm" => ["Belly Breathing", B, Models.TAG_BREATH, "Hand on belly, breathe low", [4, 0, 6, 0]],
             "slowbreath" => ["Slow Breathing", B, Models.TAG_BREATH, "Breathe gently and slowly", [4, 1, 6, 1]],
             // MIND
             "mindful" => ["Mindful Breathing", R, Models.TAG_MIND, "Rest on the breath", null],
@@ -48,10 +49,10 @@ module ExerciseLibrary {
             "present" => ["Present Moment", R, Models.TAG_MIND, "Sounds, then the body", null],
             "unwind" => ["Mental Unwind", R, Models.TAG_MIND, "Let thoughts pass by", null],
             "tension" => ["Tension Awareness", R, Models.TAG_MIND, "Notice tension, soften", null],
-            "gratitude" => ["Gratitude Reflection", R, Models.TAG_MIND, "Recall three good things", null],
+            "gratitude" => ["Gratitude Pause", R, Models.TAG_MIND, "Recall three good things", null],
             "quiet" => ["Quiet Sitting", R, Models.TAG_MIND, "Sit comfortably and rest", null],
             // CIRCULATE
-            "supine_elev" => ["Supine Leg Elevation", H, Models.TAG_ELEV, "Legs on pillows, relax", null],
+            "supine_elev" => ["Legs Elevated", H, Models.TAG_ELEV, "Legs on pillows, relax", null],
             "toe_curls" => ["Toe Curls", P, Models.TAG_ANKLE, "Curl, then spread the toes", null],
             "legs_wall" => ["Legs Up the Wall", H, Models.TAG_ELEV, "Hips near wall, legs up", null],
             "legs_chair" => ["Legs on Chair", H, Models.TAG_ELEV, "Calves resting on a chair", null],
@@ -77,15 +78,31 @@ module ExerciseLibrary {
             "hip_9090" => ["90/90 Hip Rotation", P, Models.TAG_STRETCH, "Knees side to side, slow", null],
             "worlds_greatest" => ["World's Greatest", A, Models.TAG_STRETCH, "Lunge, hand down, reach up", null],
             "hip_circles" => ["Hip Circles", P, Models.TAG_MOVE, "Slow circles, knees soft", null],
-            "knee_raise" => ["Standing Knee Raises", P, Models.TAG_MOVE, "Lift knee, stand tall", null],
-            "cross_body" => ["Cross-Body Stretch", A, Models.TAG_STRETCH, "Arm across, gentle hold", null],
+            "knee_raise" => ["Knee Raises", P, Models.TAG_MOVE, "Lift knee, stand tall", null],
+            "cross_body" => ["Cross-Arm Stretch", A, Models.TAG_STRETCH, "Arm across, gentle hold", null],
             "chest_opener" => ["Chest Opener", H, Models.TAG_STRETCH, "Open arms, lift the chest", null],
             "thoracic_ext" => ["Thoracic Extension", P, Models.TAG_STRETCH, "Lean back over the chair", null],
-            "open_book" => ["Open Book Rotation", A, Models.TAG_STRETCH, "Top arm opens behind you", null],
+            "open_book" => ["Open Book Twist", A, Models.TAG_STRETCH, "Top arm opens behind you", null],
             "reclined_butterfly" => ["Reclined Butterfly", H, Models.TAG_REST, "Soles together, knees open", null],
             "supine_twist" => ["Supine Twist", A, Models.TAG_STRETCH, "Knees to one side, breathe", null],
             "supported_rest" => ["Supported Rest", H, Models.TAG_REST, "Pillow under calves, rest", null],
             "shoulder_rolls" => ["Shoulder Rolls", P, Models.TAG_STRETCH, "Roll shoulders back slowly", null],
+            // WARM UP (dynamic, before a run)
+            "leg_swings" => ["Leg Swings", A, Models.TAG_MOVE, "Swing through, hold a wall", null],
+            "leg_swings_side" => ["Side Leg Swings", A, Models.TAG_MOVE, "Swing out and across", null],
+            "high_knees" => ["High-Knee March", P, Models.TAG_MOVE, "Brisk march, arms drive", null],
+            "butt_kicks" => ["Butt Kicks", P, Models.TAG_MOVE, "Light hops, heels up fast", null],
+            "reverse_lunge" => ["Reverse Lunge", A, Models.TAG_MOVE, "Front knee over the ankle", null],
+            "ankle_bounce" => ["Ankle Bounces", P, Models.TAG_MOVE, "Small, quick and light", null],
+            // PREHAB / STRENGTH
+            "glute_bridge" => ["Glute Bridge", P, Models.TAG_MOVE, "Squeeze glutes, ribs down", null],
+            "bird_dog" => ["Bird Dog", A, Models.TAG_MOVE, "Back level, reach long", null],
+            "slow_calf_raise" => ["Slow Calf Raises", P, Models.TAG_MOVE, "Up in 1, down in 3", null],
+            "single_leg_balance" => ["Single-Leg Balance", A, Models.TAG_MOVE, "Soft knee, eyes ahead", null],
+            "wall_sit" => ["Wall Sit", H, Models.TAG_MOVE, "Knees over ankles, breathe", null],
+            // TRAVEL (in a seat)
+            "seated_heel_toe" => ["Seated Heel-Toe", P, Models.TAG_ANKLE, "Rock heels, then toes", null],
+            "seated_knee_hug" => ["Seated Knee Hug", A, Models.TAG_STRETCH, "Sit tall, hug the knee", null],
             // REST / TRANSITION
             "relax" => ["Relaxation", R, Models.TAG_REST, "Lie still, soften the body", null],
             "transition" => ["Slow Transition", T, Models.TAG_TRANS, "Exit the position slowly", null]

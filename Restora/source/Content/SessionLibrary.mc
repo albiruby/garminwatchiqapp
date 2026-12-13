@@ -13,6 +13,9 @@ module SessionLibrary {
     const SAFETY_GENERAL = "Stop if you feel pain, dizziness or shortness of breath.";
     const SAFETY_ELEVATION = "Skip with heart, kidney or eye (glaucoma) issues. Not a treatment.";
     const SAFETY_BREATH = "Breathe comfortably. Stop if light-headed.";
+    const SAFETY_WARMUP = "Start easy, hold a wall if needed. Stop if anything hurts.";
+    const SAFETY_STRENGTH = "Slow and controlled. Skip any move that hurts a joint.";
+    const SAFETY_TRAVEL = "Move often on long trips. Ask a doctor about clot risk.";
 
     var _all = null;
 
@@ -49,7 +52,10 @@ module SessionLibrary {
             ["leg_reset_5", "leg_relief_10", "desk_break_5", "circulation_8"],
             ["lower_body_8", "spine_6", "neck_shoulder_5", "joint_mobility_6", "full_mobility_10", "upper_body_6"],
             ["wind_down_5", "bedtime_breath_6", "sleep_relax_10", "night_mobility_8", "legs_rest_10", "deep_rest_10", "evening_restore_20"],
-            ["cooldown_5", "lower_reset_10", "easy_day_12", "post_run_15", "full_recovery_15", "long_run_20"]
+            ["cooldown_5", "lower_reset_10", "easy_day_12", "post_run_15", "full_recovery_15", "long_run_20"],
+            ["warmup_5", "warmup_mobile_6", "prerun_8"],
+            ["prehab_feet_7", "prehab_hips_8", "prehab_runner_12"],
+            ["travel_seat_5", "travel_after_8", "travel_long_10"]
         ];
         return (cat >= 0 && cat < order.size()) ? order[cat] : [];
     }
@@ -71,6 +77,9 @@ module SessionLibrary {
         var MO = Models.CAT_MOBILITY;
         var SL = Models.CAT_SLEEP;
         var RE = Models.CAT_RECOVER;
+        var WU = Models.CAT_WARMUP;
+        var PR = Models.CAT_PREHAB;
+        var TR = Models.CAT_TRAVEL;
         return {
             "box_5" => ["Box Breathing", BR, [["box", 300]], "4-4-4-4 structured breathing", SAFETY_BREATH],
             "b478_4" => ["4-7-8", BR, [["b478", 240]], "Relaxing 4-7-8 rhythm", SAFETY_BREATH],
@@ -137,7 +146,32 @@ module SessionLibrary {
                 ["hamstring", 120], ["hip_flexor", 120], ["legs_chair", 180], ["relax", 120]],
                 "Cooldown, stretching, elevation", SAFETY_ELEVATION],
             "cooldown_5" => ["Workout Cooldown", RE, [["walk_cool", 120], ["calf_stretch", 120], ["relax", 60]],
-                "Short gradual cooldown", SAFETY_GENERAL]
+                "Short gradual cooldown", SAFETY_GENERAL],
+
+            "warmup_5" => ["Quick Warm Up", WU, [["walk_cool", 60], ["leg_swings", 60], ["high_knees", 60],
+                ["butt_kicks", 60], ["ankle_bounce", 60]], "Raise the pulse before an easy run", SAFETY_WARMUP],
+            "warmup_mobile_6" => ["Mobile Warm Up", WU, [["hip_circles", 60], ["worlds_greatest", 60], ["leg_swings", 60],
+                ["leg_swings_side", 60], ["ankle_mob", 60], ["knee_raise", 60]], "Open hips and ankles first", SAFETY_WARMUP],
+            "prerun_8" => ["Pre-Run Warm Up", WU, [["walk_cool", 60], ["hip_circles", 60], ["leg_swings", 60], ["leg_swings_side", 60],
+                ["reverse_lunge", 90], ["high_knees", 60], ["butt_kicks", 60], ["ankle_bounce", 30]],
+                "Dynamic routine before a run", SAFETY_WARMUP],
+
+            "prehab_feet_7" => ["Foot & Ankle Strength", PR, [["slow_calf_raise", 120], ["single_leg_balance", 120],
+                ["toe_curls", 60], ["ankle_circles", 60], ["ankle_mob", 60]], "Calves, ankles and balance", SAFETY_STRENGTH],
+            "prehab_hips_8" => ["Hip & Glute Strength", PR, [["glute_bridge", 120], ["bird_dog", 120],
+                ["single_leg_balance", 120], ["wall_sit", 60], ["glute_bridge", 60]], "Bridges, bird dog, balance",
+                SAFETY_STRENGTH],
+            "prehab_runner_12" => ["Runner Prehab", PR, [["walk_cool", 60], ["glute_bridge", 120], ["bird_dog", 120],
+                ["reverse_lunge", 120], ["wall_sit", 60], ["slow_calf_raise", 120], ["single_leg_balance", 120]],
+                "Light strength, 2-3 times a week", SAFETY_STRENGTH],
+
+            "travel_seat_5" => ["In-Seat Reset", TR, [["seated_heel_toe", 60], ["ankle_circles", 60], ["seated_march", 60],
+                ["shoulder_rolls", 60], ["neck_side", 60]], "Feet, legs and neck in your seat", SAFETY_TRAVEL],
+            "travel_after_8" => ["After the Trip", TR, [["walk_cool", 120], ["calf_stretch", 120], ["hip_flexor", 120],
+                ["chest_opener", 60], ["thoracic_ext", 60]], "Loosen up after long sitting", SAFETY_GENERAL],
+            "travel_long_10" => ["Long Trip Routine", TR, [["seated_heel_toe", 90], ["seated_march", 90],
+                ["seated_knee_hug", 120], ["ankle_circles", 60], ["shoulder_rolls", 60], ["neck_side", 60],
+                ["cross_body", 60], ["slowbreath", 60]], "Every hour or two in your seat", SAFETY_TRAVEL]
         };
     }
 }

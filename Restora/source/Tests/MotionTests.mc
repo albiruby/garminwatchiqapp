@@ -144,7 +144,8 @@ function testReducedMotionSnapsToKeyPoses(logger as Logger) as Boolean {
 
 (:test)
 function testAnimationDataIsWellFormed(logger as Logger) as Boolean {
-    var ids = ["calf_stretch", "cat_cow", "ankle_pumps"];
+    var ids = ["calf_stretch", "cat_cow", "ankle_pumps", "leg_swings", "leg_swings_side", "reverse_lunge", "glute_bridge", "bird_dog",
+        "wall_sit", "seated_heel_toe", "seated_knee_hug"];
     for (var i = 0; i < ids.size(); i++) {
         var def = ExercisePoseData.forExercise(ids[i]);
         Test.assertMessage(def != null, "missing animation " + ids[i]);

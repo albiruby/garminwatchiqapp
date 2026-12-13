@@ -2,9 +2,9 @@
 
 ## 1.0.0 — first release
 
-- Six modules (Breathe, Mind, Circulate, Mobility, Sleep, Recover) with 33 guided sessions and 51 exercises, including a custom breathing pattern.
+- Nine modules (Breathe, Mind, Circulate, Mobility, Sleep, Recover, Warm Up, Prehab, Travel) with 42 guided sessions and 64 exercises, including a custom breathing pattern.
 - Session engine driven by real time: countdown, optional rest between exercises, pause/resume, skip (DOWN), previous/restart (UP), manual or automatic advance, early end with confirmation.
-- Animated anatomical exercise figures for all 36 movement exercises (side view, close-ups, and a 3/4 front view for neck, shoulder and chest work); breathing pacer for breathing exercises; Anatomy X-Ray style with the target muscle in red (classic grey figure in Settings); reduced-motion and low-detail options.
+- Animated anatomical exercise figures for all 49 movement exercises (side view, close-ups, a 3/4 front view for neck, shoulder and chest work, and a full-body front view for side leg swings); breathing pacer for breathing exercises; a natural, shaded figure with each exercise's target muscles drawn in red (Anatomy X-Ray style in Settings); reduced-motion and low-detail options.
 - Haptic cues for new exercise, side change and completion; breathing cues limited to about one per breath cycle.
 - Optional heart rate and HRV (RMSSD from Garmin beat intervals), off by default.
 - Session summary, weekly dashboard, and history with a detail page per session.

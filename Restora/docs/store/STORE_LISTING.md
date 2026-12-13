@@ -15,7 +15,7 @@ Guided breathing, mobility and recovery sessions on your wrist. Offline.
 
 RESTORA is a guided recovery companion for your Forerunner 165. Choose a short session, follow the timer and the animated figure, and let the watch guide you with gentle vibrations. Everything runs offline on the watch.
 
-**Six modules, 33 guided sessions**
+**Nine modules, 42 guided sessions**
 
 - **Breathe** — Box breathing, 4-7-8, extended exhale, resonance breathing and your own custom pattern, with a visual pacer.
 - **Mind** — Mindful breathing, body scan, focus reset, mental unwind and gratitude reflection.
@@ -23,12 +23,15 @@ RESTORA is a guided recovery companion for your Forerunner 165. Choose a short s
 - **Mobility** — Calf, hip, spine, shoulder and chest mobility, from the 90/90 hip rotation to the world's greatest stretch, with step-by-step figures.
 - **Sleep** — Bedtime breathing, gentle night mobility, reclined butterfly, supine twist and supported rest before bed.
 - **Recover** — Cooldowns and stretching after runs and workouts, from 5 to 20 minutes.
+- **Warm Up** — Dynamic warm-ups before a run: leg swings, high-knee march, butt kicks, reverse lunges and ankle bounces.
+- **Prehab** — Light strength for runners: glute bridge, bird dog, slow calf raises, single-leg balance and wall sit.
+- **Travel** — Seated moves for flights, drives and trains, and a stretch for when you arrive.
 
 **Built for the watch**
 
-- Anatomy X-Ray exercise figures: a dark scan-style body with the working muscle in red, for all 36 movements. The timer never depends on the animation.
+- Natural exercise figures with the working muscles in red, for all 49 movements (Anatomy X-Ray style in Settings). The timer never depends on the animation.
 - Haptic cues for each new exercise, side change and the end of a session.
-- Button-first control: START to pause, DOWN to skip, UP to go back.
+- Button-first control: START to pause, DOWN to skip, UP to go back. Stray touches can't pause, skip or end a session.
 - Optional rest between exercises (10, 15 or 30 s).
 - Optional heart rate and HRV: compare your heart rate and HRV (RMSSD) at the start and end of a session, using your watch's own sensor.
 - History: your week at a glance, plus a detail page for each of your last 20 sessions.

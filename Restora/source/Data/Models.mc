@@ -12,7 +12,10 @@ module Models {
     const CAT_MOBILITY = 3;
     const CAT_SLEEP = 4;
     const CAT_RECOVER = 5;
-    const CAT_COUNT = 6;
+    const CAT_WARMUP = 6;
+    const CAT_PREHAB = 7;
+    const CAT_TRAVEL = 8;
+    const CAT_COUNT = 9;     // ids are stored in history records: append, never renumber
 
     // ---- Exercise instruction types (Session Engine) ----------------------
     const TYPE_BREATHING = 0;   // inhale / hold / exhale / pause phases
@@ -61,7 +64,7 @@ module Models {
     const SECONDS_PER_DAY = 86400;
 
     function categoryName(cat as Number) as String {
-        var names = ["Breathe", "Mind", "Circulate", "Mobility", "Sleep", "Recover"];
+        var names = ["Breathe", "Mind", "Circulate", "Mobility", "Sleep", "Recover", "Warm Up", "Prehab", "Travel"];
         if (cat >= 0 && cat < names.size()) {
             return names[cat];
         }
@@ -69,7 +72,8 @@ module Models {
     }
 
     function categorySubtitle(cat as Number) as String {
-        var names = ["Calm your breath", "Meditate & focus", "Legs & circulation", "Stretch & move", "Wind down", "Post-activity"];
+        var names = ["Calm your breath", "Meditate & focus", "Legs & circulation", "Stretch & move", "Wind down", "Post-activity",
+            "Before a run", "Strength for runners", "Long trips & sitting"];
         if (cat >= 0 && cat < names.size()) {
             return names[cat];
         }

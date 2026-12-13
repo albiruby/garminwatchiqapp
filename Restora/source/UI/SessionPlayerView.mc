@@ -23,6 +23,7 @@ class SessionPlayerView extends WatchUi.View {
     hidden var _hrBefore = null;
     hidden var _finished as Boolean = false;
     hidden var _sensors as SessionSensors;
+    hidden var _endPrompt as Boolean = false;   // EndSessionView is on top of the player
 
     function initialize(id, def) {
         View.initialize();
@@ -43,6 +44,7 @@ class SessionPlayerView extends WatchUi.View {
 
     function onShow() as Void {
         _visible = true;
+        _endPrompt = false;
         schedule(System.getTimer());
     }
 
@@ -65,6 +67,15 @@ class SessionPlayerView extends WatchUi.View {
         return _engine;
     }
 
+    //! Open the End prompt (BACK or a swipe right).
+    function showEndPrompt() as Void {
+        if (_finished || _endPrompt) {
+            return;
+        }
+        _endPrompt = true;
+        WatchUi.pushView(new EndSessionView(), new EndSessionDelegate(self), WatchUi.SLIDE_UP);
+    }
+
     function onTick() as Void {
         if (_engine.state == SessionEngine.RUNNING) {
             _sensors.sampleHr();
@@ -77,6 +88,14 @@ class SessionPlayerView extends WatchUi.View {
         var now = System.getTimer();
         _motion.onEvents(_engine, evt, now);
         if (_engine.isFinished()) {
+            if (_endPrompt) {
+                // The session ended under the End prompt: close the prompt first,
+                // so the summary replaces the player and Done can't return to it.
+                // The next tick (the clock keeps running) shows the summary.
+                _endPrompt = false;
+                WatchUi.popView(WatchUi.SLIDE_DOWN);
+                return;
+            }
             finish();
         } else {
             schedule(now);
@@ -268,6 +287,9 @@ class SessionPlayerView extends WatchUi.View {
 //! START: pause/resume (or next in manual mode). DOWN: skip exercise.
 //! UP: previous / restart exercise.
 //! BACK: confirm ending the session.
+//! Buttons only during a session: a tap or a swipe up/down (sleeve, rain,
+//! a stretch against the wrist) must not pause, skip or go back. A swipe
+//! right only opens the End prompt, which still needs START to end.
 class SessionPlayerDelegate extends WatchUi.BehaviorDelegate {
 
     hidden var _view as SessionPlayerView;
@@ -296,7 +318,22 @@ class SessionPlayerDelegate extends WatchUi.BehaviorDelegate {
     }
 
     function onBack() as Boolean {
-        WatchUi.pushView(new EndSessionView(), new EndSessionDelegate(_view), WatchUi.SLIDE_UP);
+        _view.showEndPrompt();
+        return true;
+    }
+
+    function onTap(evt as WatchUi.ClickEvent) as Boolean {
+        return true;   // consumed: no pause/resume from a touch
+    }
+
+    function onSwipe(evt as WatchUi.SwipeEvent) as Boolean {
+        if (evt.getDirection() == WatchUi.SWIPE_RIGHT) {
+            _view.showEndPrompt();
+        }
+        return true;   // up/down/left swipes are ignored
+    }
+
+    function onHold(evt as WatchUi.ClickEvent) as Boolean {
         return true;
     }
 }
@@ -337,9 +374,10 @@ class EndSessionView extends WatchUi.View {
     }
 }
 
-//! START = end the session; BACK = return to it. The engine is cancelled here;
-//! the player's next timer tick (after this view has closed) saves the record
-//! and shows the summary.
+//! START = end the session; BACK (or a swipe right) = return to it. A tap on
+//! the End pill does nothing, so the session only ends from the START button.
+//! The engine is cancelled here; the player's next timer tick (after this
+//! view has closed) saves the record and shows the summary.
 class EndSessionDelegate extends WatchUi.BehaviorDelegate {
 
     hidden var _view as SessionPlayerView;
@@ -357,6 +395,21 @@ class EndSessionDelegate extends WatchUi.BehaviorDelegate {
 
     function onBack() as Boolean {
         WatchUi.popView(WatchUi.SLIDE_DOWN);
+        return true;
+    }
+
+    function onTap(evt as WatchUi.ClickEvent) as Boolean {
+        return true;
+    }
+
+    function onSwipe(evt as WatchUi.SwipeEvent) as Boolean {
+        if (evt.getDirection() == WatchUi.SWIPE_RIGHT) {
+            WatchUi.popView(WatchUi.SLIDE_DOWN);
+        }
+        return true;
+    }
+
+    function onHold(evt as WatchUi.ClickEvent) as Boolean {
         return true;
     }
 }

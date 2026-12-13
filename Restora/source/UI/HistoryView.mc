@@ -82,7 +82,7 @@ class HistoryView extends WatchUi.View {
         Theme.text(dc, x, Theme.px(dc, y + 46), Theme.label(), Theme.GREY, label, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
-    //! Thin stacked bar of module share (6 green shades, 2 px gaps).
+    //! Thin stacked bar of module share (one green shade per module, 2 px gaps).
     hidden function shareBar(dc as Graphics.Dc, y as Number) as Void {
         var share = _m.get("moduleShare").value;
         var half = Theme.safeHalf(dc, y + 4, Theme.SAFE_PAGE) - Theme.px(dc, 50);
@@ -91,11 +91,11 @@ class HistoryView extends WatchUi.View {
         var hgt = Theme.px(dc, 4);
         dc.setColor(Theme.TRACK, Graphics.COLOR_TRANSPARENT);
         dc.fillRectangle(x, y, width, hgt);
-        var colors = [Theme.GREEN, 0x3FA866, 0x7FDCA0, Theme.GREEN_DIM, 0xA9E7BE, 0x255A3A];
+        var colors = [Theme.GREEN, 0x3FA866, 0x7FDCA0, Theme.GREEN_DIM, 0xA9E7BE, 0x255A3A, 0x62D58C, 0x1E7C46, 0xCDEFD9];
         for (var i = 0; i < share.size(); i++) {
             if (share[i] != null && share[i] > 0) {
                 var segW = width * share[i] / 100;
-                dc.setColor(colors[i], Graphics.COLOR_TRANSPARENT);
+                dc.setColor(colors[i % colors.size()], Graphics.COLOR_TRANSPARENT);
                 dc.fillRectangle(x, y, (segW > 2) ? segW - 2 : segW, hgt);
                 x += segW;
             }

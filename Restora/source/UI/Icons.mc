@@ -3,7 +3,7 @@ import Toybox.Lang;
 import Toybox.Math;
 
 //! Minimal line icons drawn with primitives (no bitmaps). Each fits a box of
-//! size s centred on (x, y). Module ids 0..5 match Models.CAT_*.
+//! size s centred on (x, y). Module ids 0..8 match Models.CAT_*.
 module Icons {
 
     const PLAY = 10;
@@ -67,6 +67,23 @@ module Icons {
             dc.drawArc(n(x + c), n(y + c), n(r), Graphics.ARC_COUNTER_CLOCKWISE, t, 270 - t);
             dc.drawArc(n(x - c), n(y - c), n(r), Graphics.ARC_COUNTER_CLOCKWISE, t + 180, (450 - t) % 360);
             line(dc, x - a, y + a, x + a, y - a);
+        } else if (id == Models.CAT_WARMUP) {
+            // Flame: outer tongue plus a small inner flame.
+            rel(dc, x, y, h, 0, [[0.0, -1.0], [0.28, -0.55], [0.58, -0.1], [0.62, 0.32], [0.42, 0.74], [0.0, 0.95],
+                [-0.42, 0.74], [-0.62, 0.32], [-0.5, -0.04], [-0.3, 0.14], [-0.24, -0.32], [0.0, -1.0]]);
+            rel(dc, x, y, h, 0, [[0.0, 0.08], [0.2, 0.44], [0.16, 0.7], [0.0, 0.8], [-0.16, 0.7], [-0.2, 0.44], [0.0, 0.08]]);
+        } else if (id == Models.CAT_PREHAB) {
+            // Dumbbell: bar, two inner plates, two outer plates.
+            line(dc, x - h * 0.55, y, x + h * 0.55, y);
+            dc.fillRoundedRectangle(n(x - h * 0.78), n(y - h * 0.55), n(h * 0.24), n(h * 1.1), 2);
+            dc.fillRoundedRectangle(n(x + h * 0.54), n(y - h * 0.55), n(h * 0.24), n(h * 1.1), 2);
+            dc.fillRoundedRectangle(n(x - h * 0.98), n(y - h * 0.32), n(h * 0.16), n(h * 0.64), 2);
+            dc.fillRoundedRectangle(n(x + h * 0.82), n(y - h * 0.32), n(h * 0.16), n(h * 0.64), 2);
+        } else if (id == Models.CAT_TRAVEL) {
+            // Plane seen from above, nose to the upper right.
+            rel(dc, x, y, h, 45, [[0.0, -1.0], [0.12, -0.8], [0.12, -0.25], [0.9, 0.15], [0.9, 0.28], [0.12, 0.12],
+                [0.12, 0.6], [0.35, 0.8], [0.35, 0.92], [0.0, 0.82], [-0.35, 0.92], [-0.35, 0.8], [-0.12, 0.6],
+                [-0.12, 0.12], [-0.9, 0.28], [-0.9, 0.15], [-0.12, -0.25], [-0.12, -0.8], [0.0, -1.0]]);
         } else if (id == PLAY) {
             dc.fillPolygon([[n(x - h / 2), n(y - h * 2 / 3)], [n(x + h * 2 / 3), y], [n(x - h / 2), n(y + h * 2 / 3)]]);
         } else if (id == HISTORY) {
@@ -120,6 +137,26 @@ module Icons {
 
     function line(dc as Graphics.Dc, x0, y0, x1, y1) as Void {
         dc.drawLine(n(x0), n(y0), n(x1), n(y1));
+    }
+
+    //! Polyline from points in units of h around (x, y), rotated by deg (clockwise on screen).
+    function rel(dc as Graphics.Dc, x, y, h, deg as Number, pts as Array) as Void {
+        var a = Math.toRadians(deg);
+        var c = Math.cos(a);
+        var sn = Math.sin(a);
+        var px = null;
+        var py = null;
+        for (var i = 0; i < pts.size(); i++) {
+            var u = pts[i][0] * h;
+            var v = pts[i][1] * h;
+            var qx = x + u * c - v * sn;
+            var qy = y + u * sn + v * c;
+            if (px != null) {
+                line(dc, px, py, qx, qy);
+            }
+            px = qx;
+            py = qy;
+        }
     }
 
     function poly(dc as Graphics.Dc, pts as Array) as Void {

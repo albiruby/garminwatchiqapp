@@ -34,7 +34,7 @@ The user writes in Indonesian; reply in Indonesian.
 | Sensors: HR and HRV (RMSSD from Garmin beat intervals), optional | done; unit tests; **not yet verified on a real sensor** |
 | History: weekly dashboard, last 20 sessions, detail page | done |
 | Store material (`docs/store/`: listing, privacy, release notes, screenshots), version 1.0.0 | done |
-| Build | compiles for fr165 and fr165m; 42/42 unit tests pass; release package `bin/RESTORA.iq` builds |
+| Build | compiled for fr165 and fr165m before the December 2026 changes (42/42 tests then). The natural figures, three new modules and session fixes are **not compiled yet**: rebuild and run the 45 unit tests |
 | Physical FR165 test, battery measurement | **not done** |
 
 Animated: calf_stretch, cat_cow, ankle_pumps, heel_raises, knee_bends (heel slides), childs_pose, legs_wall, legs_chair, seated_march, walk_cool, hamstring, quad_stretch, hip_flexor, knee_chest, hip_mobility (figure four), transition, relax (savasana), supine_elev. Breathing exercises use the breathing ring instead of a figure. Every movement exercise is animated. neck_side and shoulder_rolls use the front-view bust (`view: 1`, outlines in `BUST_*`). Engine: optional rest between exercises (Settings → Rest). Custom breathing pattern in Settings → Custom.
@@ -80,7 +80,7 @@ Tests/                   CalculationTests, SessionEngineTests, MotionTests, Moti
 
 - **Animation never owns time.** The Session Engine measures real time, animations only read it, and pausing freezes them. A test proves session state is the same at any frame rate.
 - **Layout runs on a 390-px grid** (`Theme.px`) with safe circles: HUD r160, pages r170, menus r164 (with a mask). Nothing may press against the bezel; the user is strict about this.
-- **Exercise names are at most 22 characters and cues at most 26** (`testContentFitsHud`).
+- **Exercise names are at most 18 characters and cues at most 26** (`testContentFitsHud`); `testExerciseNamesFitHudWidth` checks the real pixel width.
 - **Do not hand-edit the poses or shape data.** Edit `tools/motion/motion_model.py`, then run it. The script:
   - validates the biomechanics (floor contact, joint ranges, hands at the wall, body outline above the floor),
   - checks that every frame stays inside the HUD ring,

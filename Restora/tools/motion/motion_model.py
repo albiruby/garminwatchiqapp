@@ -32,6 +32,12 @@ HEEL_LOCAL = (-0.7, -4.7)          # heel in the foot frame (x along ankle->toe)
 FLAT_FOOT = -23.6                  # foot angle that puts sole on the floor
 NEUTRAL_ANKLE = 66.4               # foot - shin angle when standing (shin -90, flat foot)
 ANKLE_H = 4.0                      # ankle height above floor with a flat foot
+# front view with legs (bust units, waist = 0); see natural_front_legs()
+FL_HIP_X, FL_HIP_Y = 4.6, -4.0
+FL_THIGH, FL_SHIN = 23.0, 22.0
+FL_SHOE_DROP, FL_SHOE_W0, FL_SHOE_W1 = 1.8, 2.0, 2.4
+FL_FLOOR = FL_HIP_Y - FL_THIGH - FL_SHIN - FL_SHOE_DROP - FL_SHOE_W1
+FL_SHORTS = 0.5
 
 # Pose vector layout (shared with Monkey C, Skeleton.mc):
 P_X, P_Y, P_SPINE, P_TORSO, P_HEAD = 0, 1, 2, 3, 4
@@ -660,6 +666,279 @@ def savasana_poses():
     return [p]
 
 
+# ---- Warm Up / Prehab / Travel (added with the three new modules) --------
+STAND_ARMS = dict(uan=-96, fan=-82, uaf=-86, faf=-74)
+
+
+def leg_swing_poses():
+    # Brisk pendulum swing on the near leg while standing tall on the far
+    # leg. Keyframes sample a cosine (back -132 deg -> front -15 deg) so the
+    # linear blend speeds up through the bottom and slows at each end, like a
+    # real pendulum. The knee softens smoothly toward the bottom so the toes
+    # clear the floor. Arms counter-swing.
+    amp = 52.0
+    frames = []
+    n = 6
+    for i in range(n + 1):
+        s = i / n
+        c = -math.cos(math.pi * s)                 # -1 back .. +1 front
+        th = -73.5 + 58.5 * c
+        ua_n, ua_f = -90.0 - 26.0 * c, -90.0 + 26.0 * c
+        flex = 8.0 + amp * math.sin(math.pi * s) ** 2
+        p = pose(x=0, y=STAND_HIP_Y, torso=90.0 - 1.5 * c, head=90, thf=-90, shf=-90, ftf=FLAT_FOOT,
+                 uan=ua_n, fan=ua_n + 12.0 + 10.0 * max(0.0, -c), uaf=ua_f, faf=ua_f + 12.0 + 10.0 * max(0.0, c),
+                 thn=th, shn=th - flex)
+        p[P_FTN] = p[P_SHN] + NEUTRAL_ANKLE - 12.0 - 16.0 * max(0.0, -c) - 10.0 * math.sin(math.pi * s)
+        frames.append([round(v, 1) for v in p])
+    return frames
+
+
+def side_leg_swing_poses():
+    # Front view, hands on hips, standing on the far leg: the near leg swings
+    # out to the side (40 deg) and back across the body (-22 deg) in front of
+    # the standing leg. Keyframes sample a cosine so the linear blend moves
+    # like a pendulum; the knee softens only as much as the shoe needs to
+    # clear the floor through the bottom of the swing.
+    frames = []
+    n = 6
+    clear = FL_THIGH + FL_SHIN - 1.8
+    for i in range(n + 1):
+        c = -math.cos(math.pi * i / n)              # -1 across .. +1 out
+        abd = 9.0 + 31.0 * c
+        need = (clear / math.cos(d2r(abd)) - FL_THIGH) / FL_SHIN
+        soft = 4.0 + 22.0 * math.cos(max(-1.0, min(1.0, abd / 34.0)) * math.pi / 2) ** 2
+        bend = max(math.degrees(math.acos(min(1.0, need))) + 4.0, soft)
+        frames.append([0.0, 0.0, 0.0, -122.0, -62.0, -58.0, -118.0, 0.0,
+                       round(abd, 1), round(bend, 1), 0.0, 0.0, 0.0, 0.0, 0.0])
+    return frames
+
+
+def high_knee_poses():
+    # Brisk march on the spot: knee to hip height, opposite arm drives forward.
+    def stand(lift_n, lift_f):
+        p = pose(x=0, y=STAND_HIP_Y, torso=90, head=90, thn=-90, shn=-90, thf=-90, shf=-90,
+                 ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-92, fan=-80, uaf=-88, faf=-76)
+        if lift_n:
+            p[P_THN], p[P_SHN], p[P_FTN] = 5.0, -88.0, FLAT_FOOT - 12.0
+            p[P_UAN], p[P_FAN], p[P_UAF], p[P_FAF] = -118.0, -60.0, -62.0, 20.0
+        if lift_f:
+            p[P_THF], p[P_SHF], p[P_FTF] = 5.0, -88.0, FLAT_FOOT - 12.0
+            p[P_UAN], p[P_FAN], p[P_UAF], p[P_FAF] = -62.0, 20.0, -118.0, -60.0
+        return p
+    return [stand(False, False), stand(True, False), stand(False, True)]
+
+
+def butt_kick_poses():
+    # Bouncy jog on the spot with a short flight phase. Each step: land flat
+    # with a soft knee while the other heel snaps up to the glute, roll onto
+    # the toes, push off into a small hop (both feet off the floor), touch
+    # down on the other forefoot, settle. Shin angles are unwrapped (-238) so
+    # the heel travels back, not forward.
+    front_arm, back_arm = (-60.0, 20.0), (-118.0, -40.0)
+    mid_arm = (-90.0, -10.0)
+    flat_ankle = (0.8, ANKLE_H)
+    toe = (flat_ankle[0] + FOOT * math.cos(d2r(FLAT_FOOT)), 0.5)
+    idx = {"n": (P_THN, P_SHN, P_FTN), "f": (P_THF, P_SHF, P_FTF)}
+
+    def arms(p, fwd_side, k):
+        fa = (mid_arm[0] + (front_arm[0] - mid_arm[0]) * k, mid_arm[1] + (front_arm[1] - mid_arm[1]) * k)
+        ba = (mid_arm[0] + (back_arm[0] - mid_arm[0]) * k, mid_arm[1] + (back_arm[1] - mid_arm[1]) * k)
+        (p[P_UAN], p[P_FAN]), (p[P_UAF], p[P_FAF]) = (fa, ba) if fwd_side == "n" else (ba, fa)
+
+    def free_leg(p, side, thigh, shin, point):
+        th, sh, ft = idx[side]
+        p[th], p[sh] = thigh, shin
+        p[ft] = shin + NEUTRAL_ANKLE - point
+
+    def on_toes(p, side, foot):
+        ankle = (toe[0] - FOOT * math.cos(d2r(foot)), toe[1] - FOOT * math.sin(d2r(foot)))
+        with_leg(p, side, ankle, bend=1)
+        p[idx[side][2]] = foot
+
+    def base(y, torso=85):
+        return pose(x=0, y=y, torso=torso, head=88, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+
+    def step(sup):
+        oth = "f" if sup == "n" else "n"
+        land = base(STAND_HIP_Y - 2.0)                 # flat, soft knee, other heel at the glute
+        with_leg(land, sup, flat_ankle, bend=1)
+        free_leg(land, oth, -102.0, -238.0, 40.0)
+        arms(land, sup, 1.0)
+        off = base(STAND_HIP_Y + 1.0)                  # roll to the toes, heel starts down
+        on_toes(off, sup, -58.0)
+        free_leg(off, oth, -96.0, -200.0, 34.0)
+        arms(off, sup, 0.6)
+        fly = base(STAND_HIP_Y + 7.0, torso=86)        # small hop: both feet off the floor
+        free_leg(fly, sup, -97.0, -130.0, 26.0)
+        free_leg(fly, oth, -86.0, -142.0, 28.0)
+        arms(fly, sup, 0.0)
+        touch = base(STAND_HIP_Y + 0.6)                # other forefoot touches down
+        on_toes(touch, oth, -48.0)
+        free_leg(touch, sup, -99.0, -168.0, 36.0)
+        arms(touch, oth, 0.6)
+        return [land, off, fly, touch]
+    frames = step("n") + step("f")
+    return [[round(v, 1) for v in p] for p in frames]
+
+
+def reverse_lunge_poses():
+    # Step the near foot back onto its ball (it lifts a little as it travels),
+    # then lower the rear knee toward the floor with the front knee over the
+    # ankle; push back up and step in. Keyframes follow the rear ankle's path
+    # so the blend between neighbours keeps the foot above the floor. Angles
+    # are unwrapped against the standing pose.
+    front_ankle = (10.0, ANKLE_H)
+    arms = dict(uan=-95, fan=-60, uaf=-85, faf=-50)
+    stand = pose(x=0, y=STAND_HIP_Y, torso=90, head=90, ftn=FLAT_FOOT, ftf=FLAT_FOOT, **arms)
+    with_leg(stand, "f", front_ankle, bend=1)
+    with_leg(stand, "n", (0.0, ANKLE_H), bend=1)
+
+    def frame(hip, ankle, foot):
+        p = pose(x=round(hip[0], 2), y=round(hip[1], 2), torso=90, head=90, ftf=FLAT_FOOT, **arms)
+        with_leg(p, "f", front_ankle, bend=1)
+        with_leg(p, "n", ankle, bend=1)
+        p[P_FTN] = foot
+        for q in (P_THN, P_SHN, P_FTN, P_THF, P_SHF, P_FTF):
+            p[q] = round(stand[q] + ((p[q] - stand[q] + 180) % 360 - 180), 1)
+        return p
+    plant = (-27.0, 10.5)
+    frames = [stand]
+    for u in (0.25, 0.5, 0.75, 1.0):            # step back
+        ankle = (plant[0] * u, ANKLE_H + (plant[1] - ANKLE_H) * u + 6.0 * math.sin(math.pi * u))
+        frames.append(frame((-3.0 * u, STAND_HIP_Y - 4.5 * u), ankle, FLAT_FOOT + (-82.0 - FLAT_FOOT) * u))
+    for v in (1 / 3, 2 / 3, 1.0):               # lower
+        frames.append(frame((-3.0 - 2.0 * v, STAND_HIP_Y - 4.5 - 17.0 * v), plant, -82.0 - 8.0 * v))
+    return frames
+
+
+def ankle_bounce_poses():
+    # Small, light bounces on the balls of the feet; heels stay off the floor.
+    arms = dict(uan=-92, fan=-60, uaf=-88, faf=-56, torso=90, head=90, spine=0)
+    toe = (FOOT * math.cos(d2r(FLAT_FOOT)), ANKLE_H + FOOT * math.sin(d2r(FLAT_FOOT)))
+
+    def on_toes(lift, up_deg):
+        ft = FLAT_FOOT - up_deg
+        ankle = (toe[0] - FOOT * math.cos(d2r(ft)), toe[1] - FOOT * math.sin(d2r(ft)) + lift)
+        return pose(x=round(ankle[0], 2), y=round(ankle[1] + THIGH + SHIN - 0.1, 2), thn=-88, shn=-92,
+                    thf=-88, shf=-92, ftn=ft, ftf=ft, **arms)
+    return [on_toes(0.0, 18.0), on_toes(3.0, 34.0)]
+
+
+def glute_bridge_poses():
+    # Lying on the back, knees bent, feet flat; press through the heels and
+    # lift the hips until shoulders, hips and knees line up.
+    arms = dict(uan=-4.0, fan=-2.0, uaf=-4.0, faf=-2.0)
+    feet = (22.0, ANKLE_H)
+    down = pose(x=0, y=SUPINE["y"], torso=180, head=178, ftn=FLAT_FOOT, ftf=FLAT_FOOT, **arms)
+    with_leg(down, "n", feet, bend=1)
+    with_leg(down, "f", (feet[0] + 0.5, feet[1]), bend=1)
+    sh = shoulder_of(down)
+    hy = SUPINE["y"] + 17.0
+    hx = sh[0] + math.sqrt(TORSO ** 2 - (hy - sh[1]) ** 2)
+    t = 180.0 + math.degrees(math.atan2(hy - sh[1], hx - sh[0]))
+    up = pose(x=round(hx, 2), y=round(hy, 2), torso=round(t, 1), head=181, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+    with_leg(up, "n", feet, bend=1)
+    with_leg(up, "f", (feet[0] + 0.5, feet[1]), bend=1)
+    # arms stay on the floor: same wrist position as lying down
+    j = fk(down)
+    with_arms(up, j[J_WRIST_N], j[J_WRIST_F], bend=1)
+    return [down, up]
+
+
+def bird_dog_poses():
+    # All fours; reach the near arm forward and the far leg back, level with
+    # the back, then return. Opposite arm and leg.
+    knee = (0.0, 2.9)
+    hip = (knee[0], knee[1] + THIGH)
+    torso = round(math.degrees(math.asin((UARM + FARM + 2.0 - hip[1]) / TORSO)), 1)
+    base = dict(x=hip[0], y=hip[1], torso=torso, head=-10, thn=-90, shn=180, ftn=192, thf=-90, shf=180, ftf=192)
+    sh = (hip[0] + TORSO * math.cos(d2r(torso)), hip[1] + TORSO * math.sin(d2r(torso)))
+    wrist = (sh[0], 1.8)
+    home = pose(**base)
+    with_arms(home, wrist, (wrist[0] - 1.0, wrist[1]), bend=1)
+    reach = pose(**base)
+    reach[P_HEAD] = -4.0
+    with_arms(reach, wrist, (wrist[0] - 1.0, wrist[1]), bend=1)
+    reach[P_UAN], reach[P_FAN] = 4.0, 4.0
+    reach[P_THF], reach[P_SHF], reach[P_FTF] = -176.0, -180.0, -180.0 + NEUTRAL_ANKLE - 10.0
+    home[P_SHF], home[P_FTF] = -180.0, -168.0
+    return [home, reach]
+
+
+def slow_calf_raise_poses():
+    return heel_raise_poses()
+
+
+def single_leg_balance_poses():
+    # Stand on the far leg; lift the near foot with the knee bent and stay
+    # steady, arms relaxed and a little away from the body.
+    stand = pose(x=0, y=STAND_HIP_Y, torso=90, head=90, thn=-90, shn=-90, thf=-90, shf=-90,
+                 ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-84, fan=-70, uaf=-98, faf=-84)
+    lift = pose(x=0, y=STAND_HIP_Y, torso=90, head=90, thn=-48, shn=-104, thf=-90, shf=-90,
+                ftn=-104 + NEUTRAL_ANKLE + 4, ftf=FLAT_FOOT, uan=-72, fan=-58, uaf=-108, faf=-96)
+    return [stand, lift]
+
+
+WALL_SIT_X = -6.5
+
+
+def wall_sit_poses():
+    # Back flat on a wall, feet forward; slide down until the knees are bent
+    # about 90 degrees with knees over the ankles, then hold.
+    feet = (25.0, ANKLE_H)
+    hx = 0.0
+    start = pose(x=hx, y=round(ANKLE_H + math.sqrt((THIGH + SHIN - 6.0) ** 2 - feet[0] ** 2), 2), torso=90, head=90,
+                 ftn=FLAT_FOOT, ftf=FLAT_FOOT, uan=-92, fan=-86, uaf=-88, faf=-84)
+    with_leg(start, "n", feet, bend=1)
+    with_leg(start, "f", (feet[0] + 0.5, feet[1]), bend=1)
+    hold = pose(x=hx, y=ANKLE_H + SHIN, torso=90, head=90, thn=0, shn=-90, thf=0, shf=-90,
+                ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+    with_leg(hold, "f", (feet[0] + 0.5, feet[1]), bend=1)
+    with_arms(hold, (16.0, ANKLE_H + SHIN + 4.0), (15.0, ANKLE_H + SHIN + 4.0), bend=-1)
+    return [start, hold]
+
+
+def seated_heel_toe_poses():
+    # Sitting upright on a seat: lift the toes with the heels down, then lift
+    # the heels with the toes down (both feet together).
+    hip = (0.0, ANKLE_H + SHIN)
+    heel0 = (THIGH + HEEL_LOCAL[0] * math.cos(d2r(FLAT_FOOT)) - HEEL_LOCAL[1] * math.sin(d2r(FLAT_FOOT)),
+             ANKLE_H + HEEL_LOCAL[0] * math.sin(d2r(FLAT_FOOT)) + HEEL_LOCAL[1] * math.cos(d2r(FLAT_FOOT)))
+    toe0 = (THIGH + FOOT * math.cos(d2r(FLAT_FOOT)), ANKLE_H + FOOT * math.sin(d2r(FLAT_FOOT)))
+
+    def seated(ft, about):
+        if about == "heel":
+            ax = heel0[0] - (HEEL_LOCAL[0] * math.cos(d2r(ft)) - HEEL_LOCAL[1] * math.sin(d2r(ft)))
+            ay = heel0[1] - (HEEL_LOCAL[0] * math.sin(d2r(ft)) + HEEL_LOCAL[1] * math.cos(d2r(ft)))
+        else:
+            ax = toe0[0] - FOOT * math.cos(d2r(ft))
+            ay = toe0[1] - FOOT * math.sin(d2r(ft))
+        p = pose(x=hip[0], y=hip[1], torso=90, head=90, ftn=round(ft, 1), ftf=round(ft, 1))
+        with_leg(p, "n", (ax, ay), bend=1)
+        with_leg(p, "f", (ax - 1.0, ay), bend=1)
+        j = fk(p)
+        with_arms(p, (j[J_KNEE_N][0] - 9.0, j[J_KNEE_N][1] + 4.5), (j[J_KNEE_N][0] - 10.0, j[J_KNEE_N][1] + 4.5),
+                  bend=-1)
+        return p
+    return [seated(FLAT_FOOT + 22.0, "heel"), seated(FLAT_FOOT - 26.0, "toe")]
+
+
+def seated_knee_hug_poses():
+    # Sitting tall on a seat; draw the near knee up toward the chest and hold
+    # it just below the knee with both hands.
+    hip = (0.0, ANKLE_H + SHIN)
+    start = pose(x=hip[0], y=hip[1], torso=90, head=90, thn=0, shn=-90, thf=0, shf=-90, ftn=FLAT_FOOT, ftf=FLAT_FOOT)
+    j = fk(start)
+    with_arms(start, (j[J_KNEE_N][0] - 9.0, j[J_KNEE_N][1] + 4.5), (j[J_KNEE_N][0] - 10.0, j[J_KNEE_N][1] + 4.5),
+              bend=-1)
+    hold = pose(x=hip[0], y=hip[1], torso=94, head=92, thn=56, shn=-82, thf=0, shf=-90,
+                ftn=-82 + NEUTRAL_ANKLE - 20, ftf=FLAT_FOOT)
+    j = fk(hold)
+    with_arms(hold, (j[J_KNEE_N][0] + 2.0, j[J_KNEE_N][1] - 3.0), (j[J_KNEE_N][0] + 1.0, j[J_KNEE_N][1] - 3.0),
+              bend=-1)
+    return [start, hold]
+
+
 # Figure centre in the HUD ring (390-px units), shared with SessionPlayerView.
 FIG_CY = 150.0
 
@@ -704,7 +983,7 @@ ANIMS = {
     "cat_cow": dict(
         type=A_BREATH_SYNC, poses=cat_cow_poses(), handBend=90.0,
         seq=[[0, 1, 4000, EASE_IN_OUT_SINE, "COW"], [1, 0, 4000, EASE_IN_OUT_SINE, "CAT"]], loop=True,
-        cam=[2.0, 22.0, 1.2], props=PROP_FLOOR, highlight=PART_TORSO, cue="Flow with breath",
+        cam=[2.0, 23.0, 1.2], props=PROP_FLOOR, highlight=PART_TORSO, cue="Flow with breath",
         # arc above the mid-back: direction follows the segment (down into cow, up into cat)
         arrows=[[ARROW_ARC, 14.0, 30.0, 17.0, 66.0, 114.0, 0], [ARROW_ARC, 14.0, 30.0, 17.0, 114.0, 66.0, 1]],
     ),
@@ -934,6 +1213,103 @@ ANIMS = {
         cam=[5.0, 8.0, 0.9], props=PROP_FLOOR, floorHalf=52.0,
         highlight=0, cue="Lie still, soften the body",
     ),
+    # ---- Warm Up --------------------------------------------------------
+    "leg_swings": dict(
+        type=A_REPETITION, poses=leg_swing_poses(), handBend=10.0,
+        # linear segments through cosine-spaced keyframes = pendulum timing
+        seq=[[i, i + 1, 90, EASE_LINEAR, "SWING"] for i in range(6)]
+            + [[6 - i, 5 - i, 90, EASE_LINEAR, "SWING"] for i in range(6)], loop=True,
+        cam=[4.0, 50.0, 0.72], props=PROP_FLOOR, floorHalf=30.0,
+        highlight=PART_THIGH_N, cue="Swing through, hold a wall",
+    ),
+    "leg_swings_side": dict(
+        type=A_REPETITION, view=VIEW_BUST, legs=True, poses=side_leg_swing_poses(),
+        seq=[[i, i + 1, 90, EASE_LINEAR, "SWING"] for i in range(6)]
+            + [[6 - i, 5 - i, 90, EASE_LINEAR, "SWING"] for i in range(6)], loop=True,
+        cam=[-6.0, -3.0, 0.7], props=PROP_FLOOR, floorHalf=30.0,
+        highlight=PART_THIGH_N, cue="Swing out and across",
+    ),
+    "high_knees": dict(
+        type=A_REPETITION, poses=high_knee_poses(), handBend=10.0,
+        seq=[[0, 1, 500, EASE_IN_OUT_SINE, "KNEE UP"], [1, 0, 500, EASE_IN_OUT_SINE, "DOWN"],
+             [0, 2, 500, EASE_IN_OUT_SINE, "KNEE UP"], [2, 0, 500, EASE_IN_OUT_SINE, "DOWN"]], loop=True,
+        cam=[6.0, 52.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Brisk march, arms drive",
+    ),
+    "butt_kicks": dict(
+        type=A_REPETITION, poses=butt_kick_poses(), handBend=20.0,
+        # per step: roll to the toes, push off, fly, touch down, settle
+        seq=[[b + k, (b + k + 1) % 8, ms, ez, lab] for b in (0, 4)
+             for k, ms, ez, lab in ((0, 70, EASE_LINEAR, "KICK"), (1, 100, EASE_OUT_CUBIC, "HOP"),
+                                    (2, 90, EASE_LINEAR, "HOP"), (3, 80, EASE_OUT_CUBIC, "KICK"))], loop=True,
+        cam=[-2.0, 56.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_SHIN_N | PART_SHIN_F, cue="Light hops, heels up fast",
+    ),
+    "reverse_lunge": dict(
+        type=A_REPETITION, poses=reverse_lunge_poses(), handBend=20.0,
+        seq=[[i, i + 1, 220, EASE_LINEAR, "STEP BACK"] for i in range(4)]
+            + [[4 + i, 5 + i, 330, EASE_LINEAR, "LOWER"] for i in range(3)]
+            + [[7 - i, 6 - i, 330, EASE_LINEAR, "PUSH UP"] for i in range(3)]
+            + [[4 - i, 3 - i, 220, EASE_LINEAR, "STEP IN"] for i in range(4)], loop=True,
+        cam=[-8.0, 44.0, 0.72], props=PROP_FLOOR, floorHalf=36.0,
+        highlight=PART_THIGH_F, cue="Front knee over the ankle",
+    ),
+    "ankle_bounce": dict(
+        type=A_REPETITION, poses=ankle_bounce_poses(), handBend=30.0,
+        seq=[[0, 1, 260, EASE_OUT_CUBIC, "BOUNCE"], [1, 0, 260, EASE_IN_OUT_QUAD, "LAND"]], loop=True,
+        cam=[4.0, 54.0, 0.72], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_SHIN_N | PART_SHIN_F, cue="Small, quick and light",
+        arrows=[[ARROW_LINE, -9.0, 8.0, -9.0, 18.0, 0], [ARROW_LINE, -9.0, 18.0, -9.0, 8.0, 1]],
+    ),
+    # ---- Prehab / Strength ---------------------------------------------
+    "glute_bridge": dict(
+        type=A_REPETITION, poses=glute_bridge_poses(), handBend=0.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "LIFT"], [1, 1, 1000, EASE_LINEAR, "SQUEEZE"],
+             [1, 0, 1800, EASE_IN_OUT_SINE, "LOWER"]], loop=True,
+        cam=[-4.0, 16.0, 1.05], props=PROP_FLOOR, floorHalf=44.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Squeeze glutes, ribs down",
+        arrows=[[ARROW_LINE, -2.0, 30.0, -2.0, 40.0, 0], [ARROW_LINE, -2.0, 40.0, -2.0, 30.0, 2]],
+    ),
+    "bird_dog": dict(
+        type=A_REPETITION, poses=bird_dog_poses(), handBend=90.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "REACH"], [1, 1, 1500, EASE_LINEAR, "HOLD"],
+             [1, 0, 1500, EASE_IN_OUT_SINE, "RETURN"]], loop=True,
+        cam=[2.0, 24.0, 0.86], props=PROP_FLOOR, floorHalf=46.0,
+        highlight=PART_TORSO | PART_THIGH_F, cue="Back level, reach long",
+    ),
+    "slow_calf_raise": dict(
+        type=A_REPETITION, poses=slow_calf_raise_poses(), handBend=10.0,
+        seq=[[0, 1, 1000, EASE_IN_OUT_SINE, "RISE"], [1, 1, 500, EASE_LINEAR, "PAUSE"],
+             [1, 0, 3000, EASE_LINEAR, "LOWER SLOWLY"]], loop=True,
+        cam=[3.0, 52.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_SHIN_N | PART_SHIN_F, cue="Up in 1, down in 3",
+        arrows=[[ARROW_LINE, -9.0, 6.0, -9.0, 20.0, 0], [ARROW_LINE, -9.0, 20.0, -9.0, 6.0, 2]],
+    ),
+    "single_leg_balance": dict(
+        type=A_HOLD, poses=single_leg_balance_poses(), handBend=10.0,
+        seq=[[0, 1, 1500, EASE_IN_OUT_SINE, "LIFT"]], loop=False, holdLabel="BALANCE",
+        cam=[4.0, 52.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
+        highlight=PART_SHIN_F | PART_FOOT_F, cue="Soft knee, eyes ahead",
+    ),
+    "wall_sit": dict(
+        type=A_HOLD, poses=wall_sit_poses(), handBend=10.0,
+        seq=[[0, 1, 2200, EASE_IN_OUT_SINE, "SLIDE DOWN"]], loop=False, holdLabel="HOLD",
+        cam=[10.0, 37.0, 0.8], props=PROP_FLOOR | PROP_WALL, wallX=WALL_SIT_X, wallY=[0.0, 82.0], floorHalf=40.0,
+        highlight=PART_THIGH_N | PART_THIGH_F, cue="Knees over ankles, breathe",
+    ),
+    # ---- Travel ---------------------------------------------------------
+    "seated_heel_toe": dict(
+        type=A_REPETITION, poses=seated_heel_toe_poses(), handBend=-20.0,
+        seq=[[0, 1, 1000, EASE_IN_OUT_SINE, "HEELS UP"], [1, 0, 1000, EASE_IN_OUT_SINE, "TOES UP"]], loop=True,
+        cam=[6.0, 42.0, 0.95], props=PROP_FLOOR | PROP_CHAIR, chair=[-11.0, 10.0, SEAT_Y, -11.0, 54.0],
+        floorHalf=34.0, highlight=PART_SHIN_N | PART_FOOT_N, cue="Rock heels, then toes",
+    ),
+    "seated_knee_hug": dict(
+        type=A_HOLD, poses=seated_knee_hug_poses(), handBend=30.0,
+        seq=[[0, 1, 2000, EASE_IN_OUT_SINE, "DRAW IN"]], loop=False, holdLabel="HOLD",
+        cam=[6.0, 42.0, 0.95], props=PROP_FLOOR | PROP_CHAIR, chair=[-11.0, 10.0, SEAT_Y, -11.0, 54.0],
+        floorHalf=34.0, highlight=PART_THIGH_N, cue="Sit tall, hug the knee",
+    ),
 }
 
 # Which content exercises use which animation (ExerciseLibrary ids).
@@ -986,6 +1362,16 @@ def validate():
                 if abs(p[0]) > 40 or not (-2 <= p[1] <= 6) or not (-2 <= p[2] <= 6) \
                         or abs(rel_angle(p[3], p[4])) > 150 or abs(rel_angle(p[5], p[6])) > 150:
                     problems.append("%s: bust pose out of range %s" % (name, p[:3]))
+            if a.get("legs"):
+                for t in range(0, cycle_ms(a) + 1, 20):
+                    p = sample(a, t)[0]
+                    for side in (-1, 1):
+                        abd, bend = (p[8], p[9]) if side < 0 else (p[10], p[11])
+                        if not (-30 <= abd <= 50) or not (0 <= bend <= 90):
+                            problems.append("%s: front leg out of range (%.1f, %.1f)" % (name, abd, bend))
+                        sole = front_leg(p, side)[3][1] - FL_SHOE_W1
+                        if sole < FL_FLOOR - 0.6:
+                            problems.append("%s: shoe %.1f below the floor at %d ms" % (name, FL_FLOOR - sole, t))
             continue
         frames = [sample(a, t)[0] for t in range(0, cycle_ms(a) + 1, 50)] + a["poses"]
         for p in frames:
@@ -1042,8 +1428,8 @@ def validate():
 # Drawing (mirrors FigureRenderer.mc). Output: draw ops in 390-px screen units.
 # ---------------------------------------------------------------------------
 SOFT, FAR, GREEN, TRACK, PROP = "#C9CEC9", "#6E7570", "#4FC97A", "#26302A", "#3A423D"
-# "Anatomy X-Ray" figure style (default on the watch; FigureRenderer.X_*)
-XRAY = True
+# "Anatomy X-Ray" figure style (settings "X-ray figure"; FigureRenderer.X_*)
+XRAY = False   # settings "X-ray figure" (off by default: natural figure)
 X_BODY, X_RIM, X_FAR_BODY, X_FAR_RIM = "#1A1F24", "#8FA3B0", "#111418", "#4E5A63"
 X_RED, X_SCENE = "#E5484D", "#2A3138"
 
@@ -1153,12 +1539,23 @@ def f_capsule(ax, ay, bx, by, w0, w1):
     return poly, [(ax, ay, w0), (bx, by, w1)]
 
 
-def front_shapes(p):
+def front_shapes(p, legs=False):
     """[(colour_key, kind, data)] in figure units after 3/4 projection.
-    colour_key: 'far', 'body' (part 1), 'neck' (part 2), 'head'."""
+    colour_key: 'far', 'body' (part 1), 'neck' (part 2), 'head',
+    'thighN' (part 16, near thigh) and 'legN' with legs."""
     tilt, ll, lr = p[0], p[1], p[2]
     shrug = 0.8 * max(ll, lr)
     out = []
+    if legs:
+        for side in (1, -1):
+            k, rk = fl_k(side)
+            for part, ax, ay, bx, by, w0, w1, _ends in front_leg_capsules(p, side):
+                key = "far" if side > 0 else ("thighN" if part in ("thigh", "shorts") else "legN")
+                poly, caps = f_capsule(ax, ay, bx, by, w0, w1)
+                out.append((key, "poly", [(q[0] * k, q[1]) for q in poly]))
+                for cx_, cy_, r in caps:
+                    out.append((key, "circle", (cx_ * k, cy_, r * rk)))
+        out.append(("body", "poly", [f_proj(*q) for q in FL_PELVIS]))
 
     def add_capsule(key, ax, ay, bx, by, w0, w1):
         poly, caps = f_capsule(ax, ay, bx, by, w0, w1)
@@ -1229,8 +1626,18 @@ def render_bust(a, t_ms, box, mirror, reduced):
         return (cx + m * (pt[0] - camx) * scale, cy - (pt[1] - camy) * scale)
     o = Ops()
     hl = a["highlight"]
-    shapes = front_shapes(p)
-    if XRAY:
+    legs = a.get("legs", False)
+    shapes = front_shapes(p, legs)
+    if legs:
+        fh = a.get("floorHalf", 40.0)
+        x0, x1 = S((camx - fh, FL_FLOOR)), S((camx + fh, FL_FLOOR))
+        o.add("line", X_SCENE if XRAY else PROP, 2, x0[0], x0[1], x1[0], x1[1])
+    if not XRAY:
+        if legs:
+            natural_front_legs(o, a, p, S, m, scale)
+        natural_bust(o, a, p, S, m, scale)
+        shapes = []
+    elif XRAY:
         # two silhouettes (body, then arms in front): rim pass, then fill pass
         cut = next(i for i, sh in enumerate(shapes) if sh[1] == "mark")
         groups = [shapes[:cut], shapes[cut + 1:]]
@@ -1239,7 +1646,8 @@ def render_bust(a, t_ms, box, mirror, reduced):
                 for key, kind, data in grp:
                     if key == "gap" or (key == "trap" and not hl & 2):
                         continue
-                    red = (key == "trap") or (key == "neck" and hl & 2) or (key == "body" and hl & 1)
+                    red = (key == "trap") or (key == "neck" and hl & 2) or (key == "body" and hl & 1) \
+                        or (key == "thighN" and hl & PART_THIGH_N)
                     fill = X_RED if red else X_BODY
                     if kind == "poly":
                         pts = [list(S(q)) for q in data]
@@ -1269,6 +1677,8 @@ def render_bust(a, t_ms, box, mirror, reduced):
             col = GREEN if hl & 2 else SOFT
         elif key == "body":
             col = GREEN if hl & 1 else SOFT
+        elif key == "thighN":
+            col = GREEN if hl & PART_THIGH_N else SOFT
         else:
             col = SOFT
         if XRAY:
@@ -1301,6 +1711,544 @@ def render_bust(a, t_ms, box, mirror, reduced):
     if a["type"] == A_HOLD and t_ms >= cycle_ms(a):
         label = a.get("holdLabel", "HOLD")
     return o.ops, dict(segment=seg, permille=permille, reps=reps, label=label)
+
+
+# ---------------------------------------------------------------------------
+# "Natural" figure style (default; FigureRenderer.drawNatural / drawBustNatural):
+# a clothed, skin-toned figure with three-tone shading from one light (screen
+# upper left), hair, shoes (bare feet in lower-leg close-ups), a contact
+# shadow, and each exercise's target muscles drawn as their own shapes
+# (MUSCLES below) instead of tinting whole segments. The "X-ray figure"
+# setting switches back to the anatomy X-ray style.
+# ---------------------------------------------------------------------------
+# materials: [shadow, base, light], near then far side
+N_SKIN = ["#8A5A3C", "#C2875F", "#E2AC84"]
+N_SKIN_F = ["#4E3324", "#71503A", "#86624A"]
+N_SHIRT = ["#1C4A5E", "#2E7391", "#4F9AB8"]
+N_SHIRT_F = ["#11303D", "#1D4A5E", "#28607A"]
+N_SHORTS = ["#1E2228", "#2E333B", "#474F5A"]
+N_SHORTS_F = ["#121519", "#1C2025", "#272C33"]
+N_SHOE = ["#8D959C", "#C9CFD4", "#EEF1F3"]
+N_SHOE_F = ["#545A60", "#767D83", "#8E959B"]
+N_MUSCLE = ["#8E2C28", "#C8463E", "#EE7A6C"]
+N_MUSCLE_F = ["#5C1F1C", "#8A3530", "#A8473F"]
+N_SOLE, N_HAIR, N_HAIR_HI, N_EYE = "#3B4046", "#2A1D16", "#4A3326", "#1A120D"
+N_GROUND, N_FIBRE = "#171B1F", "#F6B2A8"
+N_LIGHT = (-0.55, -0.83)          # light direction in screen space (from upper left)
+N_INNER, N_BAND0, N_BAND1 = 0.2, 0.32, 0.78   # shade split / highlight band (fractions of width)
+N_SLEEVE, N_SHORTS_LEN = 0.55, 0.62   # cloth coverage along upper arm / thigh
+N_DETAIL_SCALE = 1.2              # px per figure unit from which ear and eye are drawn
+# muscle belly profiles (5 samples between t0 and t1)
+N_TAPER = [0.55, 0.95, 1.0, 0.8, 0.35]
+N_SYM = [0.45, 0.9, 1.0, 0.9, 0.45]
+N_ROOT = [1.0, 0.95, 0.8, 0.5, 0.2]
+N_CHEST_B = [0.35, 0.7, 0.95, 1.0, 0.6]
+
+# Target muscles (bit flags, :muscle in ExercisePoseData). _N / _F = near / far.
+M_CALF_N, M_CALF_F, M_TIB_N = 1, 2, 4
+M_QUAD_N, M_QUAD_F, M_HAM_N, M_HAM_F = 8, 16, 32, 64
+M_GLUTE_N, M_GLUTE_F, M_HIPF_N, M_HIPF_F = 128, 256, 512, 1024
+M_BACK, M_CHEST, M_SHLD_N, M_FOOT_N = 2048, 4096, 8192, 16384
+M_ADD_N, M_ADD_F, M_NECK = 32768, 65536, 131072
+MUSCLES = {
+    "calf_stretch": M_CALF_N, "cat_cow": M_BACK, "ankle_pumps": M_CALF_N | M_TIB_N,
+    "heel_raises": M_CALF_N | M_CALF_F, "knee_bends": M_QUAD_N | M_CALF_N, "childs_pose": M_BACK,
+    "legs_wall": M_HAM_N | M_CALF_N, "legs_chair": M_CALF_N, "supine_elev": M_CALF_N,
+    "seated_march": M_HIPF_N | M_HIPF_F, "walk_cool": M_QUAD_N | M_CALF_N, "hamstring": M_HAM_N | M_HAM_F,
+    "quad_stretch": M_QUAD_N, "hip_flexor": M_HIPF_N, "knee_chest": M_GLUTE_N, "hip_mobility": M_GLUTE_N,
+    "transition": M_BACK, "neck_side": M_NECK, "shoulder_rolls": M_NECK, "ankle_circles": M_CALF_N | M_TIB_N,
+    "ankle_mob": M_CALF_F, "thoracic_rot": M_CHEST | M_SHLD_N, "shoulder_mob": M_SHLD_N, "toe_curls": M_FOOT_N,
+    "hip_9090": M_GLUTE_N | M_GLUTE_F, "worlds_greatest": M_HIPF_N | M_CHEST, "hip_circles": M_BACK,
+    "knee_raise": M_HIPF_N | M_HIPF_F, "cross_body": M_SHLD_N, "chest_opener": M_CHEST, "thoracic_ext": M_CHEST,
+    "reclined_butterfly": M_ADD_N | M_ADD_F, "supine_twist": M_BACK, "open_book": M_CHEST | M_SHLD_N,
+    "supported_rest": 0, "relax": 0,
+    "leg_swings": M_HAM_N | M_HIPF_N, "leg_swings_side": M_ADD_N | M_GLUTE_N, "high_knees": M_HIPF_N | M_HIPF_F, "butt_kicks": M_HAM_N | M_HAM_F,
+    "reverse_lunge": M_QUAD_F | M_GLUTE_F, "ankle_bounce": M_CALF_N | M_CALF_F,
+    "glute_bridge": M_GLUTE_N | M_GLUTE_F | M_HAM_N, "bird_dog": M_BACK | M_GLUTE_F,
+    "slow_calf_raise": M_CALF_N | M_CALF_F, "single_leg_balance": M_CALF_F | M_GLUTE_F,
+    "wall_sit": M_QUAD_N | M_QUAD_F, "seated_heel_toe": M_CALF_N | M_TIB_N, "seated_knee_hug": M_GLUTE_N,
+}
+for _k, _v in MUSCLES.items():
+    ANIMS[_k]["muscle"] = _v
+
+
+def n_width(prof, t):
+    """Half-width of a profile at t (linear between PROFILE_T samples)."""
+    n = len(PROFILE_T)
+    for i in range(1, n):
+        if t <= PROFILE_T[i] or i == n - 1:
+            t0, t1 = PROFILE_T[i - 1], PROFILE_T[i]
+            f = 0.0 if t1 == t0 else max(0.0, min(1.0, (t - t0) / (t1 - t0)))
+            return prof[i - 1] + (prof[i] - prof[i - 1]) * f
+    return prof[-1]
+
+
+def natural_figure(o, a, p, j, S, m, scale):
+    """Append natural-style figure ops to o. Mirrors FigureRenderer.drawNatural."""
+    mus = a.get("muscle", 0)
+    parts = a.get("parts", ALL_PARTS)
+    hand_bend = a.get("handBend", 0.0)
+    bare = parts != ALL_PARTS                       # lower-leg close-ups: bare feet
+
+    def lit_left(nx, ny):
+        # left normal (nx, ny) in figure space -> screen (m*nx, -ny)
+        return m * nx * N_LIGHT[0] - ny * N_LIGHT[1] > 0
+
+    def seg(pa, pb, left, right, mat, t0=0.0, t1=1.0, k=1.0, caps=True):
+        dx, dy = pb[0] - pa[0], pb[1] - pa[1]
+        ln = math.hypot(dx, dy)
+        if ln < 0.001:
+            return
+        nx, ny = -dy / ln, dx / ln
+        ll = lit_left(nx, ny)
+        sg = 1.0 if ll else -1.0                     # sign of the lit normal
+        lit_w = left if ll else right
+        dark_w = right if ll else left
+        cs, lit, dark, inner, b0, b1 = [], [], [], [], [], []
+        for t in PROFILE_T:
+            tt = t0 + (t1 - t0) * t
+            cx_, cy_ = pa[0] + dx * tt, pa[1] + dy * tt
+            wl, wd = n_width(lit_w, tt) * k, n_width(dark_w, tt) * k
+            cs.append((cx_, cy_, wl, wd))
+            lit.append(S((cx_ + sg * nx * wl, cy_ + sg * ny * wl)))
+            dark.append(S((cx_ - sg * nx * wd, cy_ - sg * ny * wd)))
+            inner.append(S((cx_ - sg * nx * wd * N_INNER, cy_ - sg * ny * wd * N_INNER)))
+            b0.append(S((cx_ + sg * nx * wl * N_BAND0, cy_ + sg * ny * wl * N_BAND0)))
+            b1.append(S((cx_ + sg * nx * wl * N_BAND1, cy_ + sg * ny * wl * N_BAND1)))
+        if caps:
+            for (cx_, cy_, wl, wd) in (cs[0], cs[-1]):
+                r = (wl + wd) / 2
+                off = (wl - wd) / 2
+                C = S((cx_ + sg * nx * off, cy_ + sg * ny * off))
+                o.add("circle", mat[0], C[0], C[1], r * scale)
+                C2 = S((cx_ + sg * nx * (off + r * 0.3), cy_ + sg * ny * (off + r * 0.3)))
+                o.add("circle", mat[1], C2[0], C2[1], r * 0.7 * scale)
+        o.add("poly", mat[0], [list(q) for q in lit + dark[::-1]])
+        o.add("poly", mat[1], [list(q) for q in lit + inner[::-1]])
+        o.add("poly", mat[2], [list(q) for q in b1 + b0[::-1]])
+
+    def belly(pa, pb, left, right, side, t0, t1, bulge, mat):
+        """Muscle belly along a segment: side +1 = left normal, -1 = right,
+        0 = centred across the axis. Base tone plus a highlight line."""
+        dx, dy = pb[0] - pa[0], pb[1] - pa[1]
+        ln = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / ln, dx / ln
+        outer, innr, hi = [], [], []
+        for i in range(5):
+            t = t0 + (t1 - t0) * i / 4
+            b = bulge[i]
+            cx_, cy_ = pa[0] + dx * t, pa[1] + dy * t
+            if side == 0:
+                wo, wi, wh = n_width(left, t) * 0.55 * b, -n_width(right, t) * 0.55 * b, n_width(left, t) * 0.3 * b
+            else:
+                w = n_width(left if side > 0 else right, t)
+                wo, wi, wh = side * w * 0.96, side * w * (1.0 - 0.85 * b), side * w * (0.9 - 0.3 * b)
+            outer.append(S((cx_ + nx * wo, cy_ + ny * wo)))
+            innr.append(S((cx_ + nx * wi, cy_ + ny * wi)))
+            hi.append(S((cx_ + nx * wh, cy_ + ny * wh)))
+        o.add("poly", mat[1], [list(q) for q in outer + innr[::-1]])
+        o.add("polyline", mat[2], 1, [list(q) for q in hi[1:4]])
+
+    def foot(an, ft, mat, sole):
+        ax, ay = j[an]
+        fx, fy = math.cos(d2r(ft)), math.sin(d2r(ft))
+        pts = [S((ax + lx * fx - ly * fy, ay + lx * fy + ly * fx)) for lx, ly in FOOT_OUTLINE]
+        o.add("poly", mat[1], [list(q) for q in pts])
+        # sole: heel -> toe tip along the bottom of the outline (points 1..7)
+        o.add("polyline", sole, 2, [list(pts[i]) for i in range(1, 8)])
+        # top highlight along the instep (points 8..10)
+        o.add("polyline", mat[2], 1, [list(pts[i]) for i in (8, 9, 10)])
+        return pts
+
+    def leg(kn, an, hn, ft, pth, psh, pft, near):
+        skin = N_SKIN if near else N_SKIN_F
+        mm_ = N_MUSCLE if near else N_MUSCLE_F
+        bits = (lambda nb, fb: mus & (nb if near else fb))
+        if parts & psh:
+            seg(j[kn], j[an], SHIN_L, SHIN_R, skin)
+            if bits(M_TIB_N, 0):
+                belly(j[kn], j[an], SHIN_L, SHIN_R, 1, 0.08, 0.7, N_SYM, mm_)
+            if bits(M_CALF_N, M_CALF_F):
+                belly(j[kn], j[an], SHIN_L, SHIN_R, -1, 0.06, 0.66, N_TAPER, mm_)
+                # Achilles tendon: calf belly to the heel
+                dx, dy = j[an][0] - j[kn][0], j[an][1] - j[kn][1]
+                ln = math.hypot(dx, dy) or 1.0
+                nx, ny = -dy / ln, dx / ln
+                w = n_width(SHIN_R, 0.66) * 0.75
+                T0 = S((j[kn][0] + dx * 0.66 - nx * w, j[kn][1] + dy * 0.66 - ny * w))
+                T1 = S((j[hn][0] + 0.4 * dx / ln, j[hn][1] + 0.4 * dy / ln))
+                o.add("line", N_FIBRE if near else mm_[2], 1, T0[0], T0[1], T1[0], T1[1])
+        if parts & pth:
+            seg(j[J_HIP], j[kn], THIGH_L, THIGH_R, skin, N_SHORTS_LEN, 1.0, caps=True)
+            seg(j[J_HIP], j[kn], THIGH_L, THIGH_R, N_SHORTS if near else N_SHORTS_F, 0.0, N_SHORTS_LEN, 1.06, caps=False)
+            if bits(M_QUAD_N, M_QUAD_F):
+                belly(j[J_HIP], j[kn], THIGH_L, THIGH_R, 1, 0.08, 0.9, N_SYM, mm_)
+            if bits(M_HAM_N, M_HAM_F):
+                belly(j[J_HIP], j[kn], THIGH_L, THIGH_R, -1, 0.1, 0.88, N_SYM, mm_)
+            if bits(M_ADD_N, M_ADD_F):
+                belly(j[J_HIP], j[kn], THIGH_L, THIGH_R, 0, 0.1, 0.85, N_SYM, mm_)
+            if bits(M_GLUTE_N, M_GLUTE_F):
+                belly(j[J_HIP], j[kn], THIGH_L, THIGH_R, -1, 0.0, 0.4, N_ROOT, mm_)
+            if bits(M_HIPF_N, M_HIPF_F):
+                belly(j[J_HIP], j[kn], THIGH_L, THIGH_R, 1, 0.0, 0.45, N_ROOT, mm_)
+        if parts & pft:
+            if bare:
+                pts = foot(an, ft, skin, skin[0])
+            else:
+                pts = foot(an, ft, N_SHOE if near else N_SHOE_F, N_SOLE)
+            if bits(M_FOOT_N, 0):
+                # arch muscles: the sole between heel and ball, pulled toward the instep
+                c = ((pts[3][0] + pts[9][0]) / 2, (pts[3][1] + pts[9][1]) / 2)
+                arch = [pts[i] for i in range(2, 7)]
+                inner = [(q[0] + (c[0] - q[0]) * 0.45, q[1] + (c[1] - q[1]) * 0.45) for q in arch]
+                o.add("poly", mm_[1], [list(q) for q in arch + inner[::-1]])
+                o.add("polyline", mm_[2], 1, [list(q) for q in inner[1:4]])
+
+    def arm(el, wr, fa, part, near):
+        if not parts & part:
+            return
+        skin = N_SKIN if near else N_SKIN_F
+        ha = d2r(fa + hand_bend)
+        tip = (j[wr][0] + HAND_LEN * math.cos(ha), j[wr][1] + HAND_LEN * math.sin(ha))
+        seg(j[wr], tip, HAND_L, HAND_R, skin, caps=False)
+        seg(j[el], j[wr], FARM_L, FARM_R, skin)
+        seg(j[J_SHOULDER], j[el], UARM_L, UARM_R, skin)
+        seg(j[J_SHOULDER], j[el], UARM_L, UARM_R, N_SHIRT if near else N_SHIRT_F, 0.0, N_SLEEVE, 1.12, caps=False)
+        if near and mus & M_SHLD_N:
+            belly(j[J_SHOULDER], j[el], UARM_L, UARM_R, 0, 0.0, 0.45, N_ROOT, N_MUSCLE)
+
+    # contact shadows under the feet that touch the floor (not in close-ups)
+    if a["props"] & PROP_FLOOR and not bare:
+        for hn, tn in ((J_HEEL_F, J_TOE_F), (J_HEEL_N, J_TOE_N)):
+            if min(j[hn][1], j[tn][1]) < 1.5:
+                c0, c1 = S((j[hn][0], 0.0)), S((j[tn][0], 0.0))
+                o.add("ellipse", N_GROUND, (c0[0] + c1[0]) / 2, c0[1] + 0.6 * scale,
+                      abs(c1[0] - c0[0]) / 2 + 2.0 * scale, 1.4 * scale)
+
+    # far side
+    arm(J_ELBOW_F, J_WRIST_F, p[P_FAF], PART_ARM_F, False)
+    leg(J_KNEE_F, J_ANKLE_F, J_HEEL_F, p[P_FTF], PART_THIGH_F, PART_SHIN_F, PART_FOOT_F, False)
+
+    # torso: shirt along the spine curve with the waistband in shorts colour
+    if parts & PART_TORSO:
+        hip, sh, ctl = j[J_HIP], j[J_SHOULDER], j[J_SPINE_C]
+        qx, qy = 2 * ctl[0] - (hip[0] + sh[0]) / 2, 2 * ctl[1] - (hip[1] + sh[1]) / 2
+        back, front, mid, band0, band1, frame = [], [], [], [], [], []
+        ll = None
+        for i in range(TORSO_N + 1):
+            t = i / TORSO_N
+            u = 1 - t
+            px_ = u * u * hip[0] + 2 * u * t * qx + t * t * sh[0]
+            py_ = u * u * hip[1] + 2 * u * t * qy + t * t * sh[1]
+            tx = 2 * u * (qx - hip[0]) + 2 * t * (sh[0] - qx)
+            ty = 2 * u * (qy - hip[1]) + 2 * t * (sh[1] - qy)
+            ln = math.hypot(tx, ty) or 1.0
+            nx, ny = -ty / ln, tx / ln              # left normal = back
+            frame.append((px_, py_, nx, ny))
+            if ll is None:
+                ll = lit_left(nx, ny)
+            wb, wf = TORSO_BACK[i], TORSO_FRONT[i]
+            lw, dw, sg = (wb, wf, 1.0) if ll else (wf, wb, -1.0)
+            back.append(list(S((px_ + nx * wb, py_ + ny * wb))))
+            front.append(list(S((px_ - nx * wf, py_ - ny * wf))))
+            mid.append(list(S((px_ - sg * nx * dw * N_INNER, py_ - sg * ny * dw * N_INNER))))
+            band0.append(list(S((px_ + sg * nx * lw * N_BAND0, py_ + sg * ny * lw * N_BAND0))))
+            band1.append(list(S((px_ + sg * nx * lw * N_BAND1, py_ + sg * ny * lw * N_BAND1))))
+        lit = back if ll else front
+        shirt = N_SHIRT
+        for i, pt in ((0, hip), (TORSO_N, sh)):
+            r = (TORSO_BACK[i] + TORSO_FRONT[i]) / 2
+            o.add("circle", N_SHORTS[0] if i == 0 else shirt[0], *S(pt), r * scale)
+        o.add("poly", shirt[0], back + front[::-1])
+        o.add("poly", shirt[1], lit + mid[::-1])
+        o.add("poly", shirt[2], band1 + band0[::-1])
+        # waistband / shorts over the pelvis: first third of the curve
+        nw = 2                                        # samples 0..2 cover t <= 1/3
+        o.add("poly", N_SHORTS[1], back[:nw + 1] + front[:nw + 1][::-1])
+        o.add("line", N_SHORTS[2], 1, back[nw][0], back[nw][1], front[nw][0], front[nw][1])
+        # back muscles (erector spinae / lats) along the back, chest along the front
+        for flag, sgn, i0, prof, bulge in ((M_BACK, 1, 1, TORSO_BACK, N_SYM), (M_CHEST, -1, 2, TORSO_FRONT, N_CHEST_B)):
+            if not mus & flag:
+                continue
+            outer, innr, hi = [], [], []
+            for k in range(5):
+                px_, py_, nx, ny = frame[i0 + k]
+                w, b = prof[i0 + k], bulge[k]
+                for lst, f in ((outer, 0.92), (innr, 1.0 - 0.8 * b), (hi, 0.88 - 0.3 * b)):
+                    lst.append(S((px_ + sgn * nx * w * f, py_ + sgn * ny * w * f)))
+            o.add("poly", N_MUSCLE[1], [list(q) for q in outer + innr[::-1]])
+            o.add("polyline", N_MUSCLE[2], 1, [list(q) for q in hi[1:4]])
+
+    # neck, head, hair, ear, eye
+    if parts & PART_HEAD:
+        hd = dirv(p[P_HEAD])
+        neck_end = (j[J_SHOULDER][0] + (NECK + 2.0) * hd[0], j[J_SHOULDER][1] + (NECK + 2.0) * hd[1])
+        seg(j[J_SHOULDER], neck_end, NECK_L, NECK_R, N_SKIN, caps=False)
+        hx, hy = j[J_HEAD]
+        face = (hd[1], -hd[0])
+        jaw = (hx + face[0] * 2.2 - hd[0] * 2.6, hy + face[1] * 2.2 - hd[1] * 2.6)
+        H, Jw = S((hx, hy)), S(jaw)
+        o.add("circle", N_SKIN[0], H[0], H[1], HEAD_DRAW_R * scale)
+        o.add("circle", N_SKIN[0], Jw[0], Jw[1], JAW_R * scale)
+        lx, ly = N_LIGHT
+        o.add("circle", N_SKIN[1], H[0] + lx * 1.2 * scale, H[1] + ly * 1.2 * scale, HEAD_DRAW_R * 0.8 * scale)
+        o.add("circle", N_SKIN[1], Jw[0] + lx * 0.8 * scale, Jw[1] + ly * 0.8 * scale, JAW_R * 0.75 * scale)
+        o.add("circle", N_SKIN[2], H[0] + lx * 2.6 * scale, H[1] + ly * 2.6 * scale, HEAD_DRAW_R * 0.35 * scale)
+        # hair: skull outline from above the brow, over the crown, to the nape
+        fa = math.atan2(face[1], face[0])
+        hair = []
+        for i in range(9):
+            ang = fa + d2r(55 + 22.5 * i)              # 55 deg .. 235 deg from the face direction
+            rr = HEAD_DRAW_R
+            hair.append(list(S((hx + rr * math.cos(ang), hy + rr * math.sin(ang)))))
+        hair.append(list(S((hx - face[0] * 1.2 + hd[0] * 1.6, hy - face[1] * 1.2 + hd[1] * 1.6))))
+        o.add("poly", N_HAIR, hair)
+        o.add("polyline", N_HAIR_HI, 1, hair[1:5])
+        # ear just behind the skull centre, eye on the face side; only when the
+        # figure is large enough for them to read (a 1 px eye looks like glasses)
+        if scale >= N_DETAIL_SCALE:
+            E = S((hx - face[0] * 0.6 - hd[0] * 0.4, hy - face[1] * 0.6 - hd[1] * 0.4))
+            o.add("ellipse", N_SKIN[0], E[0], E[1], 1.0 * scale, 1.5 * scale)
+            Ey = S((hx + face[0] * 3.9 + hd[0] * 0.6, hy + face[1] * 3.9 + hd[1] * 0.6))
+            o.add("circle", N_EYE, Ey[0], Ey[1], 0.7 * scale)
+
+    # near side
+    leg(J_KNEE_N, J_ANKLE_N, J_HEEL_N, p[P_FTN], PART_THIGH_N, PART_SHIN_N, PART_FOOT_N, True)
+    arm(J_ELBOW_N, J_WRIST_N, p[P_FAN], PART_ARM_N, True)
+
+
+def natural_bust(o, a, p, S, m, scale):
+    """Front 3/4 bust in the natural style. Mirrors FigureRenderer.drawBustNatural."""
+    mus = a.get("muscle", 0)
+    tilt, ll, lr = p[0], p[1], p[2]
+    shrug = 0.8 * max(ll, lr)
+    r_front = p[7] > 0.5
+    lx_f = -m                                        # figure-x sign of the lit side (screen left)
+
+    def P(x, y):
+        return list(S(f_proj(x, y)))
+
+    def R(x, r):
+        return r * (F_FAR_K + 0.2 if x > 0 else 1.0) * scale
+
+    def capsule(ax, ay, bx, by, w0, w1, mat):
+        dx, dy = bx - ax, by - ay
+        ln = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / ln, dx / ln
+        sg = 1.0 if (m * nx * N_LIGHT[0] - ny * N_LIGHT[1]) > 0 else -1.0
+        lx, ly = sg * nx, sg * ny
+        for (cx_, cy_, w) in ((ax, ay, w0), (bx, by, w1)):
+            o.add("circle", mat[0], *P(cx_, cy_), R(cx_, w))
+            o.add("circle", mat[1], *P(cx_ + lx * w * 0.3, cy_ + ly * w * 0.3), R(cx_, w * 0.7))
+        o.add("poly", mat[0], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1, by - ly * w1), P(ax - lx * w0, ay - ly * w0)])
+        o.add("poly", mat[1], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1 * N_INNER, by - ly * w1 * N_INNER), P(ax - lx * w0 * N_INNER, ay - ly * w0 * N_INNER)])
+        o.add("poly", mat[2], [P(ax + lx * w0 * N_BAND1, ay + ly * w0 * N_BAND1), P(bx + lx * w1 * N_BAND1, by + ly * w1 * N_BAND1),
+                               P(bx + lx * w1 * N_BAND0, by + ly * w1 * N_BAND0), P(ax + lx * w0 * N_BAND0, ay + ly * w0 * N_BAND0)])
+
+    def gap(ax, ay, bx, by, w0, w1):
+        dx, dy = bx - ax, by - ay
+        ln = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / ln, dx / ln
+        o.add("poly", "#000000", [P(ax + nx * w0, ay + ny * w0), P(bx + nx * w1, by + ny * w1),
+                                  P(bx - nx * w1, by - ny * w1), P(ax - nx * w0, ay - ny * w0)])
+        o.add("circle", "#000000", *P(ax, ay), R(ax, w0))
+        o.add("circle", "#000000", *P(bx, by), R(bx, w1))
+
+    def arm(side, lift, ua, fa, outline):
+        far = side > 0
+        skin, shirt = (N_SKIN_F, N_SHIRT_F) if far else (N_SKIN, N_SHIRT)
+        shx, shy = side * 11.4, 27.5 + lift
+        ex, ey = shx + F_UARM * math.cos(d2r(ua)), shy + F_UARM * math.sin(d2r(ua))
+        wx, wy = ex + F_FARM * math.cos(d2r(fa)), ey + F_FARM * math.sin(d2r(fa))
+        hx, hy = wx + F_HAND * math.cos(d2r(fa)), wy + F_HAND * math.sin(d2r(fa))
+        if outline:
+            g = F_GAP
+            gap(wx, wy, hx, hy, 1.5 + g, 0.8 + g)
+            gap(ex, ey, wx, wy, 2.0 + g, 1.4 + g)
+            gap(shx, shy, ex, ey, 2.9 + g, 1.9 + g)
+        capsule(wx, wy, hx, hy, 1.5, 0.8, skin)
+        capsule(ex, ey, wx, wy, 2.0, 1.4, skin)
+        capsule(shx, shy, ex, ey, 2.6, 1.9, skin)
+        # sleeve over the top of the upper arm, deltoid as the shoulder cap
+        mx, my = shx + (ex - shx) * N_SLEEVE, shy + (ey - shy) * N_SLEEVE
+        capsule(shx, shy, mx, my, 2.9, 2.4, shirt)
+        dx_, dy_ = side * 10.6, 27.4 + lift
+        o.add("circle", shirt[0], *P(dx_, dy_), R(dx_, 3.4))
+        o.add("circle", shirt[1], *P(dx_ + lx_f * 0.8, dy_ + 0.8), R(dx_, 2.5))
+        if side < 0 and mus & M_SHLD_N:
+            o.add("circle", N_MUSCLE[1], *P(dx_, dy_), R(dx_, 3.0))
+            o.add("circle", N_MUSCLE[2], *P(dx_ + lx_f * 0.9, dy_ + 0.9), R(dx_, 1.2))
+
+    if not r_front:
+        arm(1, lr, p[5], p[6], False)
+    # torso: waist to shoulders, then trapezius up to the neck
+    n = len(F_TORSO_Y)
+    left = [(-F_TORSO_W[i], F_TORSO_Y[i] + F_TORSO_LIFT[i] * ll) for i in range(n)]
+    left += [(-9.0, 31.4 + ll), (-5.6, 32.6 + 0.6 * shrug), (-2.5, 33.4 + shrug)]
+    right = [(-x, y) for x, y in left]
+    right = [(x, y + (F_TORSO_LIFT[i] * (lr - ll) if i < n else (lr - ll if i == n else 0)))
+             for i, (x, y) in enumerate(right)]
+    o.add("poly", N_SHIRT[0], [P(*q) for q in left + list(reversed(right))])
+    # lit part: from the lit edge to just past the centre line, then a band
+    base, band = [], []
+    for i in range(n):
+        y = F_TORSO_Y[i] + F_TORSO_LIFT[i] * (ll if lx_f < 0 else lr)
+        w = F_TORSO_W[i]
+        base.append((lx_f * w, y))
+        band.append((lx_f * w * N_BAND1, y))
+    for i in range(n - 1, -1, -1):
+        y = F_TORSO_Y[i] + F_TORSO_LIFT[i] * (ll if lx_f < 0 else lr)
+        base.append((-lx_f * F_TORSO_W[i] * N_INNER, y))
+        band.append((lx_f * F_TORSO_W[i] * N_BAND0, y))
+    o.add("poly", N_SHIRT[1], [P(*q) for q in base])
+    o.add("poly", N_SHIRT[2], [P(*q) for q in band])
+    if mus & M_CHEST:
+        for side in (-1, 1):
+            pts = [(side * (4.6 + 3.4 * math.cos(d2r(k * 45))), 23.2 + 2.6 * math.sin(d2r(k * 45))) for k in range(8)]
+            o.add("poly", N_MUSCLE[1] if side < 0 else N_MUSCLE_F[1], [P(*q) for q in pts])
+            o.add("line", N_MUSCLE[2], 1, *P(side * 2.4, 24.6), *P(side * 6.6, 24.2))
+    if mus & M_NECK:
+        for side, lift in ((-1, ll), (1, lr)):
+            trap = [(side * 2.5, 33.4 + shrug), (side * 5.6, 32.6 + 0.6 * shrug), (side * 9.0, 31.4 + lift),
+                    (side * 9.4, 29.0 + lift), (side * 5.0, 30.0 + 0.6 * shrug), (side * 2.2, 30.6 + shrug)]
+            o.add("poly", N_MUSCLE[1] if side < 0 else N_MUSCLE_F[1], [P(*q) for q in trap])
+    # neck, skull, jaw, nose - rotate with the head tilt around the neck base
+    py = 31.0 + shrug
+    n0, n1 = f_rot(0.0, py, tilt, py), f_rot(0.0, py + 6.0, tilt, py)
+    capsule(n0[0], n0[1], n1[0], n1[1], 2.4, 2.1, N_MUSCLE if mus & M_NECK else N_SKIN)
+    jaw = f_rot(-1.0, py + 8.2, tilt, py)
+    skull = f_rot(0.0, py + 11.5, tilt, py)
+    nose = f_rot(-5.4, py + 10.6, tilt, py)
+    for c, r in ((jaw, 3.9), (skull, 6.0), (nose, 1.2)):
+        o.add("circle", N_SKIN[0], *P(*c), r * scale)
+    for c, r in ((jaw, 3.9), (skull, 6.0)):
+        q = P(*c)
+        o.add("circle", N_SKIN[1], q[0] + N_LIGHT[0] * 0.9 * scale, q[1] + N_LIGHT[1] * 0.9 * scale, r * 0.8 * scale)
+    q = P(*skull)
+    o.add("circle", N_SKIN[2], q[0] + N_LIGHT[0] * 2.4 * scale, q[1] + N_LIGHT[1] * 2.4 * scale, 6.0 * 0.32 * scale)
+    # hair: cap over the crown and the back of the head (the face looks to
+    # figure -x), turned with the head tilt around the skull centre
+    hc, hs = math.cos(d2r(tilt)), math.sin(d2r(tilt))
+
+    def HR(dx, dy):
+        return P(skull[0] + dx * hc - dy * hs, skull[1] + dx * hs + dy * hc)
+    hair = []
+    for k in range(9):
+        ang = d2r(-35 + 21.0 * k)                   # back of the head .. front hairline
+        hair.append(HR(6.2 * math.cos(ang), 6.2 * math.sin(ang)))
+    hair.append(HR(0.6, 1.8))
+    o.add("poly", N_HAIR, hair)
+    o.add("polyline", N_HAIR_HI, 1, hair[5:9])
+    # arms in front of the torso, each with a thin dark gap
+    arm(-1, ll, p[3], p[4], True)
+    if r_front:
+        arm(1, lr, p[5], p[6], True)
+
+
+# ---------------------------------------------------------------------------
+# Front view with legs (VIEW_BUST + legs=True): the bust above plus hips,
+# shorts, two legs and shoes on a floor at FL_FLOOR (bust units, waist = 0).
+# Pose reuse beyond the bust: [8] near-leg abduction (deg, + = out to the
+# screen left, - = across the body), [9] near knee bend (deg, foreshortens the
+# shin), [10] far-leg abduction (+ = out to the right), [11] far knee bend.
+# Each leg keeps one depth factor (FL_K) so the near leg stays full size when
+# it swings across. FigureRenderer.frontLegs / nFrontLegs mirror this.
+# ---------------------------------------------------------------------------
+
+
+def fl_k(side):
+    """(position factor, radius factor) of a leg: near side -1, far side +1."""
+    return (F_FAR_K, F_FAR_K + 0.2) if side > 0 else (F_NEAR_K, 1.0)
+
+
+def front_leg(p, side):
+    """hip, knee, ankle, toe (figure units, before projection) and the unit leg direction."""
+    abd, bend = (p[8], p[9]) if side < 0 else (p[10], p[11])
+    th = d2r(-90.0 + side * abd)
+    ux, uy = math.cos(th), math.sin(th)
+    hip = (side * FL_HIP_X, FL_HIP_Y)
+    knee = (hip[0] + FL_THIGH * ux, hip[1] + FL_THIGH * uy)
+    sl = FL_SHIN * math.cos(d2r(bend))
+    ankle = (knee[0] + sl * ux, knee[1] + sl * uy)
+    toe = (ankle[0], ankle[1] - FL_SHOE_DROP)
+    return hip, knee, ankle, toe, (ux, uy)
+
+
+def front_leg_capsules(p, side):
+    """[(part, ax, ay, bx, by, w0, w1, ends)] for one leg: shoe, shin, thigh, shorts.
+    ends: 1 = round cap at a, 2 = at b. A joint end that the next capsule's
+    cap covers (ankle, knee, hip under the shorts) is left open to save draws."""
+    hip, knee, ankle, toe, u = front_leg(p, side)
+    sh = (hip[0] + (knee[0] - hip[0]) * FL_SHORTS, hip[1] + (knee[1] - hip[1]) * FL_SHORTS)
+    return [("shoe", ankle[0], ankle[1], toe[0], toe[1], FL_SHOE_W0, FL_SHOE_W1, 2),
+            ("shin", knee[0], knee[1], ankle[0], ankle[1], 2.9, 1.7, 2),
+            ("thigh", hip[0], hip[1], knee[0], knee[1], 4.4, 3.0, 2),
+            ("shorts", hip[0], hip[1], sh[0], sh[1], 4.9, 4.1, 3)]
+
+
+FL_PELVIS = [(-7.4, 0.4), (7.4, 0.4), (7.0, -6.0), (-7.0, -6.0)]
+
+
+def natural_front_legs(o, a, p, S, m, scale):
+    """Floor shadows, legs, shorts and hip muscles under the natural bust."""
+    mus = a.get("muscle", 0)
+    lx_f = -m
+
+    def cap(ax, ay, bx, by, w0, w1, mat, k, rk, ends=3, flat=False):
+        # flat (far leg): base and lit halves only, no round-cap highlight or band
+        def P(x, y):
+            return list(S((x * k, y)))
+        dx, dy = bx - ax, by - ay
+        ln = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / ln, dx / ln
+        sg = 1.0 if (m * nx * N_LIGHT[0] - ny * N_LIGHT[1]) > 0 else -1.0
+        lx, ly = sg * nx, sg * ny
+        for (cx_, cy_, w, bit) in ((ax, ay, w0, 1), (bx, by, w1, 2)):
+            if not ends & bit:
+                continue
+            o.add("circle", mat[0], *P(cx_, cy_), w * rk * scale)
+            if not flat:
+                o.add("circle", mat[1], *P(cx_ + lx * w * 0.3, cy_ + ly * w * 0.3), w * 0.7 * rk * scale)
+        o.add("poly", mat[0], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1, by - ly * w1), P(ax - lx * w0, ay - ly * w0)])
+        o.add("poly", mat[1], [P(ax + lx * w0, ay + ly * w0), P(bx + lx * w1, by + ly * w1),
+                               P(bx - lx * w1 * N_INNER, by - ly * w1 * N_INNER), P(ax - lx * w0 * N_INNER, ay - ly * w0 * N_INNER)])
+        if not flat:
+            o.add("poly", mat[2], [P(ax + lx * w0 * N_BAND1, ay + ly * w0 * N_BAND1), P(bx + lx * w1 * N_BAND1, by + ly * w1 * N_BAND1),
+                                   P(bx + lx * w1 * N_BAND0, by + ly * w1 * N_BAND0), P(ax + lx * w0 * N_BAND0, ay + ly * w0 * N_BAND0)])
+
+    # contact shadows under shoes that touch the floor
+    for side in (1, -1):
+        k, rk = fl_k(side)
+        toe = front_leg(p, side)[3]
+        if toe[1] - FL_SHOE_W1 < FL_FLOOR + 1.5:
+            c = S((toe[0] * k, FL_FLOOR))
+            o.add("ellipse", N_GROUND, c[0], c[1] + 0.6 * scale, (FL_SHOE_W1 + 1.2) * rk * scale, 1.4 * scale)
+    for side in (1, -1):                              # far leg first, near leg in front
+        k, rk = fl_k(side)
+        near = side < 0
+        mats = {"shoe": N_SHOE if near else N_SHOE_F, "shin": N_SKIN if near else N_SKIN_F,
+                "thigh": N_SKIN if near else N_SKIN_F, "shorts": N_SHORTS if near else N_SHORTS_F}
+        for part, ax, ay, bx, by, w0, w1, ends in front_leg_capsules(p, side):
+            cap(ax, ay, bx, by, w0, w1, mats[part], k, rk, ends, not near)
+    # hips / shorts top, under the shirt
+    o.add("poly", N_SHORTS[0], [list(S(f_proj(*q))) for q in FL_PELVIS])
+    lit = [(lx_f * 7.4, 0.4), (-lx_f * 7.4 * N_INNER, 0.4), (-lx_f * 7.0 * N_INNER, -6.0), (lx_f * 7.0, -6.0)]
+    o.add("poly", N_SHORTS[1], [list(S(f_proj(*q))) for q in lit])
+    # target muscles on the near leg: adductors (inner thigh), glute medius (outer hip)
+    hip, knee, ankle, toe, u = front_leg(p, -1)
+    k, rk = fl_k(-1)
+    if mus & M_ADD_N:
+        ix, iy = -u[1], u[0]                           # toward the body's midline
+        a0 = (hip[0] + u[0] * FL_THIGH * 0.22 + ix * 1.9, hip[1] + u[1] * FL_THIGH * 0.22 + iy * 1.9)
+        a1 = (hip[0] + u[0] * FL_THIGH * 0.78 + ix * 1.3, hip[1] + u[1] * FL_THIGH * 0.78 + iy * 1.3)
+        cap(a0[0], a0[1], a1[0], a1[1], 2.0, 1.2, N_MUSCLE, k, rk)
+    if mus & M_GLUTE_N:
+        g = S(f_proj(-(FL_HIP_X + 2.3), FL_HIP_Y + 2.6))
+        o.add("circle", N_MUSCLE[1], g[0], g[1], 2.5 * scale)
+        o.add("circle", N_MUSCLE[2], g[0] + N_LIGHT[0] * 0.9 * scale, g[1] + N_LIGHT[1] * 0.9 * scale, 1.0 * scale)
 
 
 def render(a, t_ms, box, mirror=False, reduced=False):
@@ -1390,52 +2338,57 @@ def render(a, t_ms, box, mirror=False, reduced=False):
         tip = (j[wr][0] + HAND_LEN * math.cos(ha), j[wr][1] + HAND_LEN * math.sin(ha))
         profile(j[wr], tip, HAND_L, HAND_R, c, caps=False)
 
-    # far side first (darker)
-    g_far = len(o.ops)
-    arm(J_ELBOW_F, J_WRIST_F, p[P_FAF], PART_ARM_F, FAR)
-    leg(J_KNEE_F, J_ANKLE_F, PART_THIGH_F, PART_SHIN_F, PART_FOOT_F, p[P_FTF], FAR)
-    g_body = len(o.ops)
+    natural = not XRAY
+    g_far = g_body = g_arm = g_end = len(o.ops)
+    if natural:
+        natural_figure(o, a, p, j, S, m, scale)
+    else:
+        # far side first (darker)
+        g_far = len(o.ops)
+        arm(J_ELBOW_F, J_WRIST_F, p[P_FAF], PART_ARM_F, FAR)
+        leg(J_KNEE_F, J_ANKLE_F, PART_THIGH_F, PART_SHIN_F, PART_FOOT_F, p[P_FTF], FAR)
+        g_body = len(o.ops)
 
-    # torso along the spine curve (hip -> shoulder through the control point)
-    if parts & PART_TORSO:
-        tc = col(PART_TORSO, SOFT)
-        hip, sh, ctl = j[J_HIP], j[J_SHOULDER], j[J_SPINE_C]
-        qx, qy = 2 * ctl[0] - (hip[0] + sh[0]) / 2, 2 * ctl[1] - (hip[1] + sh[1]) / 2
-        back, front = [], []
-        for i in range(TORSO_N + 1):
-            t = i / TORSO_N
-            u = 1 - t
-            px_ = u * u * hip[0] + 2 * u * t * qx + t * t * sh[0]
-            py_ = u * u * hip[1] + 2 * u * t * qy + t * t * sh[1]
-            tx = 2 * u * (qx - hip[0]) + 2 * t * (sh[0] - qx)
-            ty = 2 * u * (qy - hip[1]) + 2 * t * (sh[1] - qy)
-            ln = math.hypot(tx, ty) or 1.0
-            nx, ny = -ty / ln, tx / ln          # left normal = back
-            back.append(list(S((px_ + nx * TORSO_BACK[i], py_ + ny * TORSO_BACK[i]))))
-            front.append(list(S((px_ - nx * TORSO_FRONT[i], py_ - ny * TORSO_FRONT[i]))))
-        o.add("poly", tc, back + front[::-1])
-        for i, pt in ((0, hip), (TORSO_N, sh)):
-            r = (TORSO_BACK[i] + TORSO_FRONT[i]) / 2
-            o.add("circle", tc, *S(pt), r * scale)
+        # torso along the spine curve (hip -> shoulder through the control point)
+        if parts & PART_TORSO:
+            tc = col(PART_TORSO, SOFT)
+            hip, sh, ctl = j[J_HIP], j[J_SHOULDER], j[J_SPINE_C]
+            qx, qy = 2 * ctl[0] - (hip[0] + sh[0]) / 2, 2 * ctl[1] - (hip[1] + sh[1]) / 2
+            back, front = [], []
+            for i in range(TORSO_N + 1):
+                t = i / TORSO_N
+                u = 1 - t
+                px_ = u * u * hip[0] + 2 * u * t * qx + t * t * sh[0]
+                py_ = u * u * hip[1] + 2 * u * t * qy + t * t * sh[1]
+                tx = 2 * u * (qx - hip[0]) + 2 * t * (sh[0] - qx)
+                ty = 2 * u * (qy - hip[1]) + 2 * t * (sh[1] - qy)
+                ln = math.hypot(tx, ty) or 1.0
+                nx, ny = -ty / ln, tx / ln          # left normal = back
+                back.append(list(S((px_ + nx * TORSO_BACK[i], py_ + ny * TORSO_BACK[i]))))
+                front.append(list(S((px_ - nx * TORSO_FRONT[i], py_ - ny * TORSO_FRONT[i]))))
+            o.add("poly", tc, back + front[::-1])
+            for i, pt in ((0, hip), (TORSO_N, sh)):
+                r = (TORSO_BACK[i] + TORSO_FRONT[i]) / 2
+                o.add("circle", tc, *S(pt), r * scale)
 
-    # neck + head (skull + jaw, so the face direction reads)
-    if parts & PART_HEAD:
-        hc = col(PART_HEAD, SOFT)
-        hd = dirv(p[P_HEAD])
-        neck_end = (j[J_SHOULDER][0] + (NECK + 2.0) * hd[0], j[J_SHOULDER][1] + (NECK + 2.0) * hd[1])
-        profile(j[J_SHOULDER], neck_end, NECK_L, NECK_R, hc, caps=False)
-        Hd = S(j[J_HEAD])
-        o.add("circle", hc, Hd[0], Hd[1], HEAD_DRAW_R * scale)
-        face = (hd[1], -hd[0])                   # right normal of the neck = face side
-        jaw = (j[J_HEAD][0] + face[0] * 2.2 - hd[0] * 2.6, j[J_HEAD][1] + face[1] * 2.2 - hd[1] * 2.6)
-        Jw = S(jaw)
-        o.add("circle", hc, Jw[0], Jw[1], JAW_R * scale)
+        # neck + head (skull + jaw, so the face direction reads)
+        if parts & PART_HEAD:
+            hc = col(PART_HEAD, SOFT)
+            hd = dirv(p[P_HEAD])
+            neck_end = (j[J_SHOULDER][0] + (NECK + 2.0) * hd[0], j[J_SHOULDER][1] + (NECK + 2.0) * hd[1])
+            profile(j[J_SHOULDER], neck_end, NECK_L, NECK_R, hc, caps=False)
+            Hd = S(j[J_HEAD])
+            o.add("circle", hc, Hd[0], Hd[1], HEAD_DRAW_R * scale)
+            face = (hd[1], -hd[0])                   # right normal of the neck = face side
+            jaw = (j[J_HEAD][0] + face[0] * 2.2 - hd[0] * 2.6, j[J_HEAD][1] + face[1] * 2.2 - hd[1] * 2.6)
+            Jw = S(jaw)
+            o.add("circle", hc, Jw[0], Jw[1], JAW_R * scale)
 
-    # near side
-    leg(J_KNEE_N, J_ANKLE_N, PART_THIGH_N, PART_SHIN_N, PART_FOOT_N, p[P_FTN], SOFT)
-    g_arm = len(o.ops)
-    arm(J_ELBOW_N, J_WRIST_N, p[P_FAN], PART_ARM_N, SOFT)
-    g_end = len(o.ops)
+        # near side
+        leg(J_KNEE_N, J_ANKLE_N, PART_THIGH_N, PART_SHIN_N, PART_FOOT_N, p[P_FTN], SOFT)
+        g_arm = len(o.ops)
+        arm(J_ELBOW_N, J_WRIST_N, p[P_FAN], PART_ARM_N, SOFT)
+        g_end = len(o.ops)
 
     # range indicator
     if "range" in a and not reduced:
@@ -1459,7 +2412,7 @@ def render(a, t_ms, box, mirror=False, reduced=False):
             o.add("arrow_arc", GREEN, c[0], c[1], ar[3] * scale, a0, a1)
     if "clip" in a:
         o.add("unclip")
-    if XRAY:
+    if XRAY and not natural:
         o.ops = xray_ops(o.ops, [("plain", 0, g_far), ("far", g_far, g_body), ("body", g_body, g_arm),
                                  ("body", g_arm, g_end), ("plain", g_end, len(o.ops))])
     label = a["seq"][seg][4]
@@ -1516,6 +2469,8 @@ def gen_monkeyc():
         out.append("            :props => %d," % a["props"])
         if a.get("view"):
             out.append("            :view => %d," % a["view"])
+        if a.get("legs"):
+            out.append("            :legs => true,")
         if "wallX" in a:
             out.append("            :wallX => %s," % mc_num(a["wallX"]))
         if "wallY" in a:
@@ -1523,6 +2478,8 @@ def gen_monkeyc():
         if "chair" in a:
             out.append("            :chair => %s," % mc_arr(a["chair"]))
         out.append("            :highlight => %d," % a["highlight"])
+        if a.get("muscle"):
+            out.append("            :muscle => %d," % a["muscle"])
         if "parts" in a:
             out.append("            :parts => %d," % a["parts"])
         if "handBend" in a:
@@ -1628,6 +2585,12 @@ def draw_ops_pil(draw, ops, ox, oy, k):
             draw.ellipse([cx_ - r, cy_ - r, cx_ + r, cy_ + r], fill=op[1])
         elif kind == "line":
             draw.line([P(op[3], op[4]), P(op[5], op[6])], fill=op[1], width=max(1, int(op[2] * k)))
+        elif kind == "ellipse":
+            cx_, cy_ = P(op[2], op[3])
+            rx, ry = op[4] * k, op[5] * k
+            draw.ellipse([cx_ - rx, cy_ - ry, cx_ + rx, cy_ + ry], fill=op[1])
+        elif kind == "polyline":
+            draw.line([P(x, y) for x, y in op[3]], fill=op[1], width=max(1, int(op[2] * k)), joint="curve")
         elif kind in ("arc", "arrow_arc"):
             if kind == "arc":
                 _, color, wdt, cx_, cy_, r, a0, a1, _cw = op
@@ -1726,6 +2689,10 @@ def check_ring():
                         pts += op[2]
                     elif op[0] == "circle":
                         pts += [[op[2] + dx * op[4], op[3] + dy * op[4]] for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+                    elif op[0] == "ellipse":
+                        pts += [[op[2] + dx * op[4], op[3] + dy * op[5]] for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+                    elif op[0] == "polyline":
+                        pts += op[3]
                     elif op[0] in ("line", "arrow_line"):
                         o = op[3:] if op[0] == "line" else op[2:]
                         pts += [[o[0], o[1]], [o[2], o[3]]]
@@ -1750,8 +2717,14 @@ def check_ring():
 def main():
     global XRAY
     style = XRAY
-    XRAY = False                      # geometry checks use the plain body outline
-    problems = validate() + check_ring()
+    problems = validate()
+    XRAY = False                      # ring fit for the default (natural) figure
+    print("ring check, natural figure:")
+    problems += check_ring()
+    XRAY = True                       # X-ray rim: report only (unchanged style)
+    print("ring check, X-ray figure (warnings only):")
+    for w in check_ring():
+        print("  WARNING " + w)
     XRAY = style
     if problems:
         print("POSE VALIDATION FAILED:")

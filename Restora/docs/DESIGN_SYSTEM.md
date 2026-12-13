@@ -66,7 +66,7 @@ All layouts use a **390 px grid** (FR165), scaled with `Theme.px()`. Content sta
 Radial zones: the **core** (r ≤ 120) holds the primary content (timer, figure, focused row); the **central safe zone** (up to the screen's safe radius) holds supporting text; the **peripheral zone** (r 160–190) holds only the HUD ring, the START arc and indicators; nothing is drawn in the **edge exclusion** beyond that.
 
 - Line widths come from the safe circle at that height. Text that is too wide drops to a smaller font, and only then is cut (`Theme.fitLine`).
-- Exercise names are at most 22 characters and cues at most 26 (`testContentFitsHud`).
+- Exercise names are at most 18 characters and cues at most 26 (`testContentFitsHud`); `testExerciseNamesFitHudWidth` measures every name with the real fonts so none is cut on the HUD.
 - Screens are checked on simulator screenshots (`docs/store/screenshots/`, 390 × 390). The old HTML mockup renderer (`tools/mockups/`) still uses Roboto and illustrative data; it is kept for reference only and is no longer the source of truth.
 
 ## Screens
@@ -110,9 +110,23 @@ When paused, the active segment and the state line turn amber and the timer turn
 - Page 2: a label/value table.
 - Both pages are labelled `RESTORA CALC`.
 
+## Exercise figure style: Natural (default)
+
+Default figure style (Settings → X-ray figure off). A clothed, skin-toned figure with three-tone shading from one light at the upper left, hair, shoes (bare feet in lower-leg close-ups) and a contact shadow. Each exercise's target muscles (`:muscle` flags in `ExercisePoseData`) are drawn as their own shapes on top of skin and clothing. Source of truth: `natural_figure()` / `natural_bust()` / `natural_front_legs()` in `tools/motion/motion_model.py`.
+
+| Element | Colours (shadow / base / light) | Notes |
+|---|---|---|
+| Skin | `#8A5A3C` / `#C2875F` / `#E2AC84` | far side `#4E3324` / `#71503A` / `#86624A` |
+| Shirt | `#1C4A5E` / `#2E7391` / `#4F9AB8` | sleeve covers 55% of the upper arm |
+| Shorts | `#1E2228` / `#2E333B` / `#474F5A` | cover 62% of the thigh |
+| Shoes | `#8D959C` / `#C9CFD4` / `#EEF1F3` | sole `#3B4046` |
+| Target muscle | `#8E2C28` / `#C8463E` / `#EE7A6C` | far side `#5C1F1C` / `#8A3530` / `#A8473F` |
+| Hair | `#2A1D16`, highlight `#4A3326` | |
+| Contact shadow | `#171B1F` | under feet on the floor |
+
 ## Exercise figure style: Anatomy X-Ray
 
-Default figure style (Settings → X-ray figure; off = classic grey). Based on the Claude Design study `design-import/Wall Calf Stretch X-Ray.html`.
+Optional figure style (Settings → X-ray figure on). Based on the Claude Design study `design-import/Wall Calf Stretch X-Ray.html`.
 
 | Element | Colour | Notes |
 |---|---|---|
@@ -125,7 +139,7 @@ Default figure style (Settings → X-ray figure; off = classic grey). Based on t
 | Floor / wall | `#2A3138` | dotted floor; wall with measuring ticks |
 | Direction arrows | `#E5484D` | |
 
-Silhouettes are drawn in groups — far limbs, then torso + head + near leg, then the near arm — each with a rim pass and then a fill pass, so overlapping parts read as one body and the near arm keeps its own outline. The 3/4 bust uses two groups: body, then arms in front. The app UI keeps the green accent; red is only for the target muscle and movement cues.
+Silhouettes are drawn in groups — far limbs, then torso + head + near leg, then the near arm — each with a rim pass and then a fill pass, so overlapping parts read as one body and the near arm keeps its own outline. The 3/4 bust uses two groups: body, then arms in front. With `:legs` (side leg swings) the bust stands on a floor line: hips and both legs (far leg foreshortened) are drawn first in the body group. The app UI keeps the green accent; red is only for the target muscle and movement cues.
 
 ## Components and states
 
@@ -141,14 +155,14 @@ Session states keep one layout: `IDLE → COUNTDOWN → RUNNING ⇄ PAUSED → (
 
 ## Content and data rules
 
-- Exercise names ≤ 22 characters, cues ≤ 26 (`testContentFitsHud`). Longer text falls to a smaller font, then truncates (`Theme.fitLine`); notes wrap to at most two lines (`Theme.wrap`).
+- Exercise names ≤ 18 characters, cues ≤ 26 (`testContentFitsHud`). Longer text falls to a smaller font, then truncates (`Theme.fitLine`); notes wrap to at most two lines (`Theme.wrap`).
 - Missing data is `--`. With no history, the completion line reads "No sessions yet" instead of a percentage.
 - Every number carries its source: `Garmin` (measured), `RESTORA CALC` (derived), `USER` (entered). Formulas, denominators and periods are in `docs/CALCULATION_ENGINE.md`; a derived number never reads like a medical measurement.
 - One screen, one purpose: the HUD shows only the movement, timer, phase and progress.
 
 ## Interaction
 
-- **Button-first**: START selects, starts and pauses; DOWN skips; BACK goes back or asks to end the session.
+- **Button-first**: START selects, starts and pauses; DOWN skips; BACK goes back or asks to end the session. Menus also take touch. During a session taps and up/down swipes are ignored, so a sleeve or a stretch against the wrist can't pause or skip; a swipe right only opens the End prompt, and only START ends the session.
 - A green arc at the 2 o'clock bezel position marks START wherever START has a meaning.
 - Any session is at most 3 presses from Home.
 - Haptics mark events, not time: step start (2 pulses), side change (1 long), completion (3). Breathing and breath-synced phase cues are throttled to one per ~9 s.
@@ -179,5 +193,5 @@ A screen is done when all of these hold:
 
 ## Icons (`Icons.mc`)
 
-- **Modules**: wind curls (Breathe), concentric rings (Mind), three waves (Circulate), runner (Mobility), crescent (Sleep), leaf (Recover, also the logo).
+- **Modules**: wind curls (Breathe), concentric rings (Mind), three waves (Circulate), runner (Mobility), crescent (Sleep), leaf (Recover, also the logo), flame (Warm Up), dumbbell (Prehab), plane from above (Travel). The history share bar has one green shade per module.
 - **Metrics and controls**: lungs, clock, heart, check, chevron, phase markers ▲ and ▼, play, history bars, settings.

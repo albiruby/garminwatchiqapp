@@ -16,6 +16,11 @@ RESTORA is a wellness app, not a medical device. It does not diagnose, treat or 
 | MOBILITY | Lower Body, Spine, Neck & Shoulders |
 | SLEEP | 5-Min Wind Down, Evening Restore |
 | RECOVER | Post-Run Downshift, Workout Cooldown |
+| WARM UP | Quick Warm Up, Mobile Warm Up, Pre-Run Warm Up (leg swings, side leg swings, high-knee march, butt kicks, reverse lunge, ankle bounces) |
+| PREHAB | Foot & Ankle Strength, Hip & Glute Strength, Runner Prehab (glute bridge, bird dog, slow calf raises, single-leg balance, wall sit) |
+| TRAVEL | In-Seat Reset, Long Trip Routine, After the Trip (seated heel-toe, seated knee hug, plus Circulate and Mobility moves) |
+
+Module ids (`Models.CAT_*`) are stored in every history record, so new modules are appended (6 Warm Up, 7 Prehab, 8 Travel) and existing ids never change. Home lists the modules in id order.
 
 ## Architecture
 
@@ -65,7 +70,7 @@ Haptics (on), countdown 3/5/10 s, auto-advance (on), HR before/after (off). You 
 
 ## Safety
 
-Each session shows a safety note. Elevation and inversion sessions carry a specific warning: Legs Up the Wall is not suitable for everyone, for example people with glaucoma, heart or kidney failure, or uncontrolled blood pressure. Stop if you feel pain, dizziness, shortness of breath or more swelling.
+Each session shows a safety note. Warm Up, Prehab and Travel have their own notes (start easy and hold a wall for balance; slow and controlled, skip a move that hurts a joint; move often on long trips and ask a doctor about clot risk). Elevation and inversion sessions carry a specific warning: Legs Up the Wall is not suitable for everyone, for example people with glaucoma, heart or kidney failure, or uncontrolled blood pressure. Stop if you feel pain, dizziness, shortness of breath or more swelling.
 
 ## Design
 

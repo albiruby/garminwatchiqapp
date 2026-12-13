@@ -172,6 +172,9 @@ function drawFigure(x,frame,dx){const pts=[];let clipped=false;x.save();x.transl
     else if(k==='circle'){x.fillStyle=op[1];x.beginPath();x.arc(op[2],op[3],Math.max(1,op[4]),0,7);x.fill();
       pts.push([op[2]-op[4],op[3]-op[4]],[op[2]+op[4],op[3]+op[4]]);}
     else if(k==='line'){x.strokeStyle=op[1];x.lineWidth=op[2];x.beginPath();x.moveTo(op[3],op[4]);x.lineTo(op[5],op[6]);x.stroke();pts.push([op[3],op[4]],[op[5],op[6]]);}
+    else if(k==='ellipse'){x.fillStyle=op[1];x.beginPath();x.ellipse(op[2],op[3],Math.max(1,op[4]),Math.max(1,op[5]),0,0,7);x.fill();
+      pts.push([op[2]-op[4],op[3]-op[5]],[op[2]+op[4],op[3]+op[5]]);}
+    else if(k==='polyline'){x.strokeStyle=op[1];x.lineWidth=op[2];x.beginPath();op[3].forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.stroke();}
     else if(k==='arc'){const [_,c,w,cx,cy,r,a0,a1,cw]=op;x.strokeStyle=c;x.lineWidth=w;x.beginPath();
       const lo=Math.min(a0,a1),hi=Math.max(a0,a1);x.arc(cx,cy,r,-hi*Math.PI/180,-lo*Math.PI/180);x.stroke();}
     else if(k==='arrow_line'){x.strokeStyle=op[1];x.lineWidth=2;x.beginPath();x.moveTo(op[2],op[3]);x.lineTo(op[4],op[5]);x.stroke();

@@ -20,7 +20,7 @@ module SettingsMenu {
             SettingsRepository.getBool("exerciseAnim", true)));
         menu.addItem(toggle(:breathingAnim, "Breath pulse", "Pulse with each breath",
             SettingsRepository.getBool("breathingAnim", true)));
-        menu.addItem(toggle(:figXray, "X-ray figure", "Off: classic grey figure",
+        menu.addItem(toggle(:figXray, "X-ray figure", "Off: natural figure",
             SettingsRepository.figureXray()));
         var detail = new RowItem(:motionDetail, "Motion detail", "Low saves battery", RowItem.ICON_NONE,
             detailName(MotionConfig.detail()));
