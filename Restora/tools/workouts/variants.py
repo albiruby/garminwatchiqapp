@@ -651,3 +651,26 @@ HIP_RAISE_MAP.update({
     "reverseHipRaise": ("superman", True), "legCircles": ("leg_circle", True),
 })
 CATEGORY_MAPS.update({"Crunch": CRUNCH_MAP, "Core": CORE_MAP})
+
+SIT_UP_MAP = _weighted({
+    "alternatingSitUp": ("situp", True), "bentKneeVUp": ("vup", True), "butterflySitUp": ("situp", True),
+    "crossPunchRollUp": ("rollup", True), "crossedArmsSitUp": ("situp_chest", False), "getUpSitUp": ("situp", True),
+    "hoveringSitUp": ("situp", True), "kettlebellSitUp": ("situp_chest", True), "medicineBallAlternatingVUp": ("vup", True),
+    "medicineBallSitUp": ("situp_chest", True), "medicineBallVUp": ("vup", True), "modifiedSitUp": ("situp", True),
+    "negativeSitUp": ("situp", True), "oneArmFullSitUp": ("situp", True), "recliningCircle": ("rollup", True),
+    "reverseCurlUp": ("rev_crunch", True), "singleLegSwissBallJackknife": ("plank_feet_ball", True),
+    "theTeaser": ("vup", True), "theTeaserWeighted": ("vup", True), "threePartRollDown": ("rollup", True),
+    "vUp": ("vup", False), "xAbs": ("vup", True), "sitUp": ("situp", False),
+    "russianTwistOnSwissBall": ("russian_twist", True),
+})
+HYPEREXTENSION_MAP = _weighted({
+    "backExtensionWithOppositeArmAndLegReach": ("swimming", True), "bentKneeReverseHyperextension": ("superman", True),
+    "hollowHoldAndRoll": ("hollow_rock", True), "kneeRaises": ("hang_knee", True), "kneelingSuperman": ("bird_dog", False),
+    "medicineBallDeadliftToReach": ("dl_db1", True), "overheadLungeWithMedicineBall": ("lunge_fw_oh", True),
+    "plankKneeTucks": ("plank_knee_elbow", True), "singleLegBackExtension": ("superman", True),
+    "spineExtension": ("superman", True), "staticBackExtension": ("superman", True),
+    "supermanFromFloor": ("superman", False), "swissBallBackExtension": ("superman", True),
+    "swissBallHyperextension": ("superman", True), "swissBallOppositeArmAndLegLift": ("swimming", True),
+    "supermanOnSwissBall": ("superman", True), "cobra": ("superman", True),
+})
+CATEGORY_MAPS.update({"Sit Up": SIT_UP_MAP, "Hyperextension": HYPEREXTENSION_MAP})

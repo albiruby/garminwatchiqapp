@@ -479,45 +479,45 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 478,Hip Swing,Single Arm Dumbbell Swing,singleArmDumbbellSwing,1-Arm DB Swing,pending,pending
 479,Hip Swing,Step Out Swing,stepOutSwing,Step Out Swing,pending,pending
 480,Hip Swing,One Arm Swing,oneArmSwing,One Arm Swing,pending,pending
-481,Hyperextension,Back Extension With Opposite Arm And Leg Reach,backExtensionWithOppositeArmAndLegReach,Back Extension w/ Opposite Arm & Leg Reach,pending,pending
-482,Hyperextension,Weighted Back Extension With Opposite Arm And Leg Reach,weightedBackExtensionWithOppositeArmAndLegReach,W. Back Extension w/ Opposite Arm & Leg Reach,pending,pending
+481,Hyperextension,Back Extension With Opposite Arm And Leg Reach,backExtensionWithOppositeArmAndLegReach,Back Extension w/ Opposite Arm & Leg Reach,swimming,approximate
+482,Hyperextension,Weighted Back Extension With Opposite Arm And Leg Reach,weightedBackExtensionWithOppositeArmAndLegReach,W. Back Extension w/ Opposite Arm & Leg Reach,swimming,approximate
 483,Hyperextension,Base Rotations,baseRotations,Base Rotations,pending,pending
 484,Hyperextension,Weighted Base Rotations,weightedBaseRotations,W. Base Rotations,pending,pending
-485,Hyperextension,Bent Knee Reverse Hyperextension,bentKneeReverseHyperextension,Bent Knee Reverse Hyperextension,pending,pending
-486,Hyperextension,Weighted Bent Knee Reverse Hyperextension,weightedBentKneeReverseHyperextension,W. Bent Knee Reverse Hyperextension,pending,pending
-487,Hyperextension,Hollow Hold And Roll,hollowHoldAndRoll,Hollow Hold & Roll,pending,pending
-488,Hyperextension,Weighted Hollow Hold And Roll,weightedHollowHoldAndRoll,W. Hollow Hold & Roll,pending,pending
+485,Hyperextension,Bent Knee Reverse Hyperextension,bentKneeReverseHyperextension,Bent Knee Reverse Hyperextension,superman,approximate
+486,Hyperextension,Weighted Bent Knee Reverse Hyperextension,weightedBentKneeReverseHyperextension,W. Bent Knee Reverse Hyperextension,superman,approximate
+487,Hyperextension,Hollow Hold And Roll,hollowHoldAndRoll,Hollow Hold & Roll,hollow_rock,approximate
+488,Hyperextension,Weighted Hollow Hold And Roll,weightedHollowHoldAndRoll,W. Hollow Hold & Roll,hollow_rock,approximate
 489,Hyperextension,Kicks,kicks,Kicks,pending,pending
 490,Hyperextension,Weighted Kicks,weightedKicks,Weighted Kicks,pending,pending
-491,Hyperextension,Knee Raises,kneeRaises,Knee Raises,pending,pending
-492,Hyperextension,Weighted Knee Raises,weightedKneeRaises,W. Knee Raises,pending,pending
-493,Hyperextension,Kneeling Superman,kneelingSuperman,Kneeling Superman,pending,pending
-494,Hyperextension,Weighted Kneeling Superman,weightedKneelingSuperman,W. Kneeling Superman,pending,pending
+491,Hyperextension,Knee Raises,kneeRaises,Knee Raises,hang_knee,approximate
+492,Hyperextension,Weighted Knee Raises,weightedKneeRaises,W. Knee Raises,hang_knee,approximate
+493,Hyperextension,Kneeling Superman,kneelingSuperman,Kneeling Superman,bird_dog,exact
+494,Hyperextension,Weighted Kneeling Superman,weightedKneelingSuperman,W. Kneeling Superman,bird_dog,exact
 495,Hyperextension,Lat Pull Down With Row,latPullDownWithRow,Lat Pull Down w/ Row,pending,pending
-496,Hyperextension,Medicine Ball Deadlift To Reach,medicineBallDeadliftToReach,Med Ball Deadlift To Reach,pending,pending
+496,Hyperextension,Medicine Ball Deadlift To Reach,medicineBallDeadliftToReach,Med Ball Deadlift To Reach,dl_db1,approximate
 497,Hyperextension,One Arm One Leg Row,oneArmOneLegRow,One Arm One Leg Row,pending,pending
 498,Hyperextension,One Arm Row With Band,oneArmRowWithBand,One Arm Row w/ Band,pending,pending
-499,Hyperextension,Overhead Lunge With Medicine Ball,overheadLungeWithMedicineBall,OH Lunge w/ Med Ball,pending,pending
-500,Hyperextension,Plank Knee Tucks,plankKneeTucks,Plank Knee Tucks,pending,pending
-501,Hyperextension,Weighted Plank Knee Tucks,weightedPlankKneeTucks,W. Plank Knee Tucks,pending,pending
+499,Hyperextension,Overhead Lunge With Medicine Ball,overheadLungeWithMedicineBall,OH Lunge w/ Med Ball,lunge_fw_oh,approximate
+500,Hyperextension,Plank Knee Tucks,plankKneeTucks,Plank Knee Tucks,plank_knee_elbow,approximate
+501,Hyperextension,Weighted Plank Knee Tucks,weightedPlankKneeTucks,W. Plank Knee Tucks,plank_knee_elbow,approximate
 502,Hyperextension,Side Step,sideStep,Side Step,pending,pending
 503,Hyperextension,Weighted Side Step,weightedSideStep,Weighted Side Step,pending,pending
-504,Hyperextension,Single Leg Back Extension,singleLegBackExtension,1-Leg Back Extension,pending,pending
-505,Hyperextension,Weighted Single Leg Back Extension,weightedSingleLegBackExtension,W. 1-Leg Back Extension,pending,pending
-506,Hyperextension,Spine Extension,spineExtension,Spine Extension,pending,pending
-507,Hyperextension,Weighted Spine Extension,weightedSpineExtension,W. Spine Extension,pending,pending
-508,Hyperextension,Static Back Extension,staticBackExtension,Static Back Extension,pending,pending
-509,Hyperextension,Weighted Static Back Extension,weightedStaticBackExtension,W. Static Back Extension,pending,pending
-510,Hyperextension,Superman From Floor,supermanFromFloor,Superman From Floor,pending,pending
-511,Hyperextension,Weighted Superman From Floor,weightedSupermanFromFloor,W. Superman From Floor,pending,pending
-512,Hyperextension,Swiss Ball Back Extension,swissBallBackExtension,Swiss Back Extension,pending,pending
-513,Hyperextension,Weighted Swiss Ball Back Extension,weightedSwissBallBackExtension,W. Swiss Back Extension,pending,pending
-514,Hyperextension,Swiss Ball Hyperextension,swissBallHyperextension,Swiss Hyperextension,pending,pending
-515,Hyperextension,Weighted Swiss Ball Hyperextension,weightedSwissBallHyperextension,W. Swiss Hyperextension,pending,pending
-516,Hyperextension,Swiss Ball Opposite Arm And Leg Lift,swissBallOppositeArmAndLegLift,Swiss Opposite Arm & Leg Lift,pending,pending
-517,Hyperextension,Weighted Swiss Ball Opposite Arm And Leg Lift,weightedSwissBallOppositeArmAndLegLift,W. Swiss Opposite Arm & Leg Lift,pending,pending
-518,Hyperextension,Superman On Swiss Ball,supermanOnSwissBall,Superman On Swiss,pending,pending
-519,Hyperextension,Cobra,cobra,Cobra,pending,pending
+504,Hyperextension,Single Leg Back Extension,singleLegBackExtension,1-Leg Back Extension,superman,approximate
+505,Hyperextension,Weighted Single Leg Back Extension,weightedSingleLegBackExtension,W. 1-Leg Back Extension,superman,approximate
+506,Hyperextension,Spine Extension,spineExtension,Spine Extension,superman,approximate
+507,Hyperextension,Weighted Spine Extension,weightedSpineExtension,W. Spine Extension,superman,approximate
+508,Hyperextension,Static Back Extension,staticBackExtension,Static Back Extension,superman,approximate
+509,Hyperextension,Weighted Static Back Extension,weightedStaticBackExtension,W. Static Back Extension,superman,approximate
+510,Hyperextension,Superman From Floor,supermanFromFloor,Superman From Floor,superman,exact
+511,Hyperextension,Weighted Superman From Floor,weightedSupermanFromFloor,W. Superman From Floor,superman,exact
+512,Hyperextension,Swiss Ball Back Extension,swissBallBackExtension,Swiss Back Extension,superman,approximate
+513,Hyperextension,Weighted Swiss Ball Back Extension,weightedSwissBallBackExtension,W. Swiss Back Extension,superman,approximate
+514,Hyperextension,Swiss Ball Hyperextension,swissBallHyperextension,Swiss Hyperextension,superman,approximate
+515,Hyperextension,Weighted Swiss Ball Hyperextension,weightedSwissBallHyperextension,W. Swiss Hyperextension,superman,approximate
+516,Hyperextension,Swiss Ball Opposite Arm And Leg Lift,swissBallOppositeArmAndLegLift,Swiss Opposite Arm & Leg Lift,swimming,approximate
+517,Hyperextension,Weighted Swiss Ball Opposite Arm And Leg Lift,weightedSwissBallOppositeArmAndLegLift,W. Swiss Opposite Arm & Leg Lift,swimming,approximate
+518,Hyperextension,Superman On Swiss Ball,supermanOnSwissBall,Superman On Swiss,superman,approximate
+519,Hyperextension,Cobra,cobra,Cobra,superman,approximate
 520,Hyperextension,Supine Floor Barre,supineFloorBarre,Supine Floor Barre,pending,pending
 521,Lateral Raise,45 Degree Cable External Rotation,45DegreeCableExternalRotation,45 Degree Cable External Rot.,pending,pending
 522,Lateral Raise,Alternating Lateral Raise With Static Hold,alternatingLateralRaiseWithStaticHold,Alt Lat. Raise w/ Static Hold,pending,pending
@@ -1172,47 +1172,47 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1171,Shrug,Shrug Arm Mid Wheelchair,shrugArmMidWheelchair,Shrug Arm Mid Wheelchair,pending,pending
 1172,Shrug,Shrug Arm Up Wheelchair,shrugArmUpWheelchair,Shrug Arm Up Wheelchair,pending,pending
 1173,Shrug,Upright Row,uprightRow,Upright Row,pending,pending
-1174,Sit Up,Alternating Sit Up,alternatingSitUp,Alternating Sit Up,pending,pending
-1175,Sit Up,Weighted Alternating Sit Up,weightedAlternatingSitUp,W. Alt Sit Up,pending,pending
-1176,Sit Up,Bent Knee V Up,bentKneeVUp,Bent Knee V Up,pending,pending
-1177,Sit Up,Weighted Bent Knee V Up,weightedBentKneeVUp,W. Bent Knee V Up,pending,pending
-1178,Sit Up,Butterfly Sit Up,butterflySitUp,Butterfly Sit Up,pending,pending
+1174,Sit Up,Alternating Sit Up,alternatingSitUp,Alternating Sit Up,situp,approximate
+1175,Sit Up,Weighted Alternating Sit Up,weightedAlternatingSitUp,W. Alt Sit Up,situp,approximate
+1176,Sit Up,Bent Knee V Up,bentKneeVUp,Bent Knee V Up,vup,approximate
+1177,Sit Up,Weighted Bent Knee V Up,weightedBentKneeVUp,W. Bent Knee V Up,vup,approximate
+1178,Sit Up,Butterfly Sit Up,butterflySitUp,Butterfly Sit Up,situp,approximate
 1179,Sit Up,Weighted Butterfly Situp,weightedButterflySitup,W. Butterfly Situp,pending,pending
-1180,Sit Up,Cross Punch Roll Up,crossPunchRollUp,Cross Punch Roll Up,pending,pending
-1181,Sit Up,Weighted Cross Punch Roll Up,weightedCrossPunchRollUp,W. Cross Punch Roll Up,pending,pending
-1182,Sit Up,Crossed Arms Sit Up,crossedArmsSitUp,Crossed Arms Sit Up,pending,pending
-1183,Sit Up,Weighted Crossed Arms Sit Up,weightedCrossedArmsSitUp,W. Crossed Arms Sit Up,pending,pending
-1184,Sit Up,Get Up Sit Up,getUpSitUp,Get Up Sit Up,pending,pending
-1185,Sit Up,Weighted Get Up Sit Up,weightedGetUpSitUp,W. Get Up Sit Up,pending,pending
-1186,Sit Up,Hovering Sit Up,hoveringSitUp,Hovering Sit Up,pending,pending
-1187,Sit Up,Weighted Hovering Sit Up,weightedHoveringSitUp,W. Hovering Sit Up,pending,pending
-1188,Sit Up,Kettlebell Sit Up,kettlebellSitUp,Kettlebell Sit Up,pending,pending
-1189,Sit Up,Medicine Ball Alternating V Up,medicineBallAlternatingVUp,Med Ball Alt V Up,pending,pending
-1190,Sit Up,Medicine Ball Sit Up,medicineBallSitUp,Medicine Ball Sit Up,pending,pending
-1191,Sit Up,Medicine Ball V Up,medicineBallVUp,Medicine Ball V Up,pending,pending
-1192,Sit Up,Modified Sit Up,modifiedSitUp,Modified Sit Up,pending,pending
-1193,Sit Up,Negative Sit Up,negativeSitUp,Negative Sit Up,pending,pending
-1194,Sit Up,One Arm Full Sit Up,oneArmFullSitUp,One Arm Full Sit Up,pending,pending
-1195,Sit Up,Reclining Circle,recliningCircle,Reclining Circle,pending,pending
-1196,Sit Up,Weighted Reclining Circle,weightedRecliningCircle,W. Reclining Circle,pending,pending
-1197,Sit Up,Reverse Curl Up,reverseCurlUp,Reverse Curl Up,pending,pending
-1198,Sit Up,Weighted Reverse Curl Up,weightedReverseCurlUp,W. Reverse Curl Up,pending,pending
-1199,Sit Up,Single Leg Swiss Ball Jackknife,singleLegSwissBallJackknife,1-Leg Swiss Jackknife,pending,pending
-1200,Sit Up,Weighted Single Leg Swiss Ball Jackknife,weightedSingleLegSwissBallJackknife,W. 1-Leg Swiss Jackknife,pending,pending
-1201,Sit Up,The Teaser,theTeaser,The Teaser,pending,pending
-1202,Sit Up,The Teaser Weighted,theTeaserWeighted,The Teaser W.,pending,pending
-1203,Sit Up,Three Part Roll Down,threePartRollDown,Three Part Roll Down,pending,pending
-1204,Sit Up,Weighted Three Part Roll Down,weightedThreePartRollDown,W. Three Part Roll Down,pending,pending
-1205,Sit Up,V Up,vUp,V Up,pending,pending
-1206,Sit Up,Weighted V Up,weightedVUp,Weighted V Up,pending,pending
-1207,Sit Up,Weighted Russian Twist On Swiss Ball,weightedRussianTwistOnSwissBall,W. Russian Twist On Swiss,pending,pending
-1208,Sit Up,Weighted Sit Up,weightedSitUp,Weighted Sit Up,pending,pending
-1209,Sit Up,X Abs,xAbs,X Abs,pending,pending
-1210,Sit Up,Weighted X Abs,weightedXAbs,Weighted X Abs,pending,pending
-1211,Sit Up,Sit Up,sitUp,Sit Up,pending,pending
+1180,Sit Up,Cross Punch Roll Up,crossPunchRollUp,Cross Punch Roll Up,rollup,approximate
+1181,Sit Up,Weighted Cross Punch Roll Up,weightedCrossPunchRollUp,W. Cross Punch Roll Up,rollup,approximate
+1182,Sit Up,Crossed Arms Sit Up,crossedArmsSitUp,Crossed Arms Sit Up,situp_chest,exact
+1183,Sit Up,Weighted Crossed Arms Sit Up,weightedCrossedArmsSitUp,W. Crossed Arms Sit Up,situp_chest,exact
+1184,Sit Up,Get Up Sit Up,getUpSitUp,Get Up Sit Up,situp,approximate
+1185,Sit Up,Weighted Get Up Sit Up,weightedGetUpSitUp,W. Get Up Sit Up,situp,approximate
+1186,Sit Up,Hovering Sit Up,hoveringSitUp,Hovering Sit Up,situp,approximate
+1187,Sit Up,Weighted Hovering Sit Up,weightedHoveringSitUp,W. Hovering Sit Up,situp,approximate
+1188,Sit Up,Kettlebell Sit Up,kettlebellSitUp,Kettlebell Sit Up,situp_chest,approximate
+1189,Sit Up,Medicine Ball Alternating V Up,medicineBallAlternatingVUp,Med Ball Alt V Up,vup,approximate
+1190,Sit Up,Medicine Ball Sit Up,medicineBallSitUp,Medicine Ball Sit Up,situp_chest,approximate
+1191,Sit Up,Medicine Ball V Up,medicineBallVUp,Medicine Ball V Up,vup,approximate
+1192,Sit Up,Modified Sit Up,modifiedSitUp,Modified Sit Up,situp,approximate
+1193,Sit Up,Negative Sit Up,negativeSitUp,Negative Sit Up,situp,approximate
+1194,Sit Up,One Arm Full Sit Up,oneArmFullSitUp,One Arm Full Sit Up,situp,approximate
+1195,Sit Up,Reclining Circle,recliningCircle,Reclining Circle,rollup,approximate
+1196,Sit Up,Weighted Reclining Circle,weightedRecliningCircle,W. Reclining Circle,rollup,approximate
+1197,Sit Up,Reverse Curl Up,reverseCurlUp,Reverse Curl Up,rev_crunch,approximate
+1198,Sit Up,Weighted Reverse Curl Up,weightedReverseCurlUp,W. Reverse Curl Up,rev_crunch,approximate
+1199,Sit Up,Single Leg Swiss Ball Jackknife,singleLegSwissBallJackknife,1-Leg Swiss Jackknife,plank_feet_ball,approximate
+1200,Sit Up,Weighted Single Leg Swiss Ball Jackknife,weightedSingleLegSwissBallJackknife,W. 1-Leg Swiss Jackknife,plank_feet_ball,approximate
+1201,Sit Up,The Teaser,theTeaser,The Teaser,vup,approximate
+1202,Sit Up,The Teaser Weighted,theTeaserWeighted,The Teaser W.,vup,approximate
+1203,Sit Up,Three Part Roll Down,threePartRollDown,Three Part Roll Down,rollup,approximate
+1204,Sit Up,Weighted Three Part Roll Down,weightedThreePartRollDown,W. Three Part Roll Down,rollup,approximate
+1205,Sit Up,V Up,vUp,V Up,vup,exact
+1206,Sit Up,Weighted V Up,weightedVUp,Weighted V Up,vup,exact
+1207,Sit Up,Weighted Russian Twist On Swiss Ball,weightedRussianTwistOnSwissBall,W. Russian Twist On Swiss,russian_twist,approximate
+1208,Sit Up,Weighted Sit Up,weightedSitUp,Weighted Sit Up,situp,exact
+1209,Sit Up,X Abs,xAbs,X Abs,vup,approximate
+1210,Sit Up,Weighted X Abs,weightedXAbs,Weighted X Abs,vup,approximate
+1211,Sit Up,Sit Up,sitUp,Sit Up,situp,exact
 1212,Sit Up,Ghd Sit Ups,ghdSitUps,Ghd Sit Ups,pending,pending
 1213,Sit Up,Sit Up Turkish Get Up,sitUpTurkishGetUp,Sit Up Turkish Get Up,pending,pending
-1214,Sit Up,Russian Twist On Swiss Ball,russianTwistOnSwissBall,Russian Twist On Swiss,pending,pending
+1214,Sit Up,Russian Twist On Swiss Ball,russianTwistOnSwissBall,Russian Twist On Swiss,russian_twist,approximate
 1215,Squat,Leg Press,legPress,Leg Press,leg_press,exact
 1216,Squat,Back Squat With Body Bar,backSquatWithBodyBar,Back Squat w/ Body Bar,sq_back_bar,exact
 1217,Squat,Back Squats,backSquats,Back Squats,sq_back_bb,exact
