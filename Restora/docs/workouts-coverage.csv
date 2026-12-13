@@ -124,9 +124,9 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 123,Chop,Standing Stability Reverse Chop,standingStabilityReverseChop,Standing Stability Reverse Chop,pending,pending
 124,Core,Abs Jabs,absJabs,Abs Jabs,pending,pending
 125,Core,Weighted Abs Jabs,weightedAbsJabs,Weighted Abs Jabs,pending,pending
-126,Core,Alternating Plate Reach,alternatingPlateReach,Alt Plate Reach,pending,pending
-127,Core,Barbell Rollout,barbellRollout,Barbell Rollout,pending,pending
-128,Core,Weighted Barbell Rollout,weightedBarbellRollout,W. Barbell Rollout,pending,pending
+126,Core,Alternating Plate Reach,alternatingPlateReach,Alt Plate Reach,crunch_reach,approximate
+127,Core,Barbell Rollout,barbellRollout,Barbell Rollout,rollout_bb,exact
+128,Core,Weighted Barbell Rollout,weightedBarbellRollout,W. Barbell Rollout,rollout_bb,exact
 129,Core,Body Bar Oblique Twist,bodyBarObliqueTwist,Body Bar Oblique Twist,pending,pending
 130,Core,Cable Core Press,cableCorePress,Cable Core Press,pending,pending
 131,Core,Cable Side Bend,cableSideBend,Cable Side Bend,pending,pending
@@ -134,174 +134,174 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 133,Core,Weighted Side Bend,weightedSideBend,Weighted Side Bend,pending,pending
 134,Core,Crescent Circle,crescentCircle,Crescent Circle,pending,pending
 135,Core,Weighted Crescent Circle,weightedCrescentCircle,W. Crescent Circle,pending,pending
-136,Core,Cycling Russian Twist,cyclingRussianTwist,Cycling Russian Twist,pending,pending
-137,Core,Weighted Cycling Russian Twist,weightedCyclingRussianTwist,W. Cycling Russian Twist,pending,pending
-138,Core,Elevated Feet Russian Twist,elevatedFeetRussianTwist,Elev. Feet Russian Twist,pending,pending
-139,Core,Weighted Elevated Feet Russian Twist,weightedElevatedFeetRussianTwist,W. Elev. Feet Russian Twist,pending,pending
+136,Core,Cycling Russian Twist,cyclingRussianTwist,Cycling Russian Twist,russian_twist_up,approximate
+137,Core,Weighted Cycling Russian Twist,weightedCyclingRussianTwist,W. Cycling Russian Twist,russian_twist_up,approximate
+138,Core,Elevated Feet Russian Twist,elevatedFeetRussianTwist,Elev. Feet Russian Twist,russian_twist_up,exact
+139,Core,Weighted Elevated Feet Russian Twist,weightedElevatedFeetRussianTwist,W. Elev. Feet Russian Twist,russian_twist_up,exact
 140,Core,Half Turkish Get Up,halfTurkishGetUp,Half Turkish Get Up,pending,pending
 141,Core,Kettlebell Windmill,kettlebellWindmill,Kettlebell Windmill,pending,pending
-142,Core,Kneeling Ab Wheel,kneelingAbWheel,Kneeling Ab Wheel,pending,pending
-143,Core,Weighted Kneeling Ab Wheel,weightedKneelingAbWheel,W. Kneeling Ab Wheel,pending,pending
-144,Core,Modified Front Lever,modifiedFrontLever,Modified Front Lever,pending,pending
-145,Core,Open Knee Tucks,openKneeTucks,Open Knee Tucks,pending,pending
-146,Core,Weighted Open Knee Tucks,weightedOpenKneeTucks,W. Open Knee Tucks,pending,pending
+142,Core,Kneeling Ab Wheel,kneelingAbWheel,Kneeling Ab Wheel,rollout,exact
+143,Core,Weighted Kneeling Ab Wheel,weightedKneelingAbWheel,W. Kneeling Ab Wheel,rollout,exact
+144,Core,Modified Front Lever,modifiedFrontLever,Modified Front Lever,hang_leg,approximate
+145,Core,Open Knee Tucks,openKneeTucks,Open Knee Tucks,vup,approximate
+146,Core,Weighted Open Knee Tucks,weightedOpenKneeTucks,W. Open Knee Tucks,vup,approximate
 147,Core,Side Abs Leg Lift,sideAbsLegLift,Side Abs Leg Lift,pending,pending
 148,Core,Weighted Side Abs Leg Lift,weightedSideAbsLegLift,W. Side Abs Leg Lift,pending,pending
-149,Core,Swiss Ball Jackknife,swissBallJackknife,Swiss Jackknife,pending,pending
-150,Core,Weighted Swiss Ball Jackknife,weightedSwissBallJackknife,W. Swiss Jackknife,pending,pending
-151,Core,Swiss Ball Pike,swissBallPike,Swiss Ball Pike,pending,pending
-152,Core,Weighted Swiss Ball Pike,weightedSwissBallPike,W. Swiss Ball Pike,pending,pending
-153,Core,Swiss Ball Rollout,swissBallRollout,Swiss Ball Rollout,pending,pending
-154,Core,Weighted Swiss Ball Rollout,weightedSwissBallRollout,W. Swiss Rollout,pending,pending
+149,Core,Swiss Ball Jackknife,swissBallJackknife,Swiss Jackknife,plank_feet_ball,approximate
+150,Core,Weighted Swiss Ball Jackknife,weightedSwissBallJackknife,W. Swiss Jackknife,plank_feet_ball,approximate
+151,Core,Swiss Ball Pike,swissBallPike,Swiss Ball Pike,pike_ball,exact
+152,Core,Weighted Swiss Ball Pike,weightedSwissBallPike,W. Swiss Ball Pike,pike_ball,exact
+153,Core,Swiss Ball Rollout,swissBallRollout,Swiss Ball Rollout,rollout_ball,exact
+154,Core,Weighted Swiss Ball Rollout,weightedSwissBallRollout,W. Swiss Rollout,rollout_ball,exact
 155,Core,Triangle Hip Press,triangleHipPress,Triangle Hip Press,pending,pending
 156,Core,Weighted Triangle Hip Press,weightedTriangleHipPress,W. Triangle Hip Press,pending,pending
-157,Core,Trx Suspended Jackknife,trxSuspendedJackknife,Trx Suspended Jackknife,pending,pending
-158,Core,Weighted Trx Suspended Jackknife,weightedTrxSuspendedJackknife,W. Trx Suspended Jackknife,pending,pending
-159,Core,U Boat,uBoat,U Boat,pending,pending
-160,Core,Weighted U Boat,weightedUBoat,Weighted U Boat,pending,pending
+157,Core,Trx Suspended Jackknife,trxSuspendedJackknife,Trx Suspended Jackknife,plank_feet_ball,approximate
+158,Core,Weighted Trx Suspended Jackknife,weightedTrxSuspendedJackknife,W. Trx Suspended Jackknife,plank_feet_ball,approximate
+159,Core,U Boat,uBoat,U Boat,vup,approximate
+160,Core,Weighted U Boat,weightedUBoat,Weighted U Boat,vup,approximate
 161,Core,Windmill Switches,windmillSwitches,Windmill Switches,pending,pending
 162,Core,Weighted Windmill Switches,weightedWindmillSwitches,W. Windmill Switches,pending,pending
-163,Core,Alternating Slide Out,alternatingSlideOut,Alt Slide Out,pending,pending
-164,Core,Weighted Alternating Slide Out,weightedAlternatingSlideOut,W. Alt Slide Out,pending,pending
-165,Core,Ghd Back Extensions,ghdBackExtensions,Ghd Back Extensions,pending,pending
-166,Core,Weighted Ghd Back Extensions,weightedGhdBackExtensions,W. Ghd Back Extensions,pending,pending
+163,Core,Alternating Slide Out,alternatingSlideOut,Alt Slide Out,rollout,approximate
+164,Core,Weighted Alternating Slide Out,weightedAlternatingSlideOut,W. Alt Slide Out,rollout,approximate
+165,Core,Ghd Back Extensions,ghdBackExtensions,Ghd Back Extensions,superman,approximate
+166,Core,Weighted Ghd Back Extensions,weightedGhdBackExtensions,W. Ghd Back Extensions,superman,approximate
 167,Core,Overhead Walk,overheadWalk,Overhead Walk,pending,pending
-168,Core,Inchworm,inchworm,Inchworm,pending,pending
-169,Core,Weighted Modified Front Lever,weightedModifiedFrontLever,W. Modified Front Lever,pending,pending
-170,Core,Russian Twist,russianTwist,Russian Twist,pending,pending
-171,Core,Abdominal Leg Rotations,abdominalLegRotations,Abdominal Leg Rotations,pending,pending
-172,Core,Arm And Leg Extension On Knees,armAndLegExtensionOnKnees,Arm & Leg Extension On Knees,pending,pending
-173,Core,Bicycle,bicycle,Bicycle,pending,pending
+168,Core,Inchworm,inchworm,Inchworm,inchworm,exact
+169,Core,Weighted Modified Front Lever,weightedModifiedFrontLever,W. Modified Front Lever,hang_leg,approximate
+170,Core,Russian Twist,russianTwist,Russian Twist,russian_twist,exact
+171,Core,Abdominal Leg Rotations,abdominalLegRotations,Abdominal Leg Rotations,leg_circle,approximate
+172,Core,Arm And Leg Extension On Knees,armAndLegExtensionOnKnees,Arm & Leg Extension On Knees,bird_dog,exact
+173,Core,Bicycle,bicycle,Bicycle,bicycle,exact
 174,Core,Bicep Curl With Leg Extension,bicepCurlWithLegExtension,Bicep Curl w/ Leg Extension,pending,pending
-175,Core,Cat Cow,catCow,Cat Cow,pending,pending
-176,Core,Corkscrew,corkscrew,Corkscrew,pending,pending
-177,Core,Criss Cross,crissCross,Criss Cross,pending,pending
-178,Core,Criss Cross With Ball,crissCrossWithBall,Criss Cross w/ Ball,pending,pending
-179,Core,Double Leg Stretch,doubleLegStretch,Double Leg Stretch,pending,pending
-180,Core,Knee Folds,kneeFolds,Knee Folds,pending,pending
-181,Core,Lower Lift,lowerLift,Lower Lift,pending,pending
-182,Core,Neck Pull,neckPull,Neck Pull,pending,pending
-183,Core,Pelvic Clocks,pelvicClocks,Pelvic Clocks,pending,pending
-184,Core,Roll Over,rollOver,Roll Over,pending,pending
-185,Core,Roll Up,rollUp,Roll Up,pending,pending
-186,Core,Rolling,rolling,Rolling,pending,pending
+175,Core,Cat Cow,catCow,Cat Cow,cat_cow,exact
+176,Core,Corkscrew,corkscrew,Corkscrew,leg_circle,approximate
+177,Core,Criss Cross,crissCross,Criss Cross,bicycle,exact
+178,Core,Criss Cross With Ball,crissCrossWithBall,Criss Cross w/ Ball,bicycle,approximate
+179,Core,Double Leg Stretch,doubleLegStretch,Double Leg Stretch,crunch_double,approximate
+180,Core,Knee Folds,kneeFolds,Knee Folds,dead_bug,approximate
+181,Core,Lower Lift,lowerLift,Lower Lift,leg_lever,approximate
+182,Core,Neck Pull,neckPull,Neck Pull,rollup,approximate
+183,Core,Pelvic Clocks,pelvicClocks,Pelvic Clocks,bridge,approximate
+184,Core,Roll Over,rollOver,Roll Over,rev_crunch,approximate
+185,Core,Roll Up,rollUp,Roll Up,rollup,exact
+186,Core,Rolling,rolling,Rolling,hollow_rock,approximate
 187,Core,Rowing1,rowing1,Rowing1,pending,pending
 188,Core,Rowing2,rowing2,Rowing2,pending,pending
-189,Core,Scissors,scissors,Scissors,pending,pending
-190,Core,Single Leg Circles,singleLegCircles,Single Leg Circles,pending,pending
-191,Core,Single Leg Stretch,singleLegStretch,Single Leg Stretch,pending,pending
+189,Core,Scissors,scissors,Scissors,scissor,exact
+190,Core,Single Leg Circles,singleLegCircles,Single Leg Circles,leg_circle,exact
+191,Core,Single Leg Stretch,singleLegStretch,Single Leg Stretch,bicycle,approximate
 192,Core,Snake Twist1 And2,snakeTwist1And2,Snake Twist1 And2,pending,pending
-193,Core,Swan,swan,Swan,pending,pending
-194,Core,Swimming,swimming,Swimming,pending,pending
-195,Core,Teaser,teaser,Teaser,pending,pending
-196,Core,The Hundred,theHundred,The Hundred,pending,pending
+193,Core,Swan,swan,Swan,superman,approximate
+194,Core,Swimming,swimming,Swimming,swimming,exact
+195,Core,Teaser,teaser,Teaser,vup,approximate
+196,Core,The Hundred,theHundred,The Hundred,crunch_table,approximate
 197,Core,Bicep Curl With Leg Extension With Weights,bicepCurlWithLegExtensionWithWeights,Bicep Curl w/ Leg Extension w/ Weights,pending,pending
-198,Core,Hanging L Sit,hangingLSit,Hanging L Sit,pending,pending
-199,Core,Lower Lift With Weights,lowerLiftWithWeights,Lower Lift w/ Weights,pending,pending
-200,Core,Ring L Sit,ringLSit,Ring L Sit,pending,pending
+198,Core,Hanging L Sit,hangingLSit,Hanging L Sit,hang_leg,approximate
+199,Core,Lower Lift With Weights,lowerLiftWithWeights,Lower Lift w/ Weights,leg_lever,approximate
+200,Core,Ring L Sit,ringLSit,Ring L Sit,lsit,approximate
 201,Core,Rowing1 With Weights,rowing1WithWeights,Rowing1 w/ Weights,pending,pending
 202,Core,Rowing2 With Weights,rowing2WithWeights,Rowing2 w/ Weights,pending,pending
-203,Core,Scissors With Weights,scissorsWithWeights,Scissors w/ Weights,pending,pending
-204,Core,Single Leg Stretch With Weights,singleLegStretchWithWeights,1-Leg Stretch w/ Weights,pending,pending
-205,Core,Toes To Elbows,toesToElbows,Toes To Elbows,pending,pending
-206,Core,Weighted Criss Cross,weightedCrissCross,W. Criss Cross,pending,pending
-207,Core,Weighted Double Leg Stretch,weightedDoubleLegStretch,W. Double Leg Stretch,pending,pending
-208,Core,Weighted The Hundred,weightedTheHundred,W. The Hundred,pending,pending
-209,Core,L Sit,lSit,L Sit,pending,pending
+203,Core,Scissors With Weights,scissorsWithWeights,Scissors w/ Weights,scissor,approximate
+204,Core,Single Leg Stretch With Weights,singleLegStretchWithWeights,1-Leg Stretch w/ Weights,bicycle,approximate
+205,Core,Toes To Elbows,toesToElbows,Toes To Elbows,hang_knee,approximate
+206,Core,Weighted Criss Cross,weightedCrissCross,W. Criss Cross,bicycle,exact
+207,Core,Weighted Double Leg Stretch,weightedDoubleLegStretch,W. Double Leg Stretch,crunch_double,approximate
+208,Core,Weighted The Hundred,weightedTheHundred,W. The Hundred,crunch_table,approximate
+209,Core,L Sit,lSit,L Sit,lsit,exact
 210,Core,Turkish Get Up,turkishGetUp,Turkish Get Up,pending,pending
-211,Core,Weighted Ring L Sit,weightedRingLSit,Weighted Ring L Sit,pending,pending
-212,Core,Weighted Hanging L Sit,weightedHangingLSit,W. Hanging L Sit,pending,pending
-213,Core,Weighted L Sit,weightedLSit,Weighted L Sit,pending,pending
+211,Core,Weighted Ring L Sit,weightedRingLSit,Weighted Ring L Sit,lsit,approximate
+212,Core,Weighted Hanging L Sit,weightedHangingLSit,W. Hanging L Sit,hang_leg,approximate
+213,Core,Weighted L Sit,weightedLSit,Weighted L Sit,lsit,exact
 214,Core,Side Bend Low Wheelchair,sideBendLowWheelchair,Side Bend Low Wheelchair,pending,pending
 215,Core,Side Bend Mid Wheelchair,sideBendMidWheelchair,Side Bend Mid Wheelchair,pending,pending
 216,Core,Side Bend High Wheelchair,sideBendHighWheelchair,Side Bend High Wheelchair,pending,pending
 217,Core,Seated Side Bend,seatedSideBend,Seated Side Bend,pending,pending
-218,Crunch,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,pending,pending
-219,Crunch,Cable Crunch,cableCrunch,Cable Crunch,pending,pending
-220,Crunch,Circular Arm Crunch,circularArmCrunch,Circular Arm Crunch,pending,pending
-221,Crunch,Crossed Arms Crunch,crossedArmsCrunch,Crossed Arms Crunch,pending,pending
-222,Crunch,Weighted Crossed Arms Crunch,weightedCrossedArmsCrunch,W. Crossed Arms Crunch,pending,pending
-223,Crunch,Cross Leg Reverse Crunch,crossLegReverseCrunch,Cross Leg Reverse Crunch,pending,pending
-224,Crunch,Weighted Cross Leg Reverse Crunch,weightedCrossLegReverseCrunch,W. Cross Leg Reverse Crunch,pending,pending
-225,Crunch,Crunch Chop,crunchChop,Crunch Chop,pending,pending
-226,Crunch,Weighted Crunch Chop,weightedCrunchChop,W. Crunch Chop,pending,pending
-227,Crunch,Double Crunch,doubleCrunch,Double Crunch,pending,pending
-228,Crunch,Weighted Double Crunch,weightedDoubleCrunch,W. Double Crunch,pending,pending
-229,Crunch,Elbow To Knee Crunch,elbowToKneeCrunch,Elbow To Knee Crunch,pending,pending
-230,Crunch,Weighted Elbow To Knee Crunch,weightedElbowToKneeCrunch,W. Elbow To Knee Crunch,pending,pending
-231,Crunch,Flutter Kicks,flutterKicks,Flutter Kicks,pending,pending
-232,Crunch,Weighted Flutter Kicks,weightedFlutterKicks,W. Flutter Kicks,pending,pending
-233,Crunch,Foam Roller Reverse Crunch On Bench,foamRollerReverseCrunchOnBench,Foam Roller Reverse Crunch On Bench,pending,pending
-234,Crunch,Weighted Foam Roller Reverse Crunch On Bench,weightedFoamRollerReverseCrunchOnBench,W. Foam Roller Reverse Crunch On Bench,pending,pending
-235,Crunch,Foam Roller Reverse Crunch With Dumbbell,foamRollerReverseCrunchWithDumbbell,Foam Roller Reverse Crunch w/ DB,pending,pending
-236,Crunch,Foam Roller Reverse Crunch With Medicine Ball,foamRollerReverseCrunchWithMedicineBall,Foam Roller Reverse Crunch w/ Med Ball,pending,pending
-237,Crunch,Frog Press,frogPress,Frog Press,pending,pending
-238,Crunch,Hanging Knee Raise Oblique Crunch,hangingKneeRaiseObliqueCrunch,Hanging Knee Raise Oblique Crunch,pending,pending
-239,Crunch,Weighted Hanging Knee Raise Oblique Crunch,weightedHangingKneeRaiseObliqueCrunch,W. Hanging Knee Raise Oblique Crunch,pending,pending
-240,Crunch,Hip Crossover,hipCrossover,Hip Crossover,pending,pending
-241,Crunch,Weighted Hip Crossover,weightedHipCrossover,W. Hip Crossover,pending,pending
-242,Crunch,Hollow Rock,hollowRock,Hollow Rock,pending,pending
-243,Crunch,Weighted Hollow Rock,weightedHollowRock,W. Hollow Rock,pending,pending
-244,Crunch,Incline Reverse Crunch,inclineReverseCrunch,Incline Reverse Crunch,pending,pending
-245,Crunch,Weighted Incline Reverse Crunch,weightedInclineReverseCrunch,W. Incline Reverse Crunch,pending,pending
-246,Crunch,Kneeling Cable Crunch,kneelingCableCrunch,Kneeling Cable Crunch,pending,pending
-247,Crunch,Kneeling Cross Crunch,kneelingCrossCrunch,Kneeling Cross Crunch,pending,pending
-248,Crunch,Weighted Kneeling Cross Crunch,weightedKneelingCrossCrunch,W. Kneeling Cross Crunch,pending,pending
-249,Crunch,Kneeling Oblique Cable Crunch,kneelingObliqueCableCrunch,Kneeling Oblique Cable Crunch,pending,pending
-250,Crunch,Knees To Elbow,kneesToElbow,Knees To Elbow,pending,pending
-251,Crunch,Leg Extensions,legExtensions,Leg Extensions,pending,pending
-252,Crunch,Weighted Leg Extensions,weightedLegExtensions,W. Leg Extensions,pending,pending
-253,Crunch,Leg Levers,legLevers,Leg Levers,pending,pending
-254,Crunch,Mcgill Curl Up,mcgillCurlUp,Mcgill Curl Up,pending,pending
-255,Crunch,Weighted Mcgill Curl Up,weightedMcgillCurlUp,W. Mcgill Curl Up,pending,pending
-256,Crunch,Modified Pilates Roll Up With Ball,modifiedPilatesRollUpWithBall,Modified Pilates Roll Up w/ Ball,pending,pending
-257,Crunch,Weighted Modified Pilates Roll Up With Ball,weightedModifiedPilatesRollUpWithBall,W. Modified Pilates Roll Up w/ Ball,pending,pending
-258,Crunch,Pilates Crunch,pilatesCrunch,Pilates Crunch,pending,pending
-259,Crunch,Weighted Pilates Crunch,weightedPilatesCrunch,W. Pilates Crunch,pending,pending
-260,Crunch,Pilates Roll Up With Ball,pilatesRollUpWithBall,Pilates Roll Up w/ Ball,pending,pending
-261,Crunch,Weighted Pilates Roll Up With Ball,weightedPilatesRollUpWithBall,W. Pilates Roll Up w/ Ball,pending,pending
-262,Crunch,Raised Legs Crunch,raisedLegsCrunch,Raised Legs Crunch,pending,pending
-263,Crunch,Weighted Raised Legs Crunch,weightedRaisedLegsCrunch,W. Raised Legs Crunch,pending,pending
-264,Crunch,Reverse Crunch,reverseCrunch,Reverse Crunch,pending,pending
-265,Crunch,Weighted Reverse Crunch,weightedReverseCrunch,W. Reverse Crunch,pending,pending
-266,Crunch,Reverse Crunch On A Bench,reverseCrunchOnABench,Reverse Crunch On A Bench,pending,pending
-267,Crunch,Weighted Reverse Crunch On A Bench,weightedReverseCrunchOnABench,W. Reverse Crunch On A Bench,pending,pending
-268,Crunch,Reverse Curl And Lift,reverseCurlAndLift,Reverse Curl & Lift,pending,pending
-269,Crunch,Weighted Reverse Curl And Lift,weightedReverseCurlAndLift,W. Reverse Curl & Lift,pending,pending
+218,Crunch,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,bicycle,exact
+219,Crunch,Cable Crunch,cableCrunch,Cable Crunch,kneel_crunch,exact
+220,Crunch,Circular Arm Crunch,circularArmCrunch,Circular Arm Crunch,crunch_reach,approximate
+221,Crunch,Crossed Arms Crunch,crossedArmsCrunch,Crossed Arms Crunch,crunch_chest,exact
+222,Crunch,Weighted Crossed Arms Crunch,weightedCrossedArmsCrunch,W. Crossed Arms Crunch,crunch_chest,exact
+223,Crunch,Cross Leg Reverse Crunch,crossLegReverseCrunch,Cross Leg Reverse Crunch,rev_crunch,approximate
+224,Crunch,Weighted Cross Leg Reverse Crunch,weightedCrossLegReverseCrunch,W. Cross Leg Reverse Crunch,rev_crunch,approximate
+225,Crunch,Crunch Chop,crunchChop,Crunch Chop,crunch_reach,approximate
+226,Crunch,Weighted Crunch Chop,weightedCrunchChop,W. Crunch Chop,crunch_reach,approximate
+227,Crunch,Double Crunch,doubleCrunch,Double Crunch,crunch_double,exact
+228,Crunch,Weighted Double Crunch,weightedDoubleCrunch,W. Double Crunch,crunch_double,exact
+229,Crunch,Elbow To Knee Crunch,elbowToKneeCrunch,Elbow To Knee Crunch,bicycle,approximate
+230,Crunch,Weighted Elbow To Knee Crunch,weightedElbowToKneeCrunch,W. Elbow To Knee Crunch,bicycle,approximate
+231,Crunch,Flutter Kicks,flutterKicks,Flutter Kicks,flutter,exact
+232,Crunch,Weighted Flutter Kicks,weightedFlutterKicks,W. Flutter Kicks,flutter,exact
+233,Crunch,Foam Roller Reverse Crunch On Bench,foamRollerReverseCrunchOnBench,Foam Roller Reverse Crunch On Bench,rev_crunch_bench,approximate
+234,Crunch,Weighted Foam Roller Reverse Crunch On Bench,weightedFoamRollerReverseCrunchOnBench,W. Foam Roller Reverse Crunch On Bench,rev_crunch_bench,approximate
+235,Crunch,Foam Roller Reverse Crunch With Dumbbell,foamRollerReverseCrunchWithDumbbell,Foam Roller Reverse Crunch w/ DB,rev_crunch,approximate
+236,Crunch,Foam Roller Reverse Crunch With Medicine Ball,foamRollerReverseCrunchWithMedicineBall,Foam Roller Reverse Crunch w/ Med Ball,rev_crunch,approximate
+237,Crunch,Frog Press,frogPress,Frog Press,rev_crunch,approximate
+238,Crunch,Hanging Knee Raise Oblique Crunch,hangingKneeRaiseObliqueCrunch,Hanging Knee Raise Oblique Crunch,hang_knee,approximate
+239,Crunch,Weighted Hanging Knee Raise Oblique Crunch,weightedHangingKneeRaiseObliqueCrunch,W. Hanging Knee Raise Oblique Crunch,hang_knee,approximate
+240,Crunch,Hip Crossover,hipCrossover,Hip Crossover,rev_crunch,approximate
+241,Crunch,Weighted Hip Crossover,weightedHipCrossover,W. Hip Crossover,rev_crunch,approximate
+242,Crunch,Hollow Rock,hollowRock,Hollow Rock,hollow_rock,exact
+243,Crunch,Weighted Hollow Rock,weightedHollowRock,W. Hollow Rock,hollow_rock,exact
+244,Crunch,Incline Reverse Crunch,inclineReverseCrunch,Incline Reverse Crunch,rev_crunch_bench,approximate
+245,Crunch,Weighted Incline Reverse Crunch,weightedInclineReverseCrunch,W. Incline Reverse Crunch,rev_crunch_bench,approximate
+246,Crunch,Kneeling Cable Crunch,kneelingCableCrunch,Kneeling Cable Crunch,kneel_crunch,exact
+247,Crunch,Kneeling Cross Crunch,kneelingCrossCrunch,Kneeling Cross Crunch,kneel_crunch,approximate
+248,Crunch,Weighted Kneeling Cross Crunch,weightedKneelingCrossCrunch,W. Kneeling Cross Crunch,kneel_crunch,approximate
+249,Crunch,Kneeling Oblique Cable Crunch,kneelingObliqueCableCrunch,Kneeling Oblique Cable Crunch,kneel_crunch,approximate
+250,Crunch,Knees To Elbow,kneesToElbow,Knees To Elbow,hang_knee,approximate
+251,Crunch,Leg Extensions,legExtensions,Leg Extensions,crunch_double,approximate
+252,Crunch,Weighted Leg Extensions,weightedLegExtensions,W. Leg Extensions,crunch_double,approximate
+253,Crunch,Leg Levers,legLevers,Leg Levers,leg_lever,exact
+254,Crunch,Mcgill Curl Up,mcgillCurlUp,Mcgill Curl Up,crunch_mcgill,exact
+255,Crunch,Weighted Mcgill Curl Up,weightedMcgillCurlUp,W. Mcgill Curl Up,crunch_mcgill,exact
+256,Crunch,Modified Pilates Roll Up With Ball,modifiedPilatesRollUpWithBall,Modified Pilates Roll Up w/ Ball,rollup,approximate
+257,Crunch,Weighted Modified Pilates Roll Up With Ball,weightedModifiedPilatesRollUpWithBall,W. Modified Pilates Roll Up w/ Ball,rollup,approximate
+258,Crunch,Pilates Crunch,pilatesCrunch,Pilates Crunch,crunch_reach,approximate
+259,Crunch,Weighted Pilates Crunch,weightedPilatesCrunch,W. Pilates Crunch,crunch_reach,approximate
+260,Crunch,Pilates Roll Up With Ball,pilatesRollUpWithBall,Pilates Roll Up w/ Ball,rollup,approximate
+261,Crunch,Weighted Pilates Roll Up With Ball,weightedPilatesRollUpWithBall,W. Pilates Roll Up w/ Ball,rollup,approximate
+262,Crunch,Raised Legs Crunch,raisedLegsCrunch,Raised Legs Crunch,crunch_legs_up,exact
+263,Crunch,Weighted Raised Legs Crunch,weightedRaisedLegsCrunch,W. Raised Legs Crunch,crunch_legs_up,exact
+264,Crunch,Reverse Crunch,reverseCrunch,Reverse Crunch,rev_crunch,exact
+265,Crunch,Weighted Reverse Crunch,weightedReverseCrunch,W. Reverse Crunch,rev_crunch,exact
+266,Crunch,Reverse Crunch On A Bench,reverseCrunchOnABench,Reverse Crunch On A Bench,rev_crunch_bench,exact
+267,Crunch,Weighted Reverse Crunch On A Bench,weightedReverseCrunchOnABench,W. Reverse Crunch On A Bench,rev_crunch_bench,exact
+268,Crunch,Reverse Curl And Lift,reverseCurlAndLift,Reverse Curl & Lift,rev_crunch,approximate
+269,Crunch,Weighted Reverse Curl And Lift,weightedReverseCurlAndLift,W. Reverse Curl & Lift,rev_crunch,approximate
 270,Crunch,Rotational Lift,rotationalLift,Rotational Lift,pending,pending
 271,Crunch,Weighted Rotational Lift,weightedRotationalLift,W. Rotational Lift,pending,pending
-272,Crunch,Seated Alternating Reverse Crunch,seatedAlternatingReverseCrunch,Seated Alt Reverse Crunch,pending,pending
-273,Crunch,Weighted Seated Alternating Reverse Crunch,weightedSeatedAlternatingReverseCrunch,W. Seated Alt Reverse Crunch,pending,pending
-274,Crunch,Seated Leg U,seatedLegU,Seated Leg U,pending,pending
-275,Crunch,Weighted Seated Leg U,weightedSeatedLegU,W. Seated Leg U,pending,pending
-276,Crunch,Side To Side Crunch And Weave,sideToSideCrunchAndWeave,Side To Side Crunch & Weave,pending,pending
-277,Crunch,Weighted Side To Side Crunch And Weave,weightedSideToSideCrunchAndWeave,W. Side To Side Crunch & Weave,pending,pending
-278,Crunch,Single Leg Reverse Crunch,singleLegReverseCrunch,1-Leg Reverse Crunch,pending,pending
-279,Crunch,Weighted Single Leg Reverse Crunch,weightedSingleLegReverseCrunch,W. 1-Leg Reverse Crunch,pending,pending
+272,Crunch,Seated Alternating Reverse Crunch,seatedAlternatingReverseCrunch,Seated Alt Reverse Crunch,russian_twist_up,approximate
+273,Crunch,Weighted Seated Alternating Reverse Crunch,weightedSeatedAlternatingReverseCrunch,W. Seated Alt Reverse Crunch,russian_twist_up,approximate
+274,Crunch,Seated Leg U,seatedLegU,Seated Leg U,russian_twist_up,approximate
+275,Crunch,Weighted Seated Leg U,weightedSeatedLegU,W. Seated Leg U,russian_twist_up,approximate
+276,Crunch,Side To Side Crunch And Weave,sideToSideCrunchAndWeave,Side To Side Crunch & Weave,crunch,approximate
+277,Crunch,Weighted Side To Side Crunch And Weave,weightedSideToSideCrunchAndWeave,W. Side To Side Crunch & Weave,crunch,approximate
+278,Crunch,Single Leg Reverse Crunch,singleLegReverseCrunch,1-Leg Reverse Crunch,rev_crunch,approximate
+279,Crunch,Weighted Single Leg Reverse Crunch,weightedSingleLegReverseCrunch,W. 1-Leg Reverse Crunch,rev_crunch,approximate
 280,Crunch,Skater Crunch Cross,skaterCrunchCross,Skater Crunch Cross,pending,pending
 281,Crunch,Weighted Skater Crunch Cross,weightedSkaterCrunchCross,W. Skater Crunch Cross,pending,pending
-282,Crunch,Standing Cable Crunch,standingCableCrunch,Standing Cable Crunch,pending,pending
+282,Crunch,Standing Cable Crunch,standingCableCrunch,Standing Cable Crunch,kneel_crunch,approximate
 283,Crunch,Standing Side Crunch,standingSideCrunch,Standing Side Crunch,pending,pending
-284,Crunch,Step Climb,stepClimb,Step Climb,pending,pending
-285,Crunch,Weighted Step Climb,weightedStepClimb,W. Step Climb,pending,pending
-286,Crunch,Swiss Ball Crunch,swissBallCrunch,Swiss Ball Crunch,pending,pending
-287,Crunch,Swiss Ball Reverse Crunch,swissBallReverseCrunch,Swiss Reverse Crunch,pending,pending
-288,Crunch,Weighted Swiss Ball Reverse Crunch,weightedSwissBallReverseCrunch,W. Swiss Reverse Crunch,pending,pending
-289,Crunch,Swiss Ball Russian Twist,swissBallRussianTwist,Swiss Russian Twist,pending,pending
-290,Crunch,Weighted Swiss Ball Russian Twist,weightedSwissBallRussianTwist,W. Swiss Russian Twist,pending,pending
-291,Crunch,Swiss Ball Side Crunch,swissBallSideCrunch,Swiss Side Crunch,pending,pending
-292,Crunch,Weighted Swiss Ball Side Crunch,weightedSwissBallSideCrunch,W. Swiss Side Crunch,pending,pending
-293,Crunch,Thoracic Crunches On Foam Roller,thoracicCrunchesOnFoamRoller,Thoracic Crunches On Foam Roller,pending,pending
-294,Crunch,Weighted Thoracic Crunches On Foam Roller,weightedThoracicCrunchesOnFoamRoller,W. Thoracic Crunches On Foam Roller,pending,pending
-295,Crunch,Triceps Crunch,tricepsCrunch,Triceps Crunch,pending,pending
-296,Crunch,Weighted Bicycle Crunch,weightedBicycleCrunch,W. Bicycle Crunch,pending,pending
-297,Crunch,Weighted Crunch,weightedCrunch,Weighted Crunch,pending,pending
-298,Crunch,Weighted Swiss Ball Crunch,weightedSwissBallCrunch,W. Swiss Crunch,pending,pending
-299,Crunch,Toes To Bar,toesToBar,Toes To Bar,pending,pending
-300,Crunch,Weighted Toes To Bar,weightedToesToBar,W. Toes To Bar,pending,pending
-301,Crunch,Crunch,crunch,Crunch,pending,pending
-302,Crunch,Straight Leg Crunch With Ball,straightLegCrunchWithBall,Str. Leg Crunch w/ Ball,pending,pending
-303,Crunch,Leg Climb Crunch,legClimbCrunch,Leg Climb Crunch,pending,pending
+284,Crunch,Step Climb,stepClimb,Step Climb,crunch_legs_up,approximate
+285,Crunch,Weighted Step Climb,weightedStepClimb,W. Step Climb,crunch_legs_up,approximate
+286,Crunch,Swiss Ball Crunch,swissBallCrunch,Swiss Ball Crunch,crunch_ball,exact
+287,Crunch,Swiss Ball Reverse Crunch,swissBallReverseCrunch,Swiss Reverse Crunch,rev_crunch,approximate
+288,Crunch,Weighted Swiss Ball Reverse Crunch,weightedSwissBallReverseCrunch,W. Swiss Reverse Crunch,rev_crunch,approximate
+289,Crunch,Swiss Ball Russian Twist,swissBallRussianTwist,Swiss Russian Twist,russian_twist,approximate
+290,Crunch,Weighted Swiss Ball Russian Twist,weightedSwissBallRussianTwist,W. Swiss Russian Twist,russian_twist,approximate
+291,Crunch,Swiss Ball Side Crunch,swissBallSideCrunch,Swiss Side Crunch,crunch_ball,approximate
+292,Crunch,Weighted Swiss Ball Side Crunch,weightedSwissBallSideCrunch,W. Swiss Side Crunch,crunch_ball,approximate
+293,Crunch,Thoracic Crunches On Foam Roller,thoracicCrunchesOnFoamRoller,Thoracic Crunches On Foam Roller,crunch,approximate
+294,Crunch,Weighted Thoracic Crunches On Foam Roller,weightedThoracicCrunchesOnFoamRoller,W. Thoracic Crunches On Foam Roller,crunch,approximate
+295,Crunch,Triceps Crunch,tricepsCrunch,Triceps Crunch,crunch_reach,approximate
+296,Crunch,Weighted Bicycle Crunch,weightedBicycleCrunch,W. Bicycle Crunch,bicycle,exact
+297,Crunch,Weighted Crunch,weightedCrunch,Weighted Crunch,crunch,exact
+298,Crunch,Weighted Swiss Ball Crunch,weightedSwissBallCrunch,W. Swiss Crunch,crunch_ball,exact
+299,Crunch,Toes To Bar,toesToBar,Toes To Bar,hang_toes,exact
+300,Crunch,Weighted Toes To Bar,weightedToesToBar,W. Toes To Bar,hang_toes,exact
+301,Crunch,Crunch,crunch,Crunch,crunch,exact
+302,Crunch,Straight Leg Crunch With Ball,straightLegCrunchWithBall,Str. Leg Crunch w/ Ball,crunch_legs_up,approximate
+303,Crunch,Leg Climb Crunch,legClimbCrunch,Leg Climb Crunch,crunch_legs_up,approximate
 304,Curl,Alternating Dumbbell Biceps Curl,alternatingDumbbellBicepsCurl,Alt DB Biceps Curl,pending,pending
 305,Curl,Alternating Dumbbell Biceps Curl On Swiss Ball,alternatingDumbbellBicepsCurlOnSwissBall,Alt DB Biceps Curl On Swiss,pending,pending
 306,Curl,Alternating Incline Dumbbell Biceps Curl,alternatingInclineDumbbellBicepsCurl,Alt Incline DB Biceps Curl,pending,pending
@@ -390,54 +390,54 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 389,Flye,Face Down Incline Reverse Flye,faceDownInclineReverseFlye,Face Down Incline Reverse Flye,pending,pending
 390,Flye,Incline Reverse Flye,inclineReverseFlye,Incline Reverse Flye,pending,pending
 391,Flye,Rear Delt Fly Wheelchair,rearDeltFlyWheelchair,Rear Delt Fly Wheelchair,pending,pending
-392,Hip Raise,Barbell Hip Thrust On Floor,barbellHipThrustOnFloor,BB Hip Thrust On Floor,pending,pending
-393,Hip Raise,Barbell Hip Thrust With Bench,barbellHipThrustWithBench,BB Hip Thrust w/ Bench,pending,pending
-394,Hip Raise,Bent Knee Swiss Ball Reverse Hip Raise,bentKneeSwissBallReverseHipRaise,Bent Knee Swiss Reverse Hip Raise,pending,pending
-395,Hip Raise,Weighted Bent Knee Swiss Ball Reverse Hip Raise,weightedBentKneeSwissBallReverseHipRaise,W. Bent Knee Swiss Reverse Hip Raise,pending,pending
-396,Hip Raise,Bridge With Leg Extension,bridgeWithLegExtension,Bridge w/ Leg Extension,pending,pending
-397,Hip Raise,Weighted Bridge With Leg Extension,weightedBridgeWithLegExtension,W. Bridge w/ Leg Extension,pending,pending
-398,Hip Raise,Clam Bridge,clamBridge,Clam Bridge,pending,pending
-399,Hip Raise,Front Kick Tabletop,frontKickTabletop,Front Kick Tabletop,pending,pending
+392,Hip Raise,Barbell Hip Thrust On Floor,barbellHipThrustOnFloor,BB Hip Thrust On Floor,bridge,approximate
+393,Hip Raise,Barbell Hip Thrust With Bench,barbellHipThrustWithBench,BB Hip Thrust w/ Bench,hip_thrust_bb,exact
+394,Hip Raise,Bent Knee Swiss Ball Reverse Hip Raise,bentKneeSwissBallReverseHipRaise,Bent Knee Swiss Reverse Hip Raise,bridge_ball,approximate
+395,Hip Raise,Weighted Bent Knee Swiss Ball Reverse Hip Raise,weightedBentKneeSwissBallReverseHipRaise,W. Bent Knee Swiss Reverse Hip Raise,bridge_ball,approximate
+396,Hip Raise,Bridge With Leg Extension,bridgeWithLegExtension,Bridge w/ Leg Extension,bridge_1,approximate
+397,Hip Raise,Weighted Bridge With Leg Extension,weightedBridgeWithLegExtension,W. Bridge w/ Leg Extension,bridge_1,approximate
+398,Hip Raise,Clam Bridge,clamBridge,Clam Bridge,bridge,approximate
+399,Hip Raise,Front Kick Tabletop,frontKickTabletop,Front Kick Tabletop,bird_dog,approximate
 400,Hip Raise,Weighted Front Kick Tabletop,weightedFrontKickTabletop,W. Front Kick Tabletop,pending,pending
-401,Hip Raise,Hip Extension And Cross,hipExtensionAndCross,Hip Extension & Cross,pending,pending
-402,Hip Raise,Weighted Hip Extension And Cross,weightedHipExtensionAndCross,W. Hip Extension & Cross,pending,pending
-403,Hip Raise,Hip Raise,hipRaise,Hip Raise,pending,pending
-404,Hip Raise,Weighted Hip Raise,weightedHipRaise,Weighted Hip Raise,pending,pending
-405,Hip Raise,Hip Raise With Feet On Swiss Ball,hipRaiseWithFeetOnSwissBall,Hip Raise w/ Feet On Swiss,pending,pending
-406,Hip Raise,Weighted Hip Raise With Feet On Swiss Ball,weightedHipRaiseWithFeetOnSwissBall,W. Hip Raise w/ Feet On Swiss,pending,pending
-407,Hip Raise,Hip Raise With Head On Bosu Ball,hipRaiseWithHeadOnBosuBall,Hip Raise w/ Head On Bosu Ball,pending,pending
-408,Hip Raise,Weighted Hip Raise With Head On Bosu Ball,weightedHipRaiseWithHeadOnBosuBall,W. Hip Raise w/ Head On Bosu Ball,pending,pending
-409,Hip Raise,Hip Raise With Head On Swiss Ball,hipRaiseWithHeadOnSwissBall,Hip Raise w/ Head On Swiss,pending,pending
-410,Hip Raise,Weighted Hip Raise With Head On Swiss Ball,weightedHipRaiseWithHeadOnSwissBall,W. Hip Raise w/ Head On Swiss,pending,pending
-411,Hip Raise,Hip Raise With Knee Squeeze,hipRaiseWithKneeSqueeze,Hip Raise w/ Knee Squeeze,pending,pending
-412,Hip Raise,Weighted Hip Raise With Knee Squeeze,weightedHipRaiseWithKneeSqueeze,W. Hip Raise w/ Knee Squeeze,pending,pending
-413,Hip Raise,Incline Rear Leg Extension,inclineRearLegExtension,Incline Rear Leg Extension,pending,pending
+401,Hip Raise,Hip Extension And Cross,hipExtensionAndCross,Hip Extension & Cross,bridge_1,approximate
+402,Hip Raise,Weighted Hip Extension And Cross,weightedHipExtensionAndCross,W. Hip Extension & Cross,bridge_1,approximate
+403,Hip Raise,Hip Raise,hipRaise,Hip Raise,bridge,exact
+404,Hip Raise,Weighted Hip Raise,weightedHipRaise,Weighted Hip Raise,bridge,exact
+405,Hip Raise,Hip Raise With Feet On Swiss Ball,hipRaiseWithFeetOnSwissBall,Hip Raise w/ Feet On Swiss,bridge_ball,exact
+406,Hip Raise,Weighted Hip Raise With Feet On Swiss Ball,weightedHipRaiseWithFeetOnSwissBall,W. Hip Raise w/ Feet On Swiss,bridge_ball,exact
+407,Hip Raise,Hip Raise With Head On Bosu Ball,hipRaiseWithHeadOnBosuBall,Hip Raise w/ Head On Bosu Ball,bridge,approximate
+408,Hip Raise,Weighted Hip Raise With Head On Bosu Ball,weightedHipRaiseWithHeadOnBosuBall,W. Hip Raise w/ Head On Bosu Ball,bridge,approximate
+409,Hip Raise,Hip Raise With Head On Swiss Ball,hipRaiseWithHeadOnSwissBall,Hip Raise w/ Head On Swiss,bridge,approximate
+410,Hip Raise,Weighted Hip Raise With Head On Swiss Ball,weightedHipRaiseWithHeadOnSwissBall,W. Hip Raise w/ Head On Swiss,bridge,approximate
+411,Hip Raise,Hip Raise With Knee Squeeze,hipRaiseWithKneeSqueeze,Hip Raise w/ Knee Squeeze,bridge,approximate
+412,Hip Raise,Weighted Hip Raise With Knee Squeeze,weightedHipRaiseWithKneeSqueeze,W. Hip Raise w/ Knee Squeeze,bridge,approximate
+413,Hip Raise,Incline Rear Leg Extension,inclineRearLegExtension,Incline Rear Leg Extension,bird_dog,approximate
 414,Hip Raise,Weighted Incline Rear Leg Extension,weightedInclineRearLegExtension,W. Incline Rear Leg Extension,pending,pending
-415,Hip Raise,Kettlebell Swing,kettlebellSwing,Kettlebell Swing,pending,pending
-416,Hip Raise,Marching Hip Raise,marchingHipRaise,Marching Hip Raise,pending,pending
-417,Hip Raise,Weighted Marching Hip Raise,weightedMarchingHipRaise,W. Marching Hip Raise,pending,pending
-418,Hip Raise,Marching Hip Raise With Feet On A Swiss Ball,marchingHipRaiseWithFeetOnASwissBall,Marching Hip Raise w/ Feet On A Swiss,pending,pending
-419,Hip Raise,Weighted Marching Hip Raise With Feet On A Swiss Ball,weightedMarchingHipRaiseWithFeetOnASwissBall,W. Marching Hip Raise w/ Feet On A Swiss,pending,pending
-420,Hip Raise,Reverse Hip Raise,reverseHipRaise,Reverse Hip Raise,pending,pending
+415,Hip Raise,Kettlebell Swing,kettlebellSwing,Kettlebell Swing,kb_swing,exact
+416,Hip Raise,Marching Hip Raise,marchingHipRaise,Marching Hip Raise,bridge_march,exact
+417,Hip Raise,Weighted Marching Hip Raise,weightedMarchingHipRaise,W. Marching Hip Raise,bridge_march,exact
+418,Hip Raise,Marching Hip Raise With Feet On A Swiss Ball,marchingHipRaiseWithFeetOnASwissBall,Marching Hip Raise w/ Feet On A Swiss,bridge_march,approximate
+419,Hip Raise,Weighted Marching Hip Raise With Feet On A Swiss Ball,weightedMarchingHipRaiseWithFeetOnASwissBall,W. Marching Hip Raise w/ Feet On A Swiss,bridge_march,approximate
+420,Hip Raise,Reverse Hip Raise,reverseHipRaise,Reverse Hip Raise,superman,approximate
 421,Hip Raise,Weighted Reverse Hip Raise,weightedReverseHipRaise,W. Reverse Hip Raise,pending,pending
-422,Hip Raise,Single Leg Hip Raise,singleLegHipRaise,1-Leg Hip Raise,pending,pending
-423,Hip Raise,Weighted Single Leg Hip Raise,weightedSingleLegHipRaise,W. 1-Leg Hip Raise,pending,pending
-424,Hip Raise,Single Leg Hip Raise With Foot On Bench,singleLegHipRaiseWithFootOnBench,1-Leg Hip Raise w/ Foot On Bench,pending,pending
-425,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bench,weightedSingleLegHipRaiseWithFootOnBench,W. 1-Leg Hip Raise w/ Foot On Bench,pending,pending
-426,Hip Raise,Single Leg Hip Raise With Foot On Bosu Ball,singleLegHipRaiseWithFootOnBosuBall,1-Leg Hip Raise w/ Foot On Bosu Ball,pending,pending
-427,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bosu Ball,weightedSingleLegHipRaiseWithFootOnBosuBall,W. 1-Leg Hip Raise w/ Foot On Bosu Ball,pending,pending
-428,Hip Raise,Single Leg Hip Raise With Foot On Foam Roller,singleLegHipRaiseWithFootOnFoamRoller,1-Leg Hip Raise w/ Foot On Foam Roller,pending,pending
-429,Hip Raise,Weighted Single Leg Hip Raise With Foot On Foam Roller,weightedSingleLegHipRaiseWithFootOnFoamRoller,W. 1-Leg Hip Raise w/ Foot On Foam Roller,pending,pending
-430,Hip Raise,Single Leg Hip Raise With Foot On Medicine Ball,singleLegHipRaiseWithFootOnMedicineBall,1-Leg Hip Raise w/ Foot On Med Ball,pending,pending
-431,Hip Raise,Weighted Single Leg Hip Raise With Foot On Medicine Ball,weightedSingleLegHipRaiseWithFootOnMedicineBall,W. 1-Leg Hip Raise w/ Foot On Med Ball,pending,pending
-432,Hip Raise,Single Leg Hip Raise With Head On Bosu Ball,singleLegHipRaiseWithHeadOnBosuBall,1-Leg Hip Raise w/ Head On Bosu Ball,pending,pending
-433,Hip Raise,Weighted Single Leg Hip Raise With Head On Bosu Ball,weightedSingleLegHipRaiseWithHeadOnBosuBall,W. 1-Leg Hip Raise w/ Head On Bosu Ball,pending,pending
-434,Hip Raise,Weighted Clam Bridge,weightedClamBridge,W. Clam Bridge,pending,pending
-435,Hip Raise,Single Leg Swiss Ball Hip Raise And Leg Curl,singleLegSwissBallHipRaiseAndLegCurl,1-Leg Swiss Hip Raise & Leg Curl,pending,pending
+422,Hip Raise,Single Leg Hip Raise,singleLegHipRaise,1-Leg Hip Raise,bridge_1,exact
+423,Hip Raise,Weighted Single Leg Hip Raise,weightedSingleLegHipRaise,W. 1-Leg Hip Raise,bridge_1,exact
+424,Hip Raise,Single Leg Hip Raise With Foot On Bench,singleLegHipRaiseWithFootOnBench,1-Leg Hip Raise w/ Foot On Bench,bridge_bench,approximate
+425,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bench,weightedSingleLegHipRaiseWithFootOnBench,W. 1-Leg Hip Raise w/ Foot On Bench,bridge_bench,approximate
+426,Hip Raise,Single Leg Hip Raise With Foot On Bosu Ball,singleLegHipRaiseWithFootOnBosuBall,1-Leg Hip Raise w/ Foot On Bosu Ball,bridge_1,approximate
+427,Hip Raise,Weighted Single Leg Hip Raise With Foot On Bosu Ball,weightedSingleLegHipRaiseWithFootOnBosuBall,W. 1-Leg Hip Raise w/ Foot On Bosu Ball,bridge_1,approximate
+428,Hip Raise,Single Leg Hip Raise With Foot On Foam Roller,singleLegHipRaiseWithFootOnFoamRoller,1-Leg Hip Raise w/ Foot On Foam Roller,bridge_1,approximate
+429,Hip Raise,Weighted Single Leg Hip Raise With Foot On Foam Roller,weightedSingleLegHipRaiseWithFootOnFoamRoller,W. 1-Leg Hip Raise w/ Foot On Foam Roller,bridge_1,approximate
+430,Hip Raise,Single Leg Hip Raise With Foot On Medicine Ball,singleLegHipRaiseWithFootOnMedicineBall,1-Leg Hip Raise w/ Foot On Med Ball,bridge_1,approximate
+431,Hip Raise,Weighted Single Leg Hip Raise With Foot On Medicine Ball,weightedSingleLegHipRaiseWithFootOnMedicineBall,W. 1-Leg Hip Raise w/ Foot On Med Ball,bridge_1,approximate
+432,Hip Raise,Single Leg Hip Raise With Head On Bosu Ball,singleLegHipRaiseWithHeadOnBosuBall,1-Leg Hip Raise w/ Head On Bosu Ball,bridge_1,approximate
+433,Hip Raise,Weighted Single Leg Hip Raise With Head On Bosu Ball,weightedSingleLegHipRaiseWithHeadOnBosuBall,W. 1-Leg Hip Raise w/ Head On Bosu Ball,bridge_1,approximate
+434,Hip Raise,Weighted Clam Bridge,weightedClamBridge,W. Clam Bridge,bridge,approximate
+435,Hip Raise,Single Leg Swiss Ball Hip Raise And Leg Curl,singleLegSwissBallHipRaiseAndLegCurl,1-Leg Swiss Hip Raise & Leg Curl,bridge_ball,approximate
 436,Hip Raise,Clams,clams,Clams,pending,pending
 437,Hip Raise,Inner Thigh Circles,innerThighCircles,Inner Thigh Circles,pending,pending
 438,Hip Raise,Inner Thigh Side Lift,innerThighSideLift,Inner Thigh Side Lift,pending,pending
-439,Hip Raise,Leg Circles,legCircles,Leg Circles,pending,pending
+439,Hip Raise,Leg Circles,legCircles,Leg Circles,leg_circle,approximate
 440,Hip Raise,Leg Lift,legLift,Leg Lift,pending,pending
 441,Hip Raise,Leg Lift In External Rotation,legLiftInExternalRotation,Leg Lift In External Rot.,pending,pending
 442,Hip Stability,Band Side Lying Leg Raise,bandSideLyingLegRaise,Band Side Lying Leg Raise,pending,pending

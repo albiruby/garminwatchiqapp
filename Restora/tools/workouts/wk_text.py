@@ -104,12 +104,33 @@ CUE_ID = {
     "Hips up, straight line": "Pinggul naik, badan lurus",
     "Squeeze the glutes": "Kencangkan bokong",
     "Rotate, reach high": "Putar, raih ke atas",
+    "Ribs to the hips": "Rusuk ke arah pinggul",
+    "Small lift, neck long": "Angkat sedikit, leher panjang",
+    "Elbow to the opposite knee": "Siku ke lutut seberang",
+    "Roll up, roll down": "Gulung naik, gulung turun",
+    "Reach for the toes": "Raih ujung kaki",
+    "Curl the hips up": "Gulung pinggul ke atas",
+    "Low back stays down": "Punggung bawah tetap menempel",
+    "Small fast kicks": "Tendangan kecil dan cepat",
+    "Long legs, switch": "Kaki panjang, bergantian",
+    "Hips still, draw circles": "Pinggul diam, gambar lingkaran",
+    "Low back pressed down": "Punggung bawah menekan lantai",
+    "Turn from the ribs": "Putar dari rusuk",
+    "Push down, legs long": "Tekan ke bawah, kaki lurus",
+    "Lift long, neck neutral": "Angkat memanjang, leher netral",
+    "Ribs down, roll out": "Rusuk turun, gulirkan ke depan",
+    "Curl down, hips still": "Gulung ke bawah, pinggul diam",
+    "Reach long, hips level": "Raih jauh, pinggul rata",
+    "Knees up, no swing": "Lutut naik, tanpa ayunan",
+    "Toes to the bar": "Ujung kaki ke palang",
+    "Move one vertebra at a time": "Gerakkan ruas demi ruas",
 }
 
 # phase labels used only by workout animations -> Indonesian
 PHASE_ID = {
     "JUMP": "LOMPAT", "PRESS": "TEKAN", "THROW": "LEMPAR", "CATCH": "TANGKAP", "STAND": "BERDIRI",
     "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
+    "ROCK": "AYUN", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
 }
 
 # ------------------------------------------------------------ short names

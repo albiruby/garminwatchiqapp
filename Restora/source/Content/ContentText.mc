@@ -172,6 +172,7 @@ module ContentText {
     //! English animation phase label -> resource
     function phases() as Dictionary {
         return {
+            "ARCH" => Rez.Strings.PL_ARCH,
             "BACK" => Rez.Strings.PL_BACK,
             "BALANCE" => Rez.Strings.PL_BALANCE,
             "BOUNCE" => Rez.Strings.PL_BOUNCE,
@@ -224,9 +225,12 @@ module ContentText {
             "REST" => Rez.Strings.PL_REST,
             "RETURN" => Rez.Strings.PL_RETURN,
             "RISE" => Rez.Strings.PL_RISE,
+            "ROCK" => Rez.Strings.PL_ROCK,
             "ROCK BACK" => Rez.Strings.PL_ROCK_BACK,
+            "ROLL" => Rez.Strings.PL_ROLL,
             "ROLL UP" => Rez.Strings.PL_ROLL_UP,
             "ROTATE" => Rez.Strings.PL_ROTATE,
+            "ROUND" => Rez.Strings.PL_ROUND,
             "ROW" => Rez.Strings.PL_ROW,
             "SET UP" => Rez.Strings.PL_SET_UP,
             "SHIFT" => Rez.Strings.PL_SHIFT,

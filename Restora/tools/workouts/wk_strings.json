@@ -413,198 +413,303 @@
   ],
   [
    41,
+   "Snap the hips",
+   "Hentak pinggul"
+  ],
+  [
+   42,
    "Snap the hips, arms long",
    "Hentak pinggul, lengan lurus"
   ],
   [
-   42,
+   43,
    "Push the platform away",
    "Dorong platform menjauh"
   ],
   [
-   43,
+   44,
    "Front knee over the ankle",
    "Lutut depan di atas tumit"
   ],
   [
-   44,
+   45,
    "Hold low, squeeze in",
    "Tahan rendah, rapatkan"
   ],
   [
-   45,
+   46,
    "Step up, sink down",
    "Naik, lalu turun"
   ],
   [
-   46,
+   47,
    "Switch legs in the air",
    "Ganti kaki di udara"
   ],
   [
-   47,
+   48,
    "Push the floor away",
    "Dorong lantai menjauh"
   ],
   [
-   48,
+   49,
    "Handles by your sides",
    "Pegangan di samping badan"
   ],
   [
-   49,
+   50,
    "Knees out, chest up",
    "Lutut keluar, dada tegak"
   ],
   [
-   50,
+   51,
    "Short pull, lock out",
    "Tarik pendek, kunci"
   ],
   [
-   51,
+   52,
    "Hips back, soft knees",
    "Pinggul mundur, lutut lentur"
   ],
   [
-   52,
+   53,
    "Legs long, hips back",
    "Kaki lurus, pinggul mundur"
   ],
   [
-   53,
+   54,
    "Pull to the hip",
    "Tarik ke pinggul"
   ],
   [
-   54,
+   55,
    "Bar to the lower chest",
    "Bar ke dada bawah"
   ],
   [
-   55,
+   56,
    "Elbows at an angle, press",
    "Siku serong, dorong naik"
   ],
   [
-   56,
+   57,
    "Short press, lock out",
    "Dorong pendek, kunci"
   ],
   [
-   57,
+   58,
    "Hold the bar still",
    "Tahan bar diam"
   ],
   [
-   58,
+   59,
    "Pause, pause, press",
    "Jeda, jeda, dorong"
   ],
   [
-   59,
+   60,
    "Bar to the upper chest",
    "Bar ke dada atas"
   ],
   [
-   60,
+   61,
    "Elbows touch, press up",
    "Siku sentuh, dorong naik"
   ],
   [
-   61,
+   62,
    "Hips up, press up",
    "Pinggul naik, dorong"
   ],
   [
-   62,
+   63,
    "Press straight ahead",
    "Dorong lurus ke depan"
   ],
   [
-   63,
+   64,
    "Straight line, brace",
    "Badan lurus, perut kencang"
   ],
   [
-   64,
+   65,
    "Hips square, leg long",
    "Pinggul rata, kaki panjang"
   ],
   [
-   65,
+   66,
    "Hips square, reach long",
    "Pinggul rata, raih jauh"
   ],
   [
-   66,
+   67,
    "Hips still, tap",
    "Pinggul diam, sentuh"
   ],
   [
-   67,
+   68,
    "Knee to the elbow",
    "Lutut ke siku"
   ],
   [
-   68,
+   69,
    "Drive the knees fast",
    "Dorong lutut cepat"
   ],
   [
-   69,
+   70,
    "Hips high, arms long",
    "Pinggul tinggi, lengan lurus"
   ],
   [
-   70,
+   71,
    "Chest to the floor",
    "Dada ke lantai"
   ],
   [
-   71,
+   72,
    "Push hard, land soft",
    "Dorong kuat, mendarat lembut"
   ],
   [
-   72,
+   73,
    "Head between the hands",
    "Kepala di antara tangan"
   ],
   [
-   73,
+   74,
    "Swoop low, chest up",
    "Menukik rendah, dada naik"
   ],
   [
-   74,
+   75,
    "Knees low, back flat",
    "Lutut rendah, punggung rata"
   ],
   [
-   75,
+   76,
    "Walk the hands out",
    "Jalankan tangan ke depan"
   ],
   [
-   76,
+   77,
    "Hips up, straight line",
    "Pinggul naik, badan lurus"
   ],
   [
-   77,
+   78,
    "Squeeze the glutes",
    "Kencangkan bokong"
   ],
   [
-   78,
+   79,
    "Rotate, reach high",
    "Putar, raih ke atas"
   ],
   [
-   79,
+   80,
    "Knee to the opposite elbow",
    "Lutut ke siku seberang"
+  ],
+  [
+   81,
+   "Ribs to the hips",
+   "Rusuk ke arah pinggul"
+  ],
+  [
+   82,
+   "Small lift, neck long",
+   "Angkat sedikit, leher panjang"
+  ],
+  [
+   83,
+   "Elbow to the opposite knee",
+   "Siku ke lutut seberang"
+  ],
+  [
+   84,
+   "Roll up, roll down",
+   "Gulung naik, gulung turun"
+  ],
+  [
+   85,
+   "Reach for the toes",
+   "Raih ujung kaki"
+  ],
+  [
+   86,
+   "Curl the hips up",
+   "Gulung pinggul ke atas"
+  ],
+  [
+   87,
+   "Low back stays down",
+   "Punggung bawah tetap menempel"
+  ],
+  [
+   88,
+   "Small fast kicks",
+   "Tendangan kecil dan cepat"
+  ],
+  [
+   89,
+   "Long legs, switch",
+   "Kaki panjang, bergantian"
+  ],
+  [
+   90,
+   "Hips still, draw circles",
+   "Pinggul diam, gambar lingkaran"
+  ],
+  [
+   91,
+   "Low back pressed down",
+   "Punggung bawah menekan lantai"
+  ],
+  [
+   92,
+   "Turn from the ribs",
+   "Putar dari rusuk"
+  ],
+  [
+   93,
+   "Push down, legs long",
+   "Tekan ke bawah, kaki lurus"
+  ],
+  [
+   94,
+   "Lift long, neck neutral",
+   "Angkat memanjang, leher netral"
+  ],
+  [
+   95,
+   "Ribs down, roll out",
+   "Rusuk turun, gulirkan ke depan"
+  ],
+  [
+   96,
+   "Curl down, hips still",
+   "Gulung ke bawah, pinggul diam"
+  ],
+  [
+   97,
+   "Reach long, hips level",
+   "Raih jauh, pinggul rata"
+  ],
+  [
+   98,
+   "Knees up, no swing",
+   "Lutut naik, tanpa ayunan"
+  ],
+  [
+   99,
+   "Toes to the bar",
+   "Ujung kaki ke palang"
+  ],
+  [
+   100,
+   "Move one vertebra at a time",
+   "Gerakkan ruas demi ruas"
   ]
  ],
  "phases": {
@@ -617,6 +722,10 @@
   "READY": "SIAP",
   "ROW": "TARIK",
   "TAP": "SENTUH",
-  "WALK": "JALAN"
+  "WALK": "JALAN",
+  "ROCK": "AYUN",
+  "ROLL": "GULIR",
+  "ROUND": "BULATKAN",
+  "ARCH": "LENGKUNG"
  }
 }
