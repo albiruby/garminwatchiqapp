@@ -890,52 +890,52 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 889,Plyo,Box Jump Overs Over The Box,boxJumpOversOverTheBox,Box Jump Overs Over The Box,pending,pending
 890,Plyo,Star Jump Squats,starJumpSquats,Star Jump Squats,pending,pending
 891,Plyo,Jump Squat,jumpSquat,Jump Squat,pending,pending
-892,Pull Up,Banded Pull Ups,bandedPullUps,Banded Pull Ups,pending,pending
-893,Pull Up,30 Degree Lat Pulldown,30DegreeLatPulldown,30 Degree Lat Pulldown,pending,pending
-894,Pull Up,Band Assisted Chin Up,bandAssistedChinUp,Band Assisted Chin Up,pending,pending
-895,Pull Up,Close Grip Chin Up,closeGripChinUp,Close Grip Chin Up,pending,pending
-896,Pull Up,Weighted Close Grip Chin Up,weightedCloseGripChinUp,W. Close Grip Chin Up,pending,pending
-897,Pull Up,Close Grip Lat Pulldown,closeGripLatPulldown,Close Grip Lat Pulldown,pending,pending
-898,Pull Up,Crossover Chin Up,crossoverChinUp,Crossover Chin Up,pending,pending
-899,Pull Up,Weighted Crossover Chin Up,weightedCrossoverChinUp,W. Crossover Chin Up,pending,pending
-900,Pull Up,Ez Bar Pullover,ezBarPullover,Ez Bar Pullover,pending,pending
-901,Pull Up,Hanging Hurdle,hangingHurdle,Hanging Hurdle,pending,pending
-902,Pull Up,Weighted Hanging Hurdle,weightedHangingHurdle,W. Hanging Hurdle,pending,pending
-903,Pull Up,Kneeling Lat Pulldown,kneelingLatPulldown,Kneeling Lat Pulldown,pending,pending
-904,Pull Up,Kneeling Underhand Grip Lat Pulldown,kneelingUnderhandGripLatPulldown,Kneeling Underhand Grip Lat Pulldown,pending,pending
-905,Pull Up,Lat Pulldown,latPulldown,Lat Pulldown,pending,pending
-906,Pull Up,Mixed Grip Chin Up,mixedGripChinUp,Mixed Grip Chin Up,pending,pending
-907,Pull Up,Weighted Mixed Grip Chin Up,weightedMixedGripChinUp,W. Mixed Grip Chin Up,pending,pending
-908,Pull Up,Mixed Grip Pull Up,mixedGripPullUp,Mixed Grip Pull Up,pending,pending
-909,Pull Up,Weighted Mixed Grip Pull Up,weightedMixedGripPullUp,W. Mixed Grip Pull Up,pending,pending
-910,Pull Up,Reverse Grip Pulldown,reverseGripPulldown,Reverse Grip Pulldown,pending,pending
-911,Pull Up,Standing Cable Pullover,standingCablePullover,Standing Cable Pullover,pending,pending
-912,Pull Up,Straight Arm Pulldown,straightArmPulldown,Str. Arm Pulldown,pending,pending
-913,Pull Up,Swiss Ball Ez Bar Pullover,swissBallEzBarPullover,Swiss Ez Bar Pullover,pending,pending
-914,Pull Up,Towel Pull Up,towelPullUp,Towel Pull Up,pending,pending
-915,Pull Up,Weighted Towel Pull Up,weightedTowelPullUp,W. Towel Pull Up,pending,pending
-916,Pull Up,Weighted Pull Up,weightedPullUp,Weighted Pull Up,pending,pending
-917,Pull Up,Wide Grip Lat Pulldown,wideGripLatPulldown,Wide Grip Lat Pulldown,pending,pending
-918,Pull Up,Wide Grip Pull Up,wideGripPullUp,Wide Grip Pull Up,pending,pending
-919,Pull Up,Weighted Wide Grip Pull Up,weightedWideGripPullUp,W. Wide Grip Pull Up,pending,pending
-920,Pull Up,Burpee Pull Up,burpeePullUp,Burpee Pull Up,pending,pending
-921,Pull Up,Weighted Burpee Pull Up,weightedBurpeePullUp,W. Burpee Pull Up,pending,pending
-922,Pull Up,Jumping Pull Ups,jumpingPullUps,Jumping Pull Ups,pending,pending
-923,Pull Up,Weighted Jumping Pull Ups,weightedJumpingPullUps,W. Jumping Pull Ups,pending,pending
-924,Pull Up,Kipping Pull Up,kippingPullUp,Kipping Pull Up,pending,pending
-925,Pull Up,Weighted Kipping Pull Up,weightedKippingPullUp,W. Kipping Pull Up,pending,pending
-926,Pull Up,L Pull Up,lPullUp,L Pull Up,pending,pending
-927,Pull Up,Weighted L Pull Up,weightedLPullUp,Weighted L Pull Up,pending,pending
-928,Pull Up,Suspended Chin Up,suspendedChinUp,Suspended Chin Up,pending,pending
-929,Pull Up,Weighted Suspended Chin Up,weightedSuspendedChinUp,W. Suspended Chin Up,pending,pending
-930,Pull Up,Pull Up,pullUp,Pull Up,pending,pending
-931,Pull Up,Chin Up,chinUp,Chin Up,pending,pending
-932,Pull Up,Neutral Grip Chin Up,neutralGripChinUp,Neutral Grip Chin Up,pending,pending
-933,Pull Up,Weighted Chin Up,weightedChinUp,Weighted Chin Up,pending,pending
-934,Pull Up,Band Assisted Pull Up,bandAssistedPullUp,Band Assisted Pull Up,pending,pending
-935,Pull Up,Neutral Grip Pull Up,neutralGripPullUp,Neutral Grip Pull Up,pending,pending
-936,Pull Up,Weighted Neutral Grip Chin Up,weightedNeutralGripChinUp,W. Neutral Grip Chin Up,pending,pending
-937,Pull Up,Weighted Neutral Grip Pull Up,weightedNeutralGripPullUp,W. Neutral Grip Pull Up,pending,pending
+892,Pull Up,Banded Pull Ups,bandedPullUps,Banded Pull Ups,pullup,approximate
+893,Pull Up,30 Degree Lat Pulldown,30DegreeLatPulldown,30 Degree Lat Pulldown,pulldown,approximate
+894,Pull Up,Band Assisted Chin Up,bandAssistedChinUp,Band Assisted Chin Up,pullup,approximate
+895,Pull Up,Close Grip Chin Up,closeGripChinUp,Close Grip Chin Up,pullup,exact
+896,Pull Up,Weighted Close Grip Chin Up,weightedCloseGripChinUp,W. Close Grip Chin Up,pullup,exact
+897,Pull Up,Close Grip Lat Pulldown,closeGripLatPulldown,Close Grip Lat Pulldown,pulldown,exact
+898,Pull Up,Crossover Chin Up,crossoverChinUp,Crossover Chin Up,pullup,approximate
+899,Pull Up,Weighted Crossover Chin Up,weightedCrossoverChinUp,W. Crossover Chin Up,pullup,approximate
+900,Pull Up,Ez Bar Pullover,ezBarPullover,Ez Bar Pullover,pullover,approximate
+901,Pull Up,Hanging Hurdle,hangingHurdle,Hanging Hurdle,hang_knee,approximate
+902,Pull Up,Weighted Hanging Hurdle,weightedHangingHurdle,W. Hanging Hurdle,hang_knee,approximate
+903,Pull Up,Kneeling Lat Pulldown,kneelingLatPulldown,Kneeling Lat Pulldown,pulldown_kneel,exact
+904,Pull Up,Kneeling Underhand Grip Lat Pulldown,kneelingUnderhandGripLatPulldown,Kneeling Underhand Grip Lat Pulldown,pulldown_kneel,exact
+905,Pull Up,Lat Pulldown,latPulldown,Lat Pulldown,pulldown,exact
+906,Pull Up,Mixed Grip Chin Up,mixedGripChinUp,Mixed Grip Chin Up,pullup,exact
+907,Pull Up,Weighted Mixed Grip Chin Up,weightedMixedGripChinUp,W. Mixed Grip Chin Up,pullup,exact
+908,Pull Up,Mixed Grip Pull Up,mixedGripPullUp,Mixed Grip Pull Up,pullup,exact
+909,Pull Up,Weighted Mixed Grip Pull Up,weightedMixedGripPullUp,W. Mixed Grip Pull Up,pullup,exact
+910,Pull Up,Reverse Grip Pulldown,reverseGripPulldown,Reverse Grip Pulldown,pulldown,exact
+911,Pull Up,Standing Cable Pullover,standingCablePullover,Standing Cable Pullover,straight_pulldown,approximate
+912,Pull Up,Straight Arm Pulldown,straightArmPulldown,Str. Arm Pulldown,straight_pulldown,exact
+913,Pull Up,Swiss Ball Ez Bar Pullover,swissBallEzBarPullover,Swiss Ez Bar Pullover,pullover,approximate
+914,Pull Up,Towel Pull Up,towelPullUp,Towel Pull Up,pullup,approximate
+915,Pull Up,Weighted Towel Pull Up,weightedTowelPullUp,W. Towel Pull Up,pullup,approximate
+916,Pull Up,Weighted Pull Up,weightedPullUp,Weighted Pull Up,pullup,exact
+917,Pull Up,Wide Grip Lat Pulldown,wideGripLatPulldown,Wide Grip Lat Pulldown,pulldown,exact
+918,Pull Up,Wide Grip Pull Up,wideGripPullUp,Wide Grip Pull Up,pullup,exact
+919,Pull Up,Weighted Wide Grip Pull Up,weightedWideGripPullUp,W. Wide Grip Pull Up,pullup,exact
+920,Pull Up,Burpee Pull Up,burpeePullUp,Burpee Pull Up,pullup,approximate
+921,Pull Up,Weighted Burpee Pull Up,weightedBurpeePullUp,W. Burpee Pull Up,pullup,approximate
+922,Pull Up,Jumping Pull Ups,jumpingPullUps,Jumping Pull Ups,pullup,approximate
+923,Pull Up,Weighted Jumping Pull Ups,weightedJumpingPullUps,W. Jumping Pull Ups,pullup,approximate
+924,Pull Up,Kipping Pull Up,kippingPullUp,Kipping Pull Up,pullup,approximate
+925,Pull Up,Weighted Kipping Pull Up,weightedKippingPullUp,W. Kipping Pull Up,pullup,approximate
+926,Pull Up,L Pull Up,lPullUp,L Pull Up,pullup_l,exact
+927,Pull Up,Weighted L Pull Up,weightedLPullUp,Weighted L Pull Up,pullup_l,exact
+928,Pull Up,Suspended Chin Up,suspendedChinUp,Suspended Chin Up,pullup,approximate
+929,Pull Up,Weighted Suspended Chin Up,weightedSuspendedChinUp,W. Suspended Chin Up,pullup,approximate
+930,Pull Up,Pull Up,pullUp,Pull Up,pullup,exact
+931,Pull Up,Chin Up,chinUp,Chin Up,pullup,exact
+932,Pull Up,Neutral Grip Chin Up,neutralGripChinUp,Neutral Grip Chin Up,pullup,exact
+933,Pull Up,Weighted Chin Up,weightedChinUp,Weighted Chin Up,pullup,exact
+934,Pull Up,Band Assisted Pull Up,bandAssistedPullUp,Band Assisted Pull Up,pullup,approximate
+935,Pull Up,Neutral Grip Pull Up,neutralGripPullUp,Neutral Grip Pull Up,pullup,exact
+936,Pull Up,Weighted Neutral Grip Chin Up,weightedNeutralGripChinUp,W. Neutral Grip Chin Up,pullup,exact
+937,Pull Up,Weighted Neutral Grip Pull Up,weightedNeutralGripPullUp,W. Neutral Grip Pull Up,pullup,exact
 938,Push Up,Chest Press With Band,chestPressWithBand,Chest Press w/ Band,cable_press,approximate
 939,Push Up,Alternating Staggered Push Up,alternatingStaggeredPushUp,Alt Stag. Push Up,pushup,approximate
 940,Push Up,Weighted Alternating Staggered Push Up,weightedAlternatingStaggeredPushUp,W. Alt Stag. Push Up,pushup,approximate

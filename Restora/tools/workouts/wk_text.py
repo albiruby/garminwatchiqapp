@@ -124,6 +124,10 @@ CUE_ID = {
     "Knees up, no swing": "Lutut naik, tanpa ayunan",
     "Toes to the bar": "Ujung kaki ke palang",
     "Move one vertebra at a time": "Gerakkan ruas demi ruas",
+    "Chest to the bar": "Dada ke palang",
+    "Elbows down, chest up": "Siku turun, dada naik",
+    "Long arms, sweep down": "Lengan lurus, sapu ke bawah",
+    "Long arms, sweep over": "Lengan lurus, ayun ke atas",
 }
 
 # phase labels used only by workout animations -> Indonesian

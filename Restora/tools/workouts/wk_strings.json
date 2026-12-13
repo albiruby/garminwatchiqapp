@@ -710,6 +710,26 @@
    100,
    "Move one vertebra at a time",
    "Gerakkan ruas demi ruas"
+  ],
+  [
+   101,
+   "Chest to the bar",
+   "Dada ke palang"
+  ],
+  [
+   102,
+   "Elbows down, chest up",
+   "Siku turun, dada naik"
+  ],
+  [
+   103,
+   "Long arms, sweep down",
+   "Lengan lurus, sapu ke bawah"
+  ],
+  [
+   104,
+   "Long arms, sweep over",
+   "Lengan lurus, ayun ke atas"
   ]
  ],
  "phases": {

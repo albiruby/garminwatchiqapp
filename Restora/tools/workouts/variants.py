@@ -674,3 +674,29 @@ HYPEREXTENSION_MAP = _weighted({
     "supermanOnSwissBall": ("superman", True), "cobra": ("superman", True),
 })
 CATEGORY_MAPS.update({"Sit Up": SIT_UP_MAP, "Hyperextension": HYPEREXTENSION_MAP})
+
+import patterns_e as pe  # noqa: E402
+VARIANTS_E = {
+    "pullup": V(pe.pullup_anim, c="Chest to the bar"),
+    "pullup_l": V(pe.pullup_anim, legs="l", c="Chest to the bar"),
+    "pulldown": V(pe.pulldown_anim, c="Elbows down, chest up"),
+    "pulldown_kneel": V(pe.pulldown_anim, kneeling=True, c="Elbows down, chest up"),
+    "straight_pulldown": V(pe.straight_arm_anim, c="Long arms, sweep down"),
+    "pullover": V(pe.straight_arm_anim, lying=True, equip=DB_ENDS, c="Long arms, sweep over"),
+}
+VARIANTS.update(VARIANTS_E)
+
+PULL_UP_MAP = _weighted({
+    "bandedPullUps": ("pullup", True), "30DegreeLatPulldown": ("pulldown", True), "bandAssistedChinUp": ("pullup", True),
+    "closeGripChinUp": ("pullup", False), "closeGripLatPulldown": ("pulldown", False), "crossoverChinUp": ("pullup", True),
+    "ezBarPullover": ("pullover", True), "hangingHurdle": ("hang_knee", True), "kneelingLatPulldown": ("pulldown_kneel", False),
+    "kneelingUnderhandGripLatPulldown": ("pulldown_kneel", False), "latPulldown": ("pulldown", False),
+    "mixedGripChinUp": ("pullup", False), "mixedGripPullUp": ("pullup", False), "reverseGripPulldown": ("pulldown", False),
+    "standingCablePullover": ("straight_pulldown", True), "straightArmPulldown": ("straight_pulldown", False),
+    "swissBallEzBarPullover": ("pullover", True), "towelPullUp": ("pullup", True), "wideGripLatPulldown": ("pulldown", False),
+    "wideGripPullUp": ("pullup", False), "burpeePullUp": ("pullup", True), "jumpingPullUps": ("pullup", True),
+    "kippingPullUp": ("pullup", True), "lPullUp": ("pullup_l", False), "suspendedChinUp": ("pullup", True),
+    "pullUp": ("pullup", False), "chinUp": ("pullup", False), "neutralGripChinUp": ("pullup", False),
+    "bandAssistedPullUp": ("pullup", True), "neutralGripPullUp": ("pullup", False),
+})
+CATEGORY_MAPS.update({"Pull Up": PULL_UP_MAP})
