@@ -302,57 +302,57 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 301,Crunch,Crunch,crunch,Crunch,crunch,exact
 302,Crunch,Straight Leg Crunch With Ball,straightLegCrunchWithBall,Str. Leg Crunch w/ Ball,crunch_legs_up,approximate
 303,Crunch,Leg Climb Crunch,legClimbCrunch,Leg Climb Crunch,crunch_legs_up,approximate
-304,Curl,Alternating Dumbbell Biceps Curl,alternatingDumbbellBicepsCurl,Alt DB Biceps Curl,pending,pending
-305,Curl,Alternating Dumbbell Biceps Curl On Swiss Ball,alternatingDumbbellBicepsCurlOnSwissBall,Alt DB Biceps Curl On Swiss,pending,pending
-306,Curl,Alternating Incline Dumbbell Biceps Curl,alternatingInclineDumbbellBicepsCurl,Alt Incline DB Biceps Curl,pending,pending
-307,Curl,Barbell Biceps Curl,barbellBicepsCurl,Barbell Biceps Curl,pending,pending
+304,Curl,Alternating Dumbbell Biceps Curl,alternatingDumbbellBicepsCurl,Alt DB Biceps Curl,curl_db_alt,exact
+305,Curl,Alternating Dumbbell Biceps Curl On Swiss Ball,alternatingDumbbellBicepsCurlOnSwissBall,Alt DB Biceps Curl On Swiss,curl_seated,approximate
+306,Curl,Alternating Incline Dumbbell Biceps Curl,alternatingInclineDumbbellBicepsCurl,Alt Incline DB Biceps Curl,curl_incline,approximate
+307,Curl,Barbell Biceps Curl,barbellBicepsCurl,Barbell Biceps Curl,curl_bb,exact
 308,Curl,Barbell Reverse Wrist Curl,barbellReverseWristCurl,BB Reverse Wrist Curl,pending,pending
 309,Curl,Barbell Wrist Curl,barbellWristCurl,Barbell Wrist Curl,pending,pending
 310,Curl,Behind The Back Barbell Reverse Wrist Curl,behindTheBackBarbellReverseWristCurl,Behind The Back BB Reverse Wrist Curl,pending,pending
-311,Curl,Behind The Back One Arm Cable Curl,behindTheBackOneArmCableCurl,Behind The Back One Arm Cable Curl,pending,pending
-312,Curl,Cable Biceps Curl,cableBicepsCurl,Cable Biceps Curl,pending,pending
-313,Curl,Cable Hammer Curl,cableHammerCurl,Cable Hammer Curl,pending,pending
-314,Curl,Cheating Barbell Biceps Curl,cheatingBarbellBicepsCurl,Cheating BB Biceps Curl,pending,pending
-315,Curl,Close Grip Ez Bar Biceps Curl,closeGripEzBarBicepsCurl,Close Grip Ez Bar Biceps Curl,pending,pending
-316,Curl,Cross Body Dumbbell Hammer Curl,crossBodyDumbbellHammerCurl,Cross Body DB Hammer Curl,pending,pending
-317,Curl,Dead Hang Biceps Curl,deadHangBicepsCurl,Dead Hang Biceps Curl,pending,pending
-318,Curl,Decline Hammer Curl,declineHammerCurl,Decline Hammer Curl,pending,pending
-319,Curl,Dumbbell Biceps Curl With Static Hold,dumbbellBicepsCurlWithStaticHold,DB Biceps Curl w/ Static Hold,pending,pending
-320,Curl,Dumbbell Hammer Curl,dumbbellHammerCurl,DB Hammer Curl,pending,pending
+311,Curl,Behind The Back One Arm Cable Curl,behindTheBackOneArmCableCurl,Behind The Back One Arm Cable Curl,curl_cable,approximate
+312,Curl,Cable Biceps Curl,cableBicepsCurl,Cable Biceps Curl,curl_cable,exact
+313,Curl,Cable Hammer Curl,cableHammerCurl,Cable Hammer Curl,curl_cable,approximate
+314,Curl,Cheating Barbell Biceps Curl,cheatingBarbellBicepsCurl,Cheating BB Biceps Curl,curl_bb,approximate
+315,Curl,Close Grip Ez Bar Biceps Curl,closeGripEzBarBicepsCurl,Close Grip Ez Bar Biceps Curl,curl_bb,exact
+316,Curl,Cross Body Dumbbell Hammer Curl,crossBodyDumbbellHammerCurl,Cross Body DB Hammer Curl,curl_db_alt,approximate
+317,Curl,Dead Hang Biceps Curl,deadHangBicepsCurl,Dead Hang Biceps Curl,curl_db,approximate
+318,Curl,Decline Hammer Curl,declineHammerCurl,Decline Hammer Curl,curl_incline,approximate
+319,Curl,Dumbbell Biceps Curl With Static Hold,dumbbellBicepsCurlWithStaticHold,DB Biceps Curl w/ Static Hold,curl_db_alt,approximate
+320,Curl,Dumbbell Hammer Curl,dumbbellHammerCurl,DB Hammer Curl,curl_db,exact
 321,Curl,Dumbbell Reverse Wrist Curl,dumbbellReverseWristCurl,DB Reverse Wrist Curl,pending,pending
 322,Curl,Dumbbell Wrist Curl,dumbbellWristCurl,Dumbbell Wrist Curl,pending,pending
-323,Curl,Ez Bar Preacher Curl,ezBarPreacherCurl,Ez Bar Preacher Curl,pending,pending
-324,Curl,Forward Bend Biceps Curl,forwardBendBicepsCurl,Forward Bend Biceps Curl,pending,pending
-325,Curl,Hammer Curl To Press,hammerCurlToPress,Hammer Curl To Press,pending,pending
-326,Curl,Incline Dumbbell Biceps Curl,inclineDumbbellBicepsCurl,Incline DB Biceps Curl,pending,pending
-327,Curl,Incline Offset Thumb Dumbbell Curl,inclineOffsetThumbDumbbellCurl,Incline Offset Thumb DB Curl,pending,pending
-328,Curl,Kettlebell Biceps Curl,kettlebellBicepsCurl,KB Biceps Curl,pending,pending
-329,Curl,Lying Concentration Cable Curl,lyingConcentrationCableCurl,Lying Concentration Cable Curl,pending,pending
-330,Curl,One Arm Preacher Curl,oneArmPreacherCurl,One Arm Preacher Curl,pending,pending
-331,Curl,Plate Pinch Curl,platePinchCurl,Plate Pinch Curl,pending,pending
-332,Curl,Preacher Curl With Cable,preacherCurlWithCable,Preacher Curl w/ Cable,pending,pending
-333,Curl,Reverse Ez Bar Curl,reverseEzBarCurl,Reverse Ez Bar Curl,pending,pending
+323,Curl,Ez Bar Preacher Curl,ezBarPreacherCurl,Ez Bar Preacher Curl,curl_preacher,approximate
+324,Curl,Forward Bend Biceps Curl,forwardBendBicepsCurl,Forward Bend Biceps Curl,curl_conc,approximate
+325,Curl,Hammer Curl To Press,hammerCurlToPress,Hammer Curl To Press,curl_db,approximate
+326,Curl,Incline Dumbbell Biceps Curl,inclineDumbbellBicepsCurl,Incline DB Biceps Curl,curl_incline,exact
+327,Curl,Incline Offset Thumb Dumbbell Curl,inclineOffsetThumbDumbbellCurl,Incline Offset Thumb DB Curl,curl_incline,approximate
+328,Curl,Kettlebell Biceps Curl,kettlebellBicepsCurl,KB Biceps Curl,curl_kb,exact
+329,Curl,Lying Concentration Cable Curl,lyingConcentrationCableCurl,Lying Concentration Cable Curl,curl_conc,approximate
+330,Curl,One Arm Preacher Curl,oneArmPreacherCurl,One Arm Preacher Curl,curl_preacher,exact
+331,Curl,Plate Pinch Curl,platePinchCurl,Plate Pinch Curl,curl_db,approximate
+332,Curl,Preacher Curl With Cable,preacherCurlWithCable,Preacher Curl w/ Cable,curl_preacher,approximate
+333,Curl,Reverse Ez Bar Curl,reverseEzBarCurl,Reverse Ez Bar Curl,curl_bb,exact
 334,Curl,Reverse Grip Wrist Curl,reverseGripWristCurl,Reverse Grip Wrist Curl,pending,pending
-335,Curl,Reverse Grip Barbell Biceps Curl,reverseGripBarbellBicepsCurl,Reverse Grip BB Biceps Curl,pending,pending
-336,Curl,Seated Alternating Dumbbell Biceps Curl,seatedAlternatingDumbbellBicepsCurl,Seated Alt DB Biceps Curl,pending,pending
-337,Curl,Seated Dumbbell Biceps Curl,seatedDumbbellBicepsCurl,Seated DB Biceps Curl,pending,pending
-338,Curl,Seated Reverse Dumbbell Curl,seatedReverseDumbbellCurl,Seated Reverse DB Curl,pending,pending
-339,Curl,Split Stance Offset Pinky Dumbbell Curl,splitStanceOffsetPinkyDumbbellCurl,Split Stance Offset Pinky DB Curl,pending,pending
-340,Curl,Standing Alternating Dumbbell Curls,standingAlternatingDumbbellCurls,Standing Alt DB Curls,pending,pending
-341,Curl,Standing Dumbbell Biceps Curl,standingDumbbellBicepsCurl,Standing DB Biceps Curl,pending,pending
-342,Curl,Standing Ez Bar Biceps Curl,standingEzBarBicepsCurl,Standing Ez Bar Biceps Curl,pending,pending
-343,Curl,Static Curl,staticCurl,Static Curl,pending,pending
+335,Curl,Reverse Grip Barbell Biceps Curl,reverseGripBarbellBicepsCurl,Reverse Grip BB Biceps Curl,curl_bb,exact
+336,Curl,Seated Alternating Dumbbell Biceps Curl,seatedAlternatingDumbbellBicepsCurl,Seated Alt DB Biceps Curl,curl_seated,approximate
+337,Curl,Seated Dumbbell Biceps Curl,seatedDumbbellBicepsCurl,Seated DB Biceps Curl,curl_seated,exact
+338,Curl,Seated Reverse Dumbbell Curl,seatedReverseDumbbellCurl,Seated Reverse DB Curl,curl_seated,exact
+339,Curl,Split Stance Offset Pinky Dumbbell Curl,splitStanceOffsetPinkyDumbbellCurl,Split Stance Offset Pinky DB Curl,curl_db,approximate
+340,Curl,Standing Alternating Dumbbell Curls,standingAlternatingDumbbellCurls,Standing Alt DB Curls,curl_db_alt,exact
+341,Curl,Standing Dumbbell Biceps Curl,standingDumbbellBicepsCurl,Standing DB Biceps Curl,curl_db,exact
+342,Curl,Standing Ez Bar Biceps Curl,standingEzBarBicepsCurl,Standing Ez Bar Biceps Curl,curl_bb,exact
+343,Curl,Static Curl,staticCurl,Static Curl,curl_db,approximate
 344,Curl,Swiss Ball Dumbbell Overhead Triceps Extension,swissBallDumbbellOverheadTricepsExtension,Swiss DB OH Triceps Extension,pending,pending
-345,Curl,Swiss Ball Ez Bar Preacher Curl,swissBallEzBarPreacherCurl,Swiss Ez Bar Preacher Curl,pending,pending
-346,Curl,Twisting Standing Dumbbell Biceps Curl,twistingStandingDumbbellBicepsCurl,Twisting Standing DB Biceps Curl,pending,pending
-347,Curl,Wide Grip Ez Bar Biceps Curl,wideGripEzBarBicepsCurl,Wide Grip Ez Bar Biceps Curl,pending,pending
-348,Curl,One Arm Concentration Curl,oneArmConcentrationCurl,One Arm Concentration Curl,pending,pending
-349,Curl,Standing Zottman Biceps Curl,standingZottmanBicepsCurl,Standing Zottman Biceps Curl,pending,pending
-350,Curl,Dumbbell Biceps Curl,dumbbellBicepsCurl,DB Biceps Curl,pending,pending
-351,Curl,Drag Curl Wheelchair,dragCurlWheelchair,Drag Curl Wheelchair,pending,pending
-352,Curl,Dumbbell Biceps Curl Wheelchair,dumbbellBicepsCurlWheelchair,DB Biceps Curl Wheelchair,pending,pending
-353,Curl,Bottle Curl,bottleCurl,Bottle Curl,pending,pending
-354,Curl,Seated Bottle Curl,seatedBottleCurl,Seated Bottle Curl,pending,pending
+345,Curl,Swiss Ball Ez Bar Preacher Curl,swissBallEzBarPreacherCurl,Swiss Ez Bar Preacher Curl,curl_preacher,approximate
+346,Curl,Twisting Standing Dumbbell Biceps Curl,twistingStandingDumbbellBicepsCurl,Twisting Standing DB Biceps Curl,curl_db,approximate
+347,Curl,Wide Grip Ez Bar Biceps Curl,wideGripEzBarBicepsCurl,Wide Grip Ez Bar Biceps Curl,curl_bb,exact
+348,Curl,One Arm Concentration Curl,oneArmConcentrationCurl,One Arm Concentration Curl,curl_conc,exact
+349,Curl,Standing Zottman Biceps Curl,standingZottmanBicepsCurl,Standing Zottman Biceps Curl,curl_db,approximate
+350,Curl,Dumbbell Biceps Curl,dumbbellBicepsCurl,DB Biceps Curl,curl_db,exact
+351,Curl,Drag Curl Wheelchair,dragCurlWheelchair,Drag Curl Wheelchair,curl_seated,approximate
+352,Curl,Dumbbell Biceps Curl Wheelchair,dumbbellBicepsCurlWheelchair,DB Biceps Curl Wheelchair,curl_seated,approximate
+353,Curl,Bottle Curl,bottleCurl,Bottle Curl,curl_db,approximate
+354,Curl,Seated Bottle Curl,seatedBottleCurl,Seated Bottle Curl,curl_seated,approximate
 355,Deadlift,Barbell Deadlift,barbellDeadlift,Barbell Deadlift,dl_bb,exact
 356,Deadlift,Barbell Straight Leg Deadlift,barbellStraightLegDeadlift,BB Str. Leg Deadlift,sld_bb,exact
 357,Deadlift,Dumbbell Deadlift,dumbbellDeadlift,Dumbbell Deadlift,dl_db,exact
@@ -1027,59 +1027,59 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1026,Push Up,Weighted Pike Push Up,weightedPikePushUp,W. Pike Push Up,pushup_pike,exact
 1027,Push Up,Kipping Parallette Handstand Push Up,kippingParalletteHandstandPushUp,Kipping Parallette Handstand Push Up,pushup_pike_feet,approximate
 1028,Push Up,Wall Push Up,wallPushUp,Wall Push Up,pushup_wall,exact
-1029,Row,Barbell Straight Leg Deadlift To Row,barbellStraightLegDeadliftToRow,BB Str. Leg Deadlift To Row,pending,pending
-1030,Row,Cable Row Standing,cableRowStanding,Cable Row Standing,pending,pending
-1031,Row,Dumbbell Row,dumbbellRow,Dumbbell Row,pending,pending
-1032,Row,Elevated Feet Inverted Row,elevatedFeetInvertedRow,Elev. Feet Inverted Row,pending,pending
-1033,Row,Weighted Elevated Feet Inverted Row,weightedElevatedFeetInvertedRow,W. Elev. Feet Inverted Row,pending,pending
-1034,Row,Face Pull,facePull,Face Pull,pending,pending
-1035,Row,Face Pull With External Rotation,facePullWithExternalRotation,Face Pull w/ External Rot.,pending,pending
-1036,Row,Inverted Row With Feet On Swiss Ball,invertedRowWithFeetOnSwissBall,Inverted Row w/ Feet On Swiss,pending,pending
-1037,Row,Weighted Inverted Row With Feet On Swiss Ball,weightedInvertedRowWithFeetOnSwissBall,W. Inverted Row w/ Feet On Swiss,pending,pending
-1038,Row,Kettlebell Row,kettlebellRow,Kettlebell Row,pending,pending
-1039,Row,Modified Inverted Row,modifiedInvertedRow,Modified Inverted Row,pending,pending
-1040,Row,Weighted Modified Inverted Row,weightedModifiedInvertedRow,W. Modified Inverted Row,pending,pending
-1041,Row,Neutral Grip Alternating Dumbbell Row,neutralGripAlternatingDumbbellRow,Neutral Grip Alt DB Row,pending,pending
-1042,Row,One Arm Bent Over Row,oneArmBentOverRow,One Arm Bent Over Row,pending,pending
-1043,Row,One Legged Dumbbell Row,oneLeggedDumbbellRow,One Legged DB Row,pending,pending
-1044,Row,Renegade Row,renegadeRow,Renegade Row,pending,pending
-1045,Row,Reverse Grip Barbell Row,reverseGripBarbellRow,Reverse Grip BB Row,pending,pending
-1046,Row,Rope Handle Cable Row,ropeHandleCableRow,Rope Handle Cable Row,pending,pending
-1047,Row,Seated Cable Row,seatedCableRow,Seated Cable Row,pending,pending
-1048,Row,Seated Dumbbell Row,seatedDumbbellRow,Seated DB Row,pending,pending
-1049,Row,Single Arm Cable Row,singleArmCableRow,1-Arm Cable Row,pending,pending
-1050,Row,Single Arm Cable Row And Rotation,singleArmCableRowAndRotation,1-Arm Cable Row & Rot.,pending,pending
-1051,Row,Single Arm Inverted Row,singleArmInvertedRow,1-Arm Inverted Row,pending,pending
-1052,Row,Weighted Single Arm Inverted Row,weightedSingleArmInvertedRow,W. 1-Arm Inverted Row,pending,pending
-1053,Row,Single Arm Neutral Grip Dumbbell Row,singleArmNeutralGripDumbbellRow,1-Arm Neutral Grip DB Row,pending,pending
-1054,Row,Single Arm Neutral Grip Dumbbell Row And Rotation,singleArmNeutralGripDumbbellRowAndRotation,1-Arm Neutral Grip DB Row & Rot.,pending,pending
-1055,Row,Suspended Inverted Row,suspendedInvertedRow,Suspended Inverted Row,pending,pending
-1056,Row,Weighted Suspended Inverted Row,weightedSuspendedInvertedRow,W. Suspended Inverted Row,pending,pending
-1057,Row,T Bar Row,tBarRow,T Bar Row,pending,pending
-1058,Row,Towel Grip Inverted Row,towelGripInvertedRow,Towel Grip Inverted Row,pending,pending
-1059,Row,Weighted Towel Grip Inverted Row,weightedTowelGripInvertedRow,W. Towel Grip Inverted Row,pending,pending
-1060,Row,Underhand Grip Cable Row,underhandGripCableRow,Underhand Grip Cable Row,pending,pending
-1061,Row,V Grip Cable Row,vGripCableRow,V Grip Cable Row,pending,pending
-1062,Row,Wide Grip Seated Cable Row,wideGripSeatedCableRow,Wide Grip Seated Cable Row,pending,pending
-1063,Row,Alternating Dumbbell Row,alternatingDumbbellRow,Alternating DB Row,pending,pending
-1064,Row,Inverted Row,invertedRow,Inverted Row,pending,pending
-1065,Row,Row,row,Row,pending,pending
-1066,Row,Weighted Row,weightedRow,Weighted Row,pending,pending
+1029,Row,Barbell Straight Leg Deadlift To Row,barbellStraightLegDeadliftToRow,BB Str. Leg Deadlift To Row,sl_rdl_row,approximate
+1030,Row,Cable Row Standing,cableRowStanding,Cable Row Standing,row_seated,approximate
+1031,Row,Dumbbell Row,dumbbellRow,Dumbbell Row,row_db1,exact
+1032,Row,Elevated Feet Inverted Row,elevatedFeetInvertedRow,Elev. Feet Inverted Row,row_inverted,approximate
+1033,Row,Weighted Elevated Feet Inverted Row,weightedElevatedFeetInvertedRow,W. Elev. Feet Inverted Row,row_inverted,approximate
+1034,Row,Face Pull,facePull,Face Pull,face_pull,exact
+1035,Row,Face Pull With External Rotation,facePullWithExternalRotation,Face Pull w/ External Rot.,face_pull,approximate
+1036,Row,Inverted Row With Feet On Swiss Ball,invertedRowWithFeetOnSwissBall,Inverted Row w/ Feet On Swiss,row_inverted,approximate
+1037,Row,Weighted Inverted Row With Feet On Swiss Ball,weightedInvertedRowWithFeetOnSwissBall,W. Inverted Row w/ Feet On Swiss,row_inverted,approximate
+1038,Row,Kettlebell Row,kettlebellRow,Kettlebell Row,row_kb,exact
+1039,Row,Modified Inverted Row,modifiedInvertedRow,Modified Inverted Row,row_inverted,approximate
+1040,Row,Weighted Modified Inverted Row,weightedModifiedInvertedRow,W. Modified Inverted Row,row_inverted,approximate
+1041,Row,Neutral Grip Alternating Dumbbell Row,neutralGripAlternatingDumbbellRow,Neutral Grip Alt DB Row,row_db,approximate
+1042,Row,One Arm Bent Over Row,oneArmBentOverRow,One Arm Bent Over Row,row_db1,exact
+1043,Row,One Legged Dumbbell Row,oneLeggedDumbbellRow,One Legged DB Row,sl_rdl_row,approximate
+1044,Row,Renegade Row,renegadeRow,Renegade Row,pushup_row,approximate
+1045,Row,Reverse Grip Barbell Row,reverseGripBarbellRow,Reverse Grip BB Row,row_bb,exact
+1046,Row,Rope Handle Cable Row,ropeHandleCableRow,Rope Handle Cable Row,row_seated,exact
+1047,Row,Seated Cable Row,seatedCableRow,Seated Cable Row,row_seated,exact
+1048,Row,Seated Dumbbell Row,seatedDumbbellRow,Seated DB Row,row_seated_db,exact
+1049,Row,Single Arm Cable Row,singleArmCableRow,1-Arm Cable Row,row_seated,approximate
+1050,Row,Single Arm Cable Row And Rotation,singleArmCableRowAndRotation,1-Arm Cable Row & Rot.,row_seated,approximate
+1051,Row,Single Arm Inverted Row,singleArmInvertedRow,1-Arm Inverted Row,row_inverted,approximate
+1052,Row,Weighted Single Arm Inverted Row,weightedSingleArmInvertedRow,W. 1-Arm Inverted Row,row_inverted,approximate
+1053,Row,Single Arm Neutral Grip Dumbbell Row,singleArmNeutralGripDumbbellRow,1-Arm Neutral Grip DB Row,row_db1,exact
+1054,Row,Single Arm Neutral Grip Dumbbell Row And Rotation,singleArmNeutralGripDumbbellRowAndRotation,1-Arm Neutral Grip DB Row & Rot.,row_db1,approximate
+1055,Row,Suspended Inverted Row,suspendedInvertedRow,Suspended Inverted Row,row_inverted,approximate
+1056,Row,Weighted Suspended Inverted Row,weightedSuspendedInvertedRow,W. Suspended Inverted Row,row_inverted,approximate
+1057,Row,T Bar Row,tBarRow,T Bar Row,row_bb,approximate
+1058,Row,Towel Grip Inverted Row,towelGripInvertedRow,Towel Grip Inverted Row,row_inverted,approximate
+1059,Row,Weighted Towel Grip Inverted Row,weightedTowelGripInvertedRow,W. Towel Grip Inverted Row,row_inverted,approximate
+1060,Row,Underhand Grip Cable Row,underhandGripCableRow,Underhand Grip Cable Row,row_seated,exact
+1061,Row,V Grip Cable Row,vGripCableRow,V Grip Cable Row,row_seated,exact
+1062,Row,Wide Grip Seated Cable Row,wideGripSeatedCableRow,Wide Grip Seated Cable Row,row_seated,exact
+1063,Row,Alternating Dumbbell Row,alternatingDumbbellRow,Alternating DB Row,row_db,approximate
+1064,Row,Inverted Row,invertedRow,Inverted Row,row_inverted,exact
+1065,Row,Row,row,Row,row_bb,approximate
+1066,Row,Weighted Row,weightedRow,Weighted Row,row_bb,approximate
 1067,Row,Indoor Row,indoorRow,Indoor Row,pending,pending
-1068,Row,Banded Face Pulls,bandedFacePulls,Banded Face Pulls,pending,pending
-1069,Row,Chest Supported Dumbbell Row,chestSupportedDumbbellRow,Chest Supported DB Row,pending,pending
-1070,Row,Decline Ring Row,declineRingRow,Decline Ring Row,pending,pending
-1071,Row,Elevated Ring Row,elevatedRingRow,Elevated Ring Row,pending,pending
-1072,Row,Rdl Bent Over Row With Barbell Dumbbell,rdlBentOverRowWithBarbellDumbbell,Rdl Bent Over Row w/ BB DB,pending,pending
-1073,Row,Ring Row,ringRow,Ring Row,pending,pending
-1074,Row,Barbell Row,barbellRow,Barbell Row,pending,pending
-1075,Row,Bent Over Row With Barbell,bentOverRowWithBarbell,Bent Over Row w/ BB,pending,pending
-1076,Row,Bent Over Row With Dumbell,bentOverRowWithDumbell,Bent Over Row w/ Dumbell,pending,pending
-1077,Row,Seated Underhand Grip Cable Row,seatedUnderhandGripCableRow,Seated Underhand Grip Cable Row,pending,pending
-1078,Row,Trx Inverted Row,trxInvertedRow,Trx Inverted Row,pending,pending
-1079,Row,Weighted Inverted Row,weightedInvertedRow,W. Inverted Row,pending,pending
-1080,Row,Weighted Trx Inverted Row,weightedTrxInvertedRow,W. Trx Inverted Row,pending,pending
-1081,Row,Dumbbell Row Wheelchair,dumbbellRowWheelchair,DB Row Wheelchair,pending,pending
+1068,Row,Banded Face Pulls,bandedFacePulls,Banded Face Pulls,face_pull,approximate
+1069,Row,Chest Supported Dumbbell Row,chestSupportedDumbbellRow,Chest Supported DB Row,row_db,approximate
+1070,Row,Decline Ring Row,declineRingRow,Decline Ring Row,row_inverted,approximate
+1071,Row,Elevated Ring Row,elevatedRingRow,Elevated Ring Row,row_inverted,approximate
+1072,Row,Rdl Bent Over Row With Barbell Dumbbell,rdlBentOverRowWithBarbellDumbbell,Rdl Bent Over Row w/ BB DB,row_bb,approximate
+1073,Row,Ring Row,ringRow,Ring Row,row_inverted,approximate
+1074,Row,Barbell Row,barbellRow,Barbell Row,row_bb,exact
+1075,Row,Bent Over Row With Barbell,bentOverRowWithBarbell,Bent Over Row w/ BB,row_bb,exact
+1076,Row,Bent Over Row With Dumbell,bentOverRowWithDumbell,Bent Over Row w/ Dumbell,row_db,exact
+1077,Row,Seated Underhand Grip Cable Row,seatedUnderhandGripCableRow,Seated Underhand Grip Cable Row,row_seated,exact
+1078,Row,Trx Inverted Row,trxInvertedRow,Trx Inverted Row,row_inverted,approximate
+1079,Row,Weighted Inverted Row,weightedInvertedRow,W. Inverted Row,row_inverted,exact
+1080,Row,Weighted Trx Inverted Row,weightedTrxInvertedRow,W. Trx Inverted Row,row_inverted,approximate
+1081,Row,Dumbbell Row Wheelchair,dumbbellRowWheelchair,DB Row Wheelchair,row_seated_db,approximate
 1082,Shoulder Press,Alternating Dumbbell Shoulder Press,alternatingDumbbellShoulderPress,Alt DB Shoulder Press,pending,pending
 1083,Shoulder Press,Arnold Press,arnoldPress,Arnold Press,pending,pending
 1084,Shoulder Press,Barbell Front Squat To Push Press,barbellFrontSquatToPushPress,BB Front Squat To Push Press,pending,pending

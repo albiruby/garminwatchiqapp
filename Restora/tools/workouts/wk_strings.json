@@ -730,6 +730,31 @@
    104,
    "Long arms, sweep over",
    "Lengan lurus, ayun ke atas"
+  ],
+  [
+   105,
+   "Elbows back, back flat",
+   "Siku ke belakang, punggung rata"
+  ],
+  [
+   106,
+   "Chest tall, squeeze the back",
+   "Dada tegak, remas punggung"
+  ],
+  [
+   107,
+   "Pull to the face, elbows high",
+   "Tarik ke wajah, siku tinggi"
+  ],
+  [
+   108,
+   "Body straight, chest to the bar",
+   "Badan lurus, dada ke palang"
+  ],
+  [
+   109,
+   "Elbows still, curl up",
+   "Siku diam, angkat"
   ]
  ],
  "phases": {

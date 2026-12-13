@@ -700,3 +700,73 @@ PULL_UP_MAP = _weighted({
     "bandAssistedPullUp": ("pullup", True), "neutralGripPullUp": ("pullup", False),
 })
 CATEGORY_MAPS.update({"Pull Up": PULL_UP_MAP})
+
+import patterns_f as pf  # noqa: E402
+ROW, CURL, BAR = pf.row_anim, pf.curl_anim, pe.BAR
+VARIANTS_F = {
+    "row_bb": V(ROW, equip=BB_HANDS, c="Elbows back, back flat"),
+    "row_db": V(ROW, equip=DB_SIDES, c="Elbows back, back flat"),
+    "row_db1": V(ROW, equip=DB_ONE, one=True, c="Elbows back, back flat"),
+    "row_kb": V(ROW, equip=KB, one=True, c="Elbows back, back flat"),
+    "row_seated": V(ROW, kind="seated", equip=BAR, c="Chest tall, squeeze the back"),
+    "row_seated_db": V(ROW, kind="seated", equip=DB_SIDES, c="Chest tall, squeeze the back"),
+    "face_pull": V(ROW, kind="face", equip=BAR, c="Pull to the face, elbows high"),
+    "row_inverted": V(ROW, kind="inverted", c="Body straight, chest to the bar"),
+    "curl_db": V(CURL, equip=DB_SIDES, c="Elbows still, curl up"),
+    "curl_db_alt": V(CURL, equip=DB_SIDES, alt=True, c="Elbows still, curl up"),
+    "curl_bb": V(CURL, equip=BB_HANDS, c="Elbows still, curl up"),
+    "curl_kb": V(CURL, equip=KB_BOTH, c="Elbows still, curl up"),
+    "curl_seated": V(CURL, kind="seated", equip=DB_SIDES, c="Elbows still, curl up"),
+    "curl_incline": V(CURL, kind="incline", equip=DB_SIDES, c="Elbows still, curl up"),
+    "curl_preacher": V(CURL, kind="preacher", equip=DB_SIDES, c="Elbows still, curl up"),
+    "curl_conc": V(CURL, kind="concentration", equip=DB_ONE, c="Elbows still, curl up"),
+    "curl_cable": V(CURL, equip=BAR, c="Elbows still, curl up"),
+}
+VARIANTS.update(VARIANTS_F)
+
+ROW_MAP = _weighted({
+    "barbellStraightLegDeadliftToRow": ("sl_rdl_row", True), "cableRowStanding": ("row_seated", True),
+    "dumbbellRow": ("row_db1", False), "elevatedFeetInvertedRow": ("row_inverted", True), "facePull": ("face_pull", False),
+    "facePullWithExternalRotation": ("face_pull", True), "invertedRowWithFeetOnSwissBall": ("row_inverted", True),
+    "kettlebellRow": ("row_kb", False), "modifiedInvertedRow": ("row_inverted", True),
+    "neutralGripAlternatingDumbbellRow": ("row_db", True), "oneArmBentOverRow": ("row_db1", False),
+    "oneLeggedDumbbellRow": ("sl_rdl_row", True), "renegadeRow": ("pushup_row", True), "reverseGripBarbellRow": ("row_bb", False),
+    "ropeHandleCableRow": ("row_seated", False), "seatedCableRow": ("row_seated", False),
+    "seatedDumbbellRow": ("row_seated_db", False), "singleArmCableRow": ("row_seated", True),
+    "singleArmCableRowAndRotation": ("row_seated", True), "singleArmInvertedRow": ("row_inverted", True),
+    "singleArmNeutralGripDumbbellRow": ("row_db1", False), "singleArmNeutralGripDumbbellRowAndRotation": ("row_db1", True),
+    "suspendedInvertedRow": ("row_inverted", True), "tBarRow": ("row_bb", True), "towelGripInvertedRow": ("row_inverted", True),
+    "underhandGripCableRow": ("row_seated", False), "vGripCableRow": ("row_seated", False),
+    "wideGripSeatedCableRow": ("row_seated", False), "alternatingDumbbellRow": ("row_db", True),
+    "invertedRow": ("row_inverted", False), "row": ("row_bb", True), "bandedFacePulls": ("face_pull", True),
+    "chestSupportedDumbbellRow": ("row_db", True), "declineRingRow": ("row_inverted", True),
+    "elevatedRingRow": ("row_inverted", True), "rdlBentOverRowWithBarbellDumbbell": ("row_bb", True),
+    "ringRow": ("row_inverted", True), "barbellRow": ("row_bb", False), "bentOverRowWithBarbell": ("row_bb", False),
+    "bentOverRowWithDumbell": ("row_db", False), "seatedUnderhandGripCableRow": ("row_seated", False),
+    "trxInvertedRow": ("row_inverted", True), "dumbbellRowWheelchair": ("row_seated_db", True),
+})
+CURL_MAP = _weighted({
+    "alternatingDumbbellBicepsCurl": ("curl_db_alt", False), "alternatingDumbbellBicepsCurlOnSwissBall": ("curl_seated", True),
+    "alternatingInclineDumbbellBicepsCurl": ("curl_incline", True), "barbellBicepsCurl": ("curl_bb", False),
+    "behindTheBackOneArmCableCurl": ("curl_cable", True), "cableBicepsCurl": ("curl_cable", False),
+    "cableHammerCurl": ("curl_cable", True), "cheatingBarbellBicepsCurl": ("curl_bb", True),
+    "closeGripEzBarBicepsCurl": ("curl_bb", False), "crossBodyDumbbellHammerCurl": ("curl_db_alt", True),
+    "deadHangBicepsCurl": ("curl_db", True), "declineHammerCurl": ("curl_incline", True),
+    "dumbbellBicepsCurlWithStaticHold": ("curl_db_alt", True), "dumbbellHammerCurl": ("curl_db", False),
+    "ezBarPreacherCurl": ("curl_preacher", True), "forwardBendBicepsCurl": ("curl_conc", True),
+    "hammerCurlToPress": ("curl_db", True), "inclineDumbbellBicepsCurl": ("curl_incline", False),
+    "inclineOffsetThumbDumbbellCurl": ("curl_incline", True), "kettlebellBicepsCurl": ("curl_kb", False),
+    "lyingConcentrationCableCurl": ("curl_conc", True), "oneArmPreacherCurl": ("curl_preacher", False),
+    "platePinchCurl": ("curl_db", True), "preacherCurlWithCable": ("curl_preacher", True),
+    "reverseEzBarCurl": ("curl_bb", False), "reverseGripBarbellBicepsCurl": ("curl_bb", False),
+    "seatedAlternatingDumbbellBicepsCurl": ("curl_seated", True), "seatedDumbbellBicepsCurl": ("curl_seated", False),
+    "seatedReverseDumbbellCurl": ("curl_seated", False), "splitStanceOffsetPinkyDumbbellCurl": ("curl_db", True),
+    "standingAlternatingDumbbellCurls": ("curl_db_alt", False), "standingDumbbellBicepsCurl": ("curl_db", False),
+    "standingEzBarBicepsCurl": ("curl_bb", False), "staticCurl": ("curl_db", True),
+    "swissBallEzBarPreacherCurl": ("curl_preacher", True), "twistingStandingDumbbellBicepsCurl": ("curl_db", True),
+    "wideGripEzBarBicepsCurl": ("curl_bb", False), "oneArmConcentrationCurl": ("curl_conc", False),
+    "standingZottmanBicepsCurl": ("curl_db", True), "dumbbellBicepsCurl": ("curl_db", False),
+    "dragCurlWheelchair": ("curl_seated", True), "dumbbellBicepsCurlWheelchair": ("curl_seated", True),
+    "bottleCurl": ("curl_db", True), "seatedBottleCurl": ("curl_seated", True),
+})
+CATEGORY_MAPS.update({"Row": ROW_MAP, "Curl": CURL_MAP})
