@@ -1,31 +1,31 @@
 No,Category,Exercise,FIT name,Short name,Animation,Status
-1,Bench Press,Alternating Dumbbell Chest Press On Swiss Ball,alternatingDumbbellChestPressOnSwissBall,Alt DB Chest Press On Swiss,pending,pending
-2,Bench Press,Barbell Bench Press,barbellBenchPress,BB Bench Press,pending,pending
-3,Bench Press,Barbell Board Bench Press,barbellBoardBenchPress,BB Board Bench Press,pending,pending
-4,Bench Press,Barbell Floor Press,barbellFloorPress,Barbell Floor Press,pending,pending
-5,Bench Press,Close Grip Barbell Bench Press,closeGripBarbellBenchPress,Close Grip BB Bench Press,pending,pending
-6,Bench Press,Decline Dumbbell Bench Press,declineDumbbellBenchPress,Decline DB Bench Press,pending,pending
-7,Bench Press,Dumbbell Bench Press,dumbbellBenchPress,DB Bench Press,pending,pending
-8,Bench Press,Dumbbell Floor Press,dumbbellFloorPress,DB Floor Press,pending,pending
-9,Bench Press,Incline Barbell Bench Press,inclineBarbellBenchPress,Incline BB Bench Press,pending,pending
-10,Bench Press,Incline Dumbbell Bench Press,inclineDumbbellBenchPress,Incline DB Bench Press,pending,pending
-11,Bench Press,Incline Smith Machine Bench Press,inclineSmithMachineBenchPress,Incline Smith Machine Bench Press,pending,pending
-12,Bench Press,Isometric Barbell Bench Press,isometricBarbellBenchPress,Isometric BB Bench Press,pending,pending
-13,Bench Press,Kettlebell Chest Press,kettlebellChestPress,KB Chest Press,pending,pending
-14,Bench Press,Neutral Grip Dumbbell Bench Press,neutralGripDumbbellBenchPress,Neutral Grip DB Bench Press,pending,pending
-15,Bench Press,Neutral Grip Dumbbell Incline Bench Press,neutralGripDumbbellInclineBenchPress,Neutral Grip DB Incline Bench Press,pending,pending
-16,Bench Press,One Arm Floor Press,oneArmFloorPress,One Arm Floor Press,pending,pending
-17,Bench Press,Weighted One Arm Floor Press,weightedOneArmFloorPress,W. One Arm Floor Press,pending,pending
-18,Bench Press,Partial Lockout,partialLockout,Partial Lockout,pending,pending
-19,Bench Press,Reverse Grip Barbell Bench Press,reverseGripBarbellBenchPress,Reverse Grip BB Bench Press,pending,pending
-20,Bench Press,Reverse Grip Incline Bench Press,reverseGripInclineBenchPress,Reverse Grip Incline Bench Press,pending,pending
-21,Bench Press,Single Arm Cable Chest Press,singleArmCableChestPress,1-Arm Cable Chest Press,pending,pending
-22,Bench Press,Single Arm Dumbbell Bench Press,singleArmDumbbellBenchPress,1-Arm DB Bench Press,pending,pending
-23,Bench Press,Smith Machine Bench Press,smithMachineBenchPress,Smith Machine Bench Press,pending,pending
-24,Bench Press,Swiss Ball Dumbbell Chest Press,swissBallDumbbellChestPress,Swiss DB Chest Press,pending,pending
-25,Bench Press,Triple Stop Barbell Bench Press,tripleStopBarbellBenchPress,Triple Stop BB Bench Press,pending,pending
-26,Bench Press,Wide Grip Barbell Bench Press,wideGripBarbellBenchPress,Wide Grip BB Bench Press,pending,pending
-27,Bench Press,Alternating Dumbbell Chest Press,alternatingDumbbellChestPress,Alt DB Chest Press,pending,pending
+1,Bench Press,Alternating Dumbbell Chest Press On Swiss Ball,alternatingDumbbellChestPressOnSwissBall,Alt DB Chest Press On Swiss,ball_db1,exact
+2,Bench Press,Barbell Bench Press,barbellBenchPress,BB Bench Press,bench_bb,exact
+3,Bench Press,Barbell Board Bench Press,barbellBoardBenchPress,BB Board Bench Press,bench_board,exact
+4,Bench Press,Barbell Floor Press,barbellFloorPress,Barbell Floor Press,floor_bb,exact
+5,Bench Press,Close Grip Barbell Bench Press,closeGripBarbellBenchPress,Close Grip BB Bench Press,bench_bb,exact
+6,Bench Press,Decline Dumbbell Bench Press,declineDumbbellBenchPress,Decline DB Bench Press,decline_db,exact
+7,Bench Press,Dumbbell Bench Press,dumbbellBenchPress,DB Bench Press,bench_db,exact
+8,Bench Press,Dumbbell Floor Press,dumbbellFloorPress,DB Floor Press,floor_db,exact
+9,Bench Press,Incline Barbell Bench Press,inclineBarbellBenchPress,Incline BB Bench Press,incline_bb,exact
+10,Bench Press,Incline Dumbbell Bench Press,inclineDumbbellBenchPress,Incline DB Bench Press,incline_db,exact
+11,Bench Press,Incline Smith Machine Bench Press,inclineSmithMachineBenchPress,Incline Smith Machine Bench Press,incline_bb,approximate
+12,Bench Press,Isometric Barbell Bench Press,isometricBarbellBenchPress,Isometric BB Bench Press,bench_iso,exact
+13,Bench Press,Kettlebell Chest Press,kettlebellChestPress,KB Chest Press,bench_kb,exact
+14,Bench Press,Neutral Grip Dumbbell Bench Press,neutralGripDumbbellBenchPress,Neutral Grip DB Bench Press,bench_db,exact
+15,Bench Press,Neutral Grip Dumbbell Incline Bench Press,neutralGripDumbbellInclineBenchPress,Neutral Grip DB Incline Bench Press,incline_db,exact
+16,Bench Press,One Arm Floor Press,oneArmFloorPress,One Arm Floor Press,floor_db1,exact
+17,Bench Press,Weighted One Arm Floor Press,weightedOneArmFloorPress,W. One Arm Floor Press,floor_db1,exact
+18,Bench Press,Partial Lockout,partialLockout,Partial Lockout,bench_lockout,exact
+19,Bench Press,Reverse Grip Barbell Bench Press,reverseGripBarbellBenchPress,Reverse Grip BB Bench Press,bench_bb,exact
+20,Bench Press,Reverse Grip Incline Bench Press,reverseGripInclineBenchPress,Reverse Grip Incline Bench Press,incline_bb,exact
+21,Bench Press,Single Arm Cable Chest Press,singleArmCableChestPress,1-Arm Cable Chest Press,cable_press,exact
+22,Bench Press,Single Arm Dumbbell Bench Press,singleArmDumbbellBenchPress,1-Arm DB Bench Press,bench_db1,exact
+23,Bench Press,Smith Machine Bench Press,smithMachineBenchPress,Smith Machine Bench Press,bench_bb,approximate
+24,Bench Press,Swiss Ball Dumbbell Chest Press,swissBallDumbbellChestPress,Swiss DB Chest Press,ball_db,exact
+25,Bench Press,Triple Stop Barbell Bench Press,tripleStopBarbellBenchPress,Triple Stop BB Bench Press,bench_triple,exact
+26,Bench Press,Wide Grip Barbell Bench Press,wideGripBarbellBenchPress,Wide Grip BB Bench Press,bench_bb,exact
+27,Bench Press,Alternating Dumbbell Chest Press,alternatingDumbbellChestPress,Alt DB Chest Press,bench_db1,exact
 28,Calf Raise,3 Way Calf Raise,3WayCalfRaise,3 Way Calf Raise,pending,pending
 29,Calf Raise,3 Way Weighted Calf Raise,3WayWeightedCalfRaise,3 Way W. Calf Raise,pending,pending
 30,Calf Raise,3 Way Single Leg Calf Raise,3WaySingleLegCalfRaise,3 Way 1-Leg Calf Raise,pending,pending
@@ -353,30 +353,30 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 352,Curl,Dumbbell Biceps Curl Wheelchair,dumbbellBicepsCurlWheelchair,DB Biceps Curl Wheelchair,pending,pending
 353,Curl,Bottle Curl,bottleCurl,Bottle Curl,pending,pending
 354,Curl,Seated Bottle Curl,seatedBottleCurl,Seated Bottle Curl,pending,pending
-355,Deadlift,Barbell Deadlift,barbellDeadlift,Barbell Deadlift,pending,pending
-356,Deadlift,Barbell Straight Leg Deadlift,barbellStraightLegDeadlift,BB Str. Leg Deadlift,pending,pending
-357,Deadlift,Dumbbell Deadlift,dumbbellDeadlift,Dumbbell Deadlift,pending,pending
-358,Deadlift,Dumbbell Single Leg Deadlift To Row,dumbbellSingleLegDeadliftToRow,DB 1-Leg Deadlift To Row,pending,pending
-359,Deadlift,Dumbbell Straight Leg Deadlift,dumbbellStraightLegDeadlift,DB Str. Leg Deadlift,pending,pending
-360,Deadlift,Kettlebell Floor To Shelf,kettlebellFloorToShelf,KB Floor To Shelf,pending,pending
-361,Deadlift,One Arm One Leg Deadlift,oneArmOneLegDeadlift,One Arm One Leg Deadlift,pending,pending
-362,Deadlift,Rack Pull,rackPull,Rack Pull,pending,pending
-363,Deadlift,Rotational Dumbbell Straight Leg Deadlift,rotationalDumbbellStraightLegDeadlift,Rot. DB Str. Leg Deadlift,pending,pending
-364,Deadlift,Single Arm Deadlift,singleArmDeadlift,Single Arm Deadlift,pending,pending
-365,Deadlift,Single Leg Barbell Deadlift,singleLegBarbellDeadlift,1-Leg BB Deadlift,pending,pending
-366,Deadlift,Single Leg Barbell Straight Leg Deadlift,singleLegBarbellStraightLegDeadlift,1-Leg BB Str. Leg Deadlift,pending,pending
-367,Deadlift,Single Leg Deadlift With Barbell,singleLegDeadliftWithBarbell,1-Leg Deadlift w/ BB,pending,pending
-368,Deadlift,Single Leg Rdl Circuit,singleLegRdlCircuit,1-Leg Rdl Circuit,pending,pending
-369,Deadlift,Single Leg Romanian Deadlift With Dumbbell,singleLegRomanianDeadliftWithDumbbell,1-Leg Romanian Deadlift w/ DB,pending,pending
-370,Deadlift,Sumo Deadlift,sumoDeadlift,Sumo Deadlift,pending,pending
-371,Deadlift,Sumo Deadlift High Pull,sumoDeadliftHighPull,Sumo Deadlift High Pull,pending,pending
-372,Deadlift,Trap Bar Deadlift,trapBarDeadlift,Trap Bar Deadlift,pending,pending
-373,Deadlift,Wide Grip Barbell Deadlift,wideGripBarbellDeadlift,Wide Grip BB Deadlift,pending,pending
-374,Deadlift,Kettlebell Deadlift,kettlebellDeadlift,Kettlebell Deadlift,pending,pending
-375,Deadlift,Kettlebell Sumo Deadlift,kettlebellSumoDeadlift,KB Sumo Deadlift,pending,pending
-376,Deadlift,Romanian Deadlift,romanianDeadlift,Romanian Deadlift,pending,pending
-377,Deadlift,Single Leg Romanian Deadlift Circuit,singleLegRomanianDeadliftCircuit,1-Leg Romanian Deadlift Circuit,pending,pending
-378,Deadlift,Straight Leg Deadlift,straightLegDeadlift,Str. Leg Deadlift,pending,pending
+355,Deadlift,Barbell Deadlift,barbellDeadlift,Barbell Deadlift,dl_bb,exact
+356,Deadlift,Barbell Straight Leg Deadlift,barbellStraightLegDeadlift,BB Str. Leg Deadlift,sld_bb,exact
+357,Deadlift,Dumbbell Deadlift,dumbbellDeadlift,Dumbbell Deadlift,dl_db,exact
+358,Deadlift,Dumbbell Single Leg Deadlift To Row,dumbbellSingleLegDeadliftToRow,DB 1-Leg Deadlift To Row,sl_rdl_row,exact
+359,Deadlift,Dumbbell Straight Leg Deadlift,dumbbellStraightLegDeadlift,DB Str. Leg Deadlift,sld_db,exact
+360,Deadlift,Kettlebell Floor To Shelf,kettlebellFloorToShelf,KB Floor To Shelf,dl_kb,approximate
+361,Deadlift,One Arm One Leg Deadlift,oneArmOneLegDeadlift,One Arm One Leg Deadlift,sl_rdl_db,exact
+362,Deadlift,Rack Pull,rackPull,Rack Pull,rack_pull,exact
+363,Deadlift,Rotational Dumbbell Straight Leg Deadlift,rotationalDumbbellStraightLegDeadlift,Rot. DB Str. Leg Deadlift,sld_db,approximate
+364,Deadlift,Single Arm Deadlift,singleArmDeadlift,Single Arm Deadlift,dl_db1,exact
+365,Deadlift,Single Leg Barbell Deadlift,singleLegBarbellDeadlift,1-Leg BB Deadlift,sl_rdl_bb,exact
+366,Deadlift,Single Leg Barbell Straight Leg Deadlift,singleLegBarbellStraightLegDeadlift,1-Leg BB Str. Leg Deadlift,sl_rdl_bb,exact
+367,Deadlift,Single Leg Deadlift With Barbell,singleLegDeadliftWithBarbell,1-Leg Deadlift w/ BB,sl_rdl_bb,exact
+368,Deadlift,Single Leg Rdl Circuit,singleLegRdlCircuit,1-Leg Rdl Circuit,sl_rdl_db,approximate
+369,Deadlift,Single Leg Romanian Deadlift With Dumbbell,singleLegRomanianDeadliftWithDumbbell,1-Leg Romanian Deadlift w/ DB,sl_rdl_db,exact
+370,Deadlift,Sumo Deadlift,sumoDeadlift,Sumo Deadlift,dl_sumo,exact
+371,Deadlift,Sumo Deadlift High Pull,sumoDeadliftHighPull,Sumo Deadlift High Pull,sumo_high_pull,exact
+372,Deadlift,Trap Bar Deadlift,trapBarDeadlift,Trap Bar Deadlift,dl_trap,exact
+373,Deadlift,Wide Grip Barbell Deadlift,wideGripBarbellDeadlift,Wide Grip BB Deadlift,dl_bb,exact
+374,Deadlift,Kettlebell Deadlift,kettlebellDeadlift,Kettlebell Deadlift,dl_kb,exact
+375,Deadlift,Kettlebell Sumo Deadlift,kettlebellSumoDeadlift,KB Sumo Deadlift,dl_sumo_kb,exact
+376,Deadlift,Romanian Deadlift,romanianDeadlift,Romanian Deadlift,rdl_bb,exact
+377,Deadlift,Single Leg Romanian Deadlift Circuit,singleLegRomanianDeadliftCircuit,1-Leg Romanian Deadlift Circuit,sl_rdl_db,approximate
+378,Deadlift,Straight Leg Deadlift,straightLegDeadlift,Str. Leg Deadlift,sld_bb,exact
 379,Flye,Cable Crossover,cableCrossover,Cable Crossover,pending,pending
 380,Flye,Decline Dumbbell Flye,declineDumbbellFlye,Decline DB Flye,pending,pending
 381,Flye,Dumbbell Flye,dumbbellFlye,Dumbbell Flye,pending,pending
@@ -596,97 +596,97 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 595,Leg Raise,Weighted Hanging Knee Raise,weightedHangingKneeRaise,W. Hanging Knee Raise,pending,pending
 596,Leg Raise,Lateral Stepover,lateralStepover,Lateral Stepover,pending,pending
 597,Leg Raise,Weighted Lateral Stepover,weightedLateralStepover,W. Lateral Stepover,pending,pending
-598,Lunge,Overhead Lunge,overheadLunge,Overhead Lunge,pending,pending
-599,Lunge,Lunge Matrix,lungeMatrix,Lunge Matrix,pending,pending
-600,Lunge,Weighted Lunge Matrix,weightedLungeMatrix,W. Lunge Matrix,pending,pending
-601,Lunge,Alternating Barbell Forward Lunge,alternatingBarbellForwardLunge,Alt BB Forward Lunge,pending,pending
-602,Lunge,Alternating Dumbbell Lunge With Reach,alternatingDumbbellLungeWithReach,Alt DB Lunge w/ Reach,pending,pending
-603,Lunge,Back Foot Elevated Dumbbell Split Squat,backFootElevatedDumbbellSplitSquat,Back Foot Elev. DB Split Squat,pending,pending
-604,Lunge,Barbell Box Lunge,barbellBoxLunge,Barbell Box Lunge,pending,pending
-605,Lunge,Barbell Bulgarian Split Squat,barbellBulgarianSplitSquat,BB Bulgarian Split Squat,pending,pending
-606,Lunge,Barbell Crossover Lunge,barbellCrossoverLunge,BB Crossover Lunge,pending,pending
-607,Lunge,Barbell Front Split Squat,barbellFrontSplitSquat,BB Front Split Squat,pending,pending
-608,Lunge,Barbell Lunge,barbellLunge,Barbell Lunge,pending,pending
-609,Lunge,Barbell Reverse Lunge,barbellReverseLunge,BB Reverse Lunge,pending,pending
-610,Lunge,Barbell Side Lunge,barbellSideLunge,Barbell Side Lunge,pending,pending
-611,Lunge,Barbell Split Squat,barbellSplitSquat,Barbell Split Squat,pending,pending
-612,Lunge,Core Control Rear Lunge,coreControlRearLunge,Core Control Rear Lunge,pending,pending
-613,Lunge,Diagonal Lunge,diagonalLunge,Diagonal Lunge,pending,pending
-614,Lunge,Drop Lunge,dropLunge,Drop Lunge,pending,pending
-615,Lunge,Dumbbell Box Lunge,dumbbellBoxLunge,Dumbbell Box Lunge,pending,pending
-616,Lunge,Dumbbell Bulgarian Split Squat,dumbbellBulgarianSplitSquat,DB Bulgarian Split Squat,pending,pending
-617,Lunge,Dumbbell Crossover Lunge,dumbbellCrossoverLunge,DB Crossover Lunge,pending,pending
-618,Lunge,Dumbbell Diagonal Lunge,dumbbellDiagonalLunge,DB Diagonal Lunge,pending,pending
-619,Lunge,Dumbbell Lunge,dumbbellLunge,Dumbbell Lunge,pending,pending
-620,Lunge,Dumbbell Lunge And Rotation,dumbbellLungeAndRotation,DB Lunge And Rot.,pending,pending
-621,Lunge,Dumbbell Overhead Bulgarian Split Squat,dumbbellOverheadBulgarianSplitSquat,DB OH Bulgarian Split Squat,pending,pending
-622,Lunge,Dumbbell Reverse Lunge To High Knee And Press,dumbbellReverseLungeToHighKneeAndPress,DB Reverse Lunge To High Knee & Press,pending,pending
-623,Lunge,Dumbbell Side Lunge,dumbbellSideLunge,DB Side Lunge,pending,pending
-624,Lunge,Elevated Front Foot Barbell Split Squat,elevatedFrontFootBarbellSplitSquat,Elev. Front Foot BB Split Squat,pending,pending
-625,Lunge,Front Foot Elevated Dumbbell Split Squat,frontFootElevatedDumbbellSplitSquat,Front Foot Elev. DB Split Squat,pending,pending
-626,Lunge,Gunslinger Lunge,gunslingerLunge,Gunslinger Lunge,pending,pending
-627,Lunge,Lawnmower Lunge,lawnmowerLunge,Lawnmower Lunge,pending,pending
-628,Lunge,Low Lunge With Isometric Adduction,lowLungeWithIsometricAdduction,Low Lunge w/ Isometric Adduction,pending,pending
-629,Lunge,Low Side To Side Lunge,lowSideToSideLunge,Low Side To Side Lunge,pending,pending
-630,Lunge,Lunge,lunge,Lunge,pending,pending
-631,Lunge,Weighted Lunge,weightedLunge,Weighted Lunge,pending,pending
-632,Lunge,Lunge With Arm Reach,lungeWithArmReach,Lunge With Arm Reach,pending,pending
-633,Lunge,Lunge With Diagonal Reach,lungeWithDiagonalReach,Lunge w/ Diagonal Reach,pending,pending
-634,Lunge,Lunge With Side Bend,lungeWithSideBend,Lunge w/ Side Bend,pending,pending
-635,Lunge,Offset Dumbbell Lunge,offsetDumbbellLunge,Offset DB Lunge,pending,pending
-636,Lunge,Offset Dumbbell Reverse Lunge,offsetDumbbellReverseLunge,Offset DB Reverse Lunge,pending,pending
-637,Lunge,Overhead Bulgarian Split Squat,overheadBulgarianSplitSquat,OH Bulgarian Split Squat,pending,pending
-638,Lunge,Overhead Dumbbell Reverse Lunge,overheadDumbbellReverseLunge,OH DB Reverse Lunge,pending,pending
-639,Lunge,Overhead Dumbbell Split Squat,overheadDumbbellSplitSquat,OH DB Split Squat,pending,pending
-640,Lunge,Overhead Lunge With Rotation,overheadLungeWithRotation,OH Lunge w/ Rot.,pending,pending
-641,Lunge,Reverse Barbell Box Lunge,reverseBarbellBoxLunge,Reverse BB Box Lunge,pending,pending
-642,Lunge,Reverse Box Lunge,reverseBoxLunge,Reverse Box Lunge,pending,pending
-643,Lunge,Reverse Dumbbell Box Lunge,reverseDumbbellBoxLunge,Reverse DB Box Lunge,pending,pending
-644,Lunge,Reverse Dumbbell Crossover Lunge,reverseDumbbellCrossoverLunge,Reverse DB Crossover Lunge,pending,pending
-645,Lunge,Reverse Dumbbell Diagonal Lunge,reverseDumbbellDiagonalLunge,Reverse DB Diagonal Lunge,pending,pending
-646,Lunge,Reverse Lunge With Reach Back,reverseLungeWithReachBack,Reverse Lunge w/ Reach Back,pending,pending
-647,Lunge,Weighted Reverse Lunge With Reach Back,weightedReverseLungeWithReachBack,W. Reverse Lunge w/ Reach Back,pending,pending
-648,Lunge,Reverse Lunge With Twist And Overhead Reach,reverseLungeWithTwistAndOverheadReach,Reverse Lunge w/ Twist & OH Reach,pending,pending
-649,Lunge,Weighted Reverse Lunge With Twist And Overhead Reach,weightedReverseLungeWithTwistAndOverheadReach,W. Reverse Lunge w/ Twist & OH Reach,pending,pending
-650,Lunge,Reverse Sliding Box Lunge,reverseSlidingBoxLunge,Reverse Sliding Box Lunge,pending,pending
-651,Lunge,Weighted Reverse Sliding Box Lunge,weightedReverseSlidingBoxLunge,W. Reverse Sliding Box Lunge,pending,pending
-652,Lunge,Reverse Sliding Lunge,reverseSlidingLunge,Reverse Sliding Lunge,pending,pending
-653,Lunge,Weighted Reverse Sliding Lunge,weightedReverseSlidingLunge,W. Reverse Sliding Lunge,pending,pending
-654,Lunge,Runners Lunge To Balance,runnersLungeToBalance,Runners Lunge To Balance,pending,pending
-655,Lunge,Weighted Runners Lunge To Balance,weightedRunnersLungeToBalance,W. Runners Lunge To Balance,pending,pending
-656,Lunge,Shifting Side Lunge,shiftingSideLunge,Shifting Side Lunge,pending,pending
-657,Lunge,Side And Crossover Lunge,sideAndCrossoverLunge,Side & Crossover Lunge,pending,pending
-658,Lunge,Weighted Side And Crossover Lunge,weightedSideAndCrossoverLunge,W. Side & Crossover Lunge,pending,pending
-659,Lunge,Side Lunge,sideLunge,Side Lunge,pending,pending
-660,Lunge,Weighted Side Lunge,weightedSideLunge,W. Side Lunge,pending,pending
-661,Lunge,Side Lunge And Press,sideLungeAndPress,Side Lunge & Press,pending,pending
-662,Lunge,Side Lunge Jump Off,sideLungeJumpOff,Side Lunge Jump Off,pending,pending
-663,Lunge,Side Lunge Sweep,sideLungeSweep,Side Lunge Sweep,pending,pending
-664,Lunge,Weighted Side Lunge Sweep,weightedSideLungeSweep,W. Side Lunge Sweep,pending,pending
-665,Lunge,Side Lunge To Crossover Tap,sideLungeToCrossoverTap,Side Lunge To Crossover Tap,pending,pending
-666,Lunge,Weighted Side Lunge To Crossover Tap,weightedSideLungeToCrossoverTap,W. Side Lunge To Crossover Tap,pending,pending
-667,Lunge,Side To Side Lunge Chops,sideToSideLungeChops,Side To Side Lunge Chops,pending,pending
-668,Lunge,Weighted Side To Side Lunge Chops,weightedSideToSideLungeChops,W. Side To Side Lunge Chops,pending,pending
-669,Lunge,Siff Jump Lunge,siffJumpLunge,Siff Jump Lunge,pending,pending
-670,Lunge,Weighted Siff Jump Lunge,weightedSiffJumpLunge,W. Siff Jump Lunge,pending,pending
-671,Lunge,Single Arm Reverse Lunge And Press,singleArmReverseLungeAndPress,1-Arm Reverse Lunge & Press,pending,pending
-672,Lunge,Sliding Lateral Lunge,slidingLateralLunge,Sliding Lat. Lunge,pending,pending
-673,Lunge,Weighted Sliding Lateral Lunge,weightedSlidingLateralLunge,W. Sliding Lat. Lunge,pending,pending
-674,Lunge,Walking Barbell Lunge,walkingBarbellLunge,Walking BB Lunge,pending,pending
-675,Lunge,Walking Dumbbell Lunge,walkingDumbbellLunge,Walking DB Lunge,pending,pending
-676,Lunge,Walking Lunge,walkingLunge,Walking Lunge,pending,pending
-677,Lunge,Weighted Walking Lunge,weightedWalkingLunge,W. Walking Lunge,pending,pending
-678,Lunge,Wide Grip Overhead Barbell Split Squat,wideGripOverheadBarbellSplitSquat,Wide Grip OH BB Split Squat,pending,pending
-679,Lunge,Alternating Dumbbell Lunge,alternatingDumbbellLunge,Alt DB Lunge,pending,pending
-680,Lunge,Dumbbell Reverse Lunge,dumbbellReverseLunge,DB Reverse Lunge,pending,pending
-681,Lunge,Overhead Dumbbell Lunge,overheadDumbbellLunge,Overhead DB Lunge,pending,pending
-682,Lunge,Scissor Power Switch,scissorPowerSwitch,Scissor Power Switch,pending,pending
-683,Lunge,Dumbbell Overhead Walking Lunge,dumbbellOverheadWalkingLunge,DB OH Walking Lunge,pending,pending
-684,Lunge,Curtsy Lunge,curtsyLunge,Curtsy Lunge,pending,pending
-685,Lunge,Weighted Curtsy Lunge,weightedCurtsyLunge,W. Curtsy Lunge,pending,pending
-686,Lunge,Weighted Shifting Side Lunge,weightedShiftingSideLunge,W. Shifting Side Lunge,pending,pending
-687,Lunge,Weighted Side Lunge And Press,weightedSideLungeAndPress,W. Side Lunge & Press,pending,pending
-688,Lunge,Weighted Side Lunge Jump Off,weightedSideLungeJumpOff,W. Side Lunge Jump Off,pending,pending
+598,Lunge,Overhead Lunge,overheadLunge,Overhead Lunge,lunge_fw_oh,exact
+599,Lunge,Lunge Matrix,lungeMatrix,Lunge Matrix,lunge_fw,approximate
+600,Lunge,Weighted Lunge Matrix,weightedLungeMatrix,W. Lunge Matrix,lunge_fw_db,approximate
+601,Lunge,Alternating Barbell Forward Lunge,alternatingBarbellForwardLunge,Alt BB Forward Lunge,lunge_fw_bb,exact
+602,Lunge,Alternating Dumbbell Lunge With Reach,alternatingDumbbellLungeWithReach,Alt DB Lunge w/ Reach,lunge_fw_db,approximate
+603,Lunge,Back Foot Elevated Dumbbell Split Squat,backFootElevatedDumbbellSplitSquat,Back Foot Elev. DB Split Squat,bulgarian_db,exact
+604,Lunge,Barbell Box Lunge,barbellBoxLunge,Barbell Box Lunge,box_lunge_bb,exact
+605,Lunge,Barbell Bulgarian Split Squat,barbellBulgarianSplitSquat,BB Bulgarian Split Squat,bulgarian_bb,exact
+606,Lunge,Barbell Crossover Lunge,barbellCrossoverLunge,BB Crossover Lunge,lunge_rev_bb,approximate
+607,Lunge,Barbell Front Split Squat,barbellFrontSplitSquat,BB Front Split Squat,split_front_bb,exact
+608,Lunge,Barbell Lunge,barbellLunge,Barbell Lunge,lunge_fw_bb,exact
+609,Lunge,Barbell Reverse Lunge,barbellReverseLunge,BB Reverse Lunge,lunge_rev_bb,exact
+610,Lunge,Barbell Side Lunge,barbellSideLunge,Barbell Side Lunge,sumo_bb,approximate
+611,Lunge,Barbell Split Squat,barbellSplitSquat,Barbell Split Squat,split_bb,exact
+612,Lunge,Core Control Rear Lunge,coreControlRearLunge,Core Control Rear Lunge,lunge_rev_reach,exact
+613,Lunge,Diagonal Lunge,diagonalLunge,Diagonal Lunge,lunge_fw,approximate
+614,Lunge,Drop Lunge,dropLunge,Drop Lunge,lunge_rev,approximate
+615,Lunge,Dumbbell Box Lunge,dumbbellBoxLunge,Dumbbell Box Lunge,box_lunge_db,exact
+616,Lunge,Dumbbell Bulgarian Split Squat,dumbbellBulgarianSplitSquat,DB Bulgarian Split Squat,bulgarian_db,exact
+617,Lunge,Dumbbell Crossover Lunge,dumbbellCrossoverLunge,DB Crossover Lunge,lunge_rev_db,approximate
+618,Lunge,Dumbbell Diagonal Lunge,dumbbellDiagonalLunge,DB Diagonal Lunge,lunge_fw_db,approximate
+619,Lunge,Dumbbell Lunge,dumbbellLunge,Dumbbell Lunge,lunge_fw_db,exact
+620,Lunge,Dumbbell Lunge And Rotation,dumbbellLungeAndRotation,DB Lunge And Rot.,lunge_fw_db,approximate
+621,Lunge,Dumbbell Overhead Bulgarian Split Squat,dumbbellOverheadBulgarianSplitSquat,DB OH Bulgarian Split Squat,bulgarian_oh_db,exact
+622,Lunge,Dumbbell Reverse Lunge To High Knee And Press,dumbbellReverseLungeToHighKneeAndPress,DB Reverse Lunge To High Knee & Press,lunge_rev_db,approximate
+623,Lunge,Dumbbell Side Lunge,dumbbellSideLunge,DB Side Lunge,sumo_db,approximate
+624,Lunge,Elevated Front Foot Barbell Split Squat,elevatedFrontFootBarbellSplitSquat,Elev. Front Foot BB Split Squat,ffe_split_bb,exact
+625,Lunge,Front Foot Elevated Dumbbell Split Squat,frontFootElevatedDumbbellSplitSquat,Front Foot Elev. DB Split Squat,ffe_split_db,exact
+626,Lunge,Gunslinger Lunge,gunslingerLunge,Gunslinger Lunge,lunge_rev,approximate
+627,Lunge,Lawnmower Lunge,lawnmowerLunge,Lawnmower Lunge,lunge_rev_db1,approximate
+628,Lunge,Low Lunge With Isometric Adduction,lowLungeWithIsometricAdduction,Low Lunge w/ Isometric Adduction,lunge_hold,exact
+629,Lunge,Low Side To Side Lunge,lowSideToSideLunge,Low Side To Side Lunge,sumo_bw,approximate
+630,Lunge,Lunge,lunge,Lunge,lunge_fw,exact
+631,Lunge,Weighted Lunge,weightedLunge,Weighted Lunge,lunge_fw_db,exact
+632,Lunge,Lunge With Arm Reach,lungeWithArmReach,Lunge With Arm Reach,lunge_fw_reach,exact
+633,Lunge,Lunge With Diagonal Reach,lungeWithDiagonalReach,Lunge w/ Diagonal Reach,lunge_fw_reach,approximate
+634,Lunge,Lunge With Side Bend,lungeWithSideBend,Lunge w/ Side Bend,lunge_fw,approximate
+635,Lunge,Offset Dumbbell Lunge,offsetDumbbellLunge,Offset DB Lunge,lunge_fw_db1,exact
+636,Lunge,Offset Dumbbell Reverse Lunge,offsetDumbbellReverseLunge,Offset DB Reverse Lunge,lunge_rev_db1,exact
+637,Lunge,Overhead Bulgarian Split Squat,overheadBulgarianSplitSquat,OH Bulgarian Split Squat,bulgarian_oh,exact
+638,Lunge,Overhead Dumbbell Reverse Lunge,overheadDumbbellReverseLunge,OH DB Reverse Lunge,lunge_rev_oh_db,exact
+639,Lunge,Overhead Dumbbell Split Squat,overheadDumbbellSplitSquat,OH DB Split Squat,split_oh_db,exact
+640,Lunge,Overhead Lunge With Rotation,overheadLungeWithRotation,OH Lunge w/ Rot.,lunge_fw_oh,approximate
+641,Lunge,Reverse Barbell Box Lunge,reverseBarbellBoxLunge,Reverse BB Box Lunge,lunge_rev_bb,approximate
+642,Lunge,Reverse Box Lunge,reverseBoxLunge,Reverse Box Lunge,lunge_rev,approximate
+643,Lunge,Reverse Dumbbell Box Lunge,reverseDumbbellBoxLunge,Reverse DB Box Lunge,lunge_rev_db,approximate
+644,Lunge,Reverse Dumbbell Crossover Lunge,reverseDumbbellCrossoverLunge,Reverse DB Crossover Lunge,lunge_rev_db,approximate
+645,Lunge,Reverse Dumbbell Diagonal Lunge,reverseDumbbellDiagonalLunge,Reverse DB Diagonal Lunge,lunge_rev_db,approximate
+646,Lunge,Reverse Lunge With Reach Back,reverseLungeWithReachBack,Reverse Lunge w/ Reach Back,lunge_rev_reach,approximate
+647,Lunge,Weighted Reverse Lunge With Reach Back,weightedReverseLungeWithReachBack,W. Reverse Lunge w/ Reach Back,lunge_rev_db,approximate
+648,Lunge,Reverse Lunge With Twist And Overhead Reach,reverseLungeWithTwistAndOverheadReach,Reverse Lunge w/ Twist & OH Reach,lunge_rev_reach,approximate
+649,Lunge,Weighted Reverse Lunge With Twist And Overhead Reach,weightedReverseLungeWithTwistAndOverheadReach,W. Reverse Lunge w/ Twist & OH Reach,lunge_rev_oh_db,approximate
+650,Lunge,Reverse Sliding Box Lunge,reverseSlidingBoxLunge,Reverse Sliding Box Lunge,lunge_rev,approximate
+651,Lunge,Weighted Reverse Sliding Box Lunge,weightedReverseSlidingBoxLunge,W. Reverse Sliding Box Lunge,lunge_rev_db,approximate
+652,Lunge,Reverse Sliding Lunge,reverseSlidingLunge,Reverse Sliding Lunge,lunge_rev,approximate
+653,Lunge,Weighted Reverse Sliding Lunge,weightedReverseSlidingLunge,W. Reverse Sliding Lunge,lunge_rev_db,approximate
+654,Lunge,Runners Lunge To Balance,runnersLungeToBalance,Runners Lunge To Balance,lunge_rev_reach,approximate
+655,Lunge,Weighted Runners Lunge To Balance,weightedRunnersLungeToBalance,W. Runners Lunge To Balance,lunge_rev_db,approximate
+656,Lunge,Shifting Side Lunge,shiftingSideLunge,Shifting Side Lunge,sumo_bw,approximate
+657,Lunge,Side And Crossover Lunge,sideAndCrossoverLunge,Side & Crossover Lunge,sumo_bw,approximate
+658,Lunge,Weighted Side And Crossover Lunge,weightedSideAndCrossoverLunge,W. Side & Crossover Lunge,sumo_db,approximate
+659,Lunge,Side Lunge,sideLunge,Side Lunge,sumo_bw,approximate
+660,Lunge,Weighted Side Lunge,weightedSideLunge,W. Side Lunge,sumo_db,approximate
+661,Lunge,Side Lunge And Press,sideLungeAndPress,Side Lunge & Press,sumo_bw,approximate
+662,Lunge,Side Lunge Jump Off,sideLungeJumpOff,Side Lunge Jump Off,jump_lunge,approximate
+663,Lunge,Side Lunge Sweep,sideLungeSweep,Side Lunge Sweep,sumo_bw,approximate
+664,Lunge,Weighted Side Lunge Sweep,weightedSideLungeSweep,W. Side Lunge Sweep,sumo_db,approximate
+665,Lunge,Side Lunge To Crossover Tap,sideLungeToCrossoverTap,Side Lunge To Crossover Tap,sumo_bw,approximate
+666,Lunge,Weighted Side Lunge To Crossover Tap,weightedSideLungeToCrossoverTap,W. Side Lunge To Crossover Tap,sumo_db,approximate
+667,Lunge,Side To Side Lunge Chops,sideToSideLungeChops,Side To Side Lunge Chops,sumo_bw,approximate
+668,Lunge,Weighted Side To Side Lunge Chops,weightedSideToSideLungeChops,W. Side To Side Lunge Chops,sumo_db,approximate
+669,Lunge,Siff Jump Lunge,siffJumpLunge,Siff Jump Lunge,jump_lunge,exact
+670,Lunge,Weighted Siff Jump Lunge,weightedSiffJumpLunge,W. Siff Jump Lunge,jump_lunge_db,exact
+671,Lunge,Single Arm Reverse Lunge And Press,singleArmReverseLungeAndPress,1-Arm Reverse Lunge & Press,lunge_rev_db1,approximate
+672,Lunge,Sliding Lateral Lunge,slidingLateralLunge,Sliding Lat. Lunge,sumo_bw,approximate
+673,Lunge,Weighted Sliding Lateral Lunge,weightedSlidingLateralLunge,W. Sliding Lat. Lunge,sumo_db,approximate
+674,Lunge,Walking Barbell Lunge,walkingBarbellLunge,Walking BB Lunge,lunge_fw_bb,approximate
+675,Lunge,Walking Dumbbell Lunge,walkingDumbbellLunge,Walking DB Lunge,lunge_fw_db,approximate
+676,Lunge,Walking Lunge,walkingLunge,Walking Lunge,lunge_fw,approximate
+677,Lunge,Weighted Walking Lunge,weightedWalkingLunge,W. Walking Lunge,lunge_fw_db,approximate
+678,Lunge,Wide Grip Overhead Barbell Split Squat,wideGripOverheadBarbellSplitSquat,Wide Grip OH BB Split Squat,split_oh_bb,exact
+679,Lunge,Alternating Dumbbell Lunge,alternatingDumbbellLunge,Alt DB Lunge,lunge_fw_db,exact
+680,Lunge,Dumbbell Reverse Lunge,dumbbellReverseLunge,DB Reverse Lunge,lunge_rev_db,exact
+681,Lunge,Overhead Dumbbell Lunge,overheadDumbbellLunge,Overhead DB Lunge,lunge_fw_oh_db,exact
+682,Lunge,Scissor Power Switch,scissorPowerSwitch,Scissor Power Switch,jump_lunge,exact
+683,Lunge,Dumbbell Overhead Walking Lunge,dumbbellOverheadWalkingLunge,DB OH Walking Lunge,lunge_fw_oh_db,approximate
+684,Lunge,Curtsy Lunge,curtsyLunge,Curtsy Lunge,lunge_rev,approximate
+685,Lunge,Weighted Curtsy Lunge,weightedCurtsyLunge,W. Curtsy Lunge,lunge_rev_db,approximate
+686,Lunge,Weighted Shifting Side Lunge,weightedShiftingSideLunge,W. Shifting Side Lunge,sumo_db,approximate
+687,Lunge,Weighted Side Lunge And Press,weightedSideLungeAndPress,W. Side Lunge & Press,sumo_db,approximate
+688,Lunge,Weighted Side Lunge Jump Off,weightedSideLungeJumpOff,W. Side Lunge Jump Off,jump_lunge_db,approximate
 689,Olympic Lift,Barbell Hang Power Clean,barbellHangPowerClean,BB Hang Power Clean,pending,pending
 690,Olympic Lift,Barbell Hang Squat Clean,barbellHangSquatClean,BB Hang Squat Clean,pending,pending
 691,Olympic Lift,Barbell Power Clean,barbellPowerClean,Barbell Power Clean,pending,pending

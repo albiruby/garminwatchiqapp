@@ -420,6 +420,106 @@
    42,
    "Push the platform away",
    "Dorong platform menjauh"
+  ],
+  [
+   43,
+   "Front knee over the ankle",
+   "Lutut depan di atas tumit"
+  ],
+  [
+   44,
+   "Hold low, squeeze in",
+   "Tahan rendah, rapatkan"
+  ],
+  [
+   45,
+   "Step up, sink down",
+   "Naik, lalu turun"
+  ],
+  [
+   46,
+   "Switch legs in the air",
+   "Ganti kaki di udara"
+  ],
+  [
+   47,
+   "Push the floor away",
+   "Dorong lantai menjauh"
+  ],
+  [
+   48,
+   "Handles by your sides",
+   "Pegangan di samping badan"
+  ],
+  [
+   49,
+   "Knees out, chest up",
+   "Lutut keluar, dada tegak"
+  ],
+  [
+   50,
+   "Short pull, lock out",
+   "Tarik pendek, kunci"
+  ],
+  [
+   51,
+   "Hips back, soft knees",
+   "Pinggul mundur, lutut lentur"
+  ],
+  [
+   52,
+   "Legs long, hips back",
+   "Kaki lurus, pinggul mundur"
+  ],
+  [
+   53,
+   "Pull to the hip",
+   "Tarik ke pinggul"
+  ],
+  [
+   54,
+   "Bar to the lower chest",
+   "Bar ke dada bawah"
+  ],
+  [
+   55,
+   "Elbows at an angle, press",
+   "Siku serong, dorong naik"
+  ],
+  [
+   56,
+   "Short press, lock out",
+   "Dorong pendek, kunci"
+  ],
+  [
+   57,
+   "Hold the bar still",
+   "Tahan bar diam"
+  ],
+  [
+   58,
+   "Pause, pause, press",
+   "Jeda, jeda, dorong"
+  ],
+  [
+   59,
+   "Bar to the upper chest",
+   "Bar ke dada atas"
+  ],
+  [
+   60,
+   "Elbows touch, press up",
+   "Siku sentuh, dorong naik"
+  ],
+  [
+   61,
+   "Hips up, press up",
+   "Pinggul naik, dorong"
+  ],
+  [
+   62,
+   "Press straight ahead",
+   "Dorong lurus ke depan"
   ]
  ],
  "phases": {
@@ -429,6 +529,7 @@
   "CATCH": "TANGKAP",
   "STAND": "BERDIRI",
   "PUSH": "DORONG",
-  "READY": "SIAP"
+  "READY": "SIAP",
+  "ROW": "TARIK"
  }
 }

@@ -82,7 +82,7 @@ def compact(a):
     for k, j in (("wallX", "wx"), ("floorHalf", "f"), ("handBend", "hb")):
         if k in a:
             o[j] = r1(a[k])
-    for k, j in (("wallY", "wy"), ("chair", "ch")):
+    for k, j in (("wallY", "wy"), ("chair", "ch"), ("bench", "bn"), ("benchLegs", "bk")):
         if k in a:
             o[j] = [r1(v) for v in a[k]]
     if a.get("muscle"):
@@ -90,7 +90,7 @@ def compact(a):
     if a.get("holdLabel"):
         o["hl"] = a["holdLabel"]
     if a.get("equip"):
-        o["e"] = list(a["equip"])
+        o["e"] = [list(e) for e in a["equip"]] if isinstance(a["equip"][0], (list, tuple)) else list(a["equip"])
     return o
 
 

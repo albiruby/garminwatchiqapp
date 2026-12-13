@@ -335,6 +335,7 @@
     <string id="PL_ROCK_BACK">MUNDUR</string>
     <string id="PL_ROLL_UP">GULUNG NAIK</string>
     <string id="PL_ROTATE">PUTAR</string>
+    <string id="PL_ROW">TARIK</string>
     <string id="PL_SET_UP">SIAP</string>
     <string id="PL_SHIFT">GESER</string>
     <string id="PL_SINK">TURUN</string>
@@ -454,4 +455,24 @@
     <string id="WkQ40">Tarik, turun, tinju atas</string>
     <string id="WkQ41">Hentak pinggul, lengan lurus</string>
     <string id="WkQ42">Dorong platform menjauh</string>
+    <string id="WkQ43">Lutut depan di atas tumit</string>
+    <string id="WkQ44">Tahan rendah, rapatkan</string>
+    <string id="WkQ45">Naik, lalu turun</string>
+    <string id="WkQ46">Ganti kaki di udara</string>
+    <string id="WkQ47">Dorong lantai menjauh</string>
+    <string id="WkQ48">Pegangan di samping badan</string>
+    <string id="WkQ49">Lutut keluar, dada tegak</string>
+    <string id="WkQ50">Tarik pendek, kunci</string>
+    <string id="WkQ51">Pinggul mundur, lutut lentur</string>
+    <string id="WkQ52">Kaki lurus, pinggul mundur</string>
+    <string id="WkQ53">Tarik ke pinggul</string>
+    <string id="WkQ54">Bar ke dada bawah</string>
+    <string id="WkQ55">Siku serong, dorong naik</string>
+    <string id="WkQ56">Dorong pendek, kunci</string>
+    <string id="WkQ57">Tahan bar diam</string>
+    <string id="WkQ58">Jeda, jeda, dorong</string>
+    <string id="WkQ59">Bar ke dada atas</string>
+    <string id="WkQ60">Siku sentuh, dorong naik</string>
+    <string id="WkQ61">Pinggul naik, dorong</string>
+    <string id="WkQ62">Dorong lurus ke depan</string>
 </strings>

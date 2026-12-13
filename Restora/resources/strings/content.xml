@@ -335,6 +335,7 @@
     <string id="PL_ROCK_BACK">ROCK BACK</string>
     <string id="PL_ROLL_UP">ROLL UP</string>
     <string id="PL_ROTATE">ROTATE</string>
+    <string id="PL_ROW">ROW</string>
     <string id="PL_SET_UP">SET UP</string>
     <string id="PL_SHIFT">SHIFT</string>
     <string id="PL_SINK">SINK</string>
@@ -454,4 +455,24 @@
     <string id="WkQ40">Pull, drop, punch up</string>
     <string id="WkQ41">Snap the hips, arms long</string>
     <string id="WkQ42">Push the platform away</string>
+    <string id="WkQ43">Front knee over the ankle</string>
+    <string id="WkQ44">Hold low, squeeze in</string>
+    <string id="WkQ45">Step up, sink down</string>
+    <string id="WkQ46">Switch legs in the air</string>
+    <string id="WkQ47">Push the floor away</string>
+    <string id="WkQ48">Handles by your sides</string>
+    <string id="WkQ49">Knees out, chest up</string>
+    <string id="WkQ50">Short pull, lock out</string>
+    <string id="WkQ51">Hips back, soft knees</string>
+    <string id="WkQ52">Legs long, hips back</string>
+    <string id="WkQ53">Pull to the hip</string>
+    <string id="WkQ54">Bar to the lower chest</string>
+    <string id="WkQ55">Elbows at an angle, press</string>
+    <string id="WkQ56">Short press, lock out</string>
+    <string id="WkQ57">Hold the bar still</string>
+    <string id="WkQ58">Pause, pause, press</string>
+    <string id="WkQ59">Bar to the upper chest</string>
+    <string id="WkQ60">Elbows touch, press up</string>
+    <string id="WkQ61">Hips up, press up</string>
+    <string id="WkQ62">Press straight ahead</string>
 </strings>

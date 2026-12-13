@@ -67,12 +67,32 @@ CUE_ID = {
     "Snap the hips": "Hentak pinggul",
     "Snap the hips, arms long": "Hentak pinggul, lengan lurus",
     "Push the platform away": "Dorong platform menjauh",
+    "Step up, sink down": "Naik, lalu turun",
+    "Legs long, hips back": "Kaki lurus, pinggul mundur",
+    "Front knee over the ankle": "Lutut depan di atas tumit",
+    "Push the floor away": "Dorong lantai menjauh",
+    "Hips back, soft knees": "Pinggul mundur, lutut lentur",
+    "Hold low, squeeze in": "Tahan rendah, rapatkan",
+    "Switch legs in the air": "Ganti kaki di udara",
+    "Handles by your sides": "Pegangan di samping badan",
+    "Knees out, chest up": "Lutut keluar, dada tegak",
+    "Short pull, lock out": "Tarik pendek, kunci",
+    "Pull to the hip": "Tarik ke pinggul",
+    "Bar to the lower chest": "Bar ke dada bawah",
+    "Bar to the upper chest": "Bar ke dada atas",
+    "Elbows at an angle, press": "Siku serong, dorong naik",
+    "Short press, lock out": "Dorong pendek, kunci",
+    "Hold the bar still": "Tahan bar diam",
+    "Pause, pause, press": "Jeda, jeda, dorong",
+    "Elbows touch, press up": "Siku sentuh, dorong naik",
+    "Hips up, press up": "Pinggul naik, dorong",
+    "Press straight ahead": "Dorong lurus ke depan",
 }
 
 # phase labels used only by workout animations -> Indonesian
 PHASE_ID = {
     "JUMP": "LOMPAT", "PRESS": "TEKAN", "THROW": "LEMPAR", "CATCH": "TANGKAP", "STAND": "BERDIRI",
-    "PUSH": "DORONG", "READY": "SIAP",
+    "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK",
 }
 
 # ------------------------------------------------------------ short names

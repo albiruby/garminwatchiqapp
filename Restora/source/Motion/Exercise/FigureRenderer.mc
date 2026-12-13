@@ -1650,7 +1650,18 @@ class FigureRenderer {
         dc.setPenWidth(1);
     }
 
+    //! One piece [kind, attach, both] or several [[...], [...]] (e.g. swiss ball + dumbbells).
     hidden function drawEquip(dc as Graphics.Dc, eq as Array, p as Array, far as Boolean) as Void {
+        if (eq.size() > 0 && eq[0] instanceof Array) {
+            for (var i = 0; i < eq.size(); i++) {
+                drawEquipOne(dc, eq[i] as Array, p, far);
+            }
+            return;
+        }
+        drawEquipOne(dc, eq, p, far);
+    }
+
+    hidden function drawEquipOne(dc as Graphics.Dc, eq as Array, p as Array, far as Boolean) as Void {
         var kind = eq[0];
         var att = eq[1];
         var both = eq[2] != 0;
@@ -1802,6 +1813,22 @@ class FigureRenderer {
             if (c[4] > c[2]) {
                 dc.setPenWidth(3);
                 dc.drawLine(sx(c[3]).toNumber(), sy(c[2]).toNumber(), sx(c[3]).toNumber(), sy(c[4]).toNumber());
+            }
+        }
+        // Bench: pad outline [x0, y0, x1, y1, ...] (flat, incline or decline) and
+        // legs [x, yTop, ...] that stand on the floor
+        if ((props & 8) != 0 && def[:bench] != null) {
+            var b = def[:bench];
+            dc.setPenWidth(3);
+            for (var i = 2; i + 1 < b.size(); i += 2) {
+                dc.drawLine(sx(b[i - 2]).toNumber(), sy(b[i - 1]).toNumber(), sx(b[i]).toNumber(), sy(b[i + 1]).toNumber());
+            }
+            var legs = def[:benchLegs];
+            if (legs != null) {
+                dc.setPenWidth(2);
+                for (var i = 0; i + 1 < legs.size(); i += 2) {
+                    dc.drawLine(sx(legs[i]).toNumber(), sy(legs[i + 1]).toNumber(), sx(legs[i]).toNumber(), sy(0).toNumber());
+                }
             }
         }
         dc.setPenWidth(1);

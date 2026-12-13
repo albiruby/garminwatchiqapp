@@ -227,6 +227,7 @@ module ContentText {
             "ROCK BACK" => Rez.Strings.PL_ROCK_BACK,
             "ROLL UP" => Rez.Strings.PL_ROLL_UP,
             "ROTATE" => Rez.Strings.PL_ROTATE,
+            "ROW" => Rez.Strings.PL_ROW,
             "SET UP" => Rez.Strings.PL_SET_UP,
             "SHIFT" => Rez.Strings.PL_SHIFT,
             "SINK" => Rez.Strings.PL_SINK,

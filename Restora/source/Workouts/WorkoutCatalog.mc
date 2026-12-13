@@ -124,6 +124,8 @@ module WorkoutCatalog {
         if (o["m"] != null) { def[:muscle] = o["m"]; }
         if (o["hl"] != null) { def[:holdLabel] = o["hl"]; }
         if (o["e"] != null) { def[:equip] = o["e"]; }
+        if (o["bn"] != null) { def[:bench] = floats(o["bn"]); }
+        if (o["bk"] != null) { def[:benchLegs] = floats(o["bk"]); }
         return def;
     }
 

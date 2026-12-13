@@ -1330,7 +1330,7 @@ EASE_LINEAR, EASE_IN_OUT_SINE, EASE_OUT_CUBIC, EASE_IN_OUT_QUAD = 0, 1, 2, 3
 A_STATIC, A_HOLD, A_REPETITION, A_SEQUENCE, A_BREATH_SYNC = 0, 1, 2, 3, 4
 
 # Props
-PROP_FLOOR, PROP_WALL, PROP_CHAIR = 1, 2, 4
+PROP_FLOOR, PROP_WALL, PROP_CHAIR, PROP_BENCH = 1, 2, 4, 8
 VIEW_SIDE, VIEW_BUST = 0, 1          # side figure / front-view bust
 
 # Arrow kinds: straight (x0,y0,x1,y1) / arc (cx,cy,r,a0,a1). The last field
@@ -2939,6 +2939,11 @@ def equip_ops(o, a, p, j, S, scale, far):
     eq = a.get("equip")
     if not eq or a.get("view") == VIEW_BUST:
         return
+    for piece in (eq if isinstance(eq[0], (list, tuple)) else [eq]):
+        equip_one(o, a, p, j, S, scale, far, piece)
+
+
+def equip_one(o, a, p, j, S, scale, far, eq):
     kind, att, both = eq[0], eq[1], eq[2]
     lx, ly = N_LIGHT
 
@@ -3065,6 +3070,15 @@ def render(a, t_ms, box, mirror=False, reduced=False):
         if c[4] > c[2]:
             b0, b1 = S((c[3], c[2])), S((c[3], c[4]))
             o.add("line", PROP, 3, b0[0], b0[1], b1[0], b1[1])
+    if a["props"] & PROP_BENCH:
+        b = a["bench"]
+        for k in range(2, len(b) - 1, 2):
+            b0, b1 = S((b[k - 2], b[k - 1])), S((b[k], b[k + 1]))
+            o.add("line", PROP, 3, b0[0], b0[1], b1[0], b1[1])
+        lg = a.get("benchLegs", [])
+        for k in range(0, len(lg) - 1, 2):
+            l0, l1 = S((lg[k], lg[k + 1])), S((lg[k], 0))
+            o.add("line", PROP, 2, l0[0], l0[1], l1[0], l1[1])
 
     hl = a["highlight"]
     parts = a.get("parts", ALL_PARTS)
