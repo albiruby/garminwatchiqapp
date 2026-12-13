@@ -18,13 +18,30 @@ module ExerciseLibrary {
     function get(id as String) {
         if (id.equals("custom")) {
             // built on each call so Settings changes apply immediately
-            return ["Custom Breathing", Models.TYPE_BREATHING, Models.TAG_BREATH, "Your own rhythm",
-                SettingsRepository.customPattern()];
+            return [Tr.s(Rez.Strings.CustomBreathing), Models.TYPE_BREATHING, Models.TAG_BREATH,
+                Tr.s(Rez.Strings.CustomCue), SettingsRepository.customPattern()];
         }
         if (_all == null) {
             _all = build();
+            if (Tr.indonesian()) {
+                localize(_all);
+            }
         }
         return _all.get(id);
+    }
+
+    //! Swap names and cues for the watch language.
+    function localize(all as Dictionary) as Void {
+        var text = ContentText.exercises();
+        var keys = text.keys();
+        for (var i = 0; i < keys.size(); i++) {
+            var e = all.get(keys[i]);
+            if (e != null) {
+                var t = text.get(keys[i]);
+                e[F_NAME] = Tr.load(t[0]);
+                e[F_CUE] = Tr.load(t[1]);
+            }
+        }
     }
 
     function build() as Dictionary {

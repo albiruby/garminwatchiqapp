@@ -22,8 +22,45 @@ module SessionLibrary {
     function all() as Dictionary {
         if (_all == null) {
             _all = build();
+            if (Tr.indonesian()) {
+                localize(_all);
+            }
         }
         return _all;
+    }
+
+    //! Swap names, descriptions and safety notes for the watch language.
+    function localize(all as Dictionary) as Void {
+        var text = ContentText.sessions();
+        var safety = ContentText.safety();
+        var safeText = {};
+        var keys = all.keys();
+        for (var i = 0; i < keys.size(); i++) {
+            var def = all.get(keys[i]);
+            var t = text.get(keys[i]);
+            if (t != null) {
+                def[F_NAME] = Tr.load(t[0]);
+                def[F_DESC] = Tr.load(t[1]);
+            }
+            var en = def[F_SAFETY];
+            var loc = safeText.get(en);
+            if (loc == null && safety.get(en) != null) {
+                loc = Tr.load(safety.get(en));
+                safeText.put(en, loc);
+            }
+            if (loc != null) {
+                def[F_SAFETY] = loc;
+            }
+        }
+    }
+
+    //! Safety note in the watch language.
+    function safetyText(en as String) as String {
+        if (!Tr.indonesian()) {
+            return en;
+        }
+        var id = ContentText.safety().get(en);
+        return (id != null) ? Tr.load(id) : en;
     }
 
     function get(id) {
@@ -40,8 +77,9 @@ module SessionLibrary {
     function custom() as Array {
         var p = SettingsRepository.customPattern();
         var name = p[0].toString() + "-" + p[1].toString() + "-" + p[2].toString() + "-" + p[3].toString();
-        return ["Custom " + name, Models.CAT_BREATHE, [["custom", SettingsRepository.customMinutes() * 60]],
-            "Your pattern (edit in Settings)", SAFETY_BREATH];
+        return [Tr.f(Rez.Strings.CustomSession, [name]), Models.CAT_BREATHE,
+            [["custom", SettingsRepository.customMinutes() * 60]],
+            Tr.s(Rez.Strings.CustomDesc), safetyText(SAFETY_BREATH)];
     }
 
     //! Session ids for a module, in display order.

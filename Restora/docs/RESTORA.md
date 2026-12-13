@@ -2,7 +2,7 @@
 
 *Breathe. Move. Restore.*
 
-An offline-first guided recovery companion for Garmin Connect IQ. The first target is the **Forerunner 165 / 165 Music** (API 5.x, 390×390 AMOLED).
+An offline-first guided recovery companion for Garmin Connect IQ. The base target is the **Forerunner 165 / 165 Music** (API 5.x, 390×390 AMOLED); the app also runs on Forerunner 265/965/970/570, epix Pro (Gen 2) and fēnix 8 AMOLED (416 and 454 px), in English and Bahasa Indonesia.
 
 RESTORA is a wellness app, not a medical device. It does not diagnose, treat or claim detox or lymphatic-drainage effects.
 

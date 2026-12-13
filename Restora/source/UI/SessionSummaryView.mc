@@ -15,10 +15,10 @@ class SessionSummaryView extends WatchUi.View {
     hidden var _badge as Tween;
     hidden var _clock as FrameClock;
 
-    function initialize(record as Dictionary, def, saved as Boolean) {
+    function initialize(record as Dictionary, def, saved as Boolean, connect as Boolean) {
         View.initialize();
         _completed = RecordUtil.isCompleted(record);
-        _subtitle = def[SessionLibrary.F_NAME] + " · " + (saved ? "RESTORA calc" : "not saved");
+        _subtitle = def[SessionLibrary.F_NAME] + " · " + Tr.s(saved ? (connect ? Rez.Strings.SavedConnect : Rez.Strings.RestoraCalc) : Rez.Strings.NotSaved);
         _rows = buildRows(CalculationEngine.summarizeSession(record), record);
         _badge = new Tween();
         _clock = new FrameClock(method(:onFrame));
@@ -42,26 +42,26 @@ class SessionSummaryView extends WatchUi.View {
     //! Duration, then the most relevant practice metric, then HR (Garmin) or
     //! completion. Missing data is never shown as a number.
     hidden function buildRows(m as Dictionary, record as Dictionary) as Array {
-        var rows = [[Icons.CLOCK, Hud.mss(m.get("duration").value), "Duration"]];
+        var rows = [[Icons.CLOCK, Hud.mss(m.get("duration").value), Tr.s(Rez.Strings.Duration)]];
         if (RecordUtil.tagSeconds(record, Models.TAG_BREATH) > 0 && m.get("cycles").isAvailable()) {
-            rows.add([Icons.LUNGS, m.get("cycles").value.toString(), "Breathing cycles"]);
+            rows.add([Icons.LUNGS, m.get("cycles").value.toString(), Tr.s(Rez.Strings.BreathCycles)]);
         } else if (m.get("elevation").value > 0) {
-            rows.add([Models.CAT_CIRCULATE, Hud.mss(m.get("elevation").value), "Leg elevation"]);
+            rows.add([Models.CAT_CIRCULATE, Hud.mss(m.get("elevation").value), Tr.s(Rez.Strings.LegElevation)]);
         } else {
             var done = RecordUtil.getNum(record, Models.K_DONE, 0);
             var tot = RecordUtil.getNum(record, Models.K_TOTAL, 0);
-            rows.add([Models.CAT_MOBILITY, done.toString() + "/" + tot.toString(), "Exercises"]);
+            rows.add([Models.CAT_MOBILITY, done.toString() + "/" + tot.toString(), Tr.s(Rez.Strings.Exercises)]);
         }
         var hrv = SessionSummaryView.hrvText(record);
         var d = m.get("hrChange");
         if (hrv != null) {
-            rows.add([Icons.HEART, hrv, "HRV · Garmin RR"]);
+            rows.add([Icons.HEART, hrv, Tr.s(Rez.Strings.HrvGarmin)]);
         } else if (d.isAvailable()) {
             var change = -d.value; // after - before
             var arrow = (change < 0) ? "↓ " : ((change > 0) ? "↑ " : "");
-            rows.add([Icons.HEART, arrow + change.abs().toString() + " bpm", "HR change · Garmin"]);
+            rows.add([Icons.HEART, arrow + change.abs().toString() + " bpm", Tr.s(Rez.Strings.HrChange)]);
         } else {
-            rows.add([Icons.CHECK, m.get("completion").display(), "Completed"]);
+            rows.add([Icons.CHECK, m.get("completion").display(), Tr.s(Rez.Strings.Completed)]);
         }
         return rows;
     }
@@ -93,7 +93,7 @@ class SessionSummaryView extends WatchUi.View {
         var safe = Theme.SAFE_PAGE;
         CompletionAnimation.draw(dc, cx, Theme.px(dc, 70), Theme.px(dc, 24), _completed ? Theme.GREEN : Theme.AMBER,
             _badge.value(System.getTimer()));
-        Theme.fitLine(dc, Theme.px(dc, 102), _completed ? "Session complete" : "Session ended", Theme.title(), Theme.body(),
+        Theme.fitLine(dc, Theme.px(dc, 102), Tr.s(_completed ? Rez.Strings.SessionComplete : Rez.Strings.SessionEnded), Theme.title(), Theme.body(),
             safe, Theme.WHITE);
         Theme.fitLine(dc, Theme.px(dc, 134), _subtitle, Theme.small(), null, safe, Theme.GREY);
         Theme.divider(dc, Theme.px(dc, 164), safe, Theme.px(dc, Theme.SP_XXL));
@@ -120,7 +120,7 @@ class SessionSummaryView extends WatchUi.View {
                 dc.drawLine(cx - half, ly, cx + half, ly);
             }
         }
-        Theme.pill(dc, 296, "Done");
+        Theme.pill(dc, 296, Tr.s(Rez.Strings.Done));
         Theme.startHint(dc);
     }
 

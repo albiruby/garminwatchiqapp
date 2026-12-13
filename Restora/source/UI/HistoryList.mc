@@ -13,22 +13,22 @@ module HistoryList {
     function build() as WatchUi.CustomMenu {
         var history = HistoryRepository.load();
         var n = history.size();
-        var menu = MenuKit.newMenu("History", n.toString() + ((n == 1) ? " SESSION" : " SESSIONS"), false);
-        menu.addItem(new RowItem(:week, "This week", "Totals and streak", Icons.HISTORY, null));
+        var menu = MenuKit.newMenu(Tr.s(Rez.Strings.History), (n == 1) ? Tr.s(Rez.Strings.Sessions1) : Tr.f(Rez.Strings.SessionsN, [n]), false);
+        menu.addItem(new RowItem(:week, Tr.s(Rez.Strings.ThisWeek), Tr.s(Rez.Strings.TotalsStreak), Icons.HISTORY, null));
         if (n == 0) {
-            menu.addItem(new RowItem(:none, "No sessions yet", "Start one from a module", RowItem.ICON_NONE, ""));
+            menu.addItem(new RowItem(:none, Tr.s(Rez.Strings.NoSessions), Tr.s(Rez.Strings.StartFromModule), RowItem.ICON_NONE, ""));
         }
         for (var i = n - 1; i >= 0 && i >= n - MAX_ROWS; i--) {
             var r = history[i];
             menu.addItem(new RowItem(i, name(r), dateText(r) + " · " + Hud.mss(RecordUtil.getNum(r, Models.K_DUR, 0)),
-                RecordUtil.getNum(r, Models.K_CAT, -1), RecordUtil.isCompleted(r) ? null : "Ended"));
+                RecordUtil.getNum(r, Models.K_CAT, -1), RecordUtil.isCompleted(r) ? null : Tr.s(Rez.Strings.Ended)));
         }
         return menu;
     }
 
     function name(r as Dictionary) as String {
         var def = SessionLibrary.get(r.get(Models.K_ID));
-        return (def != null) ? def[SessionLibrary.F_NAME] : "Session";
+        return (def != null) ? def[SessionLibrary.F_NAME] : Tr.s(Rez.Strings.Session);
     }
 
     //! "20 Nov 14:05" in local time, or "--" when the start time is missing.
@@ -81,7 +81,7 @@ class SessionRecordView extends WatchUi.View {
         dc.clear();
         var safe = Theme.SAFE_PAGE;
         var done = RecordUtil.isCompleted(_r);
-        Theme.centerText(dc, Theme.px(dc, 52), Theme.label(), done ? Theme.GREEN : Theme.AMBER, done ? "COMPLETED" : "ENDED EARLY");
+        Theme.centerText(dc, Theme.px(dc, 52), Theme.label(), done ? Theme.GREEN : Theme.AMBER, Tr.s(done ? Rez.Strings.CompletedCaps : Rez.Strings.EndedEarly));
         Theme.fitLine(dc, Theme.px(dc, 70), HistoryList.name(_r), Theme.title(), Theme.body(), safe, Theme.WHITE);
         Theme.centerText(dc, Theme.px(dc, 100), Theme.small(), Theme.GREY, HistoryList.dateText(_r));
         Theme.divider(dc, Theme.px(dc, 128), safe, Theme.px(dc, Theme.SP_XL));
@@ -93,11 +93,11 @@ class SessionRecordView extends WatchUi.View {
         var avg = _r.get(Models.K_HR_AVG);
         var hrv = SessionSummaryView.hrvText(_r);
         var rows = [
-            ["Duration", Hud.mss(RecordUtil.getNum(_r, Models.K_DUR, 0))],
-            ["Exercises", RecordUtil.getNum(_r, Models.K_DONE, 0).toString() + "/" + RecordUtil.getNum(_r, Models.K_TOTAL, 0).toString()
-                + "  skip " + RecordUtil.getNum(_r, Models.K_SKIP, 0).toString()],
-            ["HR before → after", hrPair],
-            ["Avg HR", (avg != null) ? avg.toString() + " bpm" : "--"],
+            [Tr.s(Rez.Strings.Duration), Hud.mss(RecordUtil.getNum(_r, Models.K_DUR, 0))],
+            [Tr.s(Rez.Strings.Exercises), Tr.f(Rez.Strings.ExercisesSkip, [RecordUtil.getNum(_r, Models.K_DONE, 0),
+                RecordUtil.getNum(_r, Models.K_TOTAL, 0), RecordUtil.getNum(_r, Models.K_SKIP, 0)])],
+            [Tr.s(Rez.Strings.HrBeforeAfter), hrPair],
+            [Tr.s(Rez.Strings.AvgHr), (avg != null) ? avg.toString() + " bpm" : "--"],
             ["HRV (RMSSD)", (hrv != null) ? hrv : "--"]
         ];
         var y = Theme.px(dc, 138);
@@ -109,6 +109,6 @@ class SessionRecordView extends WatchUi.View {
             Theme.text(dc, cx + half, y, Theme.small(), Theme.WHITE, rows[i][1], Graphics.TEXT_JUSTIFY_RIGHT);
             y += rowH;
         }
-        Theme.centerText(dc, Theme.px(dc, 296), Theme.label(), Theme.GREY, "HR · GARMIN   HRV · RESTORA CALC");
+        Theme.centerText(dc, Theme.px(dc, 296), Theme.label(), Theme.GREY, Tr.s(Rez.Strings.SourceLine));
     }
 }

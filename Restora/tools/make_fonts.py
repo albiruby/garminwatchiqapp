@@ -5,7 +5,9 @@ Connect IQ cannot load .ttf files, so each size is pre-rendered. Glyphs are whit
 an alpha channel, which Connect IQ uses for anti-aliasing (antialias="true" in fonts.xml).
 
 Usage:  python3 tools/make_fonts.py
-Output: resources/fonts/*.fnt + *.png
+Output: resources/fonts/*.fnt + *.png                      (390 x 390)
+        resources-round-416x416/fonts, resources-round-454x454/fonts
+        (same fonts scaled to the screen, picked by monkey.jungle)
 
 Oswald (variable, wght 200-700) is (c) The Oswald Project Authors,
 SIL Open Font License 1.1 (tools/fonts/OFL-Oswald.txt).
@@ -42,7 +44,14 @@ ATLAS_W = 512
 PAD = 2
 
 
-def build(font_id, stem, weight, size, chars):
+# Larger round screens get the same fonts scaled by screen size, so the
+# 390-px layout (Theme.px) and the text keep their proportions.
+SCREENS = [(390, OUT),
+           (416, os.path.join(ROOT, "resources-round-416x416", "fonts")),
+           (454, os.path.join(ROOT, "resources-round-454x454", "fonts"))]
+
+
+def build(font_id, stem, weight, size, chars, out=OUT):
     font = ImageFont.truetype(os.path.join(SRC, FACE), size)
     font.set_variation_by_axes([WEIGHTS[weight]])
     ascent, descent = font.getmetrics()
@@ -97,9 +106,9 @@ def build(font_id, stem, weight, size, chars):
             "char id=%d x=%d y=%d width=%d height=%d xoffset=%d yoffset=%d xadvance=%d page=0 chnl=15"
             % (ord(ch), px, py, w, h, xo, yo, adv))
     img.putalpha(mask)
-    img.save(os.path.join(OUT, stem + ".png"))
+    img.save(os.path.join(out, stem + ".png"))
 
-    with open(os.path.join(OUT, stem + ".fnt"), "w") as f:
+    with open(os.path.join(out, stem + ".fnt"), "w") as f:
         f.write('info face="%s %s" size=%d bold=%d italic=0 charset="" unicode=1 '
                 'stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=%d,%d\n'
                 % (FACE_NAME, weight, size, 1 if weight == "Bold" else 0, PAD, PAD))
@@ -112,17 +121,19 @@ def build(font_id, stem, weight, size, chars):
 
 
 def main():
-    os.makedirs(OUT, exist_ok=True)
-    xml = ["<fonts>"]
-    for font_id, stem, weight, size, chars in FONTS:
-        build(font_id, stem, weight, size, chars)
-        filt = chars.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
-        # Full-ASCII fonts need no filter; digit fonts keep only the glyphs they use.
-        attr = '' if chars == TEXT else ' filter="%s"' % filt
-        xml.append('    <font id="%s" filename="%s.fnt" antialias="true"%s/>' % (font_id, stem, attr))
-    xml.append("</fonts>")
-    with open(os.path.join(OUT, "fonts.xml"), "w") as f:
-        f.write("\n".join(xml) + "\n")
+    for screen, out in SCREENS:
+        os.makedirs(out, exist_ok=True)
+        print("-- %d x %d" % (screen, screen))
+        xml = ["<fonts>"]
+        for font_id, stem, weight, size, chars in FONTS:
+            build(font_id, stem, weight, round(size * screen / 390), chars, out)
+            filt = chars.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
+            # Full-ASCII fonts need no filter; digit fonts keep only the glyphs they use.
+            attr = '' if chars == TEXT else ' filter="%s"' % filt
+            xml.append('    <font id="%s" filename="%s.fnt" antialias="true"%s/>' % (font_id, stem, attr))
+        xml.append("</fonts>")
+        with open(os.path.join(out, "fonts.xml"), "w") as f:
+            f.write("\n".join(xml) + "\n")
 
 
 if __name__ == "__main__":

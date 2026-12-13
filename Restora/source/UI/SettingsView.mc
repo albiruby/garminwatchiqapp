@@ -5,50 +5,58 @@ import Toybox.WatchUi;
 //! Rows show their value on the right: On (green) / Off (grey) / 3 s.
 module SettingsMenu {
     function build() as WatchUi.CustomMenu {
-        var menu = MenuKit.newMenu("Settings", null, false);
-        menu.addItem(toggle(:haptics, "Haptics", "Vibration cues", SettingsRepository.hapticsEnabled()));
-        var cd = new RowItem(:countdown, "Countdown", "Before start", RowItem.ICON_NONE,
+        var menu = MenuKit.newMenu(Tr.s(Rez.Strings.Settings), null, false);
+        menu.addItem(toggle(:haptics, Rez.Strings.Haptics, Tr.s(Rez.Strings.HapticsSub), SettingsRepository.hapticsEnabled()));
+        menu.addItem(toggle(:tones, Rez.Strings.Tones, Tr.s(Rez.Strings.TonesSub), SettingsRepository.tonesEnabled()));
+        var cd = new RowItem(:countdown, Tr.s(Rez.Strings.Countdown), Tr.s(Rez.Strings.CountdownSub), RowItem.ICON_NONE,
             SettingsRepository.countdownSec().toString() + " s");
         cd.valueOn = true;
         menu.addItem(cd);
-        menu.addItem(valueRow(:restSec, "Rest", "Between exercises", secText(SettingsRepository.restSec())));
-        menu.addItem(toggle(:autoAdvance, "Auto next", "Advance exercises", SettingsRepository.autoAdvance()));
-        menu.addItem(toggle(:hrSnapshot, "HR & HRV", "Garmin sensor: " + SensorAvailability.summary(), SettingsRepository.hrSnapshot()));
-        menu.addItem(toggle(:motion, "Motion", "Animations on/off", MotionConfig.enabled()));
-        menu.addItem(toggle(:reducedMotion, "Reduced motion", "Key poses only", MotionConfig.reduced()));
-        menu.addItem(toggle(:exerciseAnim, "Figure guide", "Animated exercise figure",
+        menu.addItem(valueRow(:restSec, Rez.Strings.Rest, Rez.Strings.RestSub, secText(SettingsRepository.restSec())));
+        menu.addItem(toggle(:autoAdvance, Rez.Strings.AutoNext, Tr.s(Rez.Strings.AutoNextSub), SettingsRepository.autoAdvance()));
+        if (ActivityLogKit.supported()) {
+            menu.addItem(toggle(:recordActivity, Rez.Strings.Connect, Tr.s(Rez.Strings.ConnectSub),
+                SettingsRepository.recordActivity()));
+        }
+        menu.addItem(toggle(:hrSnapshot, Rez.Strings.HrHrv, Tr.f(Rez.Strings.HrHrvSub, [SensorAvailability.summary()]),
+            SettingsRepository.hrSnapshot()));
+        menu.addItem(toggle(:motion, Rez.Strings.Motion, Tr.s(Rez.Strings.MotionSub), MotionConfig.enabled()));
+        menu.addItem(toggle(:reducedMotion, Rez.Strings.Reduced, Tr.s(Rez.Strings.ReducedSub), MotionConfig.reduced()));
+        menu.addItem(toggle(:exerciseAnim, Rez.Strings.FigureGuide, Tr.s(Rez.Strings.FigureGuideSub),
             SettingsRepository.getBool("exerciseAnim", true)));
-        menu.addItem(toggle(:breathingAnim, "Breath pulse", "Pulse with each breath",
+        menu.addItem(toggle(:breathingAnim, Rez.Strings.BreathPulse, Tr.s(Rez.Strings.BreathPulseSub),
             SettingsRepository.getBool("breathingAnim", true)));
-        menu.addItem(toggle(:figXray, "X-ray figure", "Off: natural figure",
+        menu.addItem(toggle(:figXray, Rez.Strings.Xray, Tr.s(Rez.Strings.XraySub),
             SettingsRepository.figureXray()));
-        var detail = new RowItem(:motionDetail, "Motion detail", "Low saves battery", RowItem.ICON_NONE,
-            detailName(MotionConfig.detail()));
+        var detail = new RowItem(:motionDetail, Tr.s(Rez.Strings.MotionDetail), Tr.s(Rez.Strings.MotionDetailSub),
+            RowItem.ICON_NONE, detailName(MotionConfig.detail()));
         detail.valueOn = true;
         menu.addItem(detail);
         var p = SettingsRepository.customPattern();
-        menu.addItem(valueRow(:cbIn, "Custom: inhale", "Custom breathing", p[0].toString() + " s"));
-        menu.addItem(valueRow(:cbHold, "Custom: hold", "After inhale", p[1].toString() + " s"));
-        menu.addItem(valueRow(:cbOut, "Custom: exhale", "Custom breathing", p[2].toString() + " s"));
-        menu.addItem(valueRow(:cbPause, "Custom: pause", "After exhale", p[3].toString() + " s"));
-        menu.addItem(valueRow(:cbMin, "Custom: length", "Session minutes", SettingsRepository.customMinutes().toString() + " min"));
+        menu.addItem(valueRow(:cbIn, Rez.Strings.CustomIn, Rez.Strings.CustomBreathingSub, p[0].toString() + " s"));
+        menu.addItem(valueRow(:cbHold, Rez.Strings.CustomHold, Rez.Strings.AfterInhale, p[1].toString() + " s"));
+        menu.addItem(valueRow(:cbOut, Rez.Strings.CustomOut, Rez.Strings.CustomBreathingSub, p[2].toString() + " s"));
+        menu.addItem(valueRow(:cbPause, Rez.Strings.CustomPause, Rez.Strings.AfterExhale, p[3].toString() + " s"));
+        menu.addItem(valueRow(:cbMin, Rez.Strings.CustomLen, Rez.Strings.SessionMinutes,
+            SettingsRepository.customMinutes().toString() + " min"));
+        menu.addItem(new RowItem(:about, Tr.s(Rez.Strings.About), Tr.s(Rez.Strings.AboutSub), RowItem.ICON_NONE, null));
         return menu;
     }
 
-    function toggle(id, name as String, sub as String, on as Boolean) as RowItem {
-        var item = new RowItem(id, name, sub, RowItem.ICON_NONE, on ? "On" : "Off");
+    function toggle(id, name, sub as String, on as Boolean) as RowItem {
+        var item = new RowItem(id, Tr.s(name), sub, RowItem.ICON_NONE, Tr.onOff(on));
         item.valueOn = on;
         return item;
     }
 
-    function valueRow(id, name as String, sub as String, value as String) as RowItem {
-        var item = new RowItem(id, name, sub, RowItem.ICON_NONE, value);
+    function valueRow(id, name, sub, value as String) as RowItem {
+        var item = new RowItem(id, Tr.s(name), Tr.s(sub), RowItem.ICON_NONE, value);
         item.valueOn = true;
         return item;
     }
 
     function secText(v as Number) as String {
-        return (v == 0) ? "Off" : v.toString() + " s";
+        return (v == 0) ? Tr.s(Rez.Strings.Off) : v.toString() + " s";
     }
 
     //! Next value in a cycle (wraps to the first).
@@ -62,7 +70,7 @@ module SettingsMenu {
     }
 
     function detailName(d as Number) as String {
-        return (d == MotionConfig.DETAIL_LOW) ? "Low" : "Std";
+        return Tr.s((d == MotionConfig.DETAIL_LOW) ? Rez.Strings.Low : Rez.Strings.Std);
     }
 
     function keyFor(id) as String {
@@ -80,6 +88,10 @@ module SettingsMenu {
             return "breathingAnim";
         } else if (id == :figXray) {
             return "figXray";
+        } else if (id == :tones) {
+            return "tones";
+        } else if (id == :recordActivity) {
+            return "recordActivity";
         }
         return "hrSnapshot";
     }
@@ -94,7 +106,11 @@ class SettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
     function onSelect(item as WatchUi.MenuItem) as Void {
         var row = item as RowItem;
         var id = item.getId();
-        if (id == :countdown) {
+        if (id == :about) {
+            var view = new OnboardingView(0, false);
+            WatchUi.pushView(view, new OnboardingDelegate(view), WatchUi.SLIDE_LEFT);
+            return;
+        } else if (id == :countdown) {
             var cur = SettingsRepository.countdownSec();
             var nextVal = (cur == 3) ? 5 : ((cur == 5) ? 10 : 3);
             SettingsRepository.set("countdown", nextVal);
@@ -120,7 +136,7 @@ class SettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             var on = !row.valueOn;
             SettingsRepository.set(SettingsMenu.keyFor(id), on);
             row.valueOn = on;
-            row.value = on ? "On" : "Off";
+            row.value = Tr.onOff(on);
         }
         WatchUi.requestUpdate();
     }

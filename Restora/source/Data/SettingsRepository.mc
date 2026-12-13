@@ -34,6 +34,10 @@ module SettingsRepository {
     function hapticsEnabled() as Boolean { return getBool("haptics", true); }
     function autoAdvance() as Boolean { return getBool("autoAdvance", true); }
     function hrSnapshot() as Boolean { return getBool("hrSnapshot", false); }
+    //! Save each session as a Garmin Connect activity (FIT). On by default.
+    function recordActivity() as Boolean { return getBool("recordActivity", true); }
+    //! Sound cues next to vibration (needs a watch that plays tones).
+    function tonesEnabled() as Boolean { return getBool("tones", false); }
     function countdownSec() as Number { return getNum("countdown", 3); }
     function restSec() as Number { return getNum("restSec", 0); }
     //! Exercise figure style: natural (default) or anatomy X-ray.

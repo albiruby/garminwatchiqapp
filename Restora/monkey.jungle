@@ -1,3 +1,21 @@
 project.manifest = manifest.xml
 base.sourcePath = source
 base.resourcePath = resources
+
+# Indonesian strings (device language Bahasa Indonesia)
+base.lang.ind = resources-ind
+
+# Larger screens: the same layout (Theme.px scales from 390 px) with fonts
+# pre-rendered at the matching size (tools/make_fonts.py).
+round-416x416.resourcePath = $(base.resourcePath);resources-round-416x416
+round-454x454.resourcePath = $(base.resourcePath);resources-round-454x454
+
+# Launcher icon at each watch's exact size (CIQ scales a mismatched icon and
+# warns). fr165/fr165m use the 54 px icon in resources/drawables.
+fr265.resourcePath = $(fr265.resourcePath);resources-icon60
+fr965.resourcePath = $(fr965.resourcePath);resources-icon65
+epix2pro42mm.resourcePath = $(epix2pro42mm.resourcePath);resources-icon60
+epix2pro47mm.resourcePath = $(epix2pro47mm.resourcePath);resources-icon60
+epix2pro51mm.resourcePath = $(epix2pro51mm.resourcePath);resources-icon60
+fenix843mm.resourcePath = $(fenix843mm.resourcePath);resources-icon60
+fenix847mm.resourcePath = $(fenix847mm.resourcePath);resources-icon65

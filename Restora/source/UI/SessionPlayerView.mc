@@ -24,14 +24,20 @@ class SessionPlayerView extends WatchUi.View {
     hidden var _finished as Boolean = false;
     hidden var _sensors as SessionSensors;
     hidden var _endPrompt as Boolean = false;   // EndSessionView is on top of the player
+    hidden var _log as ActivityLog;             // Garmin Connect activity (optional)
+    hidden var _hrPending as Boolean = true;    // "HR before" is read when the first exercise starts
+    hidden var _edgeTimer = null;               // one-shot tick on the next breathing phase edge
+    hidden var _edgeDueMs = null;
 
     function initialize(id, def) {
         View.initialize();
         _engine = new SessionEngine(id, def, SettingsRepository.countdownSec(), SettingsRepository.autoAdvance());
         _engine.restMs = SettingsRepository.restSec() * 1000;
-        _hrBefore = SensorManager.snapshotHr();
+        // Sensor first: the optical HR needs a few seconds to lock on, so the
+        // "HR before" value is read when the countdown ends, not here.
         _sensors = new SessionSensors();
         _sensors.start();
+        _log = new ActivityLog(def[SessionLibrary.F_CAT], def[SessionLibrary.F_NAME]);
         _startEpoch = Time.now().value();
         _weights = new [_engine.steps.size()];
         for (var i = 0; i < _weights.size(); i++) {
@@ -61,6 +67,42 @@ class SessionPlayerView extends WatchUi.View {
             return;
         }
         _clock.setInterval(MotionConfig.frameMs(_visible && _motion.isAnimating(_engine, nowMs)));
+        scheduleEdge(nowMs);
+    }
+
+    //! Breathing cues must land on the phase change, not up to one frame
+    //! (1 s when the screen is static) later: when the next phase edge comes
+    //! before the next frame, add a one-shot tick exactly on it.
+    hidden function scheduleEdge(nowMs as Number) as Void {
+        if (_engine.state != SessionEngine.RUNNING) {
+            return;
+        }
+        var ex = _engine.currentExercise();
+        if (ex == null || ex[ExerciseLibrary.F_TYPE] != Models.TYPE_BREATHING) {
+            return;
+        }
+        var remain = BreathingCalculator.phaseRemainingMs(ex[ExerciseLibrary.F_PATTERN], _engine.stepElapsedMs);
+        if (remain == null || remain >= _clock.intervalMs()) {
+            return;
+        }
+        var due = nowMs + remain;
+        if (_edgeDueMs != null && (_edgeDueMs - due).abs() < 20) {
+            return;   // this edge already has its tick
+        }
+        if (_edgeTimer == null) {
+            _edgeTimer = new Timer.Timer();
+        } else {
+            _edgeTimer.stop();
+        }
+        _edgeDueMs = due;
+        _edgeTimer.start(method(:onEdge), (remain < 20) ? 20 : remain + 5, false);
+    }
+
+    function onEdge() as Void {
+        _edgeDueMs = null;
+        if (!_finished) {
+            onTick();
+        }
     }
 
     function engine() as SessionEngine {
@@ -87,6 +129,7 @@ class SessionPlayerView extends WatchUi.View {
     function handle(evt as Number) as Void {
         var now = System.getTimer();
         _motion.onEvents(_engine, evt, now);
+        trackActivity(evt);
         if (_engine.isFinished()) {
             if (_endPrompt) {
                 // The session ended under the End prompt: close the prompt first,
@@ -103,12 +146,41 @@ class SessionPlayerView extends WatchUi.View {
         }
     }
 
+    //! Keep the Garmin Connect recording and "HR before" in step with the
+    //! engine: the recording starts with the first exercise (not during the
+    //! countdown), adds a lap per later exercise, and pauses with the session.
+    hidden function trackActivity(evt as Number) as Void {
+        var st = _engine.state;
+        if ((evt & SessionEngine.EVT_STEP_START) != 0 && st == SessionEngine.RUNNING) {
+            if (_hrPending) {
+                _hrPending = false;
+                _hrBefore = SensorManager.snapshotHr();
+            }
+            if (_log.isRecording()) {
+                _log.lap();
+            } else {
+                _log.start();
+            }
+        }
+        if (st == SessionEngine.PAUSED) {
+            _log.pause();
+        } else if (st == SessionEngine.RUNNING || st == SessionEngine.COUNTDOWN || st == SessionEngine.AWAITING_NEXT) {
+            _log.resume();
+        }
+    }
+
     hidden function finish() as Void {
         if (_finished) {
             return;
         }
         _finished = true;
         _clock.stop();
+        if (_edgeTimer != null) {
+            _edgeTimer.stop();
+        }
+        if (_hrPending) {
+            _hrBefore = SensorManager.snapshotHr();   // ended during the countdown
+        }
         var record = _engine.buildRecord(_startEpoch, _hrBefore, SensorManager.snapshotHr());
         _sensors.stop();
         _sensors.addTo(record, _engine.activeMs);
@@ -116,7 +188,9 @@ class SessionPlayerView extends WatchUi.View {
         if (_engine.state == SessionEngine.COMPLETED || record.get(Models.K_DUR) >= MIN_SAVE_SECONDS) {
             saved = HistoryRepository.append(record);
         }
-        var summary = new SessionSummaryView(record, _engine.def, saved);
+        // Garmin Connect gets the same sessions as RESTORA history.
+        var connect = _log.finish(saved);
+        var summary = new SessionSummaryView(record, _engine.def, saved, connect);
         WatchUi.switchToView(summary, new SessionSummaryDelegate(), WatchUi.SLIDE_LEFT);
     }
 
@@ -151,7 +225,7 @@ class SessionPlayerView extends WatchUi.View {
         _motion.update(_engine);
 
         Theme.centerText(dc, Theme.px(dc, 34), Theme.label(), Theme.SOFT, Theme.clock());
-        var title = counting ? (_engine.resting ? "Rest" : "Get ready") : ((ex != null) ? ex[ExerciseLibrary.F_NAME] : "");
+        var title = counting ? (_engine.resting ? Tr.s(Rez.Strings.Rest) : Tr.s(Rez.Strings.GetReady)) : ((ex != null) ? ex[ExerciseLibrary.F_NAME] : "");
         Theme.fitLine(dc, Theme.px(dc, 54), title, Theme.title(), Theme.body(), safe, Theme.GREEN);
 
         var remainingStep = (_engine.stepRemainingMs() + 999) / 1000;
@@ -161,11 +235,11 @@ class SessionPlayerView extends WatchUi.View {
             // the ring sweeps through each countdown second
             var sweep = MotionConfig.smooth() ? (1000 - _engine.countdownMs % 1000) % 1000 : 0;
             Hud.segmentRing(dc, ringCy, _single, 0, sweep, Hud.RING_R, Hud.RING_PEN, ringColor);
-            Theme.centerText(dc, Theme.px(dc, 128), Theme.label(), Theme.GREY, _engine.resting ? "NEXT IN" : "STARTS IN");
+            Theme.centerText(dc, Theme.px(dc, 128), Theme.label(), Theme.GREY, Tr.s(_engine.resting ? Rez.Strings.NextIn : Rez.Strings.StartsIn));
             Theme.centerText(dc, Theme.px(dc, 150), Theme.hero(), heroColor,
                 ((_engine.countdownMs + 999) / 1000).toString());
             var first = _engine.currentExercise();
-            stateLine(dc, paused ? "PAUSED" : ((first != null) ? first[ExerciseLibrary.F_NAME] : ""),
+            stateLine(dc, paused ? Tr.s(Rez.Strings.Paused) : ((first != null) ? first[ExerciseLibrary.F_NAME] : ""),
                 paused ? Theme.AMBER : Theme.GREY);
             infoRow(dc, Icons.CLOCK, Hud.mmss(_engine.resting ? sessionLeft : _engine.plannedSeconds()));
             Hud.segmentBar(dc, Theme.px(dc, 336), Theme.px(dc, 56), _weights, _engine.stepIndex, 0);
@@ -191,8 +265,8 @@ class SessionPlayerView extends WatchUi.View {
                 Icons.draw(dc, (phase == 0) ? Icons.UP : Icons.DOWN, Theme.cx(dc), Theme.px(dc, 120), Theme.px(dc, 10),
                     paused ? Theme.GREY : Theme.GREEN);
             }
-            var words = ["Inhale", "Hold", "Exhale", "Hold"];
-            Theme.centerText(dc, Theme.px(dc, 132), Theme.title(), Theme.WHITE, (phase == null) ? "" : words[phase]);
+            var words = [Rez.Strings.Inhale, Rez.Strings.Hold, Rez.Strings.Exhale, Rez.Strings.Hold];
+            Theme.centerText(dc, Theme.px(dc, 132), Theme.title(), Theme.WHITE, (phase == null) ? "" : Tr.s(words[phase]));
             var phaseSec = ((remainMs == null) ? 0 : remainMs + 999) / 1000;
             Theme.centerText(dc, Theme.px(dc, 162), Theme.hero(), heroColor, phaseSec.toString());
             stateRow(dc, st, remainingStep, ex[ExerciseLibrary.F_CUE]);
@@ -207,7 +281,7 @@ class SessionPlayerView extends WatchUi.View {
             var side = _engine.currentSide();
             if (side != null) {
                 Theme.centerText(dc, Theme.px(dc, 218), Theme.label(), Theme.WHITE,
-                    side.equals(Models.TAG_LEFT) ? "LEFT" : "RIGHT");
+                    Tr.s(side.equals(Models.TAG_LEFT) ? Rez.Strings.Left : Rez.Strings.Right));
             }
             stateRow(dc, st, remainingStep, ex[ExerciseLibrary.F_CUE]);
             infoRow(dc, Icons.CLOCK, Hud.mmss(sessionLeft));
@@ -229,17 +303,29 @@ class SessionPlayerView extends WatchUi.View {
         _motion.renderer.draw(dc, sampler, Theme.cx(dc) + (mirror ? -slide : slide), Theme.px(dc, 150), pxScale,
             mirror, st != SessionEngine.PAUSED);
         Theme.centerText(dc, Theme.px(dc, 194), Theme.num(), heroColor, Hud.mmss(remainingStep));
-        var label = sampler.label();
+        var label = Tr.phase(sampler.label());
         var type = sampler.type();
         if (type == PoseSampler.TYPE_REPETITION || type == PoseSampler.TYPE_BREATH_SYNC) {
             label = label + " · " + (sampler.reps + 1).toString();
         }
         var side = _engine.currentSide();
         if (side != null) {
-            label = label + " · " + (side.equals(Models.TAG_LEFT) ? "L" : "R");
+            label = label + " · " + Tr.s(side.equals(Models.TAG_LEFT) ? Rez.Strings.LeftShort : Rez.Strings.RightShort);
         }
         Theme.centerText(dc, Theme.px(dc, 236), Theme.label(), Theme.GREEN, label);
-        stateRow(dc, st, remainingStep, sampler.def[:cue]);
+        stateRow(dc, st, remainingStep, animCue(sampler));
+    }
+
+    //! Cue under an animated exercise: the animation's own English cue, or
+    //! the exercise cue in the watch language when that is not English.
+    hidden function animCue(sampler) as String {
+        if (Tr.indonesian()) {
+            var ex = _engine.currentExercise();
+            if (ex != null) {
+                return ex[ExerciseLibrary.F_CUE];
+            }
+        }
+        return sampler.def[:cue];
     }
 
     //! Info row: green icon + value on the left, step n/N on the right.
@@ -255,11 +341,11 @@ class SessionPlayerView extends WatchUi.View {
     //! State line: PAUSED / START: next / Next: X (last 10 s) / cue.
     hidden function stateRow(dc as Graphics.Dc, st as Number, remainingStep as Number, info as String) as Void {
         if (st == SessionEngine.PAUSED) {
-            stateLine(dc, "PAUSED", Theme.AMBER);
+            stateLine(dc, Tr.s(Rez.Strings.Paused), Theme.AMBER);
         } else if (st == SessionEngine.AWAITING_NEXT) {
-            stateLine(dc, "START: next exercise", Theme.GREEN);
+            stateLine(dc, Tr.s(Rez.Strings.StartNext), Theme.GREEN);
         } else if (remainingStep <= 10 && nextName() != null) {
-            stateLine(dc, "Next: " + nextName(), Theme.GREEN);
+            stateLine(dc, Tr.f(Rez.Strings.NextName, [nextName()]), Theme.GREEN);
         } else {
             stateLine(dc, info, Theme.GREY);
         }
@@ -279,8 +365,9 @@ class SessionPlayerView extends WatchUi.View {
     }
 
     hidden function typeName(type as Number) as String {
-        var names = ["BREATHING", "HOLD", "REPEAT", "ALTERNATE", "INTERVAL", "REST", "TRANSITION"];
-        return (type >= 0 && type < names.size()) ? names[type] : "";
+        var names = [Rez.Strings.Type0, Rez.Strings.Type1, Rez.Strings.Type2, Rez.Strings.Type3, Rez.Strings.Type4,
+            Rez.Strings.Type5, Rez.Strings.Type6];
+        return (type >= 0 && type < names.size()) ? Tr.s(names[type]) : "";
     }
 }
 
@@ -354,17 +441,17 @@ class EndSessionView extends WatchUi.View {
         dc.setColor(Theme.WHITE, Theme.BG);
         dc.clear();
         var cx = Theme.cx(dc);
-        Theme.centerText(dc, Theme.px(dc, 96), Theme.label(), Theme.AMBER, "SESSION RUNNING");
-        Theme.centerText(dc, Theme.px(dc, 120), Theme.title(), Theme.WHITE, "End session?");
-        Theme.centerText(dc, Theme.px(dc, 158), Theme.small(), Theme.GREY, "Saved if over 10 seconds");
+        Theme.centerText(dc, Theme.px(dc, 96), Theme.label(), Theme.AMBER, Tr.s(Rez.Strings.SessionRunning));
+        Theme.centerText(dc, Theme.px(dc, 120), Theme.title(), Theme.WHITE, Tr.s(Rez.Strings.EndSession));
+        Theme.centerText(dc, Theme.px(dc, 158), Theme.small(), Theme.GREY, Tr.s(Rez.Strings.SavedIfOver));
         Theme.divider(dc, Theme.px(dc, 196), Theme.SAFE_PAGE, Theme.px(dc, Theme.SP_XXXL));
         var w = Theme.px(dc, 120);
         var h = Theme.px(dc, 30);
         var y = Theme.px(dc, 214);
         dc.setColor(Theme.SURFACE, Graphics.COLOR_TRANSPARENT);
         dc.fillRoundedRectangle(cx - w / 2, y, w, h, h / 2);
-        Theme.centerText(dc, y + Theme.px(dc, 1), Theme.title(), Theme.AMBER, "End");
-        Theme.centerText(dc, Theme.px(dc, 262), Theme.label(), Theme.GREY, "BACK · KEEP GOING");
+        Theme.centerText(dc, y + Theme.px(dc, 1), Theme.title(), Theme.AMBER, Tr.s(Rez.Strings.End));
+        Theme.centerText(dc, Theme.px(dc, 262), Theme.label(), Theme.GREY, Tr.s(Rez.Strings.BackKeepGoing));
         // START hint on the bezel, amber for a stopping action
         var r = dc.getWidth() / 2 - 4;
         dc.setPenWidth(6);

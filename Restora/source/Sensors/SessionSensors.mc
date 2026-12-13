@@ -52,6 +52,12 @@ class SessionSensors {
             Sensor.unregisterSensorDataListener();
         } catch (e) {
         }
+        // Turn the optical sensor back off: it was only on for this session.
+        // (An activity recording keeps its own HR feed until it is saved.)
+        try {
+            Sensor.setEnabledSensors([]);
+        } catch (e) {
+        }
     }
 
     //! Beat intervals arrive about once a second.

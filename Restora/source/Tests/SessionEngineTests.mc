@@ -269,3 +269,38 @@ function testCustomBreathingSession(logger as Logger) as Boolean {
     Test.assert(BreathingCalculator.cycleLength(ex[ExerciseLibrary.F_PATTERN]) > 0);
     return true;
 }
+
+//! Every exercise, session and safety note has a translated text, so a watch
+//! set to Bahasa Indonesia never mixes in an untranslated name.
+(:test)
+function testTranslationsCoverContent(logger as Logger) as Boolean {
+    var ex = ExerciseLibrary.build();
+    var exText = ContentText.exercises();
+    var keys = ex.keys();
+    for (var i = 0; i < keys.size(); i++) {
+        Test.assertMessage(exText.hasKey(keys[i]), "no translation for exercise " + keys[i]);
+    }
+    var ses = SessionLibrary.build();
+    var sesText = ContentText.sessions();
+    var safety = ContentText.safety();
+    keys = ses.keys();
+    for (var i = 0; i < keys.size(); i++) {
+        Test.assertMessage(sesText.hasKey(keys[i]), "no translation for session " + keys[i]);
+        Test.assertMessage(safety.hasKey(ses.get(keys[i])[SessionLibrary.F_SAFETY]), "no safety translation for " + keys[i]);
+    }
+    return true;
+}
+
+//! Garmin Connect activity title is short enough for the FIT name field and
+//! each module maps to a training sub-sport.
+(:test)
+function testActivityLogNames(logger as Logger) as Boolean {
+    Test.assert(ActivityLogKit.title("Full Body Mobility").length() <= 32);
+    Test.assert(ActivityLogKit.title("A very long custom session name that keeps going").length() <= 32);
+    if (Toybox has :ActivityRecording) {
+        for (var c = 0; c < Models.CAT_COUNT; c++) {
+            Test.assert(ActivityLogKit.subSportFor(c) != null);
+        }
+    }
+    return true;
+}

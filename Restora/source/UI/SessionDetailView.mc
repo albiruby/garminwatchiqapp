@@ -40,8 +40,9 @@ class SessionDetailView extends WatchUi.View {
         Theme.centerText(dc, Theme.px(dc, 68), Theme.label(), Theme.GREEN, Models.categoryName(cat).toUpper());
         Theme.fitLine(dc, Theme.px(dc, 84), _def[SessionLibrary.F_NAME], Theme.title(), Theme.body(), safe, Theme.WHITE);
         Theme.centerText(dc, Theme.px(dc, 113), Theme.small(), Theme.GREY,
-            RecordUtil.toMinutes(SessionLibrary.totalSeconds(_def)).toString() + " min · "
-                + steps.size().toString() + (steps.size() == 1 ? " step" : " steps"));
+            (steps.size() == 1)
+                ? Tr.f(Rez.Strings.MinSteps1, [RecordUtil.toMinutes(SessionLibrary.totalSeconds(_def))])
+                : Tr.f(Rez.Strings.MinStepsN, [RecordUtil.toMinutes(SessionLibrary.totalSeconds(_def)), steps.size()]));
         Theme.divider(dc, Theme.px(dc, 140), safe, Theme.px(dc, Theme.SP_XL));
 
         // Step table: "1  Name ............ 2:00", each row inside the safe circle.
@@ -67,7 +68,7 @@ class SessionDetailView extends WatchUi.View {
             y += rowH;
         }
         if (shown < steps.size()) {
-            Theme.centerText(dc, y, Theme.small(), Theme.GREY, "+" + (steps.size() - shown).toString() + " more");
+            Theme.centerText(dc, y, Theme.small(), Theme.GREY, Tr.f(Rez.Strings.More, [steps.size() - shown]));
         }
 
         Theme.divider(dc, Theme.px(dc, 260), safe, Theme.px(dc, Theme.SP_XL));
@@ -78,7 +79,7 @@ class SessionDetailView extends WatchUi.View {
         for (var i = 0; i < lines.size(); i++) {
             Theme.centerText(dc, Theme.px(dc, 266 + 18 * i), Theme.label(), Theme.GREY, lines[i]);
         }
-        Theme.pill(dc, 312, "Start");
+        Theme.pill(dc, 312, Tr.s(Rez.Strings.Start));
         Theme.startHint(dc);
     }
 }

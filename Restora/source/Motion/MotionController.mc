@@ -28,7 +28,7 @@ class MotionController {
 
     //! Handle engine events (bitmask) at nowMs; returns the same bitmask.
     function onEvents(engine as SessionEngine, evt as Number, nowMs as Number) as Number {
-        HapticEngine.forEvents(evt);
+        HapticEngine.forEvents(evt, engine.breathingPhase());
         var id = engine.currentExerciseId();
         if ((evt & SessionEngine.EVT_STEP_START) != 0 || !sameId(id, _exerciseId)) {
             bindExercise(id);

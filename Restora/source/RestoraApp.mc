@@ -12,9 +12,16 @@ class RestoraApp extends Application.AppBase {
     }
 
     function onStop(state as Dictionary?) as Void {
+        if (ActivityLogKit.active != null) {
+            (ActivityLogKit.active as ActivityLog).finish(false);
+        }
     }
 
     function getInitialView() {
+        if (Onboarding.needed()) {
+            var view = new OnboardingView(0, true);
+            return [view, new OnboardingDelegate(view)];
+        }
         return [HomeMenu.build(), new HomeMenuDelegate()];
     }
 }

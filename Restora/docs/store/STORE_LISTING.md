@@ -2,7 +2,8 @@
 
 **App name:** RESTORA
 **Type:** Watch app
-**Devices:** Forerunner 165, Forerunner 165 Music
+**Devices:** Forerunner 165, Forerunner 165 Music, Forerunner 265, Forerunner 965, Forerunner 970, Forerunner 570 (42/47 mm), epix Pro (Gen 2) 42/47/51 mm, fēnix 8 AMOLED 43/47 mm
+**Languages:** English, Bahasa Indonesia
 **Category:** Health & Fitness
 **Price:** Free
 **Tagline:** Breathe. Move. Restore.
@@ -13,9 +14,9 @@ Guided breathing, mobility and recovery sessions on your wrist. Offline.
 
 ## Description
 
-RESTORA is a guided recovery companion for your Forerunner 165. Choose a short session, follow the timer and the animated figure, and let the watch guide you with gentle vibrations. Everything runs offline on the watch.
+RESTORA is a guided recovery companion for your Garmin watch. Choose a short session, follow the timer and the animated figure, and let the watch guide you with gentle vibrations. Sessions run offline on the watch and are saved to Garmin Connect as a training activity.
 
-**Nine modules, 42 guided sessions**
+**Nine modules, 41 guided sessions**
 
 - **Breathe** — Box breathing, 4-7-8, extended exhale, resonance breathing and your own custom pattern, with a visual pacer.
 - **Mind** — Mindful breathing, body scan, focus reset, mental unwind and gratitude reflection.
@@ -30,7 +31,9 @@ RESTORA is a guided recovery companion for your Forerunner 165. Choose a short s
 **Built for the watch**
 
 - Natural exercise figures with the working muscles in red, for all 49 movements (Anatomy X-Ray style in Settings). The timer never depends on the animation.
-- Haptic cues for each new exercise, side change and the end of a session.
+- Haptic cues for each new exercise, side change and the end of a session, and a short pulse exactly on every breathing phase change. Optional sound cues.
+- Each session is saved to Garmin Connect as a training activity with its duration and heart rate (can be turned off).
+- English and Bahasa Indonesia, following your watch language.
 - Button-first control: START to pause, DOWN to skip, UP to go back. Stray touches can't pause, skip or end a session.
 - Optional rest between exercises (10, 15 or 30 s).
 - Optional heart rate and HRV: compare your heart rate and HRV (RMSSD) at the start and end of a session, using your watch's own sensor.
@@ -47,10 +50,11 @@ First release. See `RELEASE_NOTES.md`.
 ## Permissions
 
 - **Sensor** — reads heart rate and beat-to-beat intervals during a session, only when you turn on *HR & HRV* in Settings (off by default).
+- **Fit** — records the session as an activity that the watch saves to your Garmin Connect account. Turn off in Settings → Garmin Connect.
 
 ## Screenshots
 
-`docs/store/screenshots/` (390 × 390, taken in the Connect IQ simulator).
+`docs/store/screenshots/` (390 × 390). 01–06 and 10 are simulator captures; 07, 08, 09, 11 and 12 are rendered from the motion model with the natural figure.
 
 ## Disclaimer (paste into the Store description)
 

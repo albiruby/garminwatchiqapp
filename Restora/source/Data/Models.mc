@@ -64,18 +64,19 @@ module Models {
     const SECONDS_PER_DAY = 86400;
 
     function categoryName(cat as Number) as String {
-        var names = ["Breathe", "Mind", "Circulate", "Mobility", "Sleep", "Recover", "Warm Up", "Prehab", "Travel"];
-        if (cat >= 0 && cat < names.size()) {
-            return names[cat];
+        var ids = [Rez.Strings.Cat0, Rez.Strings.Cat1, Rez.Strings.Cat2, Rez.Strings.Cat3, Rez.Strings.Cat4,
+            Rez.Strings.Cat5, Rez.Strings.Cat6, Rez.Strings.Cat7, Rez.Strings.Cat8];
+        if (cat >= 0 && cat < ids.size()) {
+            return Tr.s(ids[cat]);
         }
         return "?";
     }
 
     function categorySubtitle(cat as Number) as String {
-        var names = ["Calm your breath", "Meditate & focus", "Legs & circulation", "Stretch & move", "Wind down", "Post-activity",
-            "Before a run", "Strength for runners", "Long trips & sitting"];
-        if (cat >= 0 && cat < names.size()) {
-            return names[cat];
+        var ids = [Rez.Strings.CatSub0, Rez.Strings.CatSub1, Rez.Strings.CatSub2, Rez.Strings.CatSub3,
+            Rez.Strings.CatSub4, Rez.Strings.CatSub5, Rez.Strings.CatSub6, Rez.Strings.CatSub7, Rez.Strings.CatSub8];
+        if (cat >= 0 && cat < ids.size()) {
+            return Tr.s(ids[cat]);
         }
         return "";
     }

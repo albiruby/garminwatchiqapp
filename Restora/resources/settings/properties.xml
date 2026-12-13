@@ -15,4 +15,6 @@
     <property id="cbPause" type="number">0</property>
     <property id="cbMin" type="number">5</property>
     <property id="figXray" type="boolean">false</property>
+    <property id="recordActivity" type="boolean">true</property>
+    <property id="tones" type="boolean">false</property>
 </properties>

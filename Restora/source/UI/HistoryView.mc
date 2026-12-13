@@ -28,27 +28,28 @@ class HistoryView extends WatchUi.View {
         var cx = Theme.cx(dc);
         var safe = Theme.SAFE_PAGE;
         Theme.centerText(dc, Theme.px(dc, 44), Theme.body(), Theme.WHITE, Theme.clock());
-        Theme.centerText(dc, Theme.px(dc, 70), Theme.title(), Theme.WHITE, "This week");
+        Theme.centerText(dc, Theme.px(dc, 70), Theme.title(), Theme.WHITE, Tr.s(Rez.Strings.ThisWeek));
         Theme.divider(dc, Theme.px(dc, 108), safe, Theme.px(dc, Theme.SP_XL));
 
         if (page == 0) {
             var off = Theme.px(dc, 62);
-            stat(dc, cx - off, 112, "sessions", "SESSIONS");
-            stat(dc, cx + off, 112, "minutes", "MINUTES");
-            stat(dc, cx - off, 186, "categories", "MODULES");
-            stat(dc, cx + off, 186, "streak", "DAY STREAK");
+            stat(dc, cx - off, 112, "sessions", Tr.s(Rez.Strings.SessionsCaps));
+            stat(dc, cx + off, 112, "minutes", Tr.s(Rez.Strings.MinutesCaps));
+            stat(dc, cx - off, 186, "categories", Tr.s(Rez.Strings.ModulesCaps));
+            stat(dc, cx + off, 186, "streak", Tr.s(Rez.Strings.StreakCaps));
             dc.setColor(Theme.LINE, Graphics.COLOR_TRANSPARENT);
             dc.drawLine(cx, Theme.px(dc, 118), cx, Theme.px(dc, 244));
             Theme.divider(dc, Theme.px(dc, 180), safe, Theme.px(dc, 46));
             shareBar(dc, Theme.px(dc, 262));
             var rate = _m.get("completionRate");
             Theme.centerText(dc, Theme.px(dc, 276), Theme.small(), Theme.WHITE,
-                rate.isAvailable() ? rate.value.toString() + "% completed" : "No sessions yet");
-            Theme.centerText(dc, Theme.px(dc, 300), Theme.label(), Theme.GREY, "RESTORA CALC");
+                rate.isAvailable() ? Tr.f(Rez.Strings.PctCompleted, [rate.value]) : Tr.s(Rez.Strings.NoSessions));
+            Theme.centerText(dc, Theme.px(dc, 300), Theme.label(), Theme.GREY, Tr.s(Rez.Strings.RestoraCalcCaps));
         } else {
             var rows = [
-                ["Circulation", "circulation"], ["Leg elevation", "elevation"], ["Wind-down", "windDown"],
-                ["Avg session", "avgSession"], ["Pre-session HR (14 d)", "hrBaseline"]
+                [Tr.s(Rez.Strings.Circulation), "circulation"], [Tr.s(Rez.Strings.LegElevation), "elevation"],
+                [Tr.s(Rez.Strings.WindDown), "windDown"], [Tr.s(Rez.Strings.AvgSession), "avgSession"],
+                [Tr.s(Rez.Strings.PreHr), "hrBaseline"]
             ];
             var rowH = Theme.px(dc, Theme.SP_XXXL);
             var y = Theme.px(dc, 116);
@@ -68,9 +69,9 @@ class HistoryView extends WatchUi.View {
                 y += rowH;
             }
             var top = SessionLibrary.get(_m.get("mostUsed").value);
-            Theme.fitLine(dc, Theme.px(dc, 282), "Top: " + ((top != null) ? top[SessionLibrary.F_NAME] : "--"),
+            Theme.fitLine(dc, Theme.px(dc, 282), Tr.f(Rez.Strings.Top, [(top != null) ? top[SessionLibrary.F_NAME] : "--"]),
                 Theme.small(), null, safe, Theme.GREEN);
-            Theme.centerText(dc, Theme.px(dc, 304), Theme.label(), Theme.GREY, "RESTORA CALC");
+            Theme.centerText(dc, Theme.px(dc, 304), Theme.label(), Theme.GREY, Tr.s(Rez.Strings.RestoraCalcCaps));
         }
     }
 

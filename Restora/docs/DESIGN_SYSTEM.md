@@ -165,7 +165,7 @@ Session states keep one layout: `IDLE → COUNTDOWN → RUNNING ⇄ PAUSED → (
 - **Button-first**: START selects, starts and pauses; DOWN skips; BACK goes back or asks to end the session. Menus also take touch. During a session taps and up/down swipes are ignored, so a sleeve or a stretch against the wrist can't pause or skip; a swipe right only opens the End prompt, and only START ends the session.
 - A green arc at the 2 o'clock bezel position marks START wherever START has a meaning.
 - Any session is at most 3 presses from Home.
-- Haptics mark events, not time: step start (2 pulses), side change (1 long), completion (3). Breathing and breath-synced phase cues are throttled to one per ~9 s.
+- Haptics mark events, not time: step start (2 pulses), side change (1 long), completion (3). Breathing exercises get one short pulse exactly at every phase change (inhale long-ish, hold tiny, exhale longest), timed by a one-shot timer at the phase edge rather than the frame clock. Breath-synced movement cues stay throttled to one per ~9 s. Optional tones (Settings → Sound cues) follow the same events.
 
 ## Motion and rendering
 

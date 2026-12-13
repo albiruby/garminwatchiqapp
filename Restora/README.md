@@ -1,6 +1,6 @@
 # RESTORA
 
-Guided recovery & breathing companion untuk Forerunner 165 / 165 Music. Bukan perangkat medis.
+Guided recovery & breathing companion untuk Forerunner 165 / 165 Music, Forerunner 265/965/970/570, epix Pro (Gen 2) dan fēnix 8 AMOLED. Bahasa Inggris dan Indonesia. Bukan perangkat medis.
 
 Dokumen lanjutan:
 - [RESTORA](docs/RESTORA.md)

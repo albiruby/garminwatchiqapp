@@ -4,7 +4,7 @@ screenshots (docs/store/screenshots) and the logo.
 
 Output: docs/store/marketing/
   hero-1920x1080.png, cover-1440x720.png, feature-1024x500.png,
-  square-1080.png, screen-01..07-1080x1080.png (captioned, framed)
+  square-1080.png, screen-01..08-1080x1080.png (captioned, framed)
 
 The watch frame is a generic round bezel drawn here (no Garmin device art).
 Usage: python tools/store/make_store_images.py
@@ -23,14 +23,14 @@ BG_TOP, BG_BOTTOM = (6, 12, 10), (0, 0, 0)
 GREEN, WHITE, GREY, SOFT = (79, 201, 122), (242, 243, 239), (138, 145, 140), (201, 206, 201)
 
 SCREENS = [
-    ("01-home.png", "Six recovery modules", "Breathe, Mind, Circulate, Mobility, Sleep, Recover"),
-    ("02-module.png", "33 guided sessions", "From 3 to 20 minutes"),
+    ("01-home.png", "Nine recovery modules", "Breathe, Mind, Circulate, Mobility, Sleep, Recover, Warm Up, Prehab, Travel"),
+    ("02-module.png", "41 guided sessions", "From 3 to 20 minutes"),
     ("03-detail.png", "Know before you start", "Every step, its time and a safety note"),
-    ("07-figure.png", "Animated movement guide", "Anatomical figures for 36 exercises"),
-    ("09-figure-front.png", "Neck, shoulders, chest", "3/4 view for upper-body work"),
-    ("04-breathing.png", "Breathing pacer", "Follow the ring, or build your own pattern"),
-    ("05-summary.png", "Clear results", "Measured by Garmin, or calculated by RESTORA"),
-    ("06-end-session.png", "Button-first control", "START, UP, DOWN and BACK, no touch needed"),
+    ("07-figure.png", "Animated movement guide", "A natural figure for 49 movements"),
+    ("11-figure-warmup.png", "Warm up before you run", "Leg swings, high knees, lunges and more"),
+    ("12-figure-prehab.png", "Prehab for runners", "Bridges, bird dogs, calf raises and balance"),
+    ("04-breathing.png", "Breathing pacer", "Vibration on every phase, or build your own pattern"),
+    ("05-summary.png", "Saved to Garmin Connect", "Duration and heart rate, plus RESTORA's own calculations"),
 ]
 
 
@@ -99,7 +99,7 @@ def brand(canvas, x, y, scale, align="left"):
     tag = font(int(44 * scale), 400)
     sub = font(int(30 * scale), 400)
     lines = [("RESTORA", title, WHITE, int(140 * scale)), ("Breathe. Move. Restore.", tag, GREEN, int(64 * scale)),
-             ("Guided recovery for Forerunner 165", sub, GREY, int(40 * scale))]
+             ("Guided recovery for Garmin runners", sub, GREY, int(40 * scale))]
 
     def lx(text, f):
         return int(x - d.textlength(text, font=f) / 2) if align == "center" else x

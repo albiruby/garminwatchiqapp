@@ -2,6 +2,12 @@
     <setting propertyKey="@Properties.haptics" title="@Strings.SetHaptics">
         <settingConfig type="boolean"/>
     </setting>
+    <setting propertyKey="@Properties.tones" title="@Strings.SetTones">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.recordActivity" title="@Strings.SetRecord">
+        <settingConfig type="boolean"/>
+    </setting>
     <setting propertyKey="@Properties.countdown" title="@Strings.SetCountdown">
         <settingConfig type="list">
             <listEntry value="3">3</listEntry>

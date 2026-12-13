@@ -33,6 +33,6 @@ module SensorAvailability {
         if (hasLiveHeartRate() || hasHeartRateHistory()) {
             return "HR";
         }
-        return "None";
+        return Tr.s(Rez.Strings.SensorNone);
     }
 }

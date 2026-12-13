@@ -5,18 +5,18 @@ import Toybox.WatchUi;
 //! Any session is reachable in <= 3 presses: module -> session -> START.
 module HomeMenu {
     function build() as WatchUi.CustomMenu {
-        var menu = MenuKit.newMenu("RESTORA", "RECOVERY COMPANION", true);
+        var menu = MenuKit.newMenu("RESTORA", Tr.s(Rez.Strings.HomeSub), true);
         var lastId = HistoryRepository.lastSessionId();
         var last = SessionLibrary.get(lastId);
         if (last != null) {
-            menu.addItem(new RowItem(:continue, "Continue", last[SessionLibrary.F_NAME] + " · "
-                + RecordUtil.toMinutes(SessionLibrary.totalSeconds(last)).toString() + " min", Icons.PLAY, null));
+            menu.addItem(new RowItem(:continue, Tr.s(Rez.Strings.Continue), Tr.f(Rez.Strings.ContinueSub,
+                [last[SessionLibrary.F_NAME], RecordUtil.toMinutes(SessionLibrary.totalSeconds(last))]), Icons.PLAY, null));
         }
         for (var c = 0; c < Models.CAT_COUNT; c++) {
             menu.addItem(new RowItem(c, Models.categoryName(c), Models.categorySubtitle(c), c, null));
         }
-        menu.addItem(new RowItem(:history, "History", "Week and sessions", Icons.HISTORY, null));
-        menu.addItem(new RowItem(:settings, "Settings", "Haptics, countdown", Icons.SETTINGS, null));
+        menu.addItem(new RowItem(:history, Tr.s(Rez.Strings.History), Tr.s(Rez.Strings.HistorySub), Icons.HISTORY, null));
+        menu.addItem(new RowItem(:settings, Tr.s(Rez.Strings.Settings), Tr.s(Rez.Strings.SettingsSub), Icons.SETTINGS, null));
         return menu;
     }
 }
