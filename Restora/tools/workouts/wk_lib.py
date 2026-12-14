@@ -195,3 +195,12 @@ def gif(a, path, title=None, cell=200, k=2, fps=20):
         dr.text((8 * k, (cell - 18) * k), info["label"], fill="#4FC97A", font_size=11 * k)
         frames.append(tile.resize((cell, cell), Image.LANCZOS).convert("P", palette=Image.ADAPTIVE, colors=64))
     frames[0].save(path, save_all=True, append_images=frames[1:], duration=int(1000 / fps), loop=0, disposal=2)
+
+
+def prepare(a):
+    """Dip fix + camera fit for a generated variant. Restora's own session
+    animations (patterns_i.restora) keep the framing they were tuned with."""
+    if a.pop("session", False):
+        return a
+    fix_dips(a)
+    return fit_cam(a)

@@ -238,6 +238,8 @@ module ContentText {
             "SINK" => Rez.Strings.PL_SINK,
             "SINK BACK" => Rez.Strings.PL_SINK_BACK,
             "SIT" => Rez.Strings.PL_SIT,
+            "SIT BACK" => Rez.Strings.PL_SIT_BACK,
+            "SIT TALL" => Rez.Strings.PL_SIT_TALL,
             "SIT UP" => Rez.Strings.PL_SIT_UP,
             "SKIP" => Rez.Strings.PL_SKIP,
             "SLIDE DOWN" => Rez.Strings.PL_SLIDE_DOWN,

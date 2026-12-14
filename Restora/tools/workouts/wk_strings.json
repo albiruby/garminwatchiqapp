@@ -805,6 +805,251 @@
    119,
    "Heels to the glutes",
    "Tumit ke bokong"
+  ],
+  [
+   120,
+   "Keep heel down",
+   "Tumit tetap menapak"
+  ],
+  [
+   121,
+   "Flow with breath",
+   "Ikuti irama napas"
+  ],
+  [
+   122,
+   "Breathe into the back",
+   "Napas ke punggung"
+  ],
+  [
+   123,
+   "Hinge at hips, back long",
+   "Tekuk pinggul, punggung lurus"
+  ],
+  [
+   124,
+   "Heel to glute, knees close",
+   "Tumit ke bokong, lutut rapat"
+  ],
+  [
+   125,
+   "Tuck pelvis, shift forward",
+   "Panggul masuk, geser maju"
+  ],
+  [
+   126,
+   "Hug knee in, back relaxed",
+   "Peluk lutut, punggung rileks"
+  ],
+  [
+   127,
+   "Figure four, ease into it",
+   "Posisi angka 4, perlahan"
+  ],
+  [
+   128,
+   "Ear toward shoulder, soft",
+   "Telinga ke bahu, lembut"
+  ],
+  [
+   129,
+   "Roll shoulders back slowly",
+   "Putar bahu ke belakang"
+  ],
+  [
+   130,
+   "Circle the ankle slowly",
+   "Putar ankle perlahan"
+  ],
+  [
+   131,
+   "Knee over toes, heel down",
+   "Lutut ke depan, tumit turun"
+  ],
+  [
+   132,
+   "Open the chest to the side",
+   "Buka dada ke samping"
+  ],
+  [
+   133,
+   "Slow circles, easy range",
+   "Putar pelan, gerak ringan"
+  ],
+  [
+   134,
+   "Knees side to side, slow",
+   "Lutut kanan-kiri, pelan"
+  ],
+  [
+   135,
+   "Lunge, hand down, reach up",
+   "Lunge, tangan turun, raih"
+  ],
+  [
+   136,
+   "Slow circles, knees soft",
+   "Putar pelan, lutut lemas"
+  ],
+  [
+   137,
+   "Lift knee, stand tall",
+   "Angkat lutut, badan tegak"
+  ],
+  [
+   138,
+   "Arm across, gentle hold",
+   "Lengan menyilang, tahan"
+  ],
+  [
+   139,
+   "Open arms, lift the chest",
+   "Buka lengan, angkat dada"
+  ],
+  [
+   140,
+   "Lean back over the chair",
+   "Condong ke belakang kursi"
+  ],
+  [
+   141,
+   "Soles together, knees open",
+   "Telapak bertemu, lutut buka"
+  ],
+  [
+   142,
+   "Knees to one side, breathe",
+   "Lutut ke satu sisi"
+  ],
+  [
+   143,
+   "Top arm opens behind you",
+   "Lengan atas buka ke belakang"
+  ],
+  [
+   144,
+   "Lie still, soften the body",
+   "Berbaring diam, lemaskan"
+  ],
+  [
+   145,
+   "Swing through, hold a wall",
+   "Ayun lurus, pegang dinding"
+  ],
+  [
+   146,
+   "Swing out and across",
+   "Ayun keluar dan menyilang"
+  ],
+  [
+   147,
+   "Brisk march, arms drive",
+   "Langkah cepat, lengan aktif"
+  ],
+  [
+   148,
+   "Squeeze glutes, ribs down",
+   "Kencangkan bokong"
+  ],
+  [
+   149,
+   "Back level, reach long",
+   "Punggung rata, raih jauh"
+  ],
+  [
+   150,
+   "Soft knee, eyes ahead",
+   "Lutut lemas, lihat depan"
+  ],
+  [
+   151,
+   "Hips high, body in line",
+   "Pinggul tinggi, tubuh lurus"
+  ],
+  [
+   152,
+   "Chin back, eyes level",
+   "Dagu mundur, mata lurus"
+  ],
+  [
+   153,
+   "Hips forward, lift chest",
+   "Pinggul maju, dada naik"
+  ],
+  [
+   154,
+   "Fingers back, arm long",
+   "Jari ke belakang, lengan lurus"
+  ],
+  [
+   155,
+   "Square hips, fold forward",
+   "Pinggul lurus, condong maju"
+  ],
+  [
+   156,
+   "Knees wide, rock hips back",
+   "Lutut lebar, pinggul mundur"
+  ],
+  [
+   157,
+   "Stand tall, breathe slow",
+   "Berdiri tegak, napas pelan"
+  ],
+  [
+   158,
+   "Reach up, shoulders down",
+   "Raih ke atas, bahu turun"
+  ],
+  [
+   159,
+   "Sit back, arms reach up",
+   "Duduk ke belakang, raih atas"
+  ],
+  [
+   160,
+   "Fold from the hips, relax",
+   "Lipat dari pinggul, rileks"
+  ],
+  [
+   161,
+   "Long flat back, look down",
+   "Punggung lurus, lihat bawah"
+  ],
+  [
+   162,
+   "Hips level, reach long",
+   "Pinggul rata, raih jauh"
+  ],
+  [
+   163,
+   "Hips high, heels down",
+   "Pinggul tinggi, tumit turun"
+  ],
+  [
+   164,
+   "Lift the chest, hips down",
+   "Angkat dada, pinggul turun"
+  ],
+  [
+   165,
+   "Chest up, legs long",
+   "Dada naik, kaki lurus"
+  ],
+  [
+   166,
+   "Sit tall, legs long",
+   "Duduk tegak, kaki lurus"
+  ],
+  [
+   167,
+   "Sit on the heels, spine tall",
+   "Duduk di tumit, punggung tegak"
+  ],
+  [
+   168,
+   "Hands under shoulders, back flat",
+   "Tangan di bawah bahu"
   ]
  ],
  "phases": {
@@ -822,6 +1067,8 @@
   "DIP": "TEKUK",
   "ROLL": "GULIR",
   "ROUND": "BULATKAN",
-  "ARCH": "LENGKUNG"
+  "ARCH": "LENGKUNG",
+  "SIT BACK": "DUDUK",
+  "SIT TALL": "DUDUK TEGAK"
  }
 }

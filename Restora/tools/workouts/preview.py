@@ -13,8 +13,7 @@ out, keys = sys.argv[1], sys.argv[2:]
 anims = {}
 for k in keys:
     a = V.VARIANTS[k]()
-    wk_lib.fix_dips(a)
-    wk_lib.fit_cam(a)
+    wk_lib.prepare(a)
     anims[k] = a
 probs = wk_lib.check(anims)
 print("\n".join(probs) if probs else "check ok")

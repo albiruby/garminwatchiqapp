@@ -82,9 +82,17 @@ def compact(a):
     for k, j in (("wallX", "wx"), ("floorHalf", "f"), ("handBend", "hb")):
         if k in a:
             o[j] = r1(a[k])
-    for k, j in (("wallY", "wy"), ("chair", "ch"), ("bench", "bn"), ("benchLegs", "bk"), ("balls", "bl")):
+    for k, j in (("wallY", "wy"), ("chair", "ch"), ("bench", "bn"), ("benchLegs", "bk"), ("balls", "bl"),
+                 ("pivot", "pv"), ("range", "rg")):
         if k in a:
             o[j] = [r1(v) for v in a[k]]
+    for k, j in (("view", "v"), ("parts", "pt"), ("rangeJoint", "rj")):
+        if a.get(k):
+            o[j] = a[k]
+    if a.get("legs"):
+        o["lg"] = 1
+    if a.get("clip"):
+        o["cl"] = [int(v) for v in a["clip"]]
     if a.get("muscle"):
         o["m"] = a["muscle"]
     if a.get("holdLabel"):
@@ -98,8 +106,7 @@ def build_variants(keys):
     anims = {}
     for k in keys:
         a = V.VARIANTS[k]()
-        wk_lib.fix_dips(a)
-        wk_lib.fit_cam(a)
+        wk_lib.prepare(a)
         anims[k] = a
     return anims
 

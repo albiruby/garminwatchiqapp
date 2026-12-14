@@ -127,6 +127,14 @@ module WorkoutCatalog {
         if (o["bn"] != null) { def[:bench] = floats(o["bn"]); }
         if (o["bk"] != null) { def[:benchLegs] = floats(o["bk"]); }
         if (o["bl"] != null) { def[:balls] = floats(o["bl"]); }
+        // Restora session animations reused by the catalog (front view, partial figures)
+        if (o["v"] != null) { def[:view] = o["v"]; }
+        if (o["lg"] != null) { def[:legs] = true; }
+        if (o["pv"] != null) { def[:pivot] = floats(o["pv"]); }
+        if (o["pt"] != null) { def[:parts] = o["pt"]; }
+        if (o["cl"] != null) { def[:clip] = o["cl"]; }
+        if (o["rj"] != null) { def[:rangeJoint] = o["rj"]; }
+        if (o["rg"] != null) { def[:range] = floats(o["rg"]); }
         return def;
     }
 
