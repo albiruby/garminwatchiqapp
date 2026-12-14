@@ -23,6 +23,16 @@ CAT_ID = {
 
 # animation cue (English) -> Indonesian
 CUE_ID = {
+    # conditioning (patterns_m.py)
+    "Fast arms, stay low": "Lengan cepat, tetap rendah",
+    "Both arms together": "Kedua lengan bersamaan",
+    "High to low, turn the hips": "Atas ke bawah, putar pinggul",
+    "Low to high, turn the hips": "Bawah ke atas, putar pinggul",
+    "Down, back, in, jump": "Turun, mundur, masuk, lompat",
+    "Chest to the floor, jump": "Dada ke lantai, lompat",
+    "Tall walk, tight core": "Jalan tegak, perut kencang",
+    "Arms locked overhead": "Lengan lurus di atas",
+    "Hug it high, walk tall": "Peluk tinggi, jalan tegak",
     # stability (patterns_l.py)
     "Elbow pinned, rotate out": "Siku diam, putar keluar",
     "Elbow pinned, rotate in": "Siku diam, putar ke dalam",
@@ -242,6 +252,7 @@ PHASE_ID = {
     "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
     "ROCK": "AYUN", "DIP": "TEKUK", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
     "SIT BACK": "DUDUK", "SIT TALL": "DUDUK TEGAK",
+    "WAVE": "OMBAK", "CHOP": "TEBAS", "JUMP BACK": "LOMPAT MUNDUR", "JUMP IN": "LOMPAT MASUK",
     "ROTATE OUT": "PUTAR KELUAR", "ROTATE IN": "PUTAR MASUK",
     "OUT": "BUKA", "IN": "TUTUP", "PUNCH": "PUKUL", "GUARD": "JAGA", "SLAM": "BANTING",
 }

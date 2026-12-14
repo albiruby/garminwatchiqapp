@@ -180,6 +180,7 @@ module ContentText {
             "CAT" => Rez.Strings.PL_CAT,
             "CATCH" => Rez.Strings.PL_CATCH,
             "CENTRE" => Rez.Strings.PL_CENTRE,
+            "CHOP" => Rez.Strings.PL_CHOP,
             "CIRCLE" => Rez.Strings.PL_CIRCLE,
             "CLOSE" => Rez.Strings.PL_CLOSE,
             "COW" => Rez.Strings.PL_COW,
@@ -203,6 +204,8 @@ module ContentText {
             "HOP" => Rez.Strings.PL_HOP,
             "IN" => Rez.Strings.PL_IN,
             "JUMP" => Rez.Strings.PL_JUMP,
+            "JUMP BACK" => Rez.Strings.PL_JUMP_BACK,
+            "JUMP IN" => Rez.Strings.PL_JUMP_IN,
             "KICK" => Rez.Strings.PL_KICK,
             "KNEE UP" => Rez.Strings.PL_KNEE_UP,
             "LAND" => Rez.Strings.PL_LAND,
@@ -268,7 +271,8 @@ module ContentText {
             "TUCK" => Rez.Strings.PL_TUCK,
             "TWIST" => Rez.Strings.PL_TWIST,
             "UP" => Rez.Strings.PL_UP,
-            "WALK" => Rez.Strings.PL_WALK
+            "WALK" => Rez.Strings.PL_WALK,
+            "WAVE" => Rez.Strings.PL_WAVE
         };
     }
 }

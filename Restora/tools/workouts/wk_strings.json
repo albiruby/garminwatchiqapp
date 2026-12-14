@@ -978,168 +978,223 @@
   ],
   [
    154,
+   "Tiny fast steps on toes",
+   "Langkah kecil cepat, jinjit"
+  ],
+  [
+   155,
+   "Relaxed, fast, tall",
+   "Rileks, cepat, tegak"
+  ],
+  [
+   156,
    "Hips high, body in line",
    "Pinggul tinggi, tubuh lurus"
   ],
   [
-   155,
+   157,
    "Chin back, eyes level",
    "Dagu mundur, mata lurus"
   ],
   [
-   156,
+   158,
    "Hips forward, lift chest",
    "Pinggul maju, dada naik"
   ],
   [
-   157,
+   159,
    "Fingers back, arm long",
    "Jari ke belakang, lengan lurus"
   ],
   [
-   158,
+   160,
    "Square hips, fold forward",
    "Pinggul lurus, condong maju"
   ],
   [
-   159,
+   161,
    "Knees wide, rock hips back",
    "Lutut lebar, pinggul mundur"
   ],
   [
-   160,
+   162,
    "Stand tall, breathe slow",
    "Berdiri tegak, napas pelan"
   ],
   [
-   161,
+   163,
    "Reach up, shoulders down",
    "Raih ke atas, bahu turun"
   ],
   [
-   162,
+   164,
    "Sit back, arms reach up",
    "Duduk ke belakang, raih atas"
   ],
   [
-   163,
+   165,
    "Fold from the hips, relax",
    "Lipat dari pinggul, rileks"
   ],
   [
-   164,
+   166,
    "Long flat back, look down",
    "Punggung lurus, lihat bawah"
   ],
   [
-   165,
+   167,
    "Hips level, reach long",
    "Pinggul rata, raih jauh"
   ],
   [
-   166,
+   168,
    "Hips high, heels down",
    "Pinggul tinggi, tumit turun"
   ],
   [
-   167,
+   169,
    "Lift the chest, hips down",
    "Angkat dada, pinggul turun"
   ],
   [
-   168,
+   170,
    "Chest up, legs long",
    "Dada naik, kaki lurus"
   ],
   [
-   169,
+   171,
    "Sit tall, legs long",
    "Duduk tegak, kaki lurus"
   ],
   [
-   170,
+   172,
    "Sit on the heels, spine tall",
    "Duduk di tumit, punggung tegak"
   ],
   [
-   171,
+   173,
    "Hands under shoulders, back flat",
    "Tangan di bawah bahu"
   ],
   [
-   172,
+   174,
    "Arms up, feet out",
    "Tangan naik, kaki buka"
   ],
   [
-   173,
+   175,
    "Arms up and down",
    "Tangan naik turun"
   ],
   [
-   174,
+   176,
    "Light, quick hops",
    "Lompat ringan, cepat"
   ],
   [
-   175,
+   177,
    "Spin the rope fast",
    "Putar tali cepat"
   ],
   [
-   176,
+   178,
    "Jog on the spot",
    "Lari di tempat"
   ],
   [
-   177,
+   179,
    "Cross and uncross",
    "Silang, lalu buka"
   ],
   [
-   178,
+   180,
    "Snap out, back to guard",
    "Pukul, kembali jaga"
   ],
   [
-   179,
+   181,
    "Both fists drive out",
    "Dua tinju mendorong"
   ],
   [
-   180,
+   182,
    "Reach high, slam hard",
    "Raih tinggi, banting"
   ],
   [
-   181,
+   183,
    "Elbow pinned, rotate out",
    "Siku diam, putar keluar"
   ],
   [
-   182,
+   184,
    "Elbow pinned, rotate in",
    "Siku diam, putar ke dalam"
   ],
   [
-   183,
+   185,
    "Elbow at shoulder height",
    "Siku setinggi bahu"
   ],
   [
-   184,
+   186,
    "Thumbs up, lift the arms",
    "Jempol atas, angkat lengan"
   ],
   [
-   185,
+   187,
    "Sole to the ceiling",
    "Telapak ke langit-langit"
   ],
   [
-   186,
+   188,
    "Leg long, hips level",
    "Kaki lurus, pinggul rata"
+  ],
+  [
+   189,
+   "Fast arms, stay low",
+   "Lengan cepat, tetap rendah"
+  ],
+  [
+   190,
+   "Both arms together",
+   "Kedua lengan bersamaan"
+  ],
+  [
+   191,
+   "High to low, turn the hips",
+   "Atas ke bawah, putar pinggul"
+  ],
+  [
+   192,
+   "Low to high, turn the hips",
+   "Bawah ke atas, putar pinggul"
+  ],
+  [
+   193,
+   "Down, back, in, jump",
+   "Turun, mundur, masuk, lompat"
+  ],
+  [
+   194,
+   "Chest to the floor, jump",
+   "Dada ke lantai, lompat"
+  ],
+  [
+   195,
+   "Tall walk, tight core",
+   "Jalan tegak, perut kencang"
+  ],
+  [
+   196,
+   "Arms locked overhead",
+   "Lengan lurus di atas"
+  ],
+  [
+   197,
+   "Hug it high, walk tall",
+   "Peluk tinggi, jalan tegak"
   ]
  ],
  "phases": {
@@ -1160,6 +1215,10 @@
   "ARCH": "LENGKUNG",
   "SIT BACK": "DUDUK",
   "SIT TALL": "DUDUK TEGAK",
+  "WAVE": "OMBAK",
+  "CHOP": "TEBAS",
+  "JUMP BACK": "LOMPAT MUNDUR",
+  "JUMP IN": "LOMPAT MASUK",
   "ROTATE OUT": "PUTAR KELUAR",
   "ROTATE IN": "PUTAR MASUK",
   "OUT": "BUKA",

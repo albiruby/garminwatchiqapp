@@ -1239,3 +1239,171 @@ SUSPENSION_MAP = {
 }
 CATEGORY_MAPS.update({"Banded Exercises": BANDED_MAP, "Shoulder Stability": SHOULDER_STABILITY_MAP,
                       "Hip Stability": HIP_STABILITY_MAP, "Suspension": SUSPENSION_MAP})
+
+import patterns_m as pm  # noqa: E402
+SANDBAG = [mm.EQ_BALL, AT_HANDS, 0]
+VARIANTS_M = {
+    "rope_wave": V(pm.wave_anim, c="Fast arms, stay low"),
+    "rope_wave_double": V(pm.wave_anim, double=True, c="Both arms together"),
+    "rope_slam": V(pk.slam_anim, c="Reach high, slam hard"),
+    "chop": V(pm.chop_anim, c="High to low, turn the hips"),
+    "chop_rev": V(pm.chop_anim, reverse=True, c="Low to high, turn the hips"),
+    "chop_ball": V(pm.chop_anim, equip=BALL, c="High to low, turn the hips"),
+    "chop_db": V(pm.chop_anim, equip=DB_END1, c="High to low, turn the hips"),
+    "chop_kneel": V(pm.chop_anim, kneeling=True, c="High to low, turn the hips"),
+    "chop_kneel_rev": V(pm.chop_anim, kneeling=True, reverse=True, c="Low to high, turn the hips"),
+    "burpee": V(pm.burpee_anim, c="Down, back, in, jump"),
+    "burpee_push": V(pm.burpee_anim, push=True, c="Chest to the floor, jump"),
+    "carry_db": V(pm.carry_anim, equip=DB_SIDES, c="Tall walk, tight core"),
+    "carry_kb": V(pm.carry_anim, equip=[mm.EQ_KB, AT_HANDS, 1], c="Tall walk, tight core"),
+    "carry_oh": V(pm.carry_anim, hold="overhead", equip=DB_ENDS, c="Arms locked overhead"),
+    "carry_front": V(pm.carry_anim, hold="goblet", equip=KB, c="Hug it high, walk tall"),
+    "clean_bb": V(CLEAN, BB_HANDS, c="Pull, drop, catch"),
+}
+VARIANTS.update(VARIANTS_M)
+
+SIDE_BEND = ("yoga_arms_up", A)
+CORE_MAP.update(_weighted({
+    "absJabs": ("punch_fw", A), "bodyBarObliqueTwist": ("russian_twist_up", A), "cableCorePress": ("cable_press", A),
+    "cableSideBend": SIDE_BEND, "sideBend": SIDE_BEND, "crescentCircle": ("r_hip_circles", A),
+    "halfTurkishGetUp": ("situp", A), "kettlebellWindmill": ("yoga_half_fold", A), "sideAbsLegLift": SIDE_BEND,
+    "triangleHipPress": ("bridge", A), "windmillSwitches": ("yoga_half_fold", A), "overheadWalk": ("carry_oh", False),
+    "bicepCurlWithLegExtension": ("curl_seated", A), "rowing1": ("row_seated", A), "rowing2": ("row_seated", A),
+    "snakeTwist1And2": ("russian_twist", A), "turkishGetUp": ("situp", A),
+    "sideBendLowWheelchair": ("r_thoracic_ext", A), "sideBendMidWheelchair": ("r_thoracic_ext", A),
+    "sideBendHighWheelchair": ("r_thoracic_ext", A), "seatedSideBend": ("r_thoracic_ext", A),
+}))
+CORE_MAP.update({"bicepCurlWithLegExtensionWithWeights": ("curl_seated", A),
+                 "rowing1WithWeights": ("row_seated", A), "rowing2WithWeights": ("row_seated", A)})
+OLYMPIC_MAP = {
+    "barbellHangPowerClean": ("clean_bb", A), "barbellHangSquatClean": ("clean_bb", False),
+    "barbellPowerClean": ("clean_bb", A), "barbellPowerSnatch": ("snatch_bb", A),
+    "barbellSquatClean": ("clean_bb", False), "cleanAndJerk": ("clean_bb", A),
+    "barbellHangPowerSnatch": ("snatch_bb", A), "barbellHangPull": ("upright_row_bb", A),
+    "barbellHighPull": ("upright_row_bb", A), "barbellSnatch": ("snatch_bb", False),
+    "barbellSplitJerk": ("push_press_bb", A), "clean": ("clean_bb", False), "dumbbellClean": ("clean_db", False),
+    "dumbbellHangPull": ("upright_row_db", A), "oneHandDumbbellSplitSnatch": ("snatch_db", A),
+    "pushJerk": ("push_press_bb", A), "singleArmDumbbellSnatch": ("snatch_db", False),
+    "singleArmHangSnatch": ("snatch_db", A), "singleArmKettlebellSnatch": ("snatch_db", A),
+    "splitJerk": ("push_press_bb", A), "squatCleanAndJerk": ("clean_bb", A), "dumbbellHangSnatch": ("snatch_db", A),
+    "dumbbellPowerCleanAndJerk": ("clean_db", A), "dumbbellPowerCleanAndPushPress": ("clean_db", A),
+    "dumbbellPowerCleanAndStrictPress": ("clean_db", A), "dumbbellSnatch": ("snatch_db", False),
+    "medicineBallClean": ("clean_db", A), "cleanAndPress": ("clean_bb", A), "snatch": ("snatch_bb", False),
+}
+WAVE, WAVE2 = ("rope_wave", False), ("rope_wave_double", False)
+BATTLE_ROPE_MAP = {
+    "alternatingFigureEight": ("rope_wave", A), "alternatingJumpWave": ("rope_wave", A),
+    "alternatingKneelingToStandingWave": ("rope_wave", A), "alternatingLungeWave": ("rope_wave", A),
+    "alternatingSquatWave": WAVE, "alternatingWave": WAVE, "alternatingWaveWithLateralShuffle": ("rope_wave", A),
+    "clapWave": ("rope_wave_double", A), "doubleArmFigureEight": ("rope_wave_double", A),
+    "doubleArmSideToSideSnake": ("rope_wave_double", A), "doubleArmSideWave": ("rope_wave_double", A),
+    "doubleArmSlam": ("rope_slam", False), "doubleArmWave": WAVE2, "grapplerToss": ("chop", A),
+    "hipToss": ("chop", A), "inAndOutWave": ("rope_wave_double", A), "insideCircle": ("rope_wave_double", A),
+    "jumpingJacks": ("jacks", A), "outsideCircle": ("rope_wave_double", A), "rainbow": ("chop_rev", A),
+    "sidePlankWave": ("plank_elbow", A), "sidewinder": ("rope_wave_double", A),
+    "sittingRussianTwist": ("russian_twist", A), "snakeWave": ("rope_wave_double", A), "splitJack": ("jump_lunge", A),
+    "stageCoach": ("rope_slam", A), "ultimateWarrior": ("rope_wave", A), "upperCuts": ("punch_fw", A),
+}
+CHOP_MAP = _weighted({
+    "cablePullThrough": ("kb_swing", A), "cableRotationalLift": ("chop_rev", A), "cableWoodchop": ("chop", False),
+    "crossChopToKnee": ("chop", A), "dumbbellChop": ("chop_db", False), "halfKneelingRotation": ("chop_kneel", A),
+    "halfKneelingRotationalChop": ("chop_kneel", A), "halfKneelingRotationalReverseChop": ("chop_kneel_rev", A),
+    "halfKneelingStabilityChop": ("chop_kneel", A), "halfKneelingStabilityReverseChop": ("chop_kneel_rev", A),
+    "kneelingRotationalChop": ("chop_kneel", False), "kneelingRotationalReverseChop": ("chop_kneel_rev", False),
+    "kneelingStabilityChop": ("chop_kneel", False), "kneelingWoodchopper": ("chop_kneel", False),
+    "medicineBallWoodChops": ("chop_ball", False), "powerSquatChops": ("chop", A),
+    "standingRotationalChop": ("chop", False), "standingSplitRotationalChop": ("chop", A),
+    "standingSplitRotationalReverseChop": ("chop_rev", A), "standingStabilityReverseChop": ("chop_rev", False),
+})
+TOTAL_BODY_MAP = _weighted({
+    "burpee": ("burpee", False), "burpeeBoxJump": ("burpee", A), "highPullBurpee": ("burpee", A),
+    "manMakers": ("burpee_push", A), "oneArmBurpee": ("burpee", A), "squatThrusts": ("burpee", A),
+    "squatPlankPushUp": ("burpee_push", A), "standingTRotationBalance": ("yoga_warrior3", A),
+    "barbellBurpee": ("burpee", A), "burpeeBoxJumpOverYesLiterallyJumpingOverTheBox": ("burpee", A),
+    "burpeeBoxJumpStepUpOver": ("burpee", A), "lateralBarbellBurpee": ("burpee", A),
+    "totalBodyBurpeeOverBar": ("burpee", A), "burpeeBoxJumpOver": ("burpee", A),
+    "burpeeWheelchair": ("front_raise_seated", A),
+})
+TOTAL_BODY_MAP["weightedBurpee"] = ("burpee", A)
+SANDBAG_MAP = {
+    "aroundTheWorld": ("r_shoulder_rolls", A), "backSquat": ("sq_back_bb", A), "bearCrawlPullThrough": ("bear", A),
+    "bearHugSquat": ("sq_ball", A), "clean": ("clean_db", A), "cleanAndPress": ("thruster_db", A),
+    "curl": ("curl_bb", A), "frontCarry": ("carry_front", A), "frontSquat": ("sq_front_bb", A),
+    "lunge": ("lunge_fw_bb", A), "overheadPress": ("ohp_bb", A), "plankPullThrough": ("plank_arm", A),
+    "rotationalLunge": ("lunge_fw_db", A), "row": ("row_bb", A), "russianTwist": ("russian_twist_w", A),
+    "shouldering": ("clean_db", A), "shoveling": ("chop", A), "sideLunge": ("sumo_bw", A),
+    "sprint": ("r_strides", A), "zercherSquat": ("sq_zercher", A),
+}
+CARRY_MAP = {
+    "barHolds": ("shrug_bb", A), "farmersWalk": ("carry_db", False), "farmersWalkOnToes": ("carry_db", A),
+    "hexDumbbellHold": ("shrug_db", A), "overheadCarry": ("carry_oh", False), "dumbbellWaiterCarry": ("carry_oh", A),
+    "farmersCarryWalkLunge": ("lunge_fw_db", A), "farmersCarry": ("carry_db", False),
+    "farmersCarryOnToes": ("carry_db", A),
+}
+CATEGORY_MAPS.update({"Olympic Lift": OLYMPIC_MAP, "Battle Rope": BATTLE_ROPE_MAP, "Chop": CHOP_MAP,
+                      "Total Body": TOTAL_BODY_MAP, "Sandbag": SANDBAG_MAP, "Carry": CARRY_MAP})
+
+# leftovers in categories mapped earlier, and the cardio machines
+LATERAL_RAISE_MAP.update({
+    "45DegreeCableExternalRotation": ("ext_rot_90", A), "calorieRow": ("row_seated", A),
+    "lyingDumbbellRaise": ("rear_raise_db", A), "sideLyingLateralRaise": ("front_raise_db", A),
+    "standingLift": ("front_raise_db", A), "wallSlide": ("ohp_db", A), "weightedWallSlide": ("ohp_db", A),
+    "armCircles": ("r_shoulder_rolls", A), "shavingTheHead": ("front_raise_db", A), "wallWalk": ("plank_hand", A),
+    "poleDoubleArmOverheadAndForwardWheelchair": ("front_raise_seated", A),
+    "poleStraightArmOverheadWheelchair": ("front_raise_seated", A),
+})
+HYPEREXTENSION_MAP.update({
+    "baseRotations": ("superman", A), "weightedBaseRotations": ("superman", A), "kicks": ("superman", A),
+    "weightedKicks": ("superman", A), "latPullDownWithRow": ("superman", A), "oneArmOneLegRow": ("swimming", A),
+    "oneArmRowWithBand": ("superman", A), "sideStep": ("superman", A), "weightedSideStep": ("superman", A),
+    "supineFloorBarre": ("bridge", A),
+})
+SHRUG_MAP.update({
+    "overheadBarbellShrug": ("sq_overhead_bb", A), "overheadDumbbellShrug": ("sq_overhead_db", A),
+    "scapularRetraction": ("r_shoulder_rolls", A), "serratusChairShrug": ("dip_bench", A),
+    "weightedSerratusChairShrug": ("dip_bench", A), "serratusShrug": ("plank_hand", A),
+    "weightedSerratusShrug": ("plank_hand", A), "shrugArmMidWheelchair": ("r_shoulder_rolls", A),
+    "shrugArmUpWheelchair": ("r_shoulder_rolls", A),
+})
+HIP_RAISE_MAP.update({
+    "weightedFrontKickTabletop": ("bird_dog", A), "weightedInclineRearLegExtension": ("quad_ext", A),
+    "weightedReverseHipRaise": ("superman", A), "clams": ("r_leg_swings_side", A),
+    "innerThighCircles": ("r_leg_swings_side", A), "innerThighSideLift": ("r_leg_swings_side", A),
+    "legLift": ("r_leg_swings_side", A), "legLiftInExternalRotation": ("r_leg_swings_side", A),
+})
+CURL_MAP.update({
+    "barbellReverseWristCurl": ("curl_seated", A), "barbellWristCurl": ("curl_seated", A),
+    "behindTheBackBarbellReverseWristCurl": ("curl_bb", A), "dumbbellReverseWristCurl": ("curl_seated", A),
+    "dumbbellWristCurl": ("curl_seated", A), "reverseGripWristCurl": ("curl_seated", A),
+    "swissBallDumbbellOverheadTricepsExtension": ("tri_oh_seated", A),
+})
+CRUNCH_MAP.update({
+    "rotationalLift": ("chop_rev", A), "weightedRotationalLift": ("chop_rev", A),
+    "skaterCrunchCross": ("r_knee_raise", A), "weightedSkaterCrunchCross": ("r_knee_raise", A),
+    "standingSideCrunch": ("r_knee_raise", A),
+})
+SIT_UP_MAP.update({"weightedButterflySitup": ("situp", A), "ghdSitUps": ("situp", A), "sitUpTurkishGetUp": ("situp", A)})
+LEG_RAISE_MAP.update({"lateralStepover": ("r_high_knees", A), "weightedLateralStepover": ("r_high_knees", A)})
+FLYE_MAP.update({"armRotations": ("r_shoulder_rolls", A)})
+LEG_CURL_MAP.update({"splitStanceExtension": ("r_hamstring", A)})
+ROW_MAP.update({"indoorRow": ("row_seated", A)})
+TRICEPS_MAP.update({"weightedDip": ("dip", False)})
+CATEGORY_MAPS.update({
+    "Run": {"run": ("r_strides", A), "walk": ("r_walk_cool", False), "jog": ("r_strides", A),
+            "sprint": ("r_strides", A), "runOrWalk": ("r_walk_cool", A), "speedWalk": ("r_walk_cool", A),
+            "warmUp": ("r_walk_cool", A)},
+    "Sled": {"backwardDrag": ("r_walk_cool", A), "chestPress": ("pushup_incline", A),
+             "forwardDrag": ("r_walk_cool", A), "lowPush": ("bear", A), "push": ("pushup_incline", A),
+             "row": ("row_seated", A)},
+    "Hip Swing": {"singleArmKettlebellSwing": ("kb_swing", A), "singleArmDumbbellSwing": ("kb_swing", A),
+                  "stepOutSwing": ("kb_swing", A), "oneArmSwing": ("kb_swing", A)},
+    "Bike": {"bike": ("r_seated_march", A), "ride": ("r_seated_march", A), "sprint": ("r_seated_march", A)},
+    "Indoor Bike": {"airBike": ("r_seated_march", A), "assaultBike": ("r_seated_march", A),
+                    "stationaryBike": ("r_seated_march", A)},
+    "Ladder": {"agility": ("r_quick_feet", A), "speed": ("r_quick_feet", A)},
+    "Sledge Hammer": {"lateralSwing": ("chop", A), "hammerSlam": ("rope_slam", A)},
+    "Run Indoor": {"indoorTrackRun": ("r_strides", A), "treadmill": ("r_strides", A)},
+    "Elliptical": {"elliptical": ("r_walk_cool", A)}, "Floor Climb": {"floorClimb": ("step_bw", A)},
+    "Indoor Row": {"rowingMachine": ("row_seated", A)}, "Stair Stepper": {"stairStepper": ("step_bw", A)},
+    "Tire": {"flip": ("dl_bb", A)}, "Bike Outdoor": {"bike": ("r_seated_march", A)},
+})

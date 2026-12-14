@@ -90,89 +90,89 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 89,Cardio,Pole Dd Ff Uu Wheelchair,poleDdFfUuWheelchair,Pole Dd Ff Uu Wheelchair,front_raise_seated,approximate
 90,Cardio,Butterfly Arms Wheelchair,butterflyArmsWheelchair,Butterfly Arms Wheelchair,r_chest_opener,approximate
 91,Cardio,Punch,punch,Punch,punch_fw,exact
-92,Carry,Bar Holds,barHolds,Bar Holds,pending,pending
-93,Carry,Farmers Walk,farmersWalk,Farmers Walk,pending,pending
-94,Carry,Farmers Walk On Toes,farmersWalkOnToes,Farmers Walk On Toes,pending,pending
-95,Carry,Hex Dumbbell Hold,hexDumbbellHold,Hex Dumbbell Hold,pending,pending
-96,Carry,Overhead Carry,overheadCarry,Overhead Carry,pending,pending
-97,Carry,Dumbbell Waiter Carry,dumbbellWaiterCarry,DB Waiter Carry,pending,pending
-98,Carry,Farmers Carry Walk Lunge,farmersCarryWalkLunge,Farmers Carry Walk Lunge,pending,pending
-99,Carry,Farmers Carry,farmersCarry,Farmers Carry,pending,pending
-100,Carry,Farmers Carry On Toes,farmersCarryOnToes,Farmers Carry On Toes,pending,pending
-101,Chop,Cable Pull Through,cablePullThrough,Cable Pull Through,pending,pending
-102,Chop,Cable Rotational Lift,cableRotationalLift,Cable Rot. Lift,pending,pending
-103,Chop,Cable Woodchop,cableWoodchop,Cable Woodchop,pending,pending
-104,Chop,Cross Chop To Knee,crossChopToKnee,Cross Chop To Knee,pending,pending
-105,Chop,Weighted Cross Chop To Knee,weightedCrossChopToKnee,W. Cross Chop To Knee,pending,pending
-106,Chop,Dumbbell Chop,dumbbellChop,Dumbbell Chop,pending,pending
-107,Chop,Half Kneeling Rotation,halfKneelingRotation,Half Kneeling Rot.,pending,pending
-108,Chop,Weighted Half Kneeling Rotation,weightedHalfKneelingRotation,W. Half Kneeling Rot.,pending,pending
-109,Chop,Half Kneeling Rotational Chop,halfKneelingRotationalChop,Half Kneeling Rot. Chop,pending,pending
-110,Chop,Half Kneeling Rotational Reverse Chop,halfKneelingRotationalReverseChop,Half Kneeling Rot. Reverse Chop,pending,pending
-111,Chop,Half Kneeling Stability Chop,halfKneelingStabilityChop,Half Kneeling Stability Chop,pending,pending
-112,Chop,Half Kneeling Stability Reverse Chop,halfKneelingStabilityReverseChop,Half Kneeling Stability Reverse Chop,pending,pending
-113,Chop,Kneeling Rotational Chop,kneelingRotationalChop,Kneeling Rot. Chop,pending,pending
-114,Chop,Kneeling Rotational Reverse Chop,kneelingRotationalReverseChop,Kneeling Rot. Reverse Chop,pending,pending
-115,Chop,Kneeling Stability Chop,kneelingStabilityChop,Kneeling Stability Chop,pending,pending
-116,Chop,Kneeling Woodchopper,kneelingWoodchopper,Kneeling Woodchopper,pending,pending
-117,Chop,Medicine Ball Wood Chops,medicineBallWoodChops,Med Ball Wood Chops,pending,pending
-118,Chop,Power Squat Chops,powerSquatChops,Power Squat Chops,pending,pending
-119,Chop,Weighted Power Squat Chops,weightedPowerSquatChops,W. Power Squat Chops,pending,pending
-120,Chop,Standing Rotational Chop,standingRotationalChop,Standing Rot. Chop,pending,pending
-121,Chop,Standing Split Rotational Chop,standingSplitRotationalChop,Standing Split Rot. Chop,pending,pending
-122,Chop,Standing Split Rotational Reverse Chop,standingSplitRotationalReverseChop,Standing Split Rot. Reverse Chop,pending,pending
-123,Chop,Standing Stability Reverse Chop,standingStabilityReverseChop,Standing Stability Reverse Chop,pending,pending
-124,Core,Abs Jabs,absJabs,Abs Jabs,pending,pending
-125,Core,Weighted Abs Jabs,weightedAbsJabs,Weighted Abs Jabs,pending,pending
+92,Carry,Bar Holds,barHolds,Bar Holds,shrug_bb,approximate
+93,Carry,Farmers Walk,farmersWalk,Farmers Walk,carry_db,exact
+94,Carry,Farmers Walk On Toes,farmersWalkOnToes,Farmers Walk On Toes,carry_db,approximate
+95,Carry,Hex Dumbbell Hold,hexDumbbellHold,Hex Dumbbell Hold,shrug_db,approximate
+96,Carry,Overhead Carry,overheadCarry,Overhead Carry,carry_oh,exact
+97,Carry,Dumbbell Waiter Carry,dumbbellWaiterCarry,DB Waiter Carry,carry_oh,approximate
+98,Carry,Farmers Carry Walk Lunge,farmersCarryWalkLunge,Farmers Carry Walk Lunge,lunge_fw_db,approximate
+99,Carry,Farmers Carry,farmersCarry,Farmers Carry,carry_db,exact
+100,Carry,Farmers Carry On Toes,farmersCarryOnToes,Farmers Carry On Toes,carry_db,approximate
+101,Chop,Cable Pull Through,cablePullThrough,Cable Pull Through,kb_swing,approximate
+102,Chop,Cable Rotational Lift,cableRotationalLift,Cable Rot. Lift,chop_rev,approximate
+103,Chop,Cable Woodchop,cableWoodchop,Cable Woodchop,chop,exact
+104,Chop,Cross Chop To Knee,crossChopToKnee,Cross Chop To Knee,chop,approximate
+105,Chop,Weighted Cross Chop To Knee,weightedCrossChopToKnee,W. Cross Chop To Knee,chop,approximate
+106,Chop,Dumbbell Chop,dumbbellChop,Dumbbell Chop,chop_db,exact
+107,Chop,Half Kneeling Rotation,halfKneelingRotation,Half Kneeling Rot.,chop_kneel,approximate
+108,Chop,Weighted Half Kneeling Rotation,weightedHalfKneelingRotation,W. Half Kneeling Rot.,chop_kneel,approximate
+109,Chop,Half Kneeling Rotational Chop,halfKneelingRotationalChop,Half Kneeling Rot. Chop,chop_kneel,approximate
+110,Chop,Half Kneeling Rotational Reverse Chop,halfKneelingRotationalReverseChop,Half Kneeling Rot. Reverse Chop,chop_kneel_rev,approximate
+111,Chop,Half Kneeling Stability Chop,halfKneelingStabilityChop,Half Kneeling Stability Chop,chop_kneel,approximate
+112,Chop,Half Kneeling Stability Reverse Chop,halfKneelingStabilityReverseChop,Half Kneeling Stability Reverse Chop,chop_kneel_rev,approximate
+113,Chop,Kneeling Rotational Chop,kneelingRotationalChop,Kneeling Rot. Chop,chop_kneel,exact
+114,Chop,Kneeling Rotational Reverse Chop,kneelingRotationalReverseChop,Kneeling Rot. Reverse Chop,chop_kneel_rev,exact
+115,Chop,Kneeling Stability Chop,kneelingStabilityChop,Kneeling Stability Chop,chop_kneel,exact
+116,Chop,Kneeling Woodchopper,kneelingWoodchopper,Kneeling Woodchopper,chop_kneel,exact
+117,Chop,Medicine Ball Wood Chops,medicineBallWoodChops,Med Ball Wood Chops,chop_ball,exact
+118,Chop,Power Squat Chops,powerSquatChops,Power Squat Chops,chop,approximate
+119,Chop,Weighted Power Squat Chops,weightedPowerSquatChops,W. Power Squat Chops,chop,approximate
+120,Chop,Standing Rotational Chop,standingRotationalChop,Standing Rot. Chop,chop,exact
+121,Chop,Standing Split Rotational Chop,standingSplitRotationalChop,Standing Split Rot. Chop,chop,approximate
+122,Chop,Standing Split Rotational Reverse Chop,standingSplitRotationalReverseChop,Standing Split Rot. Reverse Chop,chop_rev,approximate
+123,Chop,Standing Stability Reverse Chop,standingStabilityReverseChop,Standing Stability Reverse Chop,chop_rev,exact
+124,Core,Abs Jabs,absJabs,Abs Jabs,punch_fw,approximate
+125,Core,Weighted Abs Jabs,weightedAbsJabs,Weighted Abs Jabs,punch_fw,approximate
 126,Core,Alternating Plate Reach,alternatingPlateReach,Alt Plate Reach,crunch_reach,approximate
 127,Core,Barbell Rollout,barbellRollout,Barbell Rollout,rollout_bb,exact
 128,Core,Weighted Barbell Rollout,weightedBarbellRollout,W. Barbell Rollout,rollout_bb,exact
-129,Core,Body Bar Oblique Twist,bodyBarObliqueTwist,Body Bar Oblique Twist,pending,pending
-130,Core,Cable Core Press,cableCorePress,Cable Core Press,pending,pending
-131,Core,Cable Side Bend,cableSideBend,Cable Side Bend,pending,pending
-132,Core,Side Bend,sideBend,Side Bend,pending,pending
-133,Core,Weighted Side Bend,weightedSideBend,Weighted Side Bend,pending,pending
-134,Core,Crescent Circle,crescentCircle,Crescent Circle,pending,pending
-135,Core,Weighted Crescent Circle,weightedCrescentCircle,W. Crescent Circle,pending,pending
+129,Core,Body Bar Oblique Twist,bodyBarObliqueTwist,Body Bar Oblique Twist,russian_twist_up,approximate
+130,Core,Cable Core Press,cableCorePress,Cable Core Press,cable_press,approximate
+131,Core,Cable Side Bend,cableSideBend,Cable Side Bend,yoga_arms_up,approximate
+132,Core,Side Bend,sideBend,Side Bend,yoga_arms_up,approximate
+133,Core,Weighted Side Bend,weightedSideBend,Weighted Side Bend,yoga_arms_up,approximate
+134,Core,Crescent Circle,crescentCircle,Crescent Circle,r_hip_circles,approximate
+135,Core,Weighted Crescent Circle,weightedCrescentCircle,W. Crescent Circle,r_hip_circles,approximate
 136,Core,Cycling Russian Twist,cyclingRussianTwist,Cycling Russian Twist,russian_twist_up,approximate
 137,Core,Weighted Cycling Russian Twist,weightedCyclingRussianTwist,W. Cycling Russian Twist,russian_twist_up,approximate
 138,Core,Elevated Feet Russian Twist,elevatedFeetRussianTwist,Elev. Feet Russian Twist,russian_twist_up,exact
 139,Core,Weighted Elevated Feet Russian Twist,weightedElevatedFeetRussianTwist,W. Elev. Feet Russian Twist,russian_twist_up,exact
-140,Core,Half Turkish Get Up,halfTurkishGetUp,Half Turkish Get Up,pending,pending
-141,Core,Kettlebell Windmill,kettlebellWindmill,Kettlebell Windmill,pending,pending
+140,Core,Half Turkish Get Up,halfTurkishGetUp,Half Turkish Get Up,situp,approximate
+141,Core,Kettlebell Windmill,kettlebellWindmill,Kettlebell Windmill,yoga_half_fold,approximate
 142,Core,Kneeling Ab Wheel,kneelingAbWheel,Kneeling Ab Wheel,rollout,exact
 143,Core,Weighted Kneeling Ab Wheel,weightedKneelingAbWheel,W. Kneeling Ab Wheel,rollout,exact
 144,Core,Modified Front Lever,modifiedFrontLever,Modified Front Lever,hang_leg,approximate
 145,Core,Open Knee Tucks,openKneeTucks,Open Knee Tucks,vup,approximate
 146,Core,Weighted Open Knee Tucks,weightedOpenKneeTucks,W. Open Knee Tucks,vup,approximate
-147,Core,Side Abs Leg Lift,sideAbsLegLift,Side Abs Leg Lift,pending,pending
-148,Core,Weighted Side Abs Leg Lift,weightedSideAbsLegLift,W. Side Abs Leg Lift,pending,pending
+147,Core,Side Abs Leg Lift,sideAbsLegLift,Side Abs Leg Lift,yoga_arms_up,approximate
+148,Core,Weighted Side Abs Leg Lift,weightedSideAbsLegLift,W. Side Abs Leg Lift,yoga_arms_up,approximate
 149,Core,Swiss Ball Jackknife,swissBallJackknife,Swiss Jackknife,plank_feet_ball,approximate
 150,Core,Weighted Swiss Ball Jackknife,weightedSwissBallJackknife,W. Swiss Jackknife,plank_feet_ball,approximate
 151,Core,Swiss Ball Pike,swissBallPike,Swiss Ball Pike,pike_ball,exact
 152,Core,Weighted Swiss Ball Pike,weightedSwissBallPike,W. Swiss Ball Pike,pike_ball,exact
 153,Core,Swiss Ball Rollout,swissBallRollout,Swiss Ball Rollout,rollout_ball,exact
 154,Core,Weighted Swiss Ball Rollout,weightedSwissBallRollout,W. Swiss Rollout,rollout_ball,exact
-155,Core,Triangle Hip Press,triangleHipPress,Triangle Hip Press,pending,pending
-156,Core,Weighted Triangle Hip Press,weightedTriangleHipPress,W. Triangle Hip Press,pending,pending
+155,Core,Triangle Hip Press,triangleHipPress,Triangle Hip Press,bridge,approximate
+156,Core,Weighted Triangle Hip Press,weightedTriangleHipPress,W. Triangle Hip Press,bridge,approximate
 157,Core,Trx Suspended Jackknife,trxSuspendedJackknife,Trx Suspended Jackknife,plank_feet_ball,approximate
 158,Core,Weighted Trx Suspended Jackknife,weightedTrxSuspendedJackknife,W. Trx Suspended Jackknife,plank_feet_ball,approximate
 159,Core,U Boat,uBoat,U Boat,vup,approximate
 160,Core,Weighted U Boat,weightedUBoat,Weighted U Boat,vup,approximate
-161,Core,Windmill Switches,windmillSwitches,Windmill Switches,pending,pending
-162,Core,Weighted Windmill Switches,weightedWindmillSwitches,W. Windmill Switches,pending,pending
+161,Core,Windmill Switches,windmillSwitches,Windmill Switches,yoga_half_fold,approximate
+162,Core,Weighted Windmill Switches,weightedWindmillSwitches,W. Windmill Switches,yoga_half_fold,approximate
 163,Core,Alternating Slide Out,alternatingSlideOut,Alt Slide Out,rollout,approximate
 164,Core,Weighted Alternating Slide Out,weightedAlternatingSlideOut,W. Alt Slide Out,rollout,approximate
 165,Core,Ghd Back Extensions,ghdBackExtensions,Ghd Back Extensions,superman,approximate
 166,Core,Weighted Ghd Back Extensions,weightedGhdBackExtensions,W. Ghd Back Extensions,superman,approximate
-167,Core,Overhead Walk,overheadWalk,Overhead Walk,pending,pending
+167,Core,Overhead Walk,overheadWalk,Overhead Walk,carry_oh,exact
 168,Core,Inchworm,inchworm,Inchworm,inchworm,exact
 169,Core,Weighted Modified Front Lever,weightedModifiedFrontLever,W. Modified Front Lever,hang_leg,approximate
 170,Core,Russian Twist,russianTwist,Russian Twist,russian_twist,exact
 171,Core,Abdominal Leg Rotations,abdominalLegRotations,Abdominal Leg Rotations,leg_circle,approximate
 172,Core,Arm And Leg Extension On Knees,armAndLegExtensionOnKnees,Arm & Leg Extension On Knees,bird_dog,exact
 173,Core,Bicycle,bicycle,Bicycle,bicycle,exact
-174,Core,Bicep Curl With Leg Extension,bicepCurlWithLegExtension,Bicep Curl w/ Leg Extension,pending,pending
+174,Core,Bicep Curl With Leg Extension,bicepCurlWithLegExtension,Bicep Curl w/ Leg Extension,curl_seated,approximate
 175,Core,Cat Cow,catCow,Cat Cow,cat_cow,exact
 176,Core,Corkscrew,corkscrew,Corkscrew,leg_circle,approximate
 177,Core,Criss Cross,crissCross,Criss Cross,bicycle,exact
@@ -185,22 +185,22 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 184,Core,Roll Over,rollOver,Roll Over,rev_crunch,approximate
 185,Core,Roll Up,rollUp,Roll Up,rollup,exact
 186,Core,Rolling,rolling,Rolling,hollow_rock,approximate
-187,Core,Rowing1,rowing1,Rowing1,pending,pending
-188,Core,Rowing2,rowing2,Rowing2,pending,pending
+187,Core,Rowing1,rowing1,Rowing1,row_seated,approximate
+188,Core,Rowing2,rowing2,Rowing2,row_seated,approximate
 189,Core,Scissors,scissors,Scissors,scissor,exact
 190,Core,Single Leg Circles,singleLegCircles,Single Leg Circles,leg_circle,exact
 191,Core,Single Leg Stretch,singleLegStretch,Single Leg Stretch,bicycle,approximate
-192,Core,Snake Twist1 And2,snakeTwist1And2,Snake Twist1 And2,pending,pending
+192,Core,Snake Twist1 And2,snakeTwist1And2,Snake Twist1 And2,russian_twist,approximate
 193,Core,Swan,swan,Swan,superman,approximate
 194,Core,Swimming,swimming,Swimming,swimming,exact
 195,Core,Teaser,teaser,Teaser,vup,approximate
 196,Core,The Hundred,theHundred,The Hundred,crunch_table,approximate
-197,Core,Bicep Curl With Leg Extension With Weights,bicepCurlWithLegExtensionWithWeights,Bicep Curl w/ Leg Extension w/ Weights,pending,pending
+197,Core,Bicep Curl With Leg Extension With Weights,bicepCurlWithLegExtensionWithWeights,Bicep Curl w/ Leg Extension w/ Weights,curl_seated,approximate
 198,Core,Hanging L Sit,hangingLSit,Hanging L Sit,hang_leg,approximate
 199,Core,Lower Lift With Weights,lowerLiftWithWeights,Lower Lift w/ Weights,leg_lever,approximate
 200,Core,Ring L Sit,ringLSit,Ring L Sit,lsit,approximate
-201,Core,Rowing1 With Weights,rowing1WithWeights,Rowing1 w/ Weights,pending,pending
-202,Core,Rowing2 With Weights,rowing2WithWeights,Rowing2 w/ Weights,pending,pending
+201,Core,Rowing1 With Weights,rowing1WithWeights,Rowing1 w/ Weights,row_seated,approximate
+202,Core,Rowing2 With Weights,rowing2WithWeights,Rowing2 w/ Weights,row_seated,approximate
 203,Core,Scissors With Weights,scissorsWithWeights,Scissors w/ Weights,scissor,approximate
 204,Core,Single Leg Stretch With Weights,singleLegStretchWithWeights,1-Leg Stretch w/ Weights,bicycle,approximate
 205,Core,Toes To Elbows,toesToElbows,Toes To Elbows,hang_knee,approximate
@@ -208,14 +208,14 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 207,Core,Weighted Double Leg Stretch,weightedDoubleLegStretch,W. Double Leg Stretch,crunch_double,approximate
 208,Core,Weighted The Hundred,weightedTheHundred,W. The Hundred,crunch_table,approximate
 209,Core,L Sit,lSit,L Sit,lsit,exact
-210,Core,Turkish Get Up,turkishGetUp,Turkish Get Up,pending,pending
+210,Core,Turkish Get Up,turkishGetUp,Turkish Get Up,situp,approximate
 211,Core,Weighted Ring L Sit,weightedRingLSit,Weighted Ring L Sit,lsit,approximate
 212,Core,Weighted Hanging L Sit,weightedHangingLSit,W. Hanging L Sit,hang_leg,approximate
 213,Core,Weighted L Sit,weightedLSit,Weighted L Sit,lsit,exact
-214,Core,Side Bend Low Wheelchair,sideBendLowWheelchair,Side Bend Low Wheelchair,pending,pending
-215,Core,Side Bend Mid Wheelchair,sideBendMidWheelchair,Side Bend Mid Wheelchair,pending,pending
-216,Core,Side Bend High Wheelchair,sideBendHighWheelchair,Side Bend High Wheelchair,pending,pending
-217,Core,Seated Side Bend,seatedSideBend,Seated Side Bend,pending,pending
+214,Core,Side Bend Low Wheelchair,sideBendLowWheelchair,Side Bend Low Wheelchair,r_thoracic_ext,approximate
+215,Core,Side Bend Mid Wheelchair,sideBendMidWheelchair,Side Bend Mid Wheelchair,r_thoracic_ext,approximate
+216,Core,Side Bend High Wheelchair,sideBendHighWheelchair,Side Bend High Wheelchair,r_thoracic_ext,approximate
+217,Core,Seated Side Bend,seatedSideBend,Seated Side Bend,r_thoracic_ext,approximate
 218,Crunch,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,bicycle,exact
 219,Crunch,Cable Crunch,cableCrunch,Cable Crunch,kneel_crunch,exact
 220,Crunch,Circular Arm Crunch,circularArmCrunch,Circular Arm Crunch,crunch_reach,approximate
@@ -268,8 +268,8 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 267,Crunch,Weighted Reverse Crunch On A Bench,weightedReverseCrunchOnABench,W. Reverse Crunch On A Bench,rev_crunch_bench,exact
 268,Crunch,Reverse Curl And Lift,reverseCurlAndLift,Reverse Curl & Lift,rev_crunch,approximate
 269,Crunch,Weighted Reverse Curl And Lift,weightedReverseCurlAndLift,W. Reverse Curl & Lift,rev_crunch,approximate
-270,Crunch,Rotational Lift,rotationalLift,Rotational Lift,pending,pending
-271,Crunch,Weighted Rotational Lift,weightedRotationalLift,W. Rotational Lift,pending,pending
+270,Crunch,Rotational Lift,rotationalLift,Rotational Lift,chop_rev,approximate
+271,Crunch,Weighted Rotational Lift,weightedRotationalLift,W. Rotational Lift,chop_rev,approximate
 272,Crunch,Seated Alternating Reverse Crunch,seatedAlternatingReverseCrunch,Seated Alt Reverse Crunch,russian_twist_up,approximate
 273,Crunch,Weighted Seated Alternating Reverse Crunch,weightedSeatedAlternatingReverseCrunch,W. Seated Alt Reverse Crunch,russian_twist_up,approximate
 274,Crunch,Seated Leg U,seatedLegU,Seated Leg U,russian_twist_up,approximate
@@ -278,10 +278,10 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 277,Crunch,Weighted Side To Side Crunch And Weave,weightedSideToSideCrunchAndWeave,W. Side To Side Crunch & Weave,crunch,approximate
 278,Crunch,Single Leg Reverse Crunch,singleLegReverseCrunch,1-Leg Reverse Crunch,rev_crunch,approximate
 279,Crunch,Weighted Single Leg Reverse Crunch,weightedSingleLegReverseCrunch,W. 1-Leg Reverse Crunch,rev_crunch,approximate
-280,Crunch,Skater Crunch Cross,skaterCrunchCross,Skater Crunch Cross,pending,pending
-281,Crunch,Weighted Skater Crunch Cross,weightedSkaterCrunchCross,W. Skater Crunch Cross,pending,pending
+280,Crunch,Skater Crunch Cross,skaterCrunchCross,Skater Crunch Cross,r_knee_raise,approximate
+281,Crunch,Weighted Skater Crunch Cross,weightedSkaterCrunchCross,W. Skater Crunch Cross,r_knee_raise,approximate
 282,Crunch,Standing Cable Crunch,standingCableCrunch,Standing Cable Crunch,kneel_crunch,approximate
-283,Crunch,Standing Side Crunch,standingSideCrunch,Standing Side Crunch,pending,pending
+283,Crunch,Standing Side Crunch,standingSideCrunch,Standing Side Crunch,r_knee_raise,approximate
 284,Crunch,Step Climb,stepClimb,Step Climb,crunch_legs_up,approximate
 285,Crunch,Weighted Step Climb,weightedStepClimb,W. Step Climb,crunch_legs_up,approximate
 286,Crunch,Swiss Ball Crunch,swissBallCrunch,Swiss Ball Crunch,crunch_ball,exact
@@ -306,9 +306,9 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 305,Curl,Alternating Dumbbell Biceps Curl On Swiss Ball,alternatingDumbbellBicepsCurlOnSwissBall,Alt DB Biceps Curl On Swiss,curl_seated,approximate
 306,Curl,Alternating Incline Dumbbell Biceps Curl,alternatingInclineDumbbellBicepsCurl,Alt Incline DB Biceps Curl,curl_incline,approximate
 307,Curl,Barbell Biceps Curl,barbellBicepsCurl,Barbell Biceps Curl,curl_bb,exact
-308,Curl,Barbell Reverse Wrist Curl,barbellReverseWristCurl,BB Reverse Wrist Curl,pending,pending
-309,Curl,Barbell Wrist Curl,barbellWristCurl,Barbell Wrist Curl,pending,pending
-310,Curl,Behind The Back Barbell Reverse Wrist Curl,behindTheBackBarbellReverseWristCurl,Behind The Back BB Reverse Wrist Curl,pending,pending
+308,Curl,Barbell Reverse Wrist Curl,barbellReverseWristCurl,BB Reverse Wrist Curl,curl_seated,approximate
+309,Curl,Barbell Wrist Curl,barbellWristCurl,Barbell Wrist Curl,curl_seated,approximate
+310,Curl,Behind The Back Barbell Reverse Wrist Curl,behindTheBackBarbellReverseWristCurl,Behind The Back BB Reverse Wrist Curl,curl_bb,approximate
 311,Curl,Behind The Back One Arm Cable Curl,behindTheBackOneArmCableCurl,Behind The Back One Arm Cable Curl,curl_cable,approximate
 312,Curl,Cable Biceps Curl,cableBicepsCurl,Cable Biceps Curl,curl_cable,exact
 313,Curl,Cable Hammer Curl,cableHammerCurl,Cable Hammer Curl,curl_cable,approximate
@@ -319,8 +319,8 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 318,Curl,Decline Hammer Curl,declineHammerCurl,Decline Hammer Curl,curl_incline,approximate
 319,Curl,Dumbbell Biceps Curl With Static Hold,dumbbellBicepsCurlWithStaticHold,DB Biceps Curl w/ Static Hold,curl_db_alt,approximate
 320,Curl,Dumbbell Hammer Curl,dumbbellHammerCurl,DB Hammer Curl,curl_db,exact
-321,Curl,Dumbbell Reverse Wrist Curl,dumbbellReverseWristCurl,DB Reverse Wrist Curl,pending,pending
-322,Curl,Dumbbell Wrist Curl,dumbbellWristCurl,Dumbbell Wrist Curl,pending,pending
+321,Curl,Dumbbell Reverse Wrist Curl,dumbbellReverseWristCurl,DB Reverse Wrist Curl,curl_seated,approximate
+322,Curl,Dumbbell Wrist Curl,dumbbellWristCurl,Dumbbell Wrist Curl,curl_seated,approximate
 323,Curl,Ez Bar Preacher Curl,ezBarPreacherCurl,Ez Bar Preacher Curl,curl_preacher,approximate
 324,Curl,Forward Bend Biceps Curl,forwardBendBicepsCurl,Forward Bend Biceps Curl,curl_conc,approximate
 325,Curl,Hammer Curl To Press,hammerCurlToPress,Hammer Curl To Press,curl_db,approximate
@@ -332,7 +332,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 331,Curl,Plate Pinch Curl,platePinchCurl,Plate Pinch Curl,curl_db,approximate
 332,Curl,Preacher Curl With Cable,preacherCurlWithCable,Preacher Curl w/ Cable,curl_preacher,approximate
 333,Curl,Reverse Ez Bar Curl,reverseEzBarCurl,Reverse Ez Bar Curl,curl_bb,exact
-334,Curl,Reverse Grip Wrist Curl,reverseGripWristCurl,Reverse Grip Wrist Curl,pending,pending
+334,Curl,Reverse Grip Wrist Curl,reverseGripWristCurl,Reverse Grip Wrist Curl,curl_seated,approximate
 335,Curl,Reverse Grip Barbell Biceps Curl,reverseGripBarbellBicepsCurl,Reverse Grip BB Biceps Curl,curl_bb,exact
 336,Curl,Seated Alternating Dumbbell Biceps Curl,seatedAlternatingDumbbellBicepsCurl,Seated Alt DB Biceps Curl,curl_seated,approximate
 337,Curl,Seated Dumbbell Biceps Curl,seatedDumbbellBicepsCurl,Seated DB Biceps Curl,curl_seated,exact
@@ -342,7 +342,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 341,Curl,Standing Dumbbell Biceps Curl,standingDumbbellBicepsCurl,Standing DB Biceps Curl,curl_db,exact
 342,Curl,Standing Ez Bar Biceps Curl,standingEzBarBicepsCurl,Standing Ez Bar Biceps Curl,curl_bb,exact
 343,Curl,Static Curl,staticCurl,Static Curl,curl_db,approximate
-344,Curl,Swiss Ball Dumbbell Overhead Triceps Extension,swissBallDumbbellOverheadTricepsExtension,Swiss DB OH Triceps Extension,pending,pending
+344,Curl,Swiss Ball Dumbbell Overhead Triceps Extension,swissBallDumbbellOverheadTricepsExtension,Swiss DB OH Triceps Extension,tri_oh_seated,approximate
 345,Curl,Swiss Ball Ez Bar Preacher Curl,swissBallEzBarPreacherCurl,Swiss Ez Bar Preacher Curl,curl_preacher,approximate
 346,Curl,Twisting Standing Dumbbell Biceps Curl,twistingStandingDumbbellBicepsCurl,Twisting Standing DB Biceps Curl,curl_db,approximate
 347,Curl,Wide Grip Ez Bar Biceps Curl,wideGripEzBarBicepsCurl,Wide Grip Ez Bar Biceps Curl,curl_bb,exact
@@ -385,7 +385,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 384,Flye,Kneeling Rear Flye,kneelingRearFlye,Kneeling Rear Flye,rear_raise_db,approximate
 385,Flye,Single Arm Standing Cable Reverse Flye,singleArmStandingCableReverseFlye,1-Arm Standing Cable Reverse Flye,rear_raise_db,approximate
 386,Flye,Swiss Ball Dumbbell Flye,swissBallDumbbellFlye,Swiss Ball DB Flye,ball_db,approximate
-387,Flye,Arm Rotations,armRotations,Arm Rotations,pending,pending
+387,Flye,Arm Rotations,armRotations,Arm Rotations,r_shoulder_rolls,approximate
 388,Flye,Hug A Tree,hugATree,Hug A Tree,cable_press,approximate
 389,Flye,Face Down Incline Reverse Flye,faceDownInclineReverseFlye,Face Down Incline Reverse Flye,rear_raise_db,approximate
 390,Flye,Incline Reverse Flye,inclineReverseFlye,Incline Reverse Flye,rear_raise_db,approximate
@@ -398,7 +398,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 397,Hip Raise,Weighted Bridge With Leg Extension,weightedBridgeWithLegExtension,W. Bridge w/ Leg Extension,bridge_1,approximate
 398,Hip Raise,Clam Bridge,clamBridge,Clam Bridge,bridge,approximate
 399,Hip Raise,Front Kick Tabletop,frontKickTabletop,Front Kick Tabletop,bird_dog,approximate
-400,Hip Raise,Weighted Front Kick Tabletop,weightedFrontKickTabletop,W. Front Kick Tabletop,pending,pending
+400,Hip Raise,Weighted Front Kick Tabletop,weightedFrontKickTabletop,W. Front Kick Tabletop,bird_dog,approximate
 401,Hip Raise,Hip Extension And Cross,hipExtensionAndCross,Hip Extension & Cross,bridge_1,approximate
 402,Hip Raise,Weighted Hip Extension And Cross,weightedHipExtensionAndCross,W. Hip Extension & Cross,bridge_1,approximate
 403,Hip Raise,Hip Raise,hipRaise,Hip Raise,bridge,exact
@@ -412,14 +412,14 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 411,Hip Raise,Hip Raise With Knee Squeeze,hipRaiseWithKneeSqueeze,Hip Raise w/ Knee Squeeze,bridge,approximate
 412,Hip Raise,Weighted Hip Raise With Knee Squeeze,weightedHipRaiseWithKneeSqueeze,W. Hip Raise w/ Knee Squeeze,bridge,approximate
 413,Hip Raise,Incline Rear Leg Extension,inclineRearLegExtension,Incline Rear Leg Extension,bird_dog,approximate
-414,Hip Raise,Weighted Incline Rear Leg Extension,weightedInclineRearLegExtension,W. Incline Rear Leg Extension,pending,pending
+414,Hip Raise,Weighted Incline Rear Leg Extension,weightedInclineRearLegExtension,W. Incline Rear Leg Extension,quad_ext,approximate
 415,Hip Raise,Kettlebell Swing,kettlebellSwing,Kettlebell Swing,kb_swing,exact
 416,Hip Raise,Marching Hip Raise,marchingHipRaise,Marching Hip Raise,bridge_march,exact
 417,Hip Raise,Weighted Marching Hip Raise,weightedMarchingHipRaise,W. Marching Hip Raise,bridge_march,exact
 418,Hip Raise,Marching Hip Raise With Feet On A Swiss Ball,marchingHipRaiseWithFeetOnASwissBall,Marching Hip Raise w/ Feet On A Swiss,bridge_march,approximate
 419,Hip Raise,Weighted Marching Hip Raise With Feet On A Swiss Ball,weightedMarchingHipRaiseWithFeetOnASwissBall,W. Marching Hip Raise w/ Feet On A Swiss,bridge_march,approximate
 420,Hip Raise,Reverse Hip Raise,reverseHipRaise,Reverse Hip Raise,superman,approximate
-421,Hip Raise,Weighted Reverse Hip Raise,weightedReverseHipRaise,W. Reverse Hip Raise,pending,pending
+421,Hip Raise,Weighted Reverse Hip Raise,weightedReverseHipRaise,W. Reverse Hip Raise,superman,approximate
 422,Hip Raise,Single Leg Hip Raise,singleLegHipRaise,1-Leg Hip Raise,bridge_1,exact
 423,Hip Raise,Weighted Single Leg Hip Raise,weightedSingleLegHipRaise,W. 1-Leg Hip Raise,bridge_1,exact
 424,Hip Raise,Single Leg Hip Raise With Foot On Bench,singleLegHipRaiseWithFootOnBench,1-Leg Hip Raise w/ Foot On Bench,bridge_bench,approximate
@@ -434,12 +434,12 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 433,Hip Raise,Weighted Single Leg Hip Raise With Head On Bosu Ball,weightedSingleLegHipRaiseWithHeadOnBosuBall,W. 1-Leg Hip Raise w/ Head On Bosu Ball,bridge_1,approximate
 434,Hip Raise,Weighted Clam Bridge,weightedClamBridge,W. Clam Bridge,bridge,approximate
 435,Hip Raise,Single Leg Swiss Ball Hip Raise And Leg Curl,singleLegSwissBallHipRaiseAndLegCurl,1-Leg Swiss Hip Raise & Leg Curl,bridge_ball,approximate
-436,Hip Raise,Clams,clams,Clams,pending,pending
-437,Hip Raise,Inner Thigh Circles,innerThighCircles,Inner Thigh Circles,pending,pending
-438,Hip Raise,Inner Thigh Side Lift,innerThighSideLift,Inner Thigh Side Lift,pending,pending
+436,Hip Raise,Clams,clams,Clams,r_leg_swings_side,approximate
+437,Hip Raise,Inner Thigh Circles,innerThighCircles,Inner Thigh Circles,r_leg_swings_side,approximate
+438,Hip Raise,Inner Thigh Side Lift,innerThighSideLift,Inner Thigh Side Lift,r_leg_swings_side,approximate
 439,Hip Raise,Leg Circles,legCircles,Leg Circles,leg_circle,approximate
-440,Hip Raise,Leg Lift,legLift,Leg Lift,pending,pending
-441,Hip Raise,Leg Lift In External Rotation,legLiftInExternalRotation,Leg Lift In External Rot.,pending,pending
+440,Hip Raise,Leg Lift,legLift,Leg Lift,r_leg_swings_side,approximate
+441,Hip Raise,Leg Lift In External Rotation,legLiftInExternalRotation,Leg Lift In External Rot.,r_leg_swings_side,approximate
 442,Hip Stability,Band Side Lying Leg Raise,bandSideLyingLegRaise,Band Side Lying Leg Raise,r_leg_swings_side,approximate
 443,Hip Stability,Dead Bug,deadBug,Dead Bug,dead_bug,exact
 444,Hip Stability,Weighted Dead Bug,weightedDeadBug,Weighted Dead Bug,dead_bug,exact
@@ -475,33 +475,33 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 474,Hip Stability,Supine Hip Internal Rotation,supineHipInternalRotation,Supine Hip Internal Rot.,r_hip_mobility,approximate
 475,Hip Stability,Weighted Supine Hip Internal Rotation,weightedSupineHipInternalRotation,W. Supine Hip Internal Rot.,r_hip_mobility,approximate
 476,Hip Stability,Lying Abduction Stretch,lyingAbductionStretch,Lying Abduction Stretch,r_reclined_butterfly,approximate
-477,Hip Swing,Single Arm Kettlebell Swing,singleArmKettlebellSwing,1-Arm KB Swing,pending,pending
-478,Hip Swing,Single Arm Dumbbell Swing,singleArmDumbbellSwing,1-Arm DB Swing,pending,pending
-479,Hip Swing,Step Out Swing,stepOutSwing,Step Out Swing,pending,pending
-480,Hip Swing,One Arm Swing,oneArmSwing,One Arm Swing,pending,pending
+477,Hip Swing,Single Arm Kettlebell Swing,singleArmKettlebellSwing,1-Arm KB Swing,kb_swing,approximate
+478,Hip Swing,Single Arm Dumbbell Swing,singleArmDumbbellSwing,1-Arm DB Swing,kb_swing,approximate
+479,Hip Swing,Step Out Swing,stepOutSwing,Step Out Swing,kb_swing,approximate
+480,Hip Swing,One Arm Swing,oneArmSwing,One Arm Swing,kb_swing,approximate
 481,Hyperextension,Back Extension With Opposite Arm And Leg Reach,backExtensionWithOppositeArmAndLegReach,Back Extension w/ Opposite Arm & Leg Reach,swimming,approximate
 482,Hyperextension,Weighted Back Extension With Opposite Arm And Leg Reach,weightedBackExtensionWithOppositeArmAndLegReach,W. Back Extension w/ Opposite Arm & Leg Reach,swimming,approximate
-483,Hyperextension,Base Rotations,baseRotations,Base Rotations,pending,pending
-484,Hyperextension,Weighted Base Rotations,weightedBaseRotations,W. Base Rotations,pending,pending
+483,Hyperextension,Base Rotations,baseRotations,Base Rotations,superman,approximate
+484,Hyperextension,Weighted Base Rotations,weightedBaseRotations,W. Base Rotations,superman,approximate
 485,Hyperextension,Bent Knee Reverse Hyperextension,bentKneeReverseHyperextension,Bent Knee Reverse Hyperextension,superman,approximate
 486,Hyperextension,Weighted Bent Knee Reverse Hyperextension,weightedBentKneeReverseHyperextension,W. Bent Knee Reverse Hyperextension,superman,approximate
 487,Hyperextension,Hollow Hold And Roll,hollowHoldAndRoll,Hollow Hold & Roll,hollow_rock,approximate
 488,Hyperextension,Weighted Hollow Hold And Roll,weightedHollowHoldAndRoll,W. Hollow Hold & Roll,hollow_rock,approximate
-489,Hyperextension,Kicks,kicks,Kicks,pending,pending
-490,Hyperextension,Weighted Kicks,weightedKicks,Weighted Kicks,pending,pending
+489,Hyperextension,Kicks,kicks,Kicks,superman,approximate
+490,Hyperextension,Weighted Kicks,weightedKicks,Weighted Kicks,superman,approximate
 491,Hyperextension,Knee Raises,kneeRaises,Knee Raises,hang_knee,approximate
 492,Hyperextension,Weighted Knee Raises,weightedKneeRaises,W. Knee Raises,hang_knee,approximate
 493,Hyperextension,Kneeling Superman,kneelingSuperman,Kneeling Superman,bird_dog,exact
 494,Hyperextension,Weighted Kneeling Superman,weightedKneelingSuperman,W. Kneeling Superman,bird_dog,exact
-495,Hyperextension,Lat Pull Down With Row,latPullDownWithRow,Lat Pull Down w/ Row,pending,pending
+495,Hyperextension,Lat Pull Down With Row,latPullDownWithRow,Lat Pull Down w/ Row,superman,approximate
 496,Hyperextension,Medicine Ball Deadlift To Reach,medicineBallDeadliftToReach,Med Ball Deadlift To Reach,dl_db1,approximate
-497,Hyperextension,One Arm One Leg Row,oneArmOneLegRow,One Arm One Leg Row,pending,pending
-498,Hyperextension,One Arm Row With Band,oneArmRowWithBand,One Arm Row w/ Band,pending,pending
+497,Hyperextension,One Arm One Leg Row,oneArmOneLegRow,One Arm One Leg Row,swimming,approximate
+498,Hyperextension,One Arm Row With Band,oneArmRowWithBand,One Arm Row w/ Band,superman,approximate
 499,Hyperextension,Overhead Lunge With Medicine Ball,overheadLungeWithMedicineBall,OH Lunge w/ Med Ball,lunge_fw_oh,approximate
 500,Hyperextension,Plank Knee Tucks,plankKneeTucks,Plank Knee Tucks,plank_knee_elbow,approximate
 501,Hyperextension,Weighted Plank Knee Tucks,weightedPlankKneeTucks,W. Plank Knee Tucks,plank_knee_elbow,approximate
-502,Hyperextension,Side Step,sideStep,Side Step,pending,pending
-503,Hyperextension,Weighted Side Step,weightedSideStep,Weighted Side Step,pending,pending
+502,Hyperextension,Side Step,sideStep,Side Step,superman,approximate
+503,Hyperextension,Weighted Side Step,weightedSideStep,Weighted Side Step,superman,approximate
 504,Hyperextension,Single Leg Back Extension,singleLegBackExtension,1-Leg Back Extension,superman,approximate
 505,Hyperextension,Weighted Single Leg Back Extension,weightedSingleLegBackExtension,W. 1-Leg Back Extension,superman,approximate
 506,Hyperextension,Spine Extension,spineExtension,Spine Extension,superman,approximate
@@ -518,20 +518,20 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 517,Hyperextension,Weighted Swiss Ball Opposite Arm And Leg Lift,weightedSwissBallOppositeArmAndLegLift,W. Swiss Opposite Arm & Leg Lift,swimming,approximate
 518,Hyperextension,Superman On Swiss Ball,supermanOnSwissBall,Superman On Swiss,superman,approximate
 519,Hyperextension,Cobra,cobra,Cobra,superman,approximate
-520,Hyperextension,Supine Floor Barre,supineFloorBarre,Supine Floor Barre,pending,pending
-521,Lateral Raise,45 Degree Cable External Rotation,45DegreeCableExternalRotation,45 Degree Cable External Rot.,pending,pending
+520,Hyperextension,Supine Floor Barre,supineFloorBarre,Supine Floor Barre,bridge,approximate
+521,Lateral Raise,45 Degree Cable External Rotation,45DegreeCableExternalRotation,45 Degree Cable External Rot.,ext_rot_90,approximate
 522,Lateral Raise,Alternating Lateral Raise With Static Hold,alternatingLateralRaiseWithStaticHold,Alt Lat. Raise w/ Static Hold,front_raise_db,approximate
 523,Lateral Raise,Bar Muscle Up,barMuscleUp,Bar Muscle Up,pullup,approximate
 524,Lateral Raise,Bent Over Lateral Raise,bentOverLateralRaise,Bent Over Lat. Raise,rear_raise_db,exact
 525,Lateral Raise,Cable Diagonal Raise,cableDiagonalRaise,Cable Diagonal Raise,front_raise_db,approximate
 526,Lateral Raise,Cable Front Raise,cableFrontRaise,Cable Front Raise,front_raise_db,approximate
-527,Lateral Raise,Calorie Row,calorieRow,Calorie Row,pending,pending
+527,Lateral Raise,Calorie Row,calorieRow,Calorie Row,row_seated,approximate
 528,Lateral Raise,Combo Shoulder Raise,comboShoulderRaise,Combo Shoulder Raise,front_raise_db,approximate
 529,Lateral Raise,Dumbbell Diagonal Raise,dumbbellDiagonalRaise,DB Diagonal Raise,front_raise_db,approximate
 530,Lateral Raise,Dumbbell V Raise,dumbbellVRaise,Dumbbell V Raise,front_raise_db,approximate
 531,Lateral Raise,Front Raise,frontRaise,Front Raise,front_raise_db,exact
 532,Lateral Raise,Leaning Dumbbell Lateral Raise,leaningDumbbellLateralRaise,Leaning DB Lat. Raise,front_raise_db,approximate
-533,Lateral Raise,Lying Dumbbell Raise,lyingDumbbellRaise,Lying DB Raise,pending,pending
+533,Lateral Raise,Lying Dumbbell Raise,lyingDumbbellRaise,Lying DB Raise,rear_raise_db,approximate
 534,Lateral Raise,Muscle Up,muscleUp,Muscle Up,pullup,approximate
 535,Lateral Raise,One Arm Cable Lateral Raise,oneArmCableLateralRaise,One Arm Cable Lat. Raise,front_raise_db,approximate
 536,Lateral Raise,Overhand Grip Rear Lateral Raise,overhandGripRearLateralRaise,Overhand Grip Rear Lat. Raise,rear_raise_db,exact
@@ -545,21 +545,21 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 544,Lateral Raise,Scaption,scaption,Scaption,front_raise_db,approximate
 545,Lateral Raise,Seated Lateral Raise,seatedLateralRaise,Seated Lat. Raise,front_raise_seated,approximate
 546,Lateral Raise,Seated Rear Lateral Raise,seatedRearLateralRaise,Seated Rear Lat. Raise,rear_raise_db,approximate
-547,Lateral Raise,Side Lying Lateral Raise,sideLyingLateralRaise,Side Lying Lat. Raise,pending,pending
-548,Lateral Raise,Standing Lift,standingLift,Standing Lift,pending,pending
+547,Lateral Raise,Side Lying Lateral Raise,sideLyingLateralRaise,Side Lying Lat. Raise,front_raise_db,approximate
+548,Lateral Raise,Standing Lift,standingLift,Standing Lift,front_raise_db,approximate
 549,Lateral Raise,Suspended Row,suspendedRow,Suspended Row,row_inverted,approximate
 550,Lateral Raise,Underhand Grip Rear Lateral Raise,underhandGripRearLateralRaise,Underhand Grip Rear Lat. Raise,rear_raise_db,exact
-551,Lateral Raise,Wall Slide,wallSlide,Wall Slide,pending,pending
-552,Lateral Raise,Weighted Wall Slide,weightedWallSlide,Weighted Wall Slide,pending,pending
-553,Lateral Raise,Arm Circles,armCircles,Arm Circles,pending,pending
-554,Lateral Raise,Shaving The Head,shavingTheHead,Shaving The Head,pending,pending
+551,Lateral Raise,Wall Slide,wallSlide,Wall Slide,ohp_db,approximate
+552,Lateral Raise,Weighted Wall Slide,weightedWallSlide,Weighted Wall Slide,ohp_db,approximate
+553,Lateral Raise,Arm Circles,armCircles,Arm Circles,r_shoulder_rolls,approximate
+554,Lateral Raise,Shaving The Head,shavingTheHead,Shaving The Head,front_raise_db,approximate
 555,Lateral Raise,Dumbbell Lateral Raise,dumbbellLateralRaise,DB Lateral Raise,front_raise_db,approximate
 556,Lateral Raise,Ring Dip Kipping,ringDipKipping,Ring Dip Kipping,dip,approximate
-557,Lateral Raise,Wall Walk,wallWalk,Wall Walk,pending,pending
+557,Lateral Raise,Wall Walk,wallWalk,Wall Walk,plank_hand,approximate
 558,Lateral Raise,Dumbbell Front Raise Wheelchair,dumbbellFrontRaiseWheelchair,DB Front Raise Wheelchair,front_raise_seated,approximate
 559,Lateral Raise,Dumbbell Lateral Raise Wheelchair,dumbbellLateralRaiseWheelchair,DB Lat. Raise Wheelchair,front_raise_seated,approximate
-560,Lateral Raise,Pole Double Arm Overhead And Forward Wheelchair,poleDoubleArmOverheadAndForwardWheelchair,Pole Double Arm OH & Forward Wheelchair,pending,pending
-561,Lateral Raise,Pole Straight Arm Overhead Wheelchair,poleStraightArmOverheadWheelchair,Pole Str. Arm OH Wheelchair,pending,pending
+560,Lateral Raise,Pole Double Arm Overhead And Forward Wheelchair,poleDoubleArmOverheadAndForwardWheelchair,Pole Double Arm OH & Forward Wheelchair,front_raise_seated,approximate
+561,Lateral Raise,Pole Straight Arm Overhead Wheelchair,poleStraightArmOverheadWheelchair,Pole Str. Arm OH Wheelchair,front_raise_seated,approximate
 562,Leg Curl,Leg Curl,legCurl,Leg Curl,leg_curl,exact
 563,Leg Curl,Weighted Leg Curl,weightedLegCurl,Weighted Leg Curl,leg_curl,exact
 564,Leg Curl,Good Morning,goodMorning,Good Morning,gm_bb,exact
@@ -568,7 +568,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 567,Leg Curl,Single Leg Sliding Leg Curl,singleLegSlidingLegCurl,1-Leg Sliding Leg Curl,bridge_1,approximate
 568,Leg Curl,Sliding Leg Curl,slidingLegCurl,Sliding Leg Curl,bridge,approximate
 569,Leg Curl,Split Barbell Good Morning,splitBarbellGoodMorning,Split BB Good Morning,gm_bb,approximate
-570,Leg Curl,Split Stance Extension,splitStanceExtension,Split Stance Extension,pending,pending
+570,Leg Curl,Split Stance Extension,splitStanceExtension,Split Stance Extension,r_hamstring,approximate
 571,Leg Curl,Staggered Stance Good Morning,staggeredStanceGoodMorning,Stag. Stance Good Morning,gm_bb,approximate
 572,Leg Curl,Swiss Ball Hip Raise And Leg Curl,swissBallHipRaiseAndLegCurl,Swiss Hip Raise & Leg Curl,bridge_ball,approximate
 573,Leg Curl,Zercher Good Morning,zercherGoodMorning,Zercher Good Morning,gm_zercher,exact
@@ -594,8 +594,8 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 593,Leg Raise,Single Leg Lowering Drill,singleLegLoweringDrill,1-Leg Lowering Drill,leg_lever,approximate
 594,Leg Raise,Weighted Single Leg Lowering Drill,weightedSingleLegLoweringDrill,W. 1-Leg Lowering Drill,leg_lever,approximate
 595,Leg Raise,Weighted Hanging Knee Raise,weightedHangingKneeRaise,W. Hanging Knee Raise,hang_knee,exact
-596,Leg Raise,Lateral Stepover,lateralStepover,Lateral Stepover,pending,pending
-597,Leg Raise,Weighted Lateral Stepover,weightedLateralStepover,W. Lateral Stepover,pending,pending
+596,Leg Raise,Lateral Stepover,lateralStepover,Lateral Stepover,r_high_knees,approximate
+597,Leg Raise,Weighted Lateral Stepover,weightedLateralStepover,W. Lateral Stepover,r_high_knees,approximate
 598,Lunge,Overhead Lunge,overheadLunge,Overhead Lunge,lunge_fw_oh,exact
 599,Lunge,Lunge Matrix,lungeMatrix,Lunge Matrix,lunge_fw,approximate
 600,Lunge,Weighted Lunge Matrix,weightedLungeMatrix,W. Lunge Matrix,lunge_fw_db,approximate
@@ -687,35 +687,35 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 686,Lunge,Weighted Shifting Side Lunge,weightedShiftingSideLunge,W. Shifting Side Lunge,sumo_db,approximate
 687,Lunge,Weighted Side Lunge And Press,weightedSideLungeAndPress,W. Side Lunge & Press,sumo_db,approximate
 688,Lunge,Weighted Side Lunge Jump Off,weightedSideLungeJumpOff,W. Side Lunge Jump Off,jump_lunge_db,approximate
-689,Olympic Lift,Barbell Hang Power Clean,barbellHangPowerClean,BB Hang Power Clean,pending,pending
-690,Olympic Lift,Barbell Hang Squat Clean,barbellHangSquatClean,BB Hang Squat Clean,pending,pending
-691,Olympic Lift,Barbell Power Clean,barbellPowerClean,Barbell Power Clean,pending,pending
-692,Olympic Lift,Barbell Power Snatch,barbellPowerSnatch,BB Power Snatch,pending,pending
-693,Olympic Lift,Barbell Squat Clean,barbellSquatClean,Barbell Squat Clean,pending,pending
-694,Olympic Lift,Clean And Jerk,cleanAndJerk,Clean And Jerk,pending,pending
-695,Olympic Lift,Barbell Hang Power Snatch,barbellHangPowerSnatch,BB Hang Power Snatch,pending,pending
-696,Olympic Lift,Barbell Hang Pull,barbellHangPull,Barbell Hang Pull,pending,pending
-697,Olympic Lift,Barbell High Pull,barbellHighPull,Barbell High Pull,pending,pending
-698,Olympic Lift,Barbell Snatch,barbellSnatch,Barbell Snatch,pending,pending
-699,Olympic Lift,Barbell Split Jerk,barbellSplitJerk,Barbell Split Jerk,pending,pending
-700,Olympic Lift,Clean,clean,Clean,pending,pending
-701,Olympic Lift,Dumbbell Clean,dumbbellClean,Dumbbell Clean,pending,pending
-702,Olympic Lift,Dumbbell Hang Pull,dumbbellHangPull,Dumbbell Hang Pull,pending,pending
-703,Olympic Lift,One Hand Dumbbell Split Snatch,oneHandDumbbellSplitSnatch,One Hand DB Split Snatch,pending,pending
-704,Olympic Lift,Push Jerk,pushJerk,Push Jerk,pending,pending
-705,Olympic Lift,Single Arm Dumbbell Snatch,singleArmDumbbellSnatch,1-Arm DB Snatch,pending,pending
-706,Olympic Lift,Single Arm Hang Snatch,singleArmHangSnatch,1-Arm Hang Snatch,pending,pending
-707,Olympic Lift,Single Arm Kettlebell Snatch,singleArmKettlebellSnatch,1-Arm KB Snatch,pending,pending
-708,Olympic Lift,Split Jerk,splitJerk,Split Jerk,pending,pending
-709,Olympic Lift,Squat Clean And Jerk,squatCleanAndJerk,Squat Clean & Jerk,pending,pending
-710,Olympic Lift,Dumbbell Hang Snatch,dumbbellHangSnatch,DB Hang Snatch,pending,pending
-711,Olympic Lift,Dumbbell Power Clean And Jerk,dumbbellPowerCleanAndJerk,DB Power Clean & Jerk,pending,pending
-712,Olympic Lift,Dumbbell Power Clean And Push Press,dumbbellPowerCleanAndPushPress,DB Power Clean & Push Press,pending,pending
-713,Olympic Lift,Dumbbell Power Clean And Strict Press,dumbbellPowerCleanAndStrictPress,DB Power Clean & Strict Press,pending,pending
-714,Olympic Lift,Dumbbell Snatch,dumbbellSnatch,Dumbbell Snatch,pending,pending
-715,Olympic Lift,Medicine Ball Clean,medicineBallClean,Medicine Ball Clean,pending,pending
-716,Olympic Lift,Clean And Press,cleanAndPress,Clean And Press,pending,pending
-717,Olympic Lift,Snatch,snatch,Snatch,pending,pending
+689,Olympic Lift,Barbell Hang Power Clean,barbellHangPowerClean,BB Hang Power Clean,clean_bb,approximate
+690,Olympic Lift,Barbell Hang Squat Clean,barbellHangSquatClean,BB Hang Squat Clean,clean_bb,exact
+691,Olympic Lift,Barbell Power Clean,barbellPowerClean,Barbell Power Clean,clean_bb,approximate
+692,Olympic Lift,Barbell Power Snatch,barbellPowerSnatch,BB Power Snatch,snatch_bb,approximate
+693,Olympic Lift,Barbell Squat Clean,barbellSquatClean,Barbell Squat Clean,clean_bb,exact
+694,Olympic Lift,Clean And Jerk,cleanAndJerk,Clean And Jerk,clean_bb,approximate
+695,Olympic Lift,Barbell Hang Power Snatch,barbellHangPowerSnatch,BB Hang Power Snatch,snatch_bb,approximate
+696,Olympic Lift,Barbell Hang Pull,barbellHangPull,Barbell Hang Pull,upright_row_bb,approximate
+697,Olympic Lift,Barbell High Pull,barbellHighPull,Barbell High Pull,upright_row_bb,approximate
+698,Olympic Lift,Barbell Snatch,barbellSnatch,Barbell Snatch,snatch_bb,exact
+699,Olympic Lift,Barbell Split Jerk,barbellSplitJerk,Barbell Split Jerk,push_press_bb,approximate
+700,Olympic Lift,Clean,clean,Clean,clean_bb,exact
+701,Olympic Lift,Dumbbell Clean,dumbbellClean,Dumbbell Clean,clean_db,exact
+702,Olympic Lift,Dumbbell Hang Pull,dumbbellHangPull,Dumbbell Hang Pull,upright_row_db,approximate
+703,Olympic Lift,One Hand Dumbbell Split Snatch,oneHandDumbbellSplitSnatch,One Hand DB Split Snatch,snatch_db,approximate
+704,Olympic Lift,Push Jerk,pushJerk,Push Jerk,push_press_bb,approximate
+705,Olympic Lift,Single Arm Dumbbell Snatch,singleArmDumbbellSnatch,1-Arm DB Snatch,snatch_db,exact
+706,Olympic Lift,Single Arm Hang Snatch,singleArmHangSnatch,1-Arm Hang Snatch,snatch_db,approximate
+707,Olympic Lift,Single Arm Kettlebell Snatch,singleArmKettlebellSnatch,1-Arm KB Snatch,snatch_db,approximate
+708,Olympic Lift,Split Jerk,splitJerk,Split Jerk,push_press_bb,approximate
+709,Olympic Lift,Squat Clean And Jerk,squatCleanAndJerk,Squat Clean & Jerk,clean_bb,approximate
+710,Olympic Lift,Dumbbell Hang Snatch,dumbbellHangSnatch,DB Hang Snatch,snatch_db,approximate
+711,Olympic Lift,Dumbbell Power Clean And Jerk,dumbbellPowerCleanAndJerk,DB Power Clean & Jerk,clean_db,approximate
+712,Olympic Lift,Dumbbell Power Clean And Push Press,dumbbellPowerCleanAndPushPress,DB Power Clean & Push Press,clean_db,approximate
+713,Olympic Lift,Dumbbell Power Clean And Strict Press,dumbbellPowerCleanAndStrictPress,DB Power Clean & Strict Press,clean_db,approximate
+714,Olympic Lift,Dumbbell Snatch,dumbbellSnatch,Dumbbell Snatch,snatch_db,exact
+715,Olympic Lift,Medicine Ball Clean,medicineBallClean,Medicine Ball Clean,clean_db,approximate
+716,Olympic Lift,Clean And Press,cleanAndPress,Clean And Press,clean_bb,approximate
+717,Olympic Lift,Snatch,snatch,Snatch,snatch_bb,exact
 718,Plank,45 Degree Plank,45DegreePlank,45 Degree Plank,plank_hand,approximate
 719,Plank,Weighted45 Degree Plank,weighted45DegreePlank,Weighted45 Degree Plank,plank_hand,approximate
 720,Plank,90 Degree Static Hold,90DegreeStaticHold,90 Degree Static Hold,plank_hand,approximate
@@ -1065,7 +1065,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1064,Row,Inverted Row,invertedRow,Inverted Row,row_inverted,exact
 1065,Row,Row,row,Row,row_bb,approximate
 1066,Row,Weighted Row,weightedRow,Weighted Row,row_bb,approximate
-1067,Row,Indoor Row,indoorRow,Indoor Row,pending,pending
+1067,Row,Indoor Row,indoorRow,Indoor Row,row_seated,approximate
 1068,Row,Banded Face Pulls,bandedFacePulls,Banded Face Pulls,face_pull,approximate
 1069,Row,Chest Supported Dumbbell Row,chestSupportedDumbbellRow,Chest Supported DB Row,row_db,approximate
 1070,Row,Decline Ring Row,declineRingRow,Decline Ring Row,row_inverted,approximate
@@ -1155,29 +1155,29 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1154,Shrug,Dumbbell Shrug,dumbbellShrug,Dumbbell Shrug,shrug_db,exact
 1155,Shrug,Dumbbell Upright Row,dumbbellUprightRow,DB Upright Row,upright_row_db,exact
 1156,Shrug,Incline Dumbbell Shrug,inclineDumbbellShrug,Incline DB Shrug,shrug_db,approximate
-1157,Shrug,Overhead Barbell Shrug,overheadBarbellShrug,Overhead BB Shrug,pending,pending
-1158,Shrug,Overhead Dumbbell Shrug,overheadDumbbellShrug,Overhead DB Shrug,pending,pending
+1157,Shrug,Overhead Barbell Shrug,overheadBarbellShrug,Overhead BB Shrug,sq_overhead_bb,approximate
+1158,Shrug,Overhead Dumbbell Shrug,overheadDumbbellShrug,Overhead DB Shrug,sq_overhead_db,approximate
 1159,Shrug,Scaption And Shrug,scaptionAndShrug,Scaption And Shrug,front_raise_db,approximate
-1160,Shrug,Scapular Retraction,scapularRetraction,Scapular Retraction,pending,pending
-1161,Shrug,Serratus Chair Shrug,serratusChairShrug,Serratus Chair Shrug,pending,pending
-1162,Shrug,Weighted Serratus Chair Shrug,weightedSerratusChairShrug,W. Serratus Chair Shrug,pending,pending
-1163,Shrug,Serratus Shrug,serratusShrug,Serratus Shrug,pending,pending
-1164,Shrug,Weighted Serratus Shrug,weightedSerratusShrug,W. Serratus Shrug,pending,pending
+1160,Shrug,Scapular Retraction,scapularRetraction,Scapular Retraction,r_shoulder_rolls,approximate
+1161,Shrug,Serratus Chair Shrug,serratusChairShrug,Serratus Chair Shrug,dip_bench,approximate
+1162,Shrug,Weighted Serratus Chair Shrug,weightedSerratusChairShrug,W. Serratus Chair Shrug,dip_bench,approximate
+1163,Shrug,Serratus Shrug,serratusShrug,Serratus Shrug,plank_hand,approximate
+1164,Shrug,Weighted Serratus Shrug,weightedSerratusShrug,W. Serratus Shrug,plank_hand,approximate
 1165,Shrug,Wide Grip Jump Shrug,wideGripJumpShrug,Wide Grip Jump Shrug,shrug_bb,approximate
 1166,Shrug,Wide Grip Barbell Shrug,wideGripBarbellShrug,Wide Grip BB Shrug,shrug_bb,approximate
 1167,Shrug,Behind The Back Shrug,behindTheBackShrug,Behind The Back Shrug,shrug_bb,approximate
 1168,Shrug,Dumbbell Shrug Wheelchair,dumbbellShrugWheelchair,DB Shrug Wheelchair,shrug_db,approximate
 1169,Shrug,Shrug Wheelchair,shrugWheelchair,Shrug Wheelchair,shrug_db,approximate
 1170,Shrug,Shrug Arm Down Wheelchair,shrugArmDownWheelchair,Shrug Arm Down Wheelchair,shrug_db,approximate
-1171,Shrug,Shrug Arm Mid Wheelchair,shrugArmMidWheelchair,Shrug Arm Mid Wheelchair,pending,pending
-1172,Shrug,Shrug Arm Up Wheelchair,shrugArmUpWheelchair,Shrug Arm Up Wheelchair,pending,pending
+1171,Shrug,Shrug Arm Mid Wheelchair,shrugArmMidWheelchair,Shrug Arm Mid Wheelchair,r_shoulder_rolls,approximate
+1172,Shrug,Shrug Arm Up Wheelchair,shrugArmUpWheelchair,Shrug Arm Up Wheelchair,r_shoulder_rolls,approximate
 1173,Shrug,Upright Row,uprightRow,Upright Row,upright_row_bb,exact
 1174,Sit Up,Alternating Sit Up,alternatingSitUp,Alternating Sit Up,situp,approximate
 1175,Sit Up,Weighted Alternating Sit Up,weightedAlternatingSitUp,W. Alt Sit Up,situp,approximate
 1176,Sit Up,Bent Knee V Up,bentKneeVUp,Bent Knee V Up,vup,approximate
 1177,Sit Up,Weighted Bent Knee V Up,weightedBentKneeVUp,W. Bent Knee V Up,vup,approximate
 1178,Sit Up,Butterfly Sit Up,butterflySitUp,Butterfly Sit Up,situp,approximate
-1179,Sit Up,Weighted Butterfly Situp,weightedButterflySitup,W. Butterfly Situp,pending,pending
+1179,Sit Up,Weighted Butterfly Situp,weightedButterflySitup,W. Butterfly Situp,situp,approximate
 1180,Sit Up,Cross Punch Roll Up,crossPunchRollUp,Cross Punch Roll Up,rollup,approximate
 1181,Sit Up,Weighted Cross Punch Roll Up,weightedCrossPunchRollUp,W. Cross Punch Roll Up,rollup,approximate
 1182,Sit Up,Crossed Arms Sit Up,crossedArmsSitUp,Crossed Arms Sit Up,situp_chest,exact
@@ -1210,8 +1210,8 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1209,Sit Up,X Abs,xAbs,X Abs,vup,approximate
 1210,Sit Up,Weighted X Abs,weightedXAbs,Weighted X Abs,vup,approximate
 1211,Sit Up,Sit Up,sitUp,Sit Up,situp,exact
-1212,Sit Up,Ghd Sit Ups,ghdSitUps,Ghd Sit Ups,pending,pending
-1213,Sit Up,Sit Up Turkish Get Up,sitUpTurkishGetUp,Sit Up Turkish Get Up,pending,pending
+1212,Sit Up,Ghd Sit Ups,ghdSitUps,Ghd Sit Ups,situp,approximate
+1213,Sit Up,Sit Up Turkish Get Up,sitUpTurkishGetUp,Sit Up Turkish Get Up,situp,approximate
 1214,Sit Up,Russian Twist On Swiss Ball,russianTwistOnSwissBall,Russian Twist On Swiss,russian_twist,approximate
 1215,Squat,Leg Press,legPress,Leg Press,leg_press,exact
 1216,Squat,Back Squat With Body Bar,backSquatWithBodyBar,Back Squat w/ Body Bar,sq_back_bar,exact
@@ -1314,26 +1314,26 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1313,Squat,Air Squat,airSquat,Air Squat,sq_bw,exact
 1314,Squat,Dumbbell Thrusters,dumbbellThrusters,Dumbbell Thrusters,thruster_db,exact
 1315,Squat,Overhead Barbell Squat,overheadBarbellSquat,Overhead BB Squat,sq_overhead_bb,exact
-1316,Total Body,Burpee,burpee,Burpee,pending,pending
-1317,Total Body,Weighted Burpee,weightedBurpee,Weighted Burpee,pending,pending
-1318,Total Body,Burpee Box Jump,burpeeBoxJump,Burpee Box Jump,pending,pending
-1319,Total Body,Weighted Burpee Box Jump,weightedBurpeeBoxJump,W. Burpee Box Jump,pending,pending
-1320,Total Body,High Pull Burpee,highPullBurpee,High Pull Burpee,pending,pending
-1321,Total Body,Man Makers,manMakers,Man Makers,pending,pending
-1322,Total Body,One Arm Burpee,oneArmBurpee,One Arm Burpee,pending,pending
-1323,Total Body,Squat Thrusts,squatThrusts,Squat Thrusts,pending,pending
-1324,Total Body,Weighted Squat Thrusts,weightedSquatThrusts,W. Squat Thrusts,pending,pending
-1325,Total Body,Squat Plank Push Up,squatPlankPushUp,Squat Plank Push Up,pending,pending
-1326,Total Body,Weighted Squat Plank Push Up,weightedSquatPlankPushUp,W. Squat Plank Push Up,pending,pending
-1327,Total Body,Standing T Rotation Balance,standingTRotationBalance,Standing T Rot. Balance,pending,pending
-1328,Total Body,Weighted Standing T Rotation Balance,weightedStandingTRotationBalance,W. Standing T Rot. Balance,pending,pending
-1329,Total Body,Barbell Burpee,barbellBurpee,Barbell Burpee,pending,pending
-1330,Total Body,Burpee Box Jump Over Yes Literally Jumping Over The Box,burpeeBoxJumpOverYesLiterallyJumpingOverTheBox,Burpee Box Jump Over Yes Literally Jumping Over The Box,pending,pending
-1331,Total Body,Burpee Box Jump Step Up Over,burpeeBoxJumpStepUpOver,Burpee Box Jump Step Up Over,pending,pending
-1332,Total Body,Lateral Barbell Burpee,lateralBarbellBurpee,Lateral BB Burpee,pending,pending
-1333,Total Body,Total Body Burpee Over Bar,totalBodyBurpeeOverBar,Total Body Burpee Over Bar,pending,pending
-1334,Total Body,Burpee Box Jump Over,burpeeBoxJumpOver,Burpee Box Jump Over,pending,pending
-1335,Total Body,Burpee Wheelchair,burpeeWheelchair,Burpee Wheelchair,pending,pending
+1316,Total Body,Burpee,burpee,Burpee,burpee,exact
+1317,Total Body,Weighted Burpee,weightedBurpee,Weighted Burpee,burpee,approximate
+1318,Total Body,Burpee Box Jump,burpeeBoxJump,Burpee Box Jump,burpee,approximate
+1319,Total Body,Weighted Burpee Box Jump,weightedBurpeeBoxJump,W. Burpee Box Jump,burpee,approximate
+1320,Total Body,High Pull Burpee,highPullBurpee,High Pull Burpee,burpee,approximate
+1321,Total Body,Man Makers,manMakers,Man Makers,burpee_push,approximate
+1322,Total Body,One Arm Burpee,oneArmBurpee,One Arm Burpee,burpee,approximate
+1323,Total Body,Squat Thrusts,squatThrusts,Squat Thrusts,burpee,approximate
+1324,Total Body,Weighted Squat Thrusts,weightedSquatThrusts,W. Squat Thrusts,burpee,approximate
+1325,Total Body,Squat Plank Push Up,squatPlankPushUp,Squat Plank Push Up,burpee_push,approximate
+1326,Total Body,Weighted Squat Plank Push Up,weightedSquatPlankPushUp,W. Squat Plank Push Up,burpee_push,approximate
+1327,Total Body,Standing T Rotation Balance,standingTRotationBalance,Standing T Rot. Balance,yoga_warrior3,approximate
+1328,Total Body,Weighted Standing T Rotation Balance,weightedStandingTRotationBalance,W. Standing T Rot. Balance,yoga_warrior3,approximate
+1329,Total Body,Barbell Burpee,barbellBurpee,Barbell Burpee,burpee,approximate
+1330,Total Body,Burpee Box Jump Over Yes Literally Jumping Over The Box,burpeeBoxJumpOverYesLiterallyJumpingOverTheBox,Burpee Box Jump Over Yes Literally Jumping Over The Box,burpee,approximate
+1331,Total Body,Burpee Box Jump Step Up Over,burpeeBoxJumpStepUpOver,Burpee Box Jump Step Up Over,burpee,approximate
+1332,Total Body,Lateral Barbell Burpee,lateralBarbellBurpee,Lateral BB Burpee,burpee,approximate
+1333,Total Body,Total Body Burpee Over Bar,totalBodyBurpeeOverBar,Total Body Burpee Over Bar,burpee,approximate
+1334,Total Body,Burpee Box Jump Over,burpeeBoxJumpOver,Burpee Box Jump Over,burpee,approximate
+1335,Total Body,Burpee Wheelchair,burpeeWheelchair,Burpee Wheelchair,front_raise_seated,approximate
 1336,Move,Arch And Curl,archAndCurl,Arch And Curl,r_glute_bridge,approximate
 1337,Move,Arm Circles With Ball Band And Weight,armCirclesWithBallBandAndWeight,Arm Circles w/ Ball Band & Weight,r_shoulder_rolls,approximate
 1338,Move,Arm Stretch,armStretch,Arm Stretch,r_cross_body,exact
@@ -1575,7 +1575,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1574,Triceps Extension,Weighted Tabletop Dip,weightedTabletopDip,W. Tabletop Dip,dip_bench,approximate
 1575,Triceps Extension,Triceps Extension On Floor,tricepsExtensionOnFloor,Triceps Extension On Floor,tri_lying_db,approximate
 1576,Triceps Extension,Triceps Pressdown,tricepsPressdown,Triceps Pressdown,pressdown,exact
-1577,Triceps Extension,Weighted Dip,weightedDip,Weighted Dip,pending,pending
+1577,Triceps Extension,Weighted Dip,weightedDip,Weighted Dip,dip,exact
 1578,Triceps Extension,Alternating Dumbbell Lying Triceps Extension,alternatingDumbbellLyingTricepsExtension,Alt DB Lying Triceps Extension,tri_lying_db,approximate
 1579,Triceps Extension,Triceps Press,tricepsPress,Triceps Press,pressdown,approximate
 1580,Triceps Extension,Dumbbell Kickback Wheelchair,dumbbellKickbackWheelchair,DB Kickback Wheelchair,kickback,approximate
@@ -1671,16 +1671,16 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1670,Warm Up,Marching In Place,marchingInPlace,Marching In Place,r_high_knees,approximate
 1671,Warm Up,Triceps Stretch Wheelchair,tricepsStretchWheelchair,Triceps Stretch Wheelchair,r_cross_body,approximate
 1672,Warm Up,Upper Back Stretch Wheelchair,upperBackStretchWheelchair,Upper Back Stretch Wheelchair,r_cross_body,approximate
-1673,Run,Run,run,Run,pending,pending
-1674,Run,Walk,walk,Walk,pending,pending
-1675,Run,Jog,jog,Jog,pending,pending
-1676,Run,Sprint,sprint,Sprint,pending,pending
-1677,Run,Run Or Walk,runOrWalk,Run Or Walk,pending,pending
-1678,Run,Speed Walk,speedWalk,Speed Walk,pending,pending
-1679,Run,Warm Up,warmUp,Warm Up,pending,pending
-1680,Bike,Bike,bike,Bike,pending,pending
-1681,Bike,Ride,ride,Ride,pending,pending
-1682,Bike,Sprint,sprint,Sprint,pending,pending
+1673,Run,Run,run,Run,r_strides,approximate
+1674,Run,Walk,walk,Walk,r_walk_cool,exact
+1675,Run,Jog,jog,Jog,r_strides,approximate
+1676,Run,Sprint,sprint,Sprint,r_strides,approximate
+1677,Run,Run Or Walk,runOrWalk,Run Or Walk,r_walk_cool,approximate
+1678,Run,Speed Walk,speedWalk,Speed Walk,r_walk_cool,approximate
+1679,Run,Warm Up,warmUp,Warm Up,r_walk_cool,approximate
+1680,Bike,Bike,bike,Bike,r_seated_march,approximate
+1681,Bike,Ride,ride,Ride,r_seated_march,approximate
+1682,Bike,Sprint,sprint,Sprint,r_seated_march,approximate
 1683,Banded Exercises,Ab Twist,abTwist,Ab Twist,russian_twist,approximate
 1684,Banded Exercises,Back Extension,backExtension,Back Extension,superman,approximate
 1685,Banded Exercises,Bicycle Crunch,bicycleCrunch,Bicycle Crunch,bicycle,approximate
@@ -1741,71 +1741,71 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1740,Banded Exercises,Pull Apart Wheelchair,pullApartWheelchair,Pull Apart Wheelchair,r_chest_opener,approximate
 1741,Banded Exercises,Side Curl Wheelchair,sideCurlWheelchair,Side Curl Wheelchair,curl_seated,approximate
 1742,Banded Exercises,Overhead Press Wheelchair,overheadPressWheelchair,OH Press Wheelchair,ohp_seated_db,approximate
-1743,Battle Rope,Alternating Figure Eight,alternatingFigureEight,Alt Figure Eight,pending,pending
-1744,Battle Rope,Alternating Jump Wave,alternatingJumpWave,Alt Jump Wave,pending,pending
-1745,Battle Rope,Alternating Kneeling To Standing Wave,alternatingKneelingToStandingWave,Alt Kneeling To Standing Wave,pending,pending
-1746,Battle Rope,Alternating Lunge Wave,alternatingLungeWave,Alt Lunge Wave,pending,pending
-1747,Battle Rope,Alternating Squat Wave,alternatingSquatWave,Alt Squat Wave,pending,pending
-1748,Battle Rope,Alternating Wave,alternatingWave,Alternating Wave,pending,pending
-1749,Battle Rope,Alternating Wave With Lateral Shuffle,alternatingWaveWithLateralShuffle,Alt Wave w/ Lat. Shuffle,pending,pending
-1750,Battle Rope,Clap Wave,clapWave,Clap Wave,pending,pending
-1751,Battle Rope,Double Arm Figure Eight,doubleArmFigureEight,Double Arm Figure Eight,pending,pending
-1752,Battle Rope,Double Arm Side To Side Snake,doubleArmSideToSideSnake,Double Arm Side To Side Snake,pending,pending
-1753,Battle Rope,Double Arm Side Wave,doubleArmSideWave,Double Arm Side Wave,pending,pending
-1754,Battle Rope,Double Arm Slam,doubleArmSlam,Double Arm Slam,pending,pending
-1755,Battle Rope,Double Arm Wave,doubleArmWave,Double Arm Wave,pending,pending
-1756,Battle Rope,Grappler Toss,grapplerToss,Grappler Toss,pending,pending
-1757,Battle Rope,Hip Toss,hipToss,Hip Toss,pending,pending
-1758,Battle Rope,In And Out Wave,inAndOutWave,In And Out Wave,pending,pending
-1759,Battle Rope,Inside Circle,insideCircle,Inside Circle,pending,pending
-1760,Battle Rope,Jumping Jacks,jumpingJacks,Jumping Jacks,pending,pending
-1761,Battle Rope,Outside Circle,outsideCircle,Outside Circle,pending,pending
-1762,Battle Rope,Rainbow,rainbow,Rainbow,pending,pending
-1763,Battle Rope,Side Plank Wave,sidePlankWave,Side Plank Wave,pending,pending
-1764,Battle Rope,Sidewinder,sidewinder,Sidewinder,pending,pending
-1765,Battle Rope,Sitting Russian Twist,sittingRussianTwist,Sitting Russian Twist,pending,pending
-1766,Battle Rope,Snake Wave,snakeWave,Snake Wave,pending,pending
-1767,Battle Rope,Split Jack,splitJack,Split Jack,pending,pending
-1768,Battle Rope,Stage Coach,stageCoach,Stage Coach,pending,pending
-1769,Battle Rope,Ultimate Warrior,ultimateWarrior,Ultimate Warrior,pending,pending
-1770,Battle Rope,Upper Cuts,upperCuts,Upper Cuts,pending,pending
-1771,Elliptical,Elliptical,elliptical,Elliptical,pending,pending
-1772,Floor Climb,Floor Climb,floorClimb,Floor Climb,pending,pending
-1773,Indoor Bike,Air Bike,airBike,Air Bike,pending,pending
-1774,Indoor Bike,Assault Bike,assaultBike,Assault Bike,pending,pending
-1775,Indoor Bike,Stationary Bike,stationaryBike,Stationary Bike,pending,pending
-1776,Indoor Row,Rowing Machine,rowingMachine,Rowing Machine,pending,pending
-1777,Ladder,Agility,agility,Agility,pending,pending
-1778,Ladder,Speed,speed,Speed,pending,pending
-1779,Sandbag,Around The World,aroundTheWorld,Around The World,pending,pending
-1780,Sandbag,Back Squat,backSquat,Back Squat,pending,pending
-1781,Sandbag,Bear Crawl Pull Through,bearCrawlPullThrough,Bear Crawl Pull Through,pending,pending
-1782,Sandbag,Bear Hug Squat,bearHugSquat,Bear Hug Squat,pending,pending
-1783,Sandbag,Clean,clean,Clean,pending,pending
-1784,Sandbag,Clean And Press,cleanAndPress,Clean And Press,pending,pending
-1785,Sandbag,Curl,curl,Curl,pending,pending
-1786,Sandbag,Front Carry,frontCarry,Front Carry,pending,pending
-1787,Sandbag,Front Squat,frontSquat,Front Squat,pending,pending
-1788,Sandbag,Lunge,lunge,Lunge,pending,pending
-1789,Sandbag,Overhead Press,overheadPress,Overhead Press,pending,pending
-1790,Sandbag,Plank Pull Through,plankPullThrough,Plank Pull Through,pending,pending
-1791,Sandbag,Rotational Lunge,rotationalLunge,Rotational Lunge,pending,pending
-1792,Sandbag,Row,row,Row,pending,pending
-1793,Sandbag,Russian Twist,russianTwist,Russian Twist,pending,pending
-1794,Sandbag,Shouldering,shouldering,Shouldering,pending,pending
-1795,Sandbag,Shoveling,shoveling,Shoveling,pending,pending
-1796,Sandbag,Side Lunge,sideLunge,Side Lunge,pending,pending
-1797,Sandbag,Sprint,sprint,Sprint,pending,pending
-1798,Sandbag,Zercher Squat,zercherSquat,Zercher Squat,pending,pending
-1799,Sled,Backward Drag,backwardDrag,Backward Drag,pending,pending
-1800,Sled,Chest Press,chestPress,Chest Press,pending,pending
-1801,Sled,Forward Drag,forwardDrag,Forward Drag,pending,pending
-1802,Sled,Low Push,lowPush,Low Push,pending,pending
-1803,Sled,Push,push,Push,pending,pending
-1804,Sled,Row,row,Row,pending,pending
-1805,Sledge Hammer,Lateral Swing,lateralSwing,Lateral Swing,pending,pending
-1806,Sledge Hammer,Hammer Slam,hammerSlam,Hammer Slam,pending,pending
-1807,Stair Stepper,Stair Stepper,stairStepper,Stair Stepper,pending,pending
+1743,Battle Rope,Alternating Figure Eight,alternatingFigureEight,Alt Figure Eight,rope_wave,approximate
+1744,Battle Rope,Alternating Jump Wave,alternatingJumpWave,Alt Jump Wave,rope_wave,approximate
+1745,Battle Rope,Alternating Kneeling To Standing Wave,alternatingKneelingToStandingWave,Alt Kneeling To Standing Wave,rope_wave,approximate
+1746,Battle Rope,Alternating Lunge Wave,alternatingLungeWave,Alt Lunge Wave,rope_wave,approximate
+1747,Battle Rope,Alternating Squat Wave,alternatingSquatWave,Alt Squat Wave,rope_wave,exact
+1748,Battle Rope,Alternating Wave,alternatingWave,Alternating Wave,rope_wave,exact
+1749,Battle Rope,Alternating Wave With Lateral Shuffle,alternatingWaveWithLateralShuffle,Alt Wave w/ Lat. Shuffle,rope_wave,approximate
+1750,Battle Rope,Clap Wave,clapWave,Clap Wave,rope_wave_double,approximate
+1751,Battle Rope,Double Arm Figure Eight,doubleArmFigureEight,Double Arm Figure Eight,rope_wave_double,approximate
+1752,Battle Rope,Double Arm Side To Side Snake,doubleArmSideToSideSnake,Double Arm Side To Side Snake,rope_wave_double,approximate
+1753,Battle Rope,Double Arm Side Wave,doubleArmSideWave,Double Arm Side Wave,rope_wave_double,approximate
+1754,Battle Rope,Double Arm Slam,doubleArmSlam,Double Arm Slam,rope_slam,exact
+1755,Battle Rope,Double Arm Wave,doubleArmWave,Double Arm Wave,rope_wave_double,exact
+1756,Battle Rope,Grappler Toss,grapplerToss,Grappler Toss,chop,approximate
+1757,Battle Rope,Hip Toss,hipToss,Hip Toss,chop,approximate
+1758,Battle Rope,In And Out Wave,inAndOutWave,In And Out Wave,rope_wave_double,approximate
+1759,Battle Rope,Inside Circle,insideCircle,Inside Circle,rope_wave_double,approximate
+1760,Battle Rope,Jumping Jacks,jumpingJacks,Jumping Jacks,jacks,approximate
+1761,Battle Rope,Outside Circle,outsideCircle,Outside Circle,rope_wave_double,approximate
+1762,Battle Rope,Rainbow,rainbow,Rainbow,chop_rev,approximate
+1763,Battle Rope,Side Plank Wave,sidePlankWave,Side Plank Wave,plank_elbow,approximate
+1764,Battle Rope,Sidewinder,sidewinder,Sidewinder,rope_wave_double,approximate
+1765,Battle Rope,Sitting Russian Twist,sittingRussianTwist,Sitting Russian Twist,russian_twist,approximate
+1766,Battle Rope,Snake Wave,snakeWave,Snake Wave,rope_wave_double,approximate
+1767,Battle Rope,Split Jack,splitJack,Split Jack,jump_lunge,approximate
+1768,Battle Rope,Stage Coach,stageCoach,Stage Coach,rope_slam,approximate
+1769,Battle Rope,Ultimate Warrior,ultimateWarrior,Ultimate Warrior,rope_wave,approximate
+1770,Battle Rope,Upper Cuts,upperCuts,Upper Cuts,punch_fw,approximate
+1771,Elliptical,Elliptical,elliptical,Elliptical,r_walk_cool,approximate
+1772,Floor Climb,Floor Climb,floorClimb,Floor Climb,step_bw,approximate
+1773,Indoor Bike,Air Bike,airBike,Air Bike,r_seated_march,approximate
+1774,Indoor Bike,Assault Bike,assaultBike,Assault Bike,r_seated_march,approximate
+1775,Indoor Bike,Stationary Bike,stationaryBike,Stationary Bike,r_seated_march,approximate
+1776,Indoor Row,Rowing Machine,rowingMachine,Rowing Machine,row_seated,approximate
+1777,Ladder,Agility,agility,Agility,r_quick_feet,approximate
+1778,Ladder,Speed,speed,Speed,r_quick_feet,approximate
+1779,Sandbag,Around The World,aroundTheWorld,Around The World,r_shoulder_rolls,approximate
+1780,Sandbag,Back Squat,backSquat,Back Squat,sq_back_bb,approximate
+1781,Sandbag,Bear Crawl Pull Through,bearCrawlPullThrough,Bear Crawl Pull Through,bear,approximate
+1782,Sandbag,Bear Hug Squat,bearHugSquat,Bear Hug Squat,sq_ball,approximate
+1783,Sandbag,Clean,clean,Clean,clean_db,approximate
+1784,Sandbag,Clean And Press,cleanAndPress,Clean And Press,thruster_db,approximate
+1785,Sandbag,Curl,curl,Curl,curl_bb,approximate
+1786,Sandbag,Front Carry,frontCarry,Front Carry,carry_front,approximate
+1787,Sandbag,Front Squat,frontSquat,Front Squat,sq_front_bb,approximate
+1788,Sandbag,Lunge,lunge,Lunge,lunge_fw_bb,approximate
+1789,Sandbag,Overhead Press,overheadPress,Overhead Press,ohp_bb,approximate
+1790,Sandbag,Plank Pull Through,plankPullThrough,Plank Pull Through,plank_arm,approximate
+1791,Sandbag,Rotational Lunge,rotationalLunge,Rotational Lunge,lunge_fw_db,approximate
+1792,Sandbag,Row,row,Row,row_bb,approximate
+1793,Sandbag,Russian Twist,russianTwist,Russian Twist,russian_twist_w,approximate
+1794,Sandbag,Shouldering,shouldering,Shouldering,clean_db,approximate
+1795,Sandbag,Shoveling,shoveling,Shoveling,chop,approximate
+1796,Sandbag,Side Lunge,sideLunge,Side Lunge,sumo_bw,approximate
+1797,Sandbag,Sprint,sprint,Sprint,r_strides,approximate
+1798,Sandbag,Zercher Squat,zercherSquat,Zercher Squat,sq_zercher,approximate
+1799,Sled,Backward Drag,backwardDrag,Backward Drag,r_walk_cool,approximate
+1800,Sled,Chest Press,chestPress,Chest Press,pushup_incline,approximate
+1801,Sled,Forward Drag,forwardDrag,Forward Drag,r_walk_cool,approximate
+1802,Sled,Low Push,lowPush,Low Push,bear,approximate
+1803,Sled,Push,push,Push,pushup_incline,approximate
+1804,Sled,Row,row,Row,row_seated,approximate
+1805,Sledge Hammer,Lateral Swing,lateralSwing,Lateral Swing,chop,approximate
+1806,Sledge Hammer,Hammer Slam,hammerSlam,Hammer Slam,rope_slam,approximate
+1807,Stair Stepper,Stair Stepper,stairStepper,Stair Stepper,step_bw,approximate
 1808,Suspension,Chest Fly,chestFly,Chest Fly,cable_press,approximate
 1809,Suspension,Chest Press,chestPress,Chest Press,pushup_incline,approximate
 1810,Suspension,Crunch,crunch,Crunch,plank_knee_elbow,approximate
@@ -1841,7 +1841,7 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1840,Suspension,Squat Jump,squatJump,Squat Jump,jump_sq,approximate
 1841,Suspension,Tricep Press,tricepPress,Tricep Press,pushup_incline,approximate
 1842,Suspension,Y Fly,yFly,Y Fly,rear_raise_db,approximate
-1843,Tire,Flip,flip,Flip,pending,pending
-1844,Bike Outdoor,Bike,bike,Bike,pending,pending
-1845,Run Indoor,Indoor Track Run,indoorTrackRun,Indoor Track Run,pending,pending
-1846,Run Indoor,Treadmill,treadmill,Treadmill,pending,pending
+1843,Tire,Flip,flip,Flip,dl_bb,approximate
+1844,Bike Outdoor,Bike,bike,Bike,r_seated_march,approximate
+1845,Run Indoor,Indoor Track Run,indoorTrackRun,Indoor Track Run,r_strides,approximate
+1846,Run Indoor,Treadmill,treadmill,Treadmill,r_strides,approximate
