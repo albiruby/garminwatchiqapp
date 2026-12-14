@@ -853,3 +853,69 @@ SHOULDER_PRESS_MAP = _weighted({
 })
 CATEGORY_MAPS.update({"Triceps Extension": TRICEPS_MAP, "Lateral Raise": LATERAL_RAISE_MAP,
                       "Shoulder Press": SHOULDER_PRESS_MAP})
+
+import patterns_h as ph  # noqa: E402
+SHRUG, CALF, GM = ph.shrug_anim, ph.calf_anim, ph.good_morning_anim
+VARIANTS_H = {
+    "shrug_bb": V(SHRUG, equip=BB_HANDS, c="Shoulders up to the ears"),
+    "shrug_db": V(SHRUG, equip=DB_SIDES, c="Shoulders up to the ears"),
+    "upright_row_bb": V(ph.upright_row_anim, equip=BB_HANDS, c="Elbows lead, up to the chest"),
+    "upright_row_db": V(ph.upright_row_anim, equip=DB_SIDES, c="Elbows lead, up to the chest"),
+    "calf_bw": V(CALF, c="Rise tall, lower slow"),
+    "calf_bb": V(CALF, equip=BB_BACK, c="Rise tall, lower slow"),
+    "calf_db": V(CALF, equip=DB_SIDES, c="Rise tall, lower slow"),
+    "calf_bent": V(CALF, bent=True, c="Rise tall, lower slow"),
+    "calf_seated": V(CALF, seated=True, equip=DB_SIDES, c="Rise tall, lower slow"),
+    "gm_bb": V(GM, equip=BB_BACK, c="Hips back, soft knees"),
+    "gm_bar": V(GM, equip=BODYBAR, c="Hips back, soft knees"),
+    "gm_zercher": V(GM, equip=BB_ELBOW, hold="zercher", c="Hips back, soft knees"),
+    "leg_curl": V(ph.leg_curl_anim, c="Heels to the glutes"),
+}
+VARIANTS.update(VARIANTS_H)
+
+SHRUG_MAP = _weighted({
+    "barbellShrug": ("shrug_bb", False), "dumbbellShrug": ("shrug_db", False),
+    "barbellUprightRow": ("upright_row_bb", False), "dumbbellUprightRow": ("upright_row_db", False),
+    "uprightRow": ("upright_row_bb", False), "wideGripBarbellShrug": ("shrug_bb", True),
+    "behindTheBackSmithMachineShrug": ("shrug_bb", True), "behindTheBackShrug": ("shrug_bb", True),
+    "inclineDumbbellShrug": ("shrug_db", True), "barbellJumpShrug": ("shrug_bb", True),
+    "dumbbellJumpShrug": ("shrug_db", True), "wideGripJumpShrug": ("shrug_bb", True),
+    "dumbbellShrugWheelchair": ("shrug_db", True), "shrugWheelchair": ("shrug_db", True),
+    "shrugArmDownWheelchair": ("shrug_db", True), "scaptionAndShrug": ("front_raise_db", True),
+})
+CALF_RAISE_MAP = _weighted({
+    "standingCalfRaise": ("calf_bw", False), "standingBarbellCalfRaise": ("calf_bb", False),
+    "standingDumbbellCalfRaise": ("calf_db", False), "singleLegStandingCalfRaise": ("calf_bw", True),
+    "singleLegStandingDumbbellCalfRaise": ("calf_db", True), "seatedCalfRaise": ("calf_seated", False),
+    "seatedDumbbellToeRaise": ("calf_seated", True), "singleLegBentKneeCalfRaise": ("calf_bent", True),
+    "donkeyCalfRaise": ("calf_bent", True), "singleLegDonkeyCalfRaise": ("calf_bent", True),
+    "3WayCalfRaise": ("calf_bw", True), "3WayWeightedCalfRaise": ("calf_db", True),
+    "3WaySingleLegCalfRaise": ("calf_bw", True), "3WayWeightedSingleLegCalfRaise": ("calf_db", True),
+    "singleLegDeclinePushUp": ("pushup_decline", True), "singleLegHipRaiseWithKneeHold": ("bridge_1", True),
+})
+LEG_CURL_MAP = _weighted({
+    "legCurl": ("leg_curl", False), "goodMorning": ("gm_bb", False), "barGoodMorning": ("gm_bar", False),
+    "zercherGoodMorning": ("gm_zercher", False), "bandGoodMorning": ("gm_bar", True),
+    "seatedBarbellGoodMorning": ("gm_bb", True), "singleLegBarbellGoodMorning": ("gm_bb", True),
+    "splitBarbellGoodMorning": ("gm_bb", True), "staggeredStanceGoodMorning": ("gm_bb", True),
+    "slidingLegCurl": ("bridge", True), "singleLegSlidingLegCurl": ("bridge_1", True),
+    "swissBallHipRaiseAndLegCurl": ("bridge_ball", True),
+})
+FLYE_MAP = _weighted({
+    "dumbbellFlye": ("bench_db", True), "inclineDumbbellFlye": ("incline_db", True),
+    "declineDumbbellFlye": ("decline_db", True), "kettlebellFlye": ("bench_kb", True),
+    "swissBallDumbbellFlye": ("ball_db", True), "cableCrossover": ("cable_press", True),
+    "hugATree": ("cable_press", True), "kneelingRearFlye": ("rear_raise_db", True),
+    "singleArmStandingCableReverseFlye": ("rear_raise_db", True), "faceDownInclineReverseFlye": ("rear_raise_db", True),
+    "inclineReverseFlye": ("rear_raise_db", True), "rearDeltFlyWheelchair": ("rear_raise_db", True),
+})
+LEG_RAISE_MAP = _weighted({
+    "hangingKneeRaise": ("hang_knee", False), "hangingLegRaise": ("hang_leg", False),
+    "hangingSingleLegRaise": ("hang_leg", True), "lyingStraightLegRaise": ("leg_raise", False),
+    "kettlebellLegRaises": ("leg_raise", True), "medicineBallLegDrops": ("leg_raise", True),
+    "legLoweringDrill": ("leg_lever", True), "singleLegLoweringDrill": ("leg_lever", True),
+    "quadrupedLegRaise": ("bird_dog", True), "reverseLegRaise": ("superman", True),
+    "reverseLegRaiseOnSwissBall": ("superman", True),
+})
+CATEGORY_MAPS.update({"Shrug": SHRUG_MAP, "Calf Raise": CALF_RAISE_MAP, "Leg Curl": LEG_CURL_MAP,
+                      "Flye": FLYE_MAP, "Leg Raise": LEG_RAISE_MAP})

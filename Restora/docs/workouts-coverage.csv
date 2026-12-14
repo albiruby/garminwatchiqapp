@@ -26,27 +26,27 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 25,Bench Press,Triple Stop Barbell Bench Press,tripleStopBarbellBenchPress,Triple Stop BB Bench Press,bench_triple,exact
 26,Bench Press,Wide Grip Barbell Bench Press,wideGripBarbellBenchPress,Wide Grip BB Bench Press,bench_bb,exact
 27,Bench Press,Alternating Dumbbell Chest Press,alternatingDumbbellChestPress,Alt DB Chest Press,bench_db1,exact
-28,Calf Raise,3 Way Calf Raise,3WayCalfRaise,3 Way Calf Raise,pending,pending
-29,Calf Raise,3 Way Weighted Calf Raise,3WayWeightedCalfRaise,3 Way W. Calf Raise,pending,pending
-30,Calf Raise,3 Way Single Leg Calf Raise,3WaySingleLegCalfRaise,3 Way 1-Leg Calf Raise,pending,pending
-31,Calf Raise,3 Way Weighted Single Leg Calf Raise,3WayWeightedSingleLegCalfRaise,3 Way W. 1-Leg Calf Raise,pending,pending
-32,Calf Raise,Donkey Calf Raise,donkeyCalfRaise,Donkey Calf Raise,pending,pending
-33,Calf Raise,Weighted Donkey Calf Raise,weightedDonkeyCalfRaise,W. Donkey Calf Raise,pending,pending
-34,Calf Raise,Seated Calf Raise,seatedCalfRaise,Seated Calf Raise,pending,pending
-35,Calf Raise,Weighted Seated Calf Raise,weightedSeatedCalfRaise,W. Seated Calf Raise,pending,pending
-36,Calf Raise,Seated Dumbbell Toe Raise,seatedDumbbellToeRaise,Seated DB Toe Raise,pending,pending
-37,Calf Raise,Single Leg Bent Knee Calf Raise,singleLegBentKneeCalfRaise,1-Leg Bent Knee Calf Raise,pending,pending
-38,Calf Raise,Weighted Single Leg Bent Knee Calf Raise,weightedSingleLegBentKneeCalfRaise,W. 1-Leg Bent Knee Calf Raise,pending,pending
-39,Calf Raise,Single Leg Decline Push Up,singleLegDeclinePushUp,1-Leg Decline Push Up,pending,pending
-40,Calf Raise,Single Leg Donkey Calf Raise,singleLegDonkeyCalfRaise,1-Leg Donkey Calf Raise,pending,pending
-41,Calf Raise,Weighted Single Leg Donkey Calf Raise,weightedSingleLegDonkeyCalfRaise,W. 1-Leg Donkey Calf Raise,pending,pending
-42,Calf Raise,Single Leg Hip Raise With Knee Hold,singleLegHipRaiseWithKneeHold,1-Leg Hip Raise w/ Knee Hold,pending,pending
-43,Calf Raise,Single Leg Standing Calf Raise,singleLegStandingCalfRaise,1-Leg Standing Calf Raise,pending,pending
-44,Calf Raise,Single Leg Standing Dumbbell Calf Raise,singleLegStandingDumbbellCalfRaise,1-Leg Standing DB Calf Raise,pending,pending
-45,Calf Raise,Standing Barbell Calf Raise,standingBarbellCalfRaise,Standing BB Calf Raise,pending,pending
-46,Calf Raise,Standing Calf Raise,standingCalfRaise,Standing Calf Raise,pending,pending
-47,Calf Raise,Weighted Standing Calf Raise,weightedStandingCalfRaise,W. Standing Calf Raise,pending,pending
-48,Calf Raise,Standing Dumbbell Calf Raise,standingDumbbellCalfRaise,Standing DB Calf Raise,pending,pending
+28,Calf Raise,3 Way Calf Raise,3WayCalfRaise,3 Way Calf Raise,calf_bw,approximate
+29,Calf Raise,3 Way Weighted Calf Raise,3WayWeightedCalfRaise,3 Way W. Calf Raise,calf_db,approximate
+30,Calf Raise,3 Way Single Leg Calf Raise,3WaySingleLegCalfRaise,3 Way 1-Leg Calf Raise,calf_bw,approximate
+31,Calf Raise,3 Way Weighted Single Leg Calf Raise,3WayWeightedSingleLegCalfRaise,3 Way W. 1-Leg Calf Raise,calf_db,approximate
+32,Calf Raise,Donkey Calf Raise,donkeyCalfRaise,Donkey Calf Raise,calf_bent,approximate
+33,Calf Raise,Weighted Donkey Calf Raise,weightedDonkeyCalfRaise,W. Donkey Calf Raise,calf_bent,approximate
+34,Calf Raise,Seated Calf Raise,seatedCalfRaise,Seated Calf Raise,calf_seated,exact
+35,Calf Raise,Weighted Seated Calf Raise,weightedSeatedCalfRaise,W. Seated Calf Raise,calf_seated,exact
+36,Calf Raise,Seated Dumbbell Toe Raise,seatedDumbbellToeRaise,Seated DB Toe Raise,calf_seated,approximate
+37,Calf Raise,Single Leg Bent Knee Calf Raise,singleLegBentKneeCalfRaise,1-Leg Bent Knee Calf Raise,calf_bent,approximate
+38,Calf Raise,Weighted Single Leg Bent Knee Calf Raise,weightedSingleLegBentKneeCalfRaise,W. 1-Leg Bent Knee Calf Raise,calf_bent,approximate
+39,Calf Raise,Single Leg Decline Push Up,singleLegDeclinePushUp,1-Leg Decline Push Up,pushup_decline,approximate
+40,Calf Raise,Single Leg Donkey Calf Raise,singleLegDonkeyCalfRaise,1-Leg Donkey Calf Raise,calf_bent,approximate
+41,Calf Raise,Weighted Single Leg Donkey Calf Raise,weightedSingleLegDonkeyCalfRaise,W. 1-Leg Donkey Calf Raise,calf_bent,approximate
+42,Calf Raise,Single Leg Hip Raise With Knee Hold,singleLegHipRaiseWithKneeHold,1-Leg Hip Raise w/ Knee Hold,bridge_1,approximate
+43,Calf Raise,Single Leg Standing Calf Raise,singleLegStandingCalfRaise,1-Leg Standing Calf Raise,calf_bw,approximate
+44,Calf Raise,Single Leg Standing Dumbbell Calf Raise,singleLegStandingDumbbellCalfRaise,1-Leg Standing DB Calf Raise,calf_db,approximate
+45,Calf Raise,Standing Barbell Calf Raise,standingBarbellCalfRaise,Standing BB Calf Raise,calf_bb,exact
+46,Calf Raise,Standing Calf Raise,standingCalfRaise,Standing Calf Raise,calf_bw,exact
+47,Calf Raise,Weighted Standing Calf Raise,weightedStandingCalfRaise,W. Standing Calf Raise,calf_bw,exact
+48,Calf Raise,Standing Dumbbell Calf Raise,standingDumbbellCalfRaise,Standing DB Calf Raise,calf_db,exact
 49,Cardio,Bob And Weave Circle,bobAndWeaveCircle,Bob & Weave Circle,pending,pending
 50,Cardio,Weighted Bob And Weave Circle,weightedBobAndWeaveCircle,W. Bob & Weave Circle,pending,pending
 51,Cardio,Cardio Core Crawl,cardioCoreCrawl,Cardio Core Crawl,pending,pending
@@ -377,19 +377,19 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 376,Deadlift,Romanian Deadlift,romanianDeadlift,Romanian Deadlift,rdl_bb,exact
 377,Deadlift,Single Leg Romanian Deadlift Circuit,singleLegRomanianDeadliftCircuit,1-Leg Romanian Deadlift Circuit,sl_rdl_db,approximate
 378,Deadlift,Straight Leg Deadlift,straightLegDeadlift,Str. Leg Deadlift,sld_bb,exact
-379,Flye,Cable Crossover,cableCrossover,Cable Crossover,pending,pending
-380,Flye,Decline Dumbbell Flye,declineDumbbellFlye,Decline DB Flye,pending,pending
-381,Flye,Dumbbell Flye,dumbbellFlye,Dumbbell Flye,pending,pending
-382,Flye,Incline Dumbbell Flye,inclineDumbbellFlye,Incline DB Flye,pending,pending
-383,Flye,Kettlebell Flye,kettlebellFlye,Kettlebell Flye,pending,pending
-384,Flye,Kneeling Rear Flye,kneelingRearFlye,Kneeling Rear Flye,pending,pending
-385,Flye,Single Arm Standing Cable Reverse Flye,singleArmStandingCableReverseFlye,1-Arm Standing Cable Reverse Flye,pending,pending
-386,Flye,Swiss Ball Dumbbell Flye,swissBallDumbbellFlye,Swiss Ball DB Flye,pending,pending
+379,Flye,Cable Crossover,cableCrossover,Cable Crossover,cable_press,approximate
+380,Flye,Decline Dumbbell Flye,declineDumbbellFlye,Decline DB Flye,decline_db,approximate
+381,Flye,Dumbbell Flye,dumbbellFlye,Dumbbell Flye,bench_db,approximate
+382,Flye,Incline Dumbbell Flye,inclineDumbbellFlye,Incline DB Flye,incline_db,approximate
+383,Flye,Kettlebell Flye,kettlebellFlye,Kettlebell Flye,bench_kb,approximate
+384,Flye,Kneeling Rear Flye,kneelingRearFlye,Kneeling Rear Flye,rear_raise_db,approximate
+385,Flye,Single Arm Standing Cable Reverse Flye,singleArmStandingCableReverseFlye,1-Arm Standing Cable Reverse Flye,rear_raise_db,approximate
+386,Flye,Swiss Ball Dumbbell Flye,swissBallDumbbellFlye,Swiss Ball DB Flye,ball_db,approximate
 387,Flye,Arm Rotations,armRotations,Arm Rotations,pending,pending
-388,Flye,Hug A Tree,hugATree,Hug A Tree,pending,pending
-389,Flye,Face Down Incline Reverse Flye,faceDownInclineReverseFlye,Face Down Incline Reverse Flye,pending,pending
-390,Flye,Incline Reverse Flye,inclineReverseFlye,Incline Reverse Flye,pending,pending
-391,Flye,Rear Delt Fly Wheelchair,rearDeltFlyWheelchair,Rear Delt Fly Wheelchair,pending,pending
+388,Flye,Hug A Tree,hugATree,Hug A Tree,cable_press,approximate
+389,Flye,Face Down Incline Reverse Flye,faceDownInclineReverseFlye,Face Down Incline Reverse Flye,rear_raise_db,approximate
+390,Flye,Incline Reverse Flye,inclineReverseFlye,Incline Reverse Flye,rear_raise_db,approximate
+391,Flye,Rear Delt Fly Wheelchair,rearDeltFlyWheelchair,Rear Delt Fly Wheelchair,rear_raise_db,approximate
 392,Hip Raise,Barbell Hip Thrust On Floor,barbellHipThrustOnFloor,BB Hip Thrust On Floor,bridge,approximate
 393,Hip Raise,Barbell Hip Thrust With Bench,barbellHipThrustWithBench,BB Hip Thrust w/ Bench,hip_thrust_bb,exact
 394,Hip Raise,Bent Knee Swiss Ball Reverse Hip Raise,bentKneeSwissBallReverseHipRaise,Bent Knee Swiss Reverse Hip Raise,bridge_ball,approximate
@@ -560,40 +560,40 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 559,Lateral Raise,Dumbbell Lateral Raise Wheelchair,dumbbellLateralRaiseWheelchair,DB Lat. Raise Wheelchair,front_raise_seated,approximate
 560,Lateral Raise,Pole Double Arm Overhead And Forward Wheelchair,poleDoubleArmOverheadAndForwardWheelchair,Pole Double Arm OH & Forward Wheelchair,pending,pending
 561,Lateral Raise,Pole Straight Arm Overhead Wheelchair,poleStraightArmOverheadWheelchair,Pole Str. Arm OH Wheelchair,pending,pending
-562,Leg Curl,Leg Curl,legCurl,Leg Curl,pending,pending
-563,Leg Curl,Weighted Leg Curl,weightedLegCurl,Weighted Leg Curl,pending,pending
-564,Leg Curl,Good Morning,goodMorning,Good Morning,pending,pending
-565,Leg Curl,Seated Barbell Good Morning,seatedBarbellGoodMorning,Seated BB Good Morning,pending,pending
-566,Leg Curl,Single Leg Barbell Good Morning,singleLegBarbellGoodMorning,1-Leg BB Good Morning,pending,pending
-567,Leg Curl,Single Leg Sliding Leg Curl,singleLegSlidingLegCurl,1-Leg Sliding Leg Curl,pending,pending
-568,Leg Curl,Sliding Leg Curl,slidingLegCurl,Sliding Leg Curl,pending,pending
-569,Leg Curl,Split Barbell Good Morning,splitBarbellGoodMorning,Split BB Good Morning,pending,pending
+562,Leg Curl,Leg Curl,legCurl,Leg Curl,leg_curl,exact
+563,Leg Curl,Weighted Leg Curl,weightedLegCurl,Weighted Leg Curl,leg_curl,exact
+564,Leg Curl,Good Morning,goodMorning,Good Morning,gm_bb,exact
+565,Leg Curl,Seated Barbell Good Morning,seatedBarbellGoodMorning,Seated BB Good Morning,gm_bb,approximate
+566,Leg Curl,Single Leg Barbell Good Morning,singleLegBarbellGoodMorning,1-Leg BB Good Morning,gm_bb,approximate
+567,Leg Curl,Single Leg Sliding Leg Curl,singleLegSlidingLegCurl,1-Leg Sliding Leg Curl,bridge_1,approximate
+568,Leg Curl,Sliding Leg Curl,slidingLegCurl,Sliding Leg Curl,bridge,approximate
+569,Leg Curl,Split Barbell Good Morning,splitBarbellGoodMorning,Split BB Good Morning,gm_bb,approximate
 570,Leg Curl,Split Stance Extension,splitStanceExtension,Split Stance Extension,pending,pending
-571,Leg Curl,Staggered Stance Good Morning,staggeredStanceGoodMorning,Stag. Stance Good Morning,pending,pending
-572,Leg Curl,Swiss Ball Hip Raise And Leg Curl,swissBallHipRaiseAndLegCurl,Swiss Hip Raise & Leg Curl,pending,pending
-573,Leg Curl,Zercher Good Morning,zercherGoodMorning,Zercher Good Morning,pending,pending
-574,Leg Curl,Band Good Morning,bandGoodMorning,Band Good Morning,pending,pending
-575,Leg Curl,Bar Good Morning,barGoodMorning,Bar Good Morning,pending,pending
-576,Leg Raise,Hanging Knee Raise,hangingKneeRaise,Hanging Knee Raise,pending,pending
-577,Leg Raise,Hanging Leg Raise,hangingLegRaise,Hanging Leg Raise,pending,pending
-578,Leg Raise,Weighted Hanging Leg Raise,weightedHangingLegRaise,W. Hanging Leg Raise,pending,pending
-579,Leg Raise,Hanging Single Leg Raise,hangingSingleLegRaise,Hanging 1-Leg Raise,pending,pending
-580,Leg Raise,Weighted Hanging Single Leg Raise,weightedHangingSingleLegRaise,W. Hanging 1-Leg Raise,pending,pending
-581,Leg Raise,Kettlebell Leg Raises,kettlebellLegRaises,KB Leg Raises,pending,pending
-582,Leg Raise,Leg Lowering Drill,legLoweringDrill,Leg Lowering Drill,pending,pending
-583,Leg Raise,Weighted Leg Lowering Drill,weightedLegLoweringDrill,W. Leg Lowering Drill,pending,pending
-584,Leg Raise,Lying Straight Leg Raise,lyingStraightLegRaise,Lying Str. Leg Raise,pending,pending
-585,Leg Raise,Weighted Lying Straight Leg Raise,weightedLyingStraightLegRaise,W. Lying Str. Leg Raise,pending,pending
-586,Leg Raise,Medicine Ball Leg Drops,medicineBallLegDrops,Med Ball Leg Drops,pending,pending
-587,Leg Raise,Quadruped Leg Raise,quadrupedLegRaise,Quadruped Leg Raise,pending,pending
-588,Leg Raise,Weighted Quadruped Leg Raise,weightedQuadrupedLegRaise,W. Quadruped Leg Raise,pending,pending
-589,Leg Raise,Reverse Leg Raise,reverseLegRaise,Reverse Leg Raise,pending,pending
-590,Leg Raise,Weighted Reverse Leg Raise,weightedReverseLegRaise,W. Reverse Leg Raise,pending,pending
-591,Leg Raise,Reverse Leg Raise On Swiss Ball,reverseLegRaiseOnSwissBall,Reverse Leg Raise On Swiss,pending,pending
-592,Leg Raise,Weighted Reverse Leg Raise On Swiss Ball,weightedReverseLegRaiseOnSwissBall,W. Reverse Leg Raise On Swiss,pending,pending
-593,Leg Raise,Single Leg Lowering Drill,singleLegLoweringDrill,1-Leg Lowering Drill,pending,pending
-594,Leg Raise,Weighted Single Leg Lowering Drill,weightedSingleLegLoweringDrill,W. 1-Leg Lowering Drill,pending,pending
-595,Leg Raise,Weighted Hanging Knee Raise,weightedHangingKneeRaise,W. Hanging Knee Raise,pending,pending
+571,Leg Curl,Staggered Stance Good Morning,staggeredStanceGoodMorning,Stag. Stance Good Morning,gm_bb,approximate
+572,Leg Curl,Swiss Ball Hip Raise And Leg Curl,swissBallHipRaiseAndLegCurl,Swiss Hip Raise & Leg Curl,bridge_ball,approximate
+573,Leg Curl,Zercher Good Morning,zercherGoodMorning,Zercher Good Morning,gm_zercher,exact
+574,Leg Curl,Band Good Morning,bandGoodMorning,Band Good Morning,gm_bar,approximate
+575,Leg Curl,Bar Good Morning,barGoodMorning,Bar Good Morning,gm_bar,exact
+576,Leg Raise,Hanging Knee Raise,hangingKneeRaise,Hanging Knee Raise,hang_knee,exact
+577,Leg Raise,Hanging Leg Raise,hangingLegRaise,Hanging Leg Raise,hang_leg,exact
+578,Leg Raise,Weighted Hanging Leg Raise,weightedHangingLegRaise,W. Hanging Leg Raise,hang_leg,exact
+579,Leg Raise,Hanging Single Leg Raise,hangingSingleLegRaise,Hanging 1-Leg Raise,hang_leg,approximate
+580,Leg Raise,Weighted Hanging Single Leg Raise,weightedHangingSingleLegRaise,W. Hanging 1-Leg Raise,hang_leg,approximate
+581,Leg Raise,Kettlebell Leg Raises,kettlebellLegRaises,KB Leg Raises,leg_raise,approximate
+582,Leg Raise,Leg Lowering Drill,legLoweringDrill,Leg Lowering Drill,leg_lever,approximate
+583,Leg Raise,Weighted Leg Lowering Drill,weightedLegLoweringDrill,W. Leg Lowering Drill,leg_lever,approximate
+584,Leg Raise,Lying Straight Leg Raise,lyingStraightLegRaise,Lying Str. Leg Raise,leg_raise,exact
+585,Leg Raise,Weighted Lying Straight Leg Raise,weightedLyingStraightLegRaise,W. Lying Str. Leg Raise,leg_raise,exact
+586,Leg Raise,Medicine Ball Leg Drops,medicineBallLegDrops,Med Ball Leg Drops,leg_raise,approximate
+587,Leg Raise,Quadruped Leg Raise,quadrupedLegRaise,Quadruped Leg Raise,bird_dog,approximate
+588,Leg Raise,Weighted Quadruped Leg Raise,weightedQuadrupedLegRaise,W. Quadruped Leg Raise,bird_dog,approximate
+589,Leg Raise,Reverse Leg Raise,reverseLegRaise,Reverse Leg Raise,superman,approximate
+590,Leg Raise,Weighted Reverse Leg Raise,weightedReverseLegRaise,W. Reverse Leg Raise,superman,approximate
+591,Leg Raise,Reverse Leg Raise On Swiss Ball,reverseLegRaiseOnSwissBall,Reverse Leg Raise On Swiss,superman,approximate
+592,Leg Raise,Weighted Reverse Leg Raise On Swiss Ball,weightedReverseLegRaiseOnSwissBall,W. Reverse Leg Raise On Swiss,superman,approximate
+593,Leg Raise,Single Leg Lowering Drill,singleLegLoweringDrill,1-Leg Lowering Drill,leg_lever,approximate
+594,Leg Raise,Weighted Single Leg Lowering Drill,weightedSingleLegLoweringDrill,W. 1-Leg Lowering Drill,leg_lever,approximate
+595,Leg Raise,Weighted Hanging Knee Raise,weightedHangingKneeRaise,W. Hanging Knee Raise,hang_knee,exact
 596,Leg Raise,Lateral Stepover,lateralStepover,Lateral Stepover,pending,pending
 597,Leg Raise,Weighted Lateral Stepover,weightedLateralStepover,W. Lateral Stepover,pending,pending
 598,Lunge,Overhead Lunge,overheadLunge,Overhead Lunge,lunge_fw_oh,exact
@@ -1147,31 +1147,31 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1146,Shoulder Stability,Cable Internal Rotation,cableInternalRotation,Cable Internal Rot.,pending,pending
 1147,Shoulder Stability,Lying Internal Rotation,lyingInternalRotation,Lying Internal Rot.,pending,pending
 1148,Shoulder Stability,Seated Dumbbell Internal Rotation,seatedDumbbellInternalRotation,Seated DB Internal Rot.,pending,pending
-1149,Shrug,Barbell Jump Shrug,barbellJumpShrug,Barbell Jump Shrug,pending,pending
-1150,Shrug,Barbell Shrug,barbellShrug,Barbell Shrug,pending,pending
-1151,Shrug,Barbell Upright Row,barbellUprightRow,BB Upright Row,pending,pending
-1152,Shrug,Behind The Back Smith Machine Shrug,behindTheBackSmithMachineShrug,Behind The Back Smith Machine Shrug,pending,pending
-1153,Shrug,Dumbbell Jump Shrug,dumbbellJumpShrug,DB Jump Shrug,pending,pending
-1154,Shrug,Dumbbell Shrug,dumbbellShrug,Dumbbell Shrug,pending,pending
-1155,Shrug,Dumbbell Upright Row,dumbbellUprightRow,DB Upright Row,pending,pending
-1156,Shrug,Incline Dumbbell Shrug,inclineDumbbellShrug,Incline DB Shrug,pending,pending
+1149,Shrug,Barbell Jump Shrug,barbellJumpShrug,Barbell Jump Shrug,shrug_bb,approximate
+1150,Shrug,Barbell Shrug,barbellShrug,Barbell Shrug,shrug_bb,exact
+1151,Shrug,Barbell Upright Row,barbellUprightRow,BB Upright Row,upright_row_bb,exact
+1152,Shrug,Behind The Back Smith Machine Shrug,behindTheBackSmithMachineShrug,Behind The Back Smith Machine Shrug,shrug_bb,approximate
+1153,Shrug,Dumbbell Jump Shrug,dumbbellJumpShrug,DB Jump Shrug,shrug_db,approximate
+1154,Shrug,Dumbbell Shrug,dumbbellShrug,Dumbbell Shrug,shrug_db,exact
+1155,Shrug,Dumbbell Upright Row,dumbbellUprightRow,DB Upright Row,upright_row_db,exact
+1156,Shrug,Incline Dumbbell Shrug,inclineDumbbellShrug,Incline DB Shrug,shrug_db,approximate
 1157,Shrug,Overhead Barbell Shrug,overheadBarbellShrug,Overhead BB Shrug,pending,pending
 1158,Shrug,Overhead Dumbbell Shrug,overheadDumbbellShrug,Overhead DB Shrug,pending,pending
-1159,Shrug,Scaption And Shrug,scaptionAndShrug,Scaption And Shrug,pending,pending
+1159,Shrug,Scaption And Shrug,scaptionAndShrug,Scaption And Shrug,front_raise_db,approximate
 1160,Shrug,Scapular Retraction,scapularRetraction,Scapular Retraction,pending,pending
 1161,Shrug,Serratus Chair Shrug,serratusChairShrug,Serratus Chair Shrug,pending,pending
 1162,Shrug,Weighted Serratus Chair Shrug,weightedSerratusChairShrug,W. Serratus Chair Shrug,pending,pending
 1163,Shrug,Serratus Shrug,serratusShrug,Serratus Shrug,pending,pending
 1164,Shrug,Weighted Serratus Shrug,weightedSerratusShrug,W. Serratus Shrug,pending,pending
-1165,Shrug,Wide Grip Jump Shrug,wideGripJumpShrug,Wide Grip Jump Shrug,pending,pending
-1166,Shrug,Wide Grip Barbell Shrug,wideGripBarbellShrug,Wide Grip BB Shrug,pending,pending
-1167,Shrug,Behind The Back Shrug,behindTheBackShrug,Behind The Back Shrug,pending,pending
-1168,Shrug,Dumbbell Shrug Wheelchair,dumbbellShrugWheelchair,DB Shrug Wheelchair,pending,pending
-1169,Shrug,Shrug Wheelchair,shrugWheelchair,Shrug Wheelchair,pending,pending
-1170,Shrug,Shrug Arm Down Wheelchair,shrugArmDownWheelchair,Shrug Arm Down Wheelchair,pending,pending
+1165,Shrug,Wide Grip Jump Shrug,wideGripJumpShrug,Wide Grip Jump Shrug,shrug_bb,approximate
+1166,Shrug,Wide Grip Barbell Shrug,wideGripBarbellShrug,Wide Grip BB Shrug,shrug_bb,approximate
+1167,Shrug,Behind The Back Shrug,behindTheBackShrug,Behind The Back Shrug,shrug_bb,approximate
+1168,Shrug,Dumbbell Shrug Wheelchair,dumbbellShrugWheelchair,DB Shrug Wheelchair,shrug_db,approximate
+1169,Shrug,Shrug Wheelchair,shrugWheelchair,Shrug Wheelchair,shrug_db,approximate
+1170,Shrug,Shrug Arm Down Wheelchair,shrugArmDownWheelchair,Shrug Arm Down Wheelchair,shrug_db,approximate
 1171,Shrug,Shrug Arm Mid Wheelchair,shrugArmMidWheelchair,Shrug Arm Mid Wheelchair,pending,pending
 1172,Shrug,Shrug Arm Up Wheelchair,shrugArmUpWheelchair,Shrug Arm Up Wheelchair,pending,pending
-1173,Shrug,Upright Row,uprightRow,Upright Row,pending,pending
+1173,Shrug,Upright Row,uprightRow,Upright Row,upright_row_bb,exact
 1174,Sit Up,Alternating Sit Up,alternatingSitUp,Alternating Sit Up,situp,approximate
 1175,Sit Up,Weighted Alternating Sit Up,weightedAlternatingSitUp,W. Alt Sit Up,situp,approximate
 1176,Sit Up,Bent Knee V Up,bentKneeVUp,Bent Knee V Up,vup,approximate
