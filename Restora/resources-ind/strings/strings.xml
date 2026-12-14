@@ -50,6 +50,12 @@
     <string id="CatSub13">Awali hari</string>
     <string id="SessionsN">$1$ SESI</string>
     <string id="Sessions1">1 SESI</string>
+    <string id="GroupSub">$1$ sesi</string>
+    <string id="Grp0">Tenang &amp; Lepas Stres</string>
+    <string id="Grp1">Napas untuk Tidur</string>
+    <string id="Grp2">Fokus &amp; Energi</string>
+    <string id="Grp3">Lari &amp; Pemulihan</string>
+    <string id="Grp4">Jeda Kerja</string>
     <string id="StepsMinN">$1$ langkah · $2$ min</string>
     <string id="StepsMin1">1 langkah · $1$ min</string>
     <string id="MinStepsN">$1$ min · $2$ langkah</string>

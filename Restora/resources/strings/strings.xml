@@ -50,6 +50,12 @@
     <string id="CatSub13">Start the day</string>
     <string id="SessionsN">$1$ SESSIONS</string>
     <string id="Sessions1">1 SESSION</string>
+    <string id="GroupSub">$1$ sessions</string>
+    <string id="Grp0">Calm &amp; De-stress</string>
+    <string id="Grp1">Breathe for Sleep</string>
+    <string id="Grp2">Focus &amp; Energy</string>
+    <string id="Grp3">Run &amp; Recovery</string>
+    <string id="Grp4">Work Breaks</string>
     <string id="StepsMinN">$1$ steps · $2$ min</string>
     <string id="StepsMin1">1 step · $1$ min</string>
     <string id="MinStepsN">$1$ min · $2$ steps</string>

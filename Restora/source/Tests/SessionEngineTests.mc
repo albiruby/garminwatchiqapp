@@ -136,6 +136,44 @@ function testContentFitsHud(logger as Logger) as Boolean {
     return true;
 }
 
+//! Breathing groups: five purpose groups of at least ten sessions each, every
+//! session a Breathe session whose steps exist, fit the HUD, and whose
+//! breathing patterns stay gentle (no hold over 7 s, no cycle under 5 s).
+(:test)
+function testBreathingGroups(logger as Logger) as Boolean {
+    Test.assertEqual(SessionLibrary.GROUP_COUNT, 5);
+    var seen = {};
+    for (var g = 0; g < SessionLibrary.GROUP_COUNT; g++) {
+        Test.assert(!SessionLibrary.groupName(g).equals("?"));
+        var ids = SessionLibrary.groupIds(g);
+        Test.assertMessage(ids.size() >= 10, "group " + g.toString() + " has fewer than 10 sessions");
+        for (var i = 0; i < ids.size(); i++) {
+            Test.assertMessage(!seen.hasKey(ids[i]), "session in two groups: " + ids[i]);
+            seen.put(ids[i], true);
+            var def = SessionLibrary.get(ids[i]);
+            Test.assertMessage(def != null, "missing session " + ids[i]);
+            Test.assertEqual(def[SessionLibrary.F_CAT], Models.CAT_BREATHE);
+            var steps = def[SessionLibrary.F_STEPS];
+            for (var j = 0; j < steps.size(); j++) {
+                var ex = ExerciseLibrary.get(steps[j][0]);
+                Test.assertMessage(ex != null, "missing exercise " + steps[j][0]);
+                Test.assertMessage(ex[ExerciseLibrary.F_NAME].length() <= 18, "name too long: " + ex[ExerciseLibrary.F_NAME]);
+                Test.assertMessage(ex[ExerciseLibrary.F_CUE].length() <= 26, "cue too long: " + ex[ExerciseLibrary.F_CUE]);
+                var p = ex[ExerciseLibrary.F_PATTERN];
+                if (p != null) {
+                    Test.assertMessage(p[1] <= 7 && p[3] <= 7, "long hold in " + steps[j][0]);
+                    Test.assertMessage(p[0] + p[1] + p[2] + p[3] >= 5, "fast breathing in " + steps[j][0]);
+                }
+            }
+        }
+    }
+    // the modules that show a group
+    Test.assertEqual(SessionLibrary.groupFor(Models.CAT_SLEEP), 1);
+    Test.assertEqual(SessionLibrary.groupFor(Models.CAT_DESK), 4);
+    Test.assert(SessionLibrary.groupFor(Models.CAT_CORE) == null);
+    return true;
+}
+
 //! Every module (Home shows CAT_COUNT of them) has a name, an icon id and at
 //! least one session, and each listed session belongs to that module and has
 //! an animated figure for every movement that is not breathing or meditation.

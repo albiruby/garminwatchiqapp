@@ -85,6 +85,12 @@ UI = [
     ("CatSub13", "Start the day", "Awali hari"),
     ("SessionsN", "$1$ SESSIONS", "$1$ SESI"),
     ("Sessions1", "1 SESSION", "1 SESI"),
+    ("GroupSub", "$1$ sessions", "$1$ sesi"),
+    ("Grp0", "Calm & De-stress", "Tenang & Lepas Stres"),
+    ("Grp1", "Breathe for Sleep", "Napas untuk Tidur"),
+    ("Grp2", "Focus & Energy", "Fokus & Energi"),
+    ("Grp3", "Run & Recovery", "Lari & Pemulihan"),
+    ("Grp4", "Work Breaks", "Jeda Kerja"),
     ("StepsMinN", "$1$ steps · $2$ min", "$1$ langkah · $2$ min"),
     ("StepsMin1", "1 step · $1$ min", "1 langkah · $1$ min"),
     # session detail
@@ -385,6 +391,30 @@ EX_ID = {
     "hr_paced": ("Pelatih Napas", "Ritme ikut detak jantung"),
     "diaphragm": ("Napas Perut", "Tangan di perut, napas dalam"),
     "slowbreath": ("Napas Pelan", "Bernapas pelan dan lembut"),
+    "sigh": ("Helaan Napas Ganda", "Dua hirupan, hembus lama"),
+    "ratio21": ("Napas 2 Banding 1", "Hembus dua kali lebih lama"),
+    "box3": ("Kotak Ringan", "Hitungan 3 tiap sisi"),
+    "hum": ("Napas Bergumam", "Bergumam pelan saat hembus"),
+    "pursed": ("Bibir Mengerucut", "Hidung masuk, bibir kerucut"),
+    "count": ("Hitung Napas", "Hitung hembusan 1 sampai 10"),
+    "triangle": ("Napas Segitiga", "Tarik, tahan, hembus sama"),
+    "b478_lite": ("4-7-8 Pemula", "Hitungan pendek, ritme sama"),
+    "s36": ("Napas 3-6", "Hembus pelan dan lembut"),
+    "countdown": ("Hitung Mundur", "Hitung mundur 10 ke 1"),
+    "moon": ("Napas Bulan", "Napas lewat hidung kiri"),
+    "sleep_res": ("Resonansi Tidur", "Pelan, halus, tanpa usaha"),
+    "box5": ("Napas Kotak 5", "Hitungan 5 di tiap sisi"),
+    "energize": ("Penyegar 4-2-4", "Isi penuh, tahan, lepas"),
+    "wake": ("Napas Bangun", "Tarik dalam, hembus tegas"),
+    "alt_nostril": ("Hidung Bergantian", "Tarik satu sisi, hembus lain"),
+    "sunrise": ("Napas Matahari", "Lengan naik tarik, turun lepas"),
+    "recover_br": ("Napas Pemulihan", "Biarkan detak jantung turun"),
+    "int_recover": ("Jeda Interval", "Hembus panjang dan ringan"),
+    "rhythm32": ("Ritme 3:2", "Tarik 3 langkah, hembus 2"),
+    "nasal": ("Napas Hidung", "Hanya lewat hidung"),
+    "screen": ("Jeda Layar", "Lihat jauh, lemaskan mata"),
+    "tall_seat": ("Napas Duduk Tegak", "Duduk tegak, rusuk melebar"),
+    "shoulder_drop": ("Bahu Turun", "Angkat bahu, lepas turun"),
     "mindful": ("Napas Sadar", "Fokus pada napas"),
     "bodyscan": ("Pindai Tubuh", "Perhatian: kaki ke kepala"),
     "present": ("Saat Ini", "Dengar suara, lalu tubuh"),
@@ -460,11 +490,65 @@ EX_ID = {
 
 # session id -> (name, description)
 SES_ID = {
-    "box_5": ("Napas Kotak", "Napas terstruktur 4-4-4-4"),
-    "b478_4": ("4-7-8", "Ritme 4-7-8 menenangkan"),
-    "extexh_5": ("Hembus Panjang", "Ritme 4-6 menurunkan tempo"),
-    "resonance_10": ("Resonansi", "Napas pelan 5-5"),
-    "breath_coach_8": ("Pelatih Napas", "Ritme ikut detak jantung Anda"),
+    "box_5": ("Napas Kotak", "Menstabilkan pikiran saat tertekan dengan hitungan 4 yang sama."),
+    "b478_4": ("4-7-8", "Merilekskan tubuh dan pikiran dengan hembusan panjang lewat mulut."),
+    "extexh_5": ("Hembus Panjang", "Turun tempo lembut: hembusan lebih panjang menenangkan tubuh."),
+    "resonance_10": ("Resonansi", "Enam napas pelan per menit untuk menyeimbangkan stres."),
+    "breath_coach_8": ("Pelatih Napas", "Ritme melambat seiring detak jantung Anda turun."),
+    "calm_sigh_2": ("Helaan Napas Ganda", "Cara cepat menenangkan diri: dua hirupan, satu helaan panjang."),
+    "calm_quick_3": ("Tenang Kilat", "Reset tiga menit saat Anda merasa tegang."),
+    "calm_46_5": ("Tenang 4-6", "Meredakan cemas. Hembus lebih panjang memperlambat jantung."),
+    "calm_lips_3": ("Bibir Mengerucut", "Meredakan sesak dengan hembusan pelan dan ringan."),
+    "calm_box3_4": ("Kotak Ringan", "Menstabilkan saraf sebelum momen berat. Tahan singkat."),
+    "calm_triangle_4": ("Napas Segitiga", "Memberi pikiran cemas pola yang sederhana dan stabil."),
+    "calm_hum_5": ("Napas Bergumam", "Menenangkan pikiran ramai dengan gumam lembut saat hembus."),
+    "calm_count_5": ("Hitung Napas", "Meredam pikiran yang berpacu. Hitung tiap hembusan sampai sepuluh."),
+    "calm_21_6": ("Napas 2 Banding 1", "Tenang dalam saat stres tinggi: hembus dua kali tarikan."),
+    "calm_ground_6": ("Napas Membumi", "Membawa Anda turun lagi saat stres memuncak."),
+    "calm_coherence_8": ("Koherensi Jantung", "Enam napas pelan per menit untuk menyeimbangkan jantung dan stres."),
+    "sleep_478_beg_5": ("4-7-8 Pemula", "4-7-8 versi ringan agar mudah terlelap."),
+    "sleep_478_6": ("4-7-8 untuk Tidur", "Ritme klasik sebelum tidur. Napas dan pikiran melambat."),
+    "sleep_36_6": ("Napas Tidur 3-6", "Hembusan panjang dan lembut merilekskan tubuh sebelum tidur."),
+    "sleep_countdown_5": ("Hitung Mundur Napas", "Menghitung mundur napas menenangkan pikiran untuk tidur."),
+    "sleep_belly_6": ("Napas Perut Berbaring", "Berbaring dan napas ke perut untuk melepas penat hari ini."),
+    "sleep_moon_5": ("Napas Bulan", "Napas lewat satu lubang hidung yang menenangkan sebelum tidur."),
+    "sleep_settle_5": ("Hela & Diam", "Lepaskan tegang lewat helaan, lalu diam sepenuhnya."),
+    "sleep_back_5": ("Kembali Tidur", "Saat terbangun malam. Pelan, tenang, tanpa usaha."),
+    "sleep_ladder_6": ("Tangga Melambat", "Memperlambat napas selangkah demi selangkah menuju tidur."),
+    "sleep_res_8": ("Resonansi Tidur", "Ritme sangat pelan yang mengantar Anda ke tidur."),
+    "sleep_scan_8": ("Napas & Pindai Tubuh", "Napas pelan, lalu rilekskan tubuh bagian demi bagian."),
+    "morning_wake_3": ("Napas Bangun Pagi", "Membangunkan tubuh dan pikiran. Tegas, tidak terburu-buru."),
+    "morning_sunrise_3": ("Napas Matahari", "Napas dengan gerak lengan untuk memulai hari dengan lembut."),
+    "energy_424_4": ("Penyegar 4-2-4", "Menaikkan kewaspadaan dengan tarikan penuh dan jeda singkat."),
+    "energy_ladder_4": ("Tangga Energi", "Naik dari tenang ke segar dalam empat menit."),
+    "focus_box_3": ("Fokus Kotak", "Kotak singkat untuk menjernihkan kepala dan fokus lagi."),
+    "focus_pretask_3": ("Fokus Pra-Tugas", "Tenang dulu, lalu fokus penuh sebelum tugas berat."),
+    "focus_box5_5": ("Napas Kotak 5", "Fokus tajam dan tenang sebelum kerja berat."),
+    "focus_equal_5": ("Fokus Seimbang", "Ritme seimbang untuk perhatian yang stabil."),
+    "focus_count_5": ("Fokus Menghitung", "Melatih perhatian. Mulai lagi dari satu jika buyar."),
+    "focus_alt_5": ("Napas Selang-seling", "Menyeimbangkan dan menjernihkan pikiran sebelum kerja fokus."),
+    "focus_deep_5": ("Bekal Kerja Fokus", "Tenang dan siaga sebelum sesi fokus panjang."),
+    "run_interval_2": ("Pulih Antar Interval", "Pulih di antara repetisi berat dengan hembusan panjang."),
+    "run_prerun_3": ("Napas Pra-Lari", "Membuka napas dan menyegarkan sebelum lari."),
+    "run_rhythm_3": ("Latihan Ritme 3:2", "Pelajari ritme lari 3:2 sambil berjalan."),
+    "run_prerace_4": ("Tenang Pra-Lomba", "Meredam gugup lomba tanpa kehilangan semangat."),
+    "run_postrun_5": ("Napas Usai Lari", "Membantu detak jantung turun usai lari berat."),
+    "run_cooldown_5": ("Napas Pendinginan", "Mengalihkan tubuh ke mode istirahat usai latihan."),
+    "run_nasal_5": ("Napas Hidung", "Melatih napas hidung yang santai untuk lari ringan."),
+    "run_belly_5": ("Napas Perut Pelari", "Melatih napas perut dalam yang bisa meredakan kram samping."),
+    "run_coach_6": ("Pelatih Usai Lari", "Ritme melambat seiring detak jantung turun usai lari."),
+    "run_raceeve_6": ("Malam Sebelum Lomba", "Menenangkan gugup malam sebelum lomba agar tidur lebih baik."),
+    "run_restday_10": ("Resonansi Hari Rehat", "Napas pelan untuk mendukung pemulihan di hari istirahat."),
+    "work_reset_1": ("Reset 1 Menit", "Satu menit untuk reset di antara tugas."),
+    "work_meeting_2": ("Sebelum Rapat", "Tenangkan gugup dan berpikir jernih sebelum bicara."),
+    "work_shoulder_2": ("Bahu Turun", "Melepas tegang leher dan bahu akibat kerja di meja."),
+    "work_calls_2": ("Antar Panggilan", "Reset singkat di antara panggilan atau rapat."),
+    "work_screen_3": ("Jeda Layar", "Mengistirahatkan mata dan pikiran saat lama di depan layar."),
+    "work_posture_3": ("Napas Duduk Tegak", "Melawan posisi bungkuk. Napas rusuk lebar membuka dada."),
+    "work_afternoon_3": ("Segar Siang", "Melawan kantuk siang tanpa tambah kopi."),
+    "work_clear_3": ("Kepala Jernih", "Menyeimbangkan dan menjernihkan pikiran di tengah hari."),
+    "work_deadline_4": ("Tenang Tenggat", "Menurunkan stres saat pekerjaan menumpuk."),
+    "work_switchoff_5": ("Napas Pulang Kerja", "Tinggalkan urusan kerja dan masuki malam dengan tenang."),
     "gratitude_5": ("Syukur", "Tenang, lalu tiga hal baik"),
     "unwind_8": ("Tenangkan Pikiran", "Lepaskan beban hari ini"),
     "mindful_5": ("Napas Sadar", "Sadari napas"),
@@ -839,6 +923,25 @@ def check(ex_en, ses_en):
         for t in (en_q, id_q):
             if width("small", t) > hud_state:
                 problems.append("workout cue cut on HUD: %s" % t)
+
+    # ---- breathing groups and session purpose lines
+    for i in range(5):
+        need("Grp%d" % i, "title", chevron_right - 116, "breathing group row")
+        need("Grp%d" % i, "title", line_w(84, 34, 170) - 8, "breathing group title")
+    need("GroupSub", "small", chevron_right - 116, "breathing group row")
+    # session detail: the purpose line sits above a step table of 1-3 rows
+    # (3 lines with one step, else 5 - steps)
+    nsteps = {m.group(1): len(re.findall(r'\["\w+", \d+\]', m.group(2))) for m in re.finditer(
+        r'"(\w+)" => \["[^"]+", \w\w, \[((?:\["\w+", \d+\],?\s*)+)\]', read("source/Content/SessionLibrary.mc"))}
+    for sid, (name_en, desc_en, _s) in ses_en.items():
+        n = nsteps.get(sid, 9)
+        if n > 3:
+            continue
+        dl = min(3, 5 - n)
+        dw = line_w(146, 22 * dl, 170) - 8
+        for t in (desc_en, SES_ID.get(sid, ("", ""))[1]):
+            if t and wrap("small", t, dw, dl)[1]:
+                problems.append("session purpose cut on detail: %s" % t)
 
     # every id in the libraries must have been parsed
     for rel, found in (("source/Content/SessionLibrary.mc", ses_en), ("source/Content/ExerciseLibrary.mc", ex_en)):

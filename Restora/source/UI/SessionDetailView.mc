@@ -27,7 +27,7 @@ class SessionDetailView extends WatchUi.View {
 
     // 390-px grid, safe circle r170:
     //   52 module icon / 68 MODULE / 84 name / 113 "10 min · 5 steps" / 140 hairline
-    //   146 + 22n step table / 260 hairline / 266-284 safety note / 312 Start pill
+    //   146 + 22n purpose lines (short sessions) and step table / 260 hairline / 266-284 safety note / 312 Start pill
     function onUpdate(dc as Graphics.Dc) as Void {
         dc.setColor(Theme.WHITE, Theme.BG);
         dc.clear();
@@ -45,10 +45,27 @@ class SessionDetailView extends WatchUi.View {
                 : Tr.f(Rez.Strings.MinStepsN, [RecordUtil.toMinutes(SessionLibrary.totalSeconds(_def)), steps.size()]));
         Theme.divider(dc, Theme.px(dc, 140), safe, Theme.px(dc, Theme.SP_XL));
 
-        // Step table: "1  Name ............ 2:00", each row inside the safe circle.
+        // What the session is for, above the step table, when the table is
+        // short enough to leave room (up to 3 lines with one step, 2 with three).
         var rowH = Theme.px(dc, 22);
         var y = Theme.px(dc, 146);
         var maxRows = 5;
+        var desc = _def[SessionLibrary.F_DESC];
+        if (desc != null && steps.size() <= 3) {
+            var dl = maxRows - steps.size();
+            if (dl > 3) {
+                dl = 3;
+            }
+            var dw = Theme.lineWidth(dc, y, rowH * dl, safe) - Theme.px(dc, Theme.SP_M);
+            var descLines = Theme.wrap(dc, desc, Theme.small(), dw, dl);
+            for (var k = 0; k < descLines.size(); k++) {
+                Theme.centerText(dc, y, Theme.small(), Theme.SOFT, descLines[k]);
+                y += rowH;
+            }
+            maxRows -= descLines.size();
+        }
+
+        // Step table: "1  Name ............ 2:00", each row inside the safe circle.
         var shown = (steps.size() > maxRows) ? maxRows - 1 : steps.size();
         // one column width for every row (from the lowest row) so the numbers,
         // names and times line up vertically

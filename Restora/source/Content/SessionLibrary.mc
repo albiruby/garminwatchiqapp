@@ -124,6 +124,47 @@ module SessionLibrary {
         return (cat >= 0 && cat < order.size()) ? order[cat] : [];
     }
 
+    //! Breathing sessions grouped by what they are for. Breathe lists every
+    //! group; a few other modules show the group that fits them.
+    const GROUP_COUNT = 5;
+
+    function groupIds(g as Number) as Array {
+        var order = [
+            ["calm_sigh_2", "calm_quick_3", "calm_46_5", "calm_lips_3", "calm_box3_4", "calm_triangle_4",
+                "calm_hum_5", "calm_count_5", "calm_21_6", "calm_ground_6", "calm_coherence_8"],
+            ["sleep_478_beg_5", "sleep_478_6", "sleep_36_6", "sleep_countdown_5", "sleep_belly_6", "sleep_moon_5",
+                "sleep_settle_5", "sleep_back_5", "sleep_ladder_6", "sleep_res_8", "sleep_scan_8"],
+            ["morning_wake_3", "morning_sunrise_3", "energy_424_4", "energy_ladder_4", "focus_box_3",
+                "focus_pretask_3", "focus_box5_5", "focus_equal_5", "focus_count_5", "focus_alt_5", "focus_deep_5"],
+            ["run_interval_2", "run_prerun_3", "run_rhythm_3", "run_prerace_4", "run_postrun_5", "run_cooldown_5",
+                "run_nasal_5", "run_belly_5", "run_coach_6", "run_raceeve_6", "run_restday_10"],
+            ["work_reset_1", "work_meeting_2", "work_shoulder_2", "work_calls_2", "work_screen_3", "work_posture_3",
+                "work_afternoon_3", "work_clear_3", "work_deadline_4", "work_switchoff_5"]
+        ];
+        return (g >= 0 && g < order.size()) ? order[g] : [];
+    }
+
+    function groupName(g as Number) as String {
+        var ids = [Rez.Strings.Grp0, Rez.Strings.Grp1, Rez.Strings.Grp2, Rez.Strings.Grp3, Rez.Strings.Grp4];
+        return (g >= 0 && g < ids.size()) ? Tr.s(ids[g]) : "?";
+    }
+
+    //! The breathing group shown inside another module, or null.
+    function groupFor(cat as Number) {
+        if (cat == Models.CAT_MIND) {
+            return 0;
+        } else if (cat == Models.CAT_SLEEP) {
+            return 1;
+        } else if (cat == Models.CAT_MORNING) {
+            return 2;
+        } else if (cat == Models.CAT_RECOVER) {
+            return 3;
+        } else if (cat == Models.CAT_DESK) {
+            return 4;
+        }
+        return null;
+    }
+
     //! Planned total seconds of a session definition.
     function totalSeconds(def) as Number {
         var steps = def[F_STEPS];
@@ -150,11 +191,129 @@ module SessionLibrary {
         var HI = Models.CAT_HIPS;
         var MW = Models.CAT_MORNING;
         return {
-            "box_5" => ["Box Breathing", BR, [["box", 300]], "4-4-4-4 structured breathing", SAFETY_BREATH],
-            "b478_4" => ["4-7-8", BR, [["b478", 240]], "Relaxing 4-7-8 rhythm", SAFETY_BREATH],
-            "extexh_5" => ["Extended Exhale", BR, [["extexh", 300]], "4-6 gentle downshift", SAFETY_BREATH],
-            "resonance_10" => ["Resonance", BR, [["resonance", 600]], "Slow 5-5 paced breathing", SAFETY_BREATH],
-            "breath_coach_8" => ["Breath Coach", BR, [["hr_paced", 480]], "Pace adapts to your heart rate", SAFETY_BREATH],
+            "box_5" => ["Box Breathing", BR, [["box", 300]], "Steadies the mind under pressure with equal 4-counts.", SAFETY_BREATH],
+            "b478_4" => ["4-7-8", BR, [["b478", 240]], "Relaxes body and mind with a long exhale through the mouth.", SAFETY_BREATH],
+            "extexh_5" => ["Extended Exhale", BR, [["extexh", 300]], "A gentle downshift: a longer exhale calms the body.", SAFETY_BREATH],
+            "resonance_10" => ["Resonance", BR, [["resonance", 600]], "Six slow breaths a minute to balance stress.", SAFETY_BREATH],
+            "breath_coach_8" => ["Breath Coach", BR, [["hr_paced", 480]], "Slows your pace as your heart rate settles.", SAFETY_BREATH],
+
+            // Calm & de-stress
+            "calm_sigh_2" => ["Physiological Sigh", BR, [["sigh", 120]],
+                "A fast way to calm down: two sniffs in, one long sigh out.", SAFETY_BREATH],
+            "calm_quick_3" => ["Quick Calm", BR, [["pursed", 60], ["sigh", 60], ["extexh", 60]],
+                "A three-minute reset when you feel on edge.", SAFETY_BREATH],
+            "calm_46_5" => ["Calm 4-6", BR, [["extexh", 300]],
+                "Eases anxiety. A longer exhale slows the heart.", SAFETY_BREATH],
+            "calm_lips_3" => ["Pursed-Lip Breath", BR, [["pursed", 180]],
+                "Eases breathlessness with a slow, easy exhale.", SAFETY_BREATH],
+            "calm_box3_4" => ["Gentle Box", BR, [["box3", 240]],
+                "Steadies nerves before a hard moment. Short, soft holds.", SAFETY_BREATH],
+            "calm_triangle_4" => ["Triangle Breath", BR, [["triangle", 240]],
+                "Gives an anxious mind a simple, steady shape.", SAFETY_BREATH],
+            "calm_hum_5" => ["Humming Breath", BR, [["hum", 300]],
+                "Soothes a busy mind with a soft hum on each exhale.", SAFETY_BREATH],
+            "calm_count_5" => ["Counted Breath", BR, [["count", 300]],
+                "Quiets racing thoughts. Count each exhale up to ten.", SAFETY_BREATH],
+            "calm_21_6" => ["2-to-1 Breathing", BR, [["ratio21", 360]],
+                "Deep calm for high stress: breathe out twice as long as in.", SAFETY_BREATH],
+            "calm_ground_6" => ["Grounding Breath", BR, [["sigh", 60], ["extexh", 180], ["slowbreath", 120]],
+                "Brings you back down when stress spikes.", SAFETY_BREATH],
+            "calm_coherence_8" => ["Heart Coherence", BR, [["resonance", 480]],
+                "Six slow breaths a minute to balance heart and stress.", SAFETY_BREATH],
+
+            // Breathe for sleep
+            "sleep_478_beg_5" => ["4-7-8 Beginner", BR, [["b478_lite", 280]],
+                "An easier 4-7-8 to help you drift off.", SAFETY_BREATH],
+            "sleep_478_6" => ["4-7-8 for Sleep", BR, [["b478", 360]],
+                "The classic pre-sleep rhythm. Slows breath and mind.", SAFETY_BREATH],
+            "sleep_36_6" => ["3-6 Sleep Breath", BR, [["s36", 360]],
+                "Long, soft exhales relax the body before bed.", SAFETY_BREATH],
+            "sleep_countdown_5" => ["Breath Countdown", BR, [["countdown", 300]],
+                "Counting breaths down quiets the mind for sleep.", SAFETY_BREATH],
+            "sleep_belly_6" => ["Lying Belly Breath", BR, [["diaphragm", 360]],
+                "Lie down and breathe low to let go of the day.", SAFETY_BREATH],
+            "sleep_moon_5" => ["Moon Breath", BR, [["moon", 300]],
+                "A calming one-nostril breath used before sleep.", SAFETY_BREATH],
+            "sleep_settle_5" => ["Sigh & Settle", BR, [["sigh", 60], ["relax", 240]],
+                "Sigh out the tension, then rest completely still.", SAFETY_BREATH],
+            "sleep_back_5" => ["Back to Sleep", BR, [["extexh", 120], ["s36", 180]],
+                "For waking in the night. Slow, quiet, no effort.", SAFETY_BREATH],
+            "sleep_ladder_6" => ["Slow-Down Ladder", BR, [["equal", 120], ["extexh", 120], ["ratio21", 120]],
+                "Slows your breathing step by step toward sleep.", SAFETY_BREATH],
+            "sleep_res_8" => ["Sleep Resonance", BR, [["sleep_res", 480]],
+                "A very slow rhythm that eases you toward sleep.", SAFETY_BREATH],
+            "sleep_scan_8" => ["Breath & Body Scan", BR, [["diaphragm", 180], ["bodyscan", 300]],
+                "Slow breathing, then relax the body part by part.", SAFETY_BREATH],
+
+            // Focus & energy
+            "morning_wake_3" => ["Morning Wake", BR, [["wake", 180]],
+                "Wakes up body and mind. Brisk, never rushed.", SAFETY_BREATH],
+            "morning_sunrise_3" => ["Sunrise Breath", BR, [["sunrise", 180]],
+                "Arm-led breathing to start the day gently.", SAFETY_BREATH],
+            "energy_424_4" => ["Energizing 4-2-4", BR, [["energize", 240]],
+                "Lifts alertness with full inhales and a short pause.", SAFETY_BREATH],
+            "energy_ladder_4" => ["Energy Ladder", BR, [["equal", 60], ["energize", 120], ["wake", 60]],
+                "Builds from calm to alert in four minutes.", SAFETY_BREATH],
+            "focus_box_3" => ["Box Focus", BR, [["box", 192]],
+                "A quick box to clear your head and refocus.", SAFETY_BREATH],
+            "focus_pretask_3" => ["Pre-Task Focus", BR, [["equal", 64], ["box", 128]],
+                "Settle first, then lock in before a hard task.", SAFETY_BREATH],
+            "focus_box5_5" => ["Box Breathing 5", BR, [["box5", 300]],
+                "Sharp, calm focus before demanding work.", SAFETY_BREATH],
+            "focus_equal_5" => ["Equal Focus", BR, [["equal", 296]],
+                "An even rhythm for steady attention.", SAFETY_BREATH],
+            "focus_count_5" => ["Counting Focus", BR, [["count", 300]],
+                "Trains attention. Start again at one if you drift.", SAFETY_BREATH],
+            "focus_alt_5" => ["Alternate Nostril", BR, [["alt_nostril", 296]],
+                "Balances and clears the mind before focused work.", SAFETY_BREATH],
+            "focus_deep_5" => ["Deep Work Primer", BR, [["resonance", 300]],
+                "Calm alertness before a long focus block.", SAFETY_BREATH],
+
+            // Run & recovery
+            "run_interval_2" => ["Interval Recovery", BR, [["int_recover", 120]],
+                "Recover between hard reps with long, easy exhales.", SAFETY_BREATH],
+            "run_prerun_3" => ["Pre-Run Breath", BR, [["nasal", 120], ["energize", 60]],
+                "Opens the breath and wakes you up before a run.", SAFETY_BREATH],
+            "run_rhythm_3" => ["3:2 Rhythm Practice", BR, [["rhythm32", 180]],
+                "Learn the 3:2 running rhythm while you walk.", SAFETY_BREATH],
+            "run_prerace_4" => ["Pre-Race Calm", BR, [["sigh", 63], ["extexh", 180]],
+                "Steadies race nerves without losing your edge.", SAFETY_BREATH],
+            "run_postrun_5" => ["Post-Run Breath", BR, [["recover_br", 296]],
+                "Helps your heart rate come down after a hard run.", SAFETY_BREATH],
+            "run_cooldown_5" => ["Cooldown Breath", BR, [["recover_br", 120], ["extexh", 180]],
+                "Shifts your body into rest mode after training.", SAFETY_BREATH],
+            "run_nasal_5" => ["Nasal Breathing", BR, [["nasal", 296]],
+                "Builds relaxed nose breathing for easy runs.", SAFETY_BREATH],
+            "run_belly_5" => ["Runner Belly Breath", BR, [["diaphragm", 300]],
+                "Trains deep belly breathing that can ease side stitches.", SAFETY_BREATH],
+            "run_coach_6" => ["Post-Run Coach", BR, [["hr_paced", 360]],
+                "Pace slows as your heart rate settles after a run.", SAFETY_BREATH],
+            "run_raceeve_6" => ["Race-Eve Wind Down", BR, [["extexh", 180], ["b478", 190]],
+                "Calms night-before-race nerves for better sleep.", SAFETY_BREATH],
+            "run_restday_10" => ["Rest-Day Resonance", BR, [["resonance", 600]],
+                "Slow breathing to support recovery on rest days.", SAFETY_BREATH],
+
+            // Work breaks
+            "work_reset_1" => ["1-Minute Reset", BR, [["sigh", 27], ["extexh", 30]],
+                "One minute to reset between tasks.", SAFETY_BREATH],
+            "work_meeting_2" => ["Before a Meeting", BR, [["sigh", 36], ["box3", 84]],
+                "Calm your nerves and think clearly before you speak.", SAFETY_BREATH],
+            "work_shoulder_2" => ["Shoulder Drop", BR, [["shoulder_drop", 120]],
+                "Lets go of neck and shoulder tension from desk work.", SAFETY_BREATH],
+            "work_calls_2" => ["Between Calls", BR, [["box3", 120]],
+                "A quick reset between calls or meetings.", SAFETY_BREATH],
+            "work_screen_3" => ["Screen Break", BR, [["screen", 180]],
+                "Rests your eyes and mind during long screen time.", SAFETY_BREATH],
+            "work_posture_3" => ["Tall Seat Breath", BR, [["tall_seat", 180]],
+                "Undoes slouching. Wide rib breaths open the chest.", SAFETY_BREATH],
+            "work_afternoon_3" => ["Afternoon Lift", BR, [["energize", 120], ["wake", 60]],
+                "Beats the afternoon slump without more coffee.", SAFETY_BREATH],
+            "work_clear_3" => ["Clear Head", BR, [["alt_nostril", 184]],
+                "Balances and clears the mind in the middle of the day.", SAFETY_BREATH],
+            "work_deadline_4" => ["Deadline Calm", BR, [["sigh", 63], ["ratio21", 180]],
+                "Lowers stress when work piles up.", SAFETY_BREATH],
+            "work_switchoff_5" => ["Switch-Off Breath", BR, [["extexh", 120], ["slowbreath", 180]],
+                "Leave work at work and ease into your evening.", SAFETY_BREATH],
 
             "gratitude_5" => ["Gratitude", MI, [["slowbreath", 60], ["gratitude", 240]],
                 "Settle, then three good things", SAFETY_GENERAL],
