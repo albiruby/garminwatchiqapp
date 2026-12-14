@@ -23,6 +23,16 @@ CAT_ID = {
 
 # animation cue (English) -> Indonesian
 CUE_ID = {
+    # cardio and plyo (patterns_k.py)
+    "Arms up, feet out": "Tangan naik, kaki buka",
+    "Arms up and down": "Tangan naik turun",
+    "Light, quick hops": "Lompat ringan, cepat",
+    "Spin the rope fast": "Putar tali cepat",
+    "Jog on the spot": "Lari di tempat",
+    "Cross and uncross": "Silang, lalu buka",
+    "Snap out, back to guard": "Pukul, kembali jaga",
+    "Both fists drive out": "Dua tinju mendorong",
+    "Reach high, slam hard": "Raih tinggi, banting",
     "Hands under shoulders, back flat": "Tangan di bawah bahu",
     "Stand tall, breathe slow": "Berdiri tegak, napas pelan",
     "Reach up, shoulders down": "Raih ke atas, bahu turun",
@@ -225,6 +235,7 @@ PHASE_ID = {
     "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
     "ROCK": "AYUN", "DIP": "TEKUK", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
     "SIT BACK": "DUDUK", "SIT TALL": "DUDUK TEGAK",
+    "OUT": "BUKA", "IN": "TUTUP", "PUNCH": "PUKUL", "GUARD": "JAGA", "SLAM": "BANTING",
 }
 
 # ------------------------------------------------------------ short names

@@ -47,49 +47,49 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 46,Calf Raise,Standing Calf Raise,standingCalfRaise,Standing Calf Raise,calf_bw,exact
 47,Calf Raise,Weighted Standing Calf Raise,weightedStandingCalfRaise,W. Standing Calf Raise,calf_bw,exact
 48,Calf Raise,Standing Dumbbell Calf Raise,standingDumbbellCalfRaise,Standing DB Calf Raise,calf_db,exact
-49,Cardio,Bob And Weave Circle,bobAndWeaveCircle,Bob & Weave Circle,pending,pending
-50,Cardio,Weighted Bob And Weave Circle,weightedBobAndWeaveCircle,W. Bob & Weave Circle,pending,pending
-51,Cardio,Cardio Core Crawl,cardioCoreCrawl,Cardio Core Crawl,pending,pending
-52,Cardio,Weighted Cardio Core Crawl,weightedCardioCoreCrawl,W. Cardio Core Crawl,pending,pending
-53,Cardio,Double Under,doubleUnder,Double Under,pending,pending
-54,Cardio,Weighted Double Under,weightedDoubleUnder,W. Double Under,pending,pending
-55,Cardio,Jump Rope,jumpRope,Jump Rope,pending,pending
-56,Cardio,Weighted Jump Rope,weightedJumpRope,W. Jump Rope,pending,pending
-57,Cardio,Jump Rope Crossover,jumpRopeCrossover,Jump Rope Crossover,pending,pending
-58,Cardio,Weighted Jump Rope Crossover,weightedJumpRopeCrossover,W. Jump Rope Crossover,pending,pending
-59,Cardio,Jump Rope Jog,jumpRopeJog,Jump Rope Jog,pending,pending
-60,Cardio,Weighted Jump Rope Jog,weightedJumpRopeJog,W. Jump Rope Jog,pending,pending
-61,Cardio,Jumping Jacks,jumpingJacks,Jumping Jacks,pending,pending
-62,Cardio,Weighted Jumping Jacks,weightedJumpingJacks,W. Jumping Jacks,pending,pending
-63,Cardio,Ski Moguls,skiMoguls,Ski Moguls,pending,pending
-64,Cardio,Weighted Ski Moguls,weightedSkiMoguls,W. Ski Moguls,pending,pending
-65,Cardio,Split Jacks,splitJacks,Split Jacks,pending,pending
-66,Cardio,Weighted Split Jacks,weightedSplitJacks,W. Split Jacks,pending,pending
-67,Cardio,Squat Jacks,squatJacks,Squat Jacks,pending,pending
-68,Cardio,Weighted Squat Jacks,weightedSquatJacks,W. Squat Jacks,pending,pending
-69,Cardio,Triple Under,tripleUnder,Triple Under,pending,pending
-70,Cardio,Weighted Triple Under,weightedTripleUnder,W. Triple Under,pending,pending
-71,Cardio,Elliptical,elliptical,Elliptical,pending,pending
-72,Cardio,Spinning,spinning,Spinning,pending,pending
-73,Cardio,Pole Paddle Forward Wheelchair,polePaddleForwardWheelchair,Pole Paddle Forward Wheelchair,pending,pending
-74,Cardio,Pole Paddle Backward Wheelchair,polePaddleBackwardWheelchair,Pole Paddle Backward Wheelchair,pending,pending
-75,Cardio,Pole Handcycle Forward Wheelchair,poleHandcycleForwardWheelchair,Pole Handcycle Forward Wheelchair,pending,pending
-76,Cardio,Pole Handcycle Backward Wheelchair,poleHandcycleBackwardWheelchair,Pole Handcycle Backward Wheelchair,pending,pending
-77,Cardio,Pole Rainbow Wheelchair,poleRainbowWheelchair,Pole Rainbow Wheelchair,pending,pending
-78,Cardio,Double Punch Forward Wheelchair,doublePunchForwardWheelchair,Double Punch Forward Wheelchair,pending,pending
-79,Cardio,Double Punch Down Wheelchair,doublePunchDownWheelchair,Double Punch Down Wheelchair,pending,pending
-80,Cardio,Double Punch Sideways Wheelchair,doublePunchSidewaysWheelchair,Double Punch Sideways Wheelchair,pending,pending
-81,Cardio,Double Punch Up Wheelchair,doublePunchUpWheelchair,Double Punch Up Wheelchair,pending,pending
-82,Cardio,Sit Ski Wheelchair,sitSkiWheelchair,Sit Ski Wheelchair,pending,pending
-83,Cardio,Sitting Jacks Wheelchair,sittingJacksWheelchair,Sitting Jacks Wheelchair,pending,pending
-84,Cardio,Punch Forward Wheelchair,punchForwardWheelchair,Punch Forward Wheelchair,pending,pending
-85,Cardio,Punch Down Wheelchair,punchDownWheelchair,Punch Down Wheelchair,pending,pending
-86,Cardio,Punch Sideways Wheelchair,punchSidewaysWheelchair,Punch Sideways Wheelchair,pending,pending
-87,Cardio,Punch Up Wheelchair,punchUpWheelchair,Punch Up Wheelchair,pending,pending
-88,Cardio,Punch Bag Wheelchair,punchBagWheelchair,Punch Bag Wheelchair,pending,pending
-89,Cardio,Pole Dd Ff Uu Wheelchair,poleDdFfUuWheelchair,Pole Dd Ff Uu Wheelchair,pending,pending
-90,Cardio,Butterfly Arms Wheelchair,butterflyArmsWheelchair,Butterfly Arms Wheelchair,pending,pending
-91,Cardio,Punch,punch,Punch,pending,pending
+49,Cardio,Bob And Weave Circle,bobAndWeaveCircle,Bob & Weave Circle,sq_bw,approximate
+50,Cardio,Weighted Bob And Weave Circle,weightedBobAndWeaveCircle,W. Bob & Weave Circle,sq_bw,approximate
+51,Cardio,Cardio Core Crawl,cardioCoreCrawl,Cardio Core Crawl,bear,approximate
+52,Cardio,Weighted Cardio Core Crawl,weightedCardioCoreCrawl,W. Cardio Core Crawl,bear,approximate
+53,Cardio,Double Under,doubleUnder,Double Under,rope_double,exact
+54,Cardio,Weighted Double Under,weightedDoubleUnder,W. Double Under,rope_double,exact
+55,Cardio,Jump Rope,jumpRope,Jump Rope,rope,exact
+56,Cardio,Weighted Jump Rope,weightedJumpRope,W. Jump Rope,rope,exact
+57,Cardio,Jump Rope Crossover,jumpRopeCrossover,Jump Rope Crossover,rope_cross,exact
+58,Cardio,Weighted Jump Rope Crossover,weightedJumpRopeCrossover,W. Jump Rope Crossover,rope_cross,exact
+59,Cardio,Jump Rope Jog,jumpRopeJog,Jump Rope Jog,rope_jog,exact
+60,Cardio,Weighted Jump Rope Jog,weightedJumpRopeJog,W. Jump Rope Jog,rope_jog,exact
+61,Cardio,Jumping Jacks,jumpingJacks,Jumping Jacks,jacks,exact
+62,Cardio,Weighted Jumping Jacks,weightedJumpingJacks,W. Jumping Jacks,jacks,exact
+63,Cardio,Ski Moguls,skiMoguls,Ski Moguls,jump_sq,approximate
+64,Cardio,Weighted Ski Moguls,weightedSkiMoguls,W. Ski Moguls,jump_sq,approximate
+65,Cardio,Split Jacks,splitJacks,Split Jacks,jump_lunge,approximate
+66,Cardio,Weighted Split Jacks,weightedSplitJacks,W. Split Jacks,jump_lunge,approximate
+67,Cardio,Squat Jacks,squatJacks,Squat Jacks,sumo_bw,approximate
+68,Cardio,Weighted Squat Jacks,weightedSquatJacks,W. Squat Jacks,sumo_bw,approximate
+69,Cardio,Triple Under,tripleUnder,Triple Under,rope_double,approximate
+70,Cardio,Weighted Triple Under,weightedTripleUnder,W. Triple Under,rope_double,approximate
+71,Cardio,Elliptical,elliptical,Elliptical,r_walk_cool,approximate
+72,Cardio,Spinning,spinning,Spinning,r_seated_march,approximate
+73,Cardio,Pole Paddle Forward Wheelchair,polePaddleForwardWheelchair,Pole Paddle Forward Wheelchair,front_raise_seated,approximate
+74,Cardio,Pole Paddle Backward Wheelchair,polePaddleBackwardWheelchair,Pole Paddle Backward Wheelchair,front_raise_seated,approximate
+75,Cardio,Pole Handcycle Forward Wheelchair,poleHandcycleForwardWheelchair,Pole Handcycle Forward Wheelchair,front_raise_seated,approximate
+76,Cardio,Pole Handcycle Backward Wheelchair,poleHandcycleBackwardWheelchair,Pole Handcycle Backward Wheelchair,front_raise_seated,approximate
+77,Cardio,Pole Rainbow Wheelchair,poleRainbowWheelchair,Pole Rainbow Wheelchair,front_raise_seated,approximate
+78,Cardio,Double Punch Forward Wheelchair,doublePunchForwardWheelchair,Double Punch Forward Wheelchair,punch_seated_double_fw,exact
+79,Cardio,Double Punch Down Wheelchair,doublePunchDownWheelchair,Double Punch Down Wheelchair,punch_seated_double_down,exact
+80,Cardio,Double Punch Sideways Wheelchair,doublePunchSidewaysWheelchair,Double Punch Sideways Wheelchair,punch_seated_double_fw,approximate
+81,Cardio,Double Punch Up Wheelchair,doublePunchUpWheelchair,Double Punch Up Wheelchair,punch_seated_double_up,exact
+82,Cardio,Sit Ski Wheelchair,sitSkiWheelchair,Sit Ski Wheelchair,front_raise_seated,approximate
+83,Cardio,Sitting Jacks Wheelchair,sittingJacksWheelchair,Sitting Jacks Wheelchair,jacks_seated,exact
+84,Cardio,Punch Forward Wheelchair,punchForwardWheelchair,Punch Forward Wheelchair,punch_seated_fw,exact
+85,Cardio,Punch Down Wheelchair,punchDownWheelchair,Punch Down Wheelchair,punch_seated_down,exact
+86,Cardio,Punch Sideways Wheelchair,punchSidewaysWheelchair,Punch Sideways Wheelchair,punch_seated_fw,approximate
+87,Cardio,Punch Up Wheelchair,punchUpWheelchair,Punch Up Wheelchair,punch_seated_up,exact
+88,Cardio,Punch Bag Wheelchair,punchBagWheelchair,Punch Bag Wheelchair,punch_seated_fw,approximate
+89,Cardio,Pole Dd Ff Uu Wheelchair,poleDdFfUuWheelchair,Pole Dd Ff Uu Wheelchair,front_raise_seated,approximate
+90,Cardio,Butterfly Arms Wheelchair,butterflyArmsWheelchair,Butterfly Arms Wheelchair,r_chest_opener,approximate
+91,Cardio,Punch,punch,Punch,punch_fw,exact
 92,Carry,Bar Holds,barHolds,Bar Holds,pending,pending
 93,Carry,Farmers Walk,farmersWalk,Farmers Walk,pending,pending
 94,Carry,Farmers Walk On Toes,farmersWalkOnToes,Farmers Walk On Toes,pending,pending
@@ -852,44 +852,44 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 851,Plank,Plank With Leg Lift,plankWithLegLift,Plank With Leg Lift,plank_leg,exact
 852,Plank,Reverse Plank With Leg Pull,reversePlankWithLegPull,Reverse Plank w/ Leg Pull,rev_plank_leg,exact
 853,Plank,Ring Plank Sprawls,ringPlankSprawls,Ring Plank Sprawls,plank_hand,approximate
-854,Plyo,Alternating Jump Lunge,alternatingJumpLunge,Alt Jump Lunge,pending,pending
-855,Plyo,Weighted Alternating Jump Lunge,weightedAlternatingJumpLunge,W. Alt Jump Lunge,pending,pending
-856,Plyo,Barbell Jump Squat,barbellJumpSquat,Barbell Jump Squat,pending,pending
-857,Plyo,Body Weight Jump Squat,bodyWeightJumpSquat,BW Jump Squat,pending,pending
-858,Plyo,Weighted Jump Squat,weightedJumpSquat,W. Jump Squat,pending,pending
-859,Plyo,Cross Knee Strike,crossKneeStrike,Cross Knee Strike,pending,pending
-860,Plyo,Weighted Cross Knee Strike,weightedCrossKneeStrike,W. Cross Knee Strike,pending,pending
-861,Plyo,Depth Jump,depthJump,Depth Jump,pending,pending
-862,Plyo,Weighted Depth Jump,weightedDepthJump,W. Depth Jump,pending,pending
-863,Plyo,Dumbbell Jump Squat,dumbbellJumpSquat,DB Jump Squat,pending,pending
-864,Plyo,Dumbbell Split Jump,dumbbellSplitJump,DB Split Jump,pending,pending
-865,Plyo,Front Knee Strike,frontKneeStrike,Front Knee Strike,pending,pending
-866,Plyo,Weighted Front Knee Strike,weightedFrontKneeStrike,W. Front Knee Strike,pending,pending
-867,Plyo,High Box Jump,highBoxJump,High Box Jump,pending,pending
-868,Plyo,Weighted High Box Jump,weightedHighBoxJump,W. High Box Jump,pending,pending
-869,Plyo,Isometric Explosive Body Weight Jump Squat,isometricExplosiveBodyWeightJumpSquat,Isometric Explosive BW Jump Squat,pending,pending
-870,Plyo,Weighted Isometric Explosive Jump Squat,weightedIsometricExplosiveJumpSquat,W. Isometric Explosive Jump Squat,pending,pending
-871,Plyo,Lateral Leap And Hop,lateralLeapAndHop,Lat. Leap And Hop,pending,pending
-872,Plyo,Weighted Lateral Leap And Hop,weightedLateralLeapAndHop,W. Lat. Leap & Hop,pending,pending
-873,Plyo,Lateral Plyo Squats,lateralPlyoSquats,Lateral Plyo Squats,pending,pending
-874,Plyo,Weighted Lateral Plyo Squats,weightedLateralPlyoSquats,W. Lat. Plyo Squats,pending,pending
-875,Plyo,Lateral Slide,lateralSlide,Lateral Slide,pending,pending
-876,Plyo,Weighted Lateral Slide,weightedLateralSlide,W. Lateral Slide,pending,pending
-877,Plyo,Medicine Ball Overhead Throws,medicineBallOverheadThrows,Med Ball OH Throws,pending,pending
-878,Plyo,Medicine Ball Side Throw,medicineBallSideThrow,Med Ball Side Throw,pending,pending
-879,Plyo,Medicine Ball Slam,medicineBallSlam,Medicine Ball Slam,pending,pending
-880,Plyo,Side To Side Medicine Ball Throws,sideToSideMedicineBallThrows,Side To Side Med Ball Throws,pending,pending
-881,Plyo,Side To Side Shuffle Jump,sideToSideShuffleJump,Side To Side Shuffle Jump,pending,pending
-882,Plyo,Weighted Side To Side Shuffle Jump,weightedSideToSideShuffleJump,W. Side To Side Shuffle Jump,pending,pending
-883,Plyo,Squat Jump Onto Box,squatJumpOntoBox,Squat Jump Onto Box,pending,pending
-884,Plyo,Weighted Squat Jump Onto Box,weightedSquatJumpOntoBox,W. Squat Jump Onto Box,pending,pending
-885,Plyo,Squat Jumps In And Out,squatJumpsInAndOut,Squat Jumps In & Out,pending,pending
-886,Plyo,Weighted Squat Jumps In And Out,weightedSquatJumpsInAndOut,W. Squat Jumps In & Out,pending,pending
-887,Plyo,Box Jump,boxJump,Box Jump,pending,pending
-888,Plyo,Box Jump Overs,boxJumpOvers,Box Jump Overs,pending,pending
-889,Plyo,Box Jump Overs Over The Box,boxJumpOversOverTheBox,Box Jump Overs Over The Box,pending,pending
-890,Plyo,Star Jump Squats,starJumpSquats,Star Jump Squats,pending,pending
-891,Plyo,Jump Squat,jumpSquat,Jump Squat,pending,pending
+854,Plyo,Alternating Jump Lunge,alternatingJumpLunge,Alt Jump Lunge,jump_lunge,exact
+855,Plyo,Weighted Alternating Jump Lunge,weightedAlternatingJumpLunge,W. Alt Jump Lunge,jump_lunge,exact
+856,Plyo,Barbell Jump Squat,barbellJumpSquat,Barbell Jump Squat,jump_sq_bb,exact
+857,Plyo,Body Weight Jump Squat,bodyWeightJumpSquat,BW Jump Squat,jump_sq,exact
+858,Plyo,Weighted Jump Squat,weightedJumpSquat,W. Jump Squat,jump_sq_db,exact
+859,Plyo,Cross Knee Strike,crossKneeStrike,Cross Knee Strike,r_knee_raise,approximate
+860,Plyo,Weighted Cross Knee Strike,weightedCrossKneeStrike,W. Cross Knee Strike,r_knee_raise,approximate
+861,Plyo,Depth Jump,depthJump,Depth Jump,jump_sq,approximate
+862,Plyo,Weighted Depth Jump,weightedDepthJump,W. Depth Jump,jump_sq,approximate
+863,Plyo,Dumbbell Jump Squat,dumbbellJumpSquat,DB Jump Squat,jump_sq_db,exact
+864,Plyo,Dumbbell Split Jump,dumbbellSplitJump,DB Split Jump,jump_lunge_db,exact
+865,Plyo,Front Knee Strike,frontKneeStrike,Front Knee Strike,r_knee_raise,approximate
+866,Plyo,Weighted Front Knee Strike,weightedFrontKneeStrike,W. Front Knee Strike,r_knee_raise,approximate
+867,Plyo,High Box Jump,highBoxJump,High Box Jump,jump_sq,approximate
+868,Plyo,Weighted High Box Jump,weightedHighBoxJump,W. High Box Jump,jump_sq,approximate
+869,Plyo,Isometric Explosive Body Weight Jump Squat,isometricExplosiveBodyWeightJumpSquat,Isometric Explosive BW Jump Squat,jump_sq,approximate
+870,Plyo,Weighted Isometric Explosive Jump Squat,weightedIsometricExplosiveJumpSquat,W. Isometric Explosive Jump Squat,jump_sq_db,approximate
+871,Plyo,Lateral Leap And Hop,lateralLeapAndHop,Lat. Leap And Hop,jump_sq,approximate
+872,Plyo,Weighted Lateral Leap And Hop,weightedLateralLeapAndHop,W. Lat. Leap & Hop,jump_sq,approximate
+873,Plyo,Lateral Plyo Squats,lateralPlyoSquats,Lateral Plyo Squats,sumo_bw,approximate
+874,Plyo,Weighted Lateral Plyo Squats,weightedLateralPlyoSquats,W. Lat. Plyo Squats,sumo_bw,approximate
+875,Plyo,Lateral Slide,lateralSlide,Lateral Slide,sumo_bw,approximate
+876,Plyo,Weighted Lateral Slide,weightedLateralSlide,W. Lateral Slide,sumo_bw,approximate
+877,Plyo,Medicine Ball Overhead Throws,medicineBallOverheadThrows,Med Ball OH Throws,wall_ball,approximate
+878,Plyo,Medicine Ball Side Throw,medicineBallSideThrow,Med Ball Side Throw,wall_ball,approximate
+879,Plyo,Medicine Ball Slam,medicineBallSlam,Medicine Ball Slam,slam_ball,exact
+880,Plyo,Side To Side Medicine Ball Throws,sideToSideMedicineBallThrows,Side To Side Med Ball Throws,russian_twist_w,approximate
+881,Plyo,Side To Side Shuffle Jump,sideToSideShuffleJump,Side To Side Shuffle Jump,jump_sq,approximate
+882,Plyo,Weighted Side To Side Shuffle Jump,weightedSideToSideShuffleJump,W. Side To Side Shuffle Jump,jump_sq,approximate
+883,Plyo,Squat Jump Onto Box,squatJumpOntoBox,Squat Jump Onto Box,jump_sq,approximate
+884,Plyo,Weighted Squat Jump Onto Box,weightedSquatJumpOntoBox,W. Squat Jump Onto Box,jump_sq,approximate
+885,Plyo,Squat Jumps In And Out,squatJumpsInAndOut,Squat Jumps In & Out,jump_sq,approximate
+886,Plyo,Weighted Squat Jumps In And Out,weightedSquatJumpsInAndOut,W. Squat Jumps In & Out,jump_sq,approximate
+887,Plyo,Box Jump,boxJump,Box Jump,jump_sq,approximate
+888,Plyo,Box Jump Overs,boxJumpOvers,Box Jump Overs,jump_sq,approximate
+889,Plyo,Box Jump Overs Over The Box,boxJumpOversOverTheBox,Box Jump Overs Over The Box,jump_sq,approximate
+890,Plyo,Star Jump Squats,starJumpSquats,Star Jump Squats,jacks,approximate
+891,Plyo,Jump Squat,jumpSquat,Jump Squat,jump_sq,exact
 892,Pull Up,Banded Pull Ups,bandedPullUps,Banded Pull Ups,pullup,approximate
 893,Pull Up,30 Degree Lat Pulldown,30DegreeLatPulldown,30 Degree Lat Pulldown,pulldown,approximate
 894,Pull Up,Band Assisted Chin Up,bandAssistedChinUp,Band Assisted Chin Up,pullup,approximate
@@ -1334,91 +1334,91 @@ No,Category,Exercise,FIT name,Short name,Animation,Status
 1333,Total Body,Total Body Burpee Over Bar,totalBodyBurpeeOverBar,Total Body Burpee Over Bar,pending,pending
 1334,Total Body,Burpee Box Jump Over,burpeeBoxJumpOver,Burpee Box Jump Over,pending,pending
 1335,Total Body,Burpee Wheelchair,burpeeWheelchair,Burpee Wheelchair,pending,pending
-1336,Move,Arch And Curl,archAndCurl,Arch And Curl,pending,pending
-1337,Move,Arm Circles With Ball Band And Weight,armCirclesWithBallBandAndWeight,Arm Circles w/ Ball Band & Weight,pending,pending
-1338,Move,Arm Stretch,armStretch,Arm Stretch,pending,pending
-1339,Move,Back Massage,backMassage,Back Massage,pending,pending
-1340,Move,Belly Breathing,bellyBreathing,Belly Breathing,pending,pending
-1341,Move,Bridge With Ball,bridgeWithBall,Bridge With Ball,pending,pending
-1342,Move,Diamond Leg Crunch,diamondLegCrunch,Diamond Leg Crunch,pending,pending
-1343,Move,Diamond Leg Lift,diamondLegLift,Diamond Leg Lift,pending,pending
-1344,Move,Eight Point Shoulder Opener,eightPointShoulderOpener,Eight Point Shoulder Opener,pending,pending
-1345,Move,Foot Rolling,footRolling,Foot Rolling,pending,pending
-1346,Move,Footwork,footwork,Footwork,pending,pending
-1347,Move,Footwork On Disc,footworkOnDisc,Footwork On Disc,pending,pending
-1348,Move,Forward Fold,forwardFold,Forward Fold,pending,pending
-1349,Move,Frog With Band,frogWithBand,Frog With Band,pending,pending
-1350,Move,Half Roll Up,halfRollUp,Half Roll Up,pending,pending
-1351,Move,Hamstring Curl,hamstringCurl,Hamstring Curl,pending,pending
-1352,Move,Hamstring Stretch,hamstringStretch,Hamstring Stretch,pending,pending
-1353,Move,Hip Stretch,hipStretch,Hip Stretch,pending,pending
-1354,Move,Hug A Tree With Ball Band And Weight,hugATreeWithBallBandAndWeight,Hug A Tree w/ Ball Band & Weight,pending,pending
-1355,Move,Knee Circles,kneeCircles,Knee Circles,pending,pending
-1356,Move,Knee Folds On Disc,kneeFoldsOnDisc,Knee Folds On Disc,pending,pending
-1357,Move,Lateral Flexion,lateralFlexion,Lateral Flexion,pending,pending
-1358,Move,Leg Stretch With Band,legStretchWithBand,Leg Stretch With Band,pending,pending
-1359,Move,Leg Stretch With Leg Circles,legStretchWithLegCircles,Leg Stretch w/ Leg Circles,pending,pending
-1360,Move,Lower Lift On Disc,lowerLiftOnDisc,Lower Lift On Disc,pending,pending
-1361,Move,Lunge Squat,lungeSquat,Lunge Squat,pending,pending
-1362,Move,Lunges With Knee Lift,lungesWithKneeLift,Lunges w/ Knee Lift,pending,pending
-1363,Move,Mermaid Stretch,mermaidStretch,Mermaid Stretch,pending,pending
-1364,Move,Neutral Pelvic Position,neutralPelvicPosition,Neutral Pelvic Pos.,pending,pending
-1365,Move,Pelvic Clocks On Disc,pelvicClocksOnDisc,Pelvic Clocks On Disc,pending,pending
-1366,Move,Pilates Plie Squats Parallel Turned Out Flat And Heels With Chair,pilatesPlieSquatsParallelTurnedOutFlatAndHeelsWithChair,Pilates Plie Squat Parallel Turned Out Flat & Heels w/ Chair,pending,pending
-1367,Move,Piriformis Stretch,piriformisStretch,Piriformis Stretch,pending,pending
-1368,Move,Plank Knee Crosses,plankKneeCrosses,Plank Knee Crosses,pending,pending
-1369,Move,Plank Knee Pulls,plankKneePulls,Plank Knee Pulls,pending,pending
-1370,Move,Plank Up Downs,plankUpDowns,Plank Up Downs,pending,pending
-1371,Move,Prayer Mudra,prayerMudra,Prayer Mudra,pending,pending
-1372,Move,Psoas Lunge Stretch,psoasLungeStretch,Psoas Lunge Stretch,pending,pending
-1373,Move,Ribcage Breathing,ribcageBreathing,Ribcage Breathing,pending,pending
-1374,Move,Roll Down,rollDown,Roll Down,pending,pending
-1375,Move,Roll Up With Weight And Band,rollUpWithWeightAndBand,Roll Up w/ Weight & Band,pending,pending
-1376,Move,Saw,saw,Saw,pending,pending
-1377,Move,Scapular Stabilization,scapularStabilization,Scapular Stabilization,pending,pending
-1378,Move,Scissors On Disc,scissorsOnDisc,Scissors On Disc,pending,pending
-1379,Move,Seated Hip Stretchup,seatedHipStretchup,Seated Hip Stretchup,pending,pending
-1380,Move,Seated Twist,seatedTwist,Seated Twist,pending,pending
-1381,Move,Shaving The Head With Ball Band And Weight,shavingTheHeadWithBallBandAndWeight,Shaving The Head w/ Ball Band & Weight,pending,pending
-1382,Move,Spinal Twist,spinalTwist,Spinal Twist,pending,pending
-1383,Move,Spinal Twist Stretch,spinalTwistStretch,Spinal Twist Stretch,pending,pending
-1384,Move,Spine Stretch Forward,spineStretchForward,Spine Stretch Forward,pending,pending
-1385,Move,Squat Open Arm Twist Pose,squatOpenArmTwistPose,Squat Open Arm Twist Pose,pending,pending
-1386,Move,Squats With Ball,squatsWithBall,Squats With Ball,pending,pending
-1387,Move,Stand And Hang,standAndHang,Stand And Hang,pending,pending
-1388,Move,Standing Side Stretch,standingSideStretch,Standing Side Stretch,pending,pending
-1389,Move,Standing Single Leg Forward Bend With It Band Opener,standingSingleLegForwardBendWithItBandOpener,Standing 1-Leg Forward Bend w/ It Band Opener,pending,pending
-1390,Move,Straight Leg Crunch With Leg Lift,straightLegCrunchWithLegLift,Str. Leg Crunch w/ Leg Lift,pending,pending
-1391,Move,Straight Leg Crunch With Leg Lift With Ball,straightLegCrunchWithLegLiftWithBall,Str. Leg Crunch w/ Leg Lift w/ Ball,pending,pending
-1392,Move,Straight Leg Crunch With Legs Crossed,straightLegCrunchWithLegsCrossed,Str. Leg Crunch w/ Legs Crossed,pending,pending
-1393,Move,Straight Leg Crunch With Legs Crossed With Ball,straightLegCrunchWithLegsCrossedWithBall,Str. Leg Crunch w/ Legs Crossed w/ Ball,pending,pending
-1394,Move,Straight Leg Diagonal Crunch,straightLegDiagonalCrunch,Str. Leg Diagonal Crunch,pending,pending
-1395,Move,Straight Leg Diagonal Crunch With Ball,straightLegDiagonalCrunchWithBall,Str. Leg Diagonal Crunch w/ Ball,pending,pending
-1396,Move,Tailbone Curl,tailboneCurl,Tailbone Curl,pending,pending
-1397,Move,Throat Lock,throatLock,Throat Lock,pending,pending
-1398,Move,Tick Tock Side Roll,tickTockSideRoll,Tick Tock Side Roll,pending,pending
-1399,Move,Twist,twist,Twist,pending,pending
-1400,Move,V Leg Crunches,vLegCrunches,V Leg Crunches,pending,pending
-1401,Move,V Sit,vSit,V Sit,pending,pending
-1402,Move,Forward Fold Wheelchair,forwardFoldWheelchair,Forward Fold Wheelchair,pending,pending
-1403,Move,Forward Fold Plus Wheelchair,forwardFoldPlusWheelchair,Forward Fold Plus Wheelchair,pending,pending
-1404,Move,Arm Circles Low Forward Wheelchair,armCirclesLowForwardWheelchair,Arm Circles Low Forward Wheelchair,pending,pending
-1405,Move,Arm Circles Mid Forward Wheelchair,armCirclesMidForwardWheelchair,Arm Circles Mid Forward Wheelchair,pending,pending
-1406,Move,Arm Circles High Forward Wheelchair,armCirclesHighForwardWheelchair,Arm Circles High Forward Wheelchair,pending,pending
-1407,Move,Arm Circles Low Backward Wheelchair,armCirclesLowBackwardWheelchair,Arm Circles Low Backward Wheelchair,pending,pending
-1408,Move,Arm Circles Mid Backward Wheelchair,armCirclesMidBackwardWheelchair,Arm Circles Mid Backward Wheelchair,pending,pending
-1409,Move,Arm Circles High Backward Wheelchair,armCirclesHighBackwardWheelchair,Arm Circles High Backward Wheelchair,pending,pending
-1410,Move,Core Twists Wheelchair,coreTwistsWheelchair,Core Twists Wheelchair,pending,pending
-1411,Move,Arm Raise Wheelchair,armRaiseWheelchair,Arm Raise Wheelchair,pending,pending
-1412,Move,Chest Expand Wheelchair,chestExpandWheelchair,Chest Expand Wheelchair,pending,pending
-1413,Move,Arm Extend Wheelchair,armExtendWheelchair,Arm Extend Wheelchair,pending,pending
-1414,Move,Forward Bend Wheelchair,forwardBendWheelchair,Forward Bend Wheelchair,pending,pending
-1415,Move,Toe Touch Wheelchair,toeTouchWheelchair,Toe Touch Wheelchair,pending,pending
-1416,Move,Extended Toe Touch Wheelchair,extendedToeTouchWheelchair,Extended Toe Touch Wheelchair,pending,pending
-1417,Move,Seated Arm Circles,seatedArmCircles,Seated Arm Circles,pending,pending
-1418,Move,Trunk Rotations,trunkRotations,Trunk Rotations,pending,pending
-1419,Move,Seated Trunk Rotations,seatedTrunkRotations,Seated Trunk Rotations,pending,pending
-1420,Move,Toe Touch,toeTouch,Toe Touch,pending,pending
+1336,Move,Arch And Curl,archAndCurl,Arch And Curl,r_glute_bridge,approximate
+1337,Move,Arm Circles With Ball Band And Weight,armCirclesWithBallBandAndWeight,Arm Circles w/ Ball Band & Weight,r_shoulder_rolls,approximate
+1338,Move,Arm Stretch,armStretch,Arm Stretch,r_cross_body,exact
+1339,Move,Back Massage,backMassage,Back Massage,r_knee_chest,approximate
+1340,Move,Belly Breathing,bellyBreathing,Belly Breathing,r_relax,approximate
+1341,Move,Bridge With Ball,bridgeWithBall,Bridge With Ball,bridge_ball,exact
+1342,Move,Diamond Leg Crunch,diamondLegCrunch,Diamond Leg Crunch,crunch_legs_up,approximate
+1343,Move,Diamond Leg Lift,diamondLegLift,Diamond Leg Lift,leg_raise,approximate
+1344,Move,Eight Point Shoulder Opener,eightPointShoulderOpener,Eight Point Shoulder Opener,r_thoracic_rot,approximate
+1345,Move,Foot Rolling,footRolling,Foot Rolling,r_toe_curls,approximate
+1346,Move,Footwork,footwork,Footwork,leg_press,approximate
+1347,Move,Footwork On Disc,footworkOnDisc,Footwork On Disc,leg_press,approximate
+1348,Move,Forward Fold,forwardFold,Forward Fold,yoga_fold,exact
+1349,Move,Frog With Band,frogWithBand,Frog With Band,r_frog,approximate
+1350,Move,Half Roll Up,halfRollUp,Half Roll Up,rollup,approximate
+1351,Move,Hamstring Curl,hamstringCurl,Hamstring Curl,leg_curl,exact
+1352,Move,Hamstring Stretch,hamstringStretch,Hamstring Stretch,r_hamstring,exact
+1353,Move,Hip Stretch,hipStretch,Hip Stretch,r_hip_flexor,approximate
+1354,Move,Hug A Tree With Ball Band And Weight,hugATreeWithBallBandAndWeight,Hug A Tree w/ Ball Band & Weight,r_chest_opener,approximate
+1355,Move,Knee Circles,kneeCircles,Knee Circles,r_hip_circles,approximate
+1356,Move,Knee Folds On Disc,kneeFoldsOnDisc,Knee Folds On Disc,dead_bug,approximate
+1357,Move,Lateral Flexion,lateralFlexion,Lateral Flexion,yoga_arms_up,approximate
+1358,Move,Leg Stretch With Band,legStretchWithBand,Leg Stretch With Band,r_hamstring,approximate
+1359,Move,Leg Stretch With Leg Circles,legStretchWithLegCircles,Leg Stretch w/ Leg Circles,leg_circle,approximate
+1360,Move,Lower Lift On Disc,lowerLiftOnDisc,Lower Lift On Disc,leg_lever,approximate
+1361,Move,Lunge Squat,lungeSquat,Lunge Squat,split_bw,approximate
+1362,Move,Lunges With Knee Lift,lungesWithKneeLift,Lunges w/ Knee Lift,lunge_rev,approximate
+1363,Move,Mermaid Stretch,mermaidStretch,Mermaid Stretch,r_hip_9090,approximate
+1364,Move,Neutral Pelvic Position,neutralPelvicPosition,Neutral Pelvic Pos.,r_relax,approximate
+1365,Move,Pelvic Clocks On Disc,pelvicClocksOnDisc,Pelvic Clocks On Disc,r_glute_bridge,approximate
+1366,Move,Pilates Plie Squats Parallel Turned Out Flat And Heels With Chair,pilatesPlieSquatsParallelTurnedOutFlatAndHeelsWithChair,Pilates Plie Squat Parallel Turned Out Flat & Heels w/ Chair,plie_bw,approximate
+1367,Move,Piriformis Stretch,piriformisStretch,Piriformis Stretch,r_pigeon,approximate
+1368,Move,Plank Knee Crosses,plankKneeCrosses,Plank Knee Crosses,plank_knee_elbow,approximate
+1369,Move,Plank Knee Pulls,plankKneePulls,Plank Knee Pulls,climber,approximate
+1370,Move,Plank Up Downs,plankUpDowns,Plank Up Downs,plank_hand,approximate
+1371,Move,Prayer Mudra,prayerMudra,Prayer Mudra,yoga_kneel_sit,approximate
+1372,Move,Psoas Lunge Stretch,psoasLungeStretch,Psoas Lunge Stretch,r_hip_flexor,exact
+1373,Move,Ribcage Breathing,ribcageBreathing,Ribcage Breathing,r_relax,approximate
+1374,Move,Roll Down,rollDown,Roll Down,yoga_fold,approximate
+1375,Move,Roll Up With Weight And Band,rollUpWithWeightAndBand,Roll Up w/ Weight & Band,rollup,approximate
+1376,Move,Saw,saw,Saw,r_thoracic_rot,approximate
+1377,Move,Scapular Stabilization,scapularStabilization,Scapular Stabilization,r_shoulder_mob,approximate
+1378,Move,Scissors On Disc,scissorsOnDisc,Scissors On Disc,scissor,approximate
+1379,Move,Seated Hip Stretchup,seatedHipStretchup,Seated Hip Stretchup,r_hip_9090,approximate
+1380,Move,Seated Twist,seatedTwist,Seated Twist,r_thoracic_rot,approximate
+1381,Move,Shaving The Head With Ball Band And Weight,shavingTheHeadWithBallBandAndWeight,Shaving The Head w/ Ball Band & Weight,front_raise_seated,approximate
+1382,Move,Spinal Twist,spinalTwist,Spinal Twist,r_thoracic_rot,approximate
+1383,Move,Spinal Twist Stretch,spinalTwistStretch,Spinal Twist Stretch,r_supine_twist,exact
+1384,Move,Spine Stretch Forward,spineStretchForward,Spine Stretch Forward,yoga_seated_fold,exact
+1385,Move,Squat Open Arm Twist Pose,squatOpenArmTwistPose,Squat Open Arm Twist Pose,sumo_bw,approximate
+1386,Move,Squats With Ball,squatsWithBall,Squats With Ball,sq_ball,exact
+1387,Move,Stand And Hang,standAndHang,Stand And Hang,yoga_fold,approximate
+1388,Move,Standing Side Stretch,standingSideStretch,Standing Side Stretch,yoga_arms_up,approximate
+1389,Move,Standing Single Leg Forward Bend With It Band Opener,standingSingleLegForwardBendWithItBandOpener,Standing 1-Leg Forward Bend w/ It Band Opener,yoga_fold,approximate
+1390,Move,Straight Leg Crunch With Leg Lift,straightLegCrunchWithLegLift,Str. Leg Crunch w/ Leg Lift,crunch_legs_up,approximate
+1391,Move,Straight Leg Crunch With Leg Lift With Ball,straightLegCrunchWithLegLiftWithBall,Str. Leg Crunch w/ Leg Lift w/ Ball,crunch_legs_up,approximate
+1392,Move,Straight Leg Crunch With Legs Crossed,straightLegCrunchWithLegsCrossed,Str. Leg Crunch w/ Legs Crossed,crunch_legs_up,approximate
+1393,Move,Straight Leg Crunch With Legs Crossed With Ball,straightLegCrunchWithLegsCrossedWithBall,Str. Leg Crunch w/ Legs Crossed w/ Ball,crunch_legs_up,approximate
+1394,Move,Straight Leg Diagonal Crunch,straightLegDiagonalCrunch,Str. Leg Diagonal Crunch,bicycle,approximate
+1395,Move,Straight Leg Diagonal Crunch With Ball,straightLegDiagonalCrunchWithBall,Str. Leg Diagonal Crunch w/ Ball,bicycle,approximate
+1396,Move,Tailbone Curl,tailboneCurl,Tailbone Curl,r_glute_bridge,approximate
+1397,Move,Throat Lock,throatLock,Throat Lock,r_chin_tuck,approximate
+1398,Move,Tick Tock Side Roll,tickTockSideRoll,Tick Tock Side Roll,r_supine_twist,approximate
+1399,Move,Twist,twist,Twist,russian_twist,approximate
+1400,Move,V Leg Crunches,vLegCrunches,V Leg Crunches,vup,approximate
+1401,Move,V Sit,vSit,V Sit,yoga_boat,approximate
+1402,Move,Forward Fold Wheelchair,forwardFoldWheelchair,Forward Fold Wheelchair,r_thoracic_ext,approximate
+1403,Move,Forward Fold Plus Wheelchair,forwardFoldPlusWheelchair,Forward Fold Plus Wheelchair,r_thoracic_ext,approximate
+1404,Move,Arm Circles Low Forward Wheelchair,armCirclesLowForwardWheelchair,Arm Circles Low Forward Wheelchair,r_shoulder_rolls,approximate
+1405,Move,Arm Circles Mid Forward Wheelchair,armCirclesMidForwardWheelchair,Arm Circles Mid Forward Wheelchair,r_shoulder_rolls,approximate
+1406,Move,Arm Circles High Forward Wheelchair,armCirclesHighForwardWheelchair,Arm Circles High Forward Wheelchair,r_shoulder_rolls,approximate
+1407,Move,Arm Circles Low Backward Wheelchair,armCirclesLowBackwardWheelchair,Arm Circles Low Backward Wheelchair,r_shoulder_rolls,approximate
+1408,Move,Arm Circles Mid Backward Wheelchair,armCirclesMidBackwardWheelchair,Arm Circles Mid Backward Wheelchair,r_shoulder_rolls,approximate
+1409,Move,Arm Circles High Backward Wheelchair,armCirclesHighBackwardWheelchair,Arm Circles High Backward Wheelchair,r_shoulder_rolls,approximate
+1410,Move,Core Twists Wheelchair,coreTwistsWheelchair,Core Twists Wheelchair,r_thoracic_rot,approximate
+1411,Move,Arm Raise Wheelchair,armRaiseWheelchair,Arm Raise Wheelchair,front_raise_seated,approximate
+1412,Move,Chest Expand Wheelchair,chestExpandWheelchair,Chest Expand Wheelchair,r_chest_opener,approximate
+1413,Move,Arm Extend Wheelchair,armExtendWheelchair,Arm Extend Wheelchair,front_raise_seated,approximate
+1414,Move,Forward Bend Wheelchair,forwardBendWheelchair,Forward Bend Wheelchair,r_thoracic_ext,approximate
+1415,Move,Toe Touch Wheelchair,toeTouchWheelchair,Toe Touch Wheelchair,r_thoracic_ext,approximate
+1416,Move,Extended Toe Touch Wheelchair,extendedToeTouchWheelchair,Extended Toe Touch Wheelchair,r_thoracic_ext,approximate
+1417,Move,Seated Arm Circles,seatedArmCircles,Seated Arm Circles,r_shoulder_rolls,approximate
+1418,Move,Trunk Rotations,trunkRotations,Trunk Rotations,r_thoracic_rot,approximate
+1419,Move,Seated Trunk Rotations,seatedTrunkRotations,Seated Trunk Rotations,r_thoracic_rot,approximate
+1420,Move,Toe Touch,toeTouch,Toe Touch,yoga_fold,approximate
 1421,Pose,All Fours,allFours,All Fours,yoga_table,exact
 1422,Pose,Ankle To Knee,ankleToKnee,Ankle To Knee,r_hip_mobility,approximate
 1423,Pose,Baby Cobra,babyCobra,Baby Cobra,yoga_cobra,approximate
