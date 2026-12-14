@@ -455,12 +455,13 @@
     <string id="PL_DOWN">TURUN</string>
     <string id="PL_DRAW_IN">TARIK</string>
     <string id="PL_DRIVE">DORONG</string>
+    <string id="PL_EASE_DOWN">TURUN PELAN</string>
     <string id="PL_EXTEND">LURUSKAN</string>
     <string id="PL_FLEX">TEKUK</string>
     <string id="PL_FOLD">LIPAT</string>
     <string id="PL_FORWARD">MAJU</string>
     <string id="PL_GUARD">JAGA</string>
-    <string id="PL_HAND_DOWN">TANGAN TURUN</string>
+    <string id="PL_HAND_DOWN">TURUNKAN</string>
     <string id="PL_HEEL_UP">TUMIT NAIK</string>
     <string id="PL_HEELS_UP">TUMIT NAIK</string>
     <string id="PL_HINGE">TEKUK</string>
@@ -468,8 +469,8 @@
     <string id="PL_HOP">LOMPAT</string>
     <string id="PL_IN">TUTUP</string>
     <string id="PL_JUMP">LOMPAT</string>
-    <string id="PL_JUMP_BACK">LOMPAT MUNDUR</string>
-    <string id="PL_JUMP_IN">LOMPAT MASUK</string>
+    <string id="PL_JUMP_BACK">KAKI MUNDUR</string>
+    <string id="PL_JUMP_IN">KAKI MASUK</string>
     <string id="PL_KICK">TENDANG</string>
     <string id="PL_KNEE_UP">LUTUT NAIK</string>
     <string id="PL_LAND">MENDARAT</string>
@@ -477,7 +478,6 @@
     <string id="PL_LEGS_UP">KAKI NAIK</string>
     <string id="PL_LIFT">ANGKAT</string>
     <string id="PL_LOWER">TURUNKAN</string>
-    <string id="PL_LOWER_SLOWLY">TURUN PELAN</string>
     <string id="PL_OPEN">BUKA</string>
     <string id="PL_OUT">BUKA</string>
     <string id="PL_PAUSE">JEDA</string>
@@ -502,8 +502,8 @@
     <string id="PL_ROLL">GULIR</string>
     <string id="PL_ROLL_UP">GULUNG NAIK</string>
     <string id="PL_ROTATE">PUTAR</string>
-    <string id="PL_ROTATE_IN">PUTAR MASUK</string>
-    <string id="PL_ROTATE_OUT">PUTAR KELUAR</string>
+    <string id="PL_ROTATE_IN">PUTAR DALAM</string>
+    <string id="PL_ROTATE_OUT">PUTAR LUAR</string>
     <string id="PL_ROUND">BULATKAN</string>
     <string id="PL_ROW">TARIK</string>
     <string id="PL_SET_UP">SIAP</string>
@@ -518,7 +518,7 @@
     <string id="PL_SLAM">BANTING</string>
     <string id="PL_SLIDE_DOWN">TURUN</string>
     <string id="PL_SLIDE_IN">GESER MASUK</string>
-    <string id="PL_SLIDE_OUT">GESER KELUAR</string>
+    <string id="PL_SLIDE_OUT">GESER LUAR</string>
     <string id="PL_SPREAD">BUKA</string>
     <string id="PL_SQUEEZE">KENCANGKAN</string>
     <string id="PL_STAND">BERDIRI</string>

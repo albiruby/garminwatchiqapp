@@ -1661,7 +1661,7 @@ ANIMS = {
     "slow_calf_raise": dict(
         type=A_REPETITION, poses=slow_calf_raise_poses(), handBend=10.0,
         seq=[[0, 1, 1000, EASE_IN_OUT_SINE, "RISE"], [1, 1, 500, EASE_LINEAR, "PAUSE"],
-             [1, 0, 3000, EASE_LINEAR, "LOWER SLOWLY"]], loop=True,
+             [1, 0, 3000, EASE_LINEAR, "EASE DOWN"]], loop=True,
         cam=[3.0, 52.0, 0.74], props=PROP_FLOOR, floorHalf=26.0,
         highlight=PART_SHIN_N | PART_SHIN_F, cue="Up in 1, down in 3",
         arrows=[[ARROW_LINE, -9.0, 6.0, -9.0, 20.0, 0], [ARROW_LINE, -9.0, 20.0, -9.0, 6.0, 2]],

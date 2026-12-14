@@ -455,6 +455,7 @@
     <string id="PL_DOWN">DOWN</string>
     <string id="PL_DRAW_IN">DRAW IN</string>
     <string id="PL_DRIVE">DRIVE</string>
+    <string id="PL_EASE_DOWN">EASE DOWN</string>
     <string id="PL_EXTEND">EXTEND</string>
     <string id="PL_FLEX">FLEX</string>
     <string id="PL_FOLD">FOLD</string>
@@ -477,7 +478,6 @@
     <string id="PL_LEGS_UP">LEGS UP</string>
     <string id="PL_LIFT">LIFT</string>
     <string id="PL_LOWER">LOWER</string>
-    <string id="PL_LOWER_SLOWLY">LOWER SLOWLY</string>
     <string id="PL_OPEN">OPEN</string>
     <string id="PL_OUT">OUT</string>
     <string id="PL_PAUSE">PAUSE</string>

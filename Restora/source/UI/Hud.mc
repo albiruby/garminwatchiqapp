@@ -1,5 +1,6 @@
 import Toybox.Graphics;
 import Toybox.Lang;
+import Toybox.Math;
 
 //! Sports-watch HUD primitives: segmented progress ring, segmented bar.
 //! Sizes are 390-px design units (Theme.px).
@@ -105,6 +106,31 @@ module Hud {
     }
 
     //! "mm:ss" with leading zero minutes ("04:32").
+    //! Width a line of `font` drawn with its top at yy has inside the ring
+    //! (centre ringCy), measured at its baseline, less a margin.
+    function ringChord(dc as Graphics.Dc, yy as Number, font, ringCy as Number) as Number {
+        var rin = Theme.px(dc, RING_R) - Theme.px(dc, RING_PEN) / 2;
+        var yb = yy + Graphics.getFontAscent(font);   // baseline: where capitals end
+        var d = yb - ringCy;
+        var sq = rin * rin - d * d;
+        var w = (sq > 0) ? (2 * Math.sqrt(sq)).toNumber() : 0;
+        return w - Theme.px(dc, Theme.SP_M);
+    }
+
+    //! Draw the first of `options` that fits inside the ring at yy; the last
+    //! one is cut with "." when none fits.
+    function ringLabel(dc as Graphics.Dc, yy as Number, font, color as Number, ringCy as Number,
+        options as Array) as Void {
+        var w = ringChord(dc, yy, font, ringCy);
+        for (var i = 0; i < options.size(); i++) {
+            if (dc.getTextWidthInPixels(options[i], font) <= w) {
+                Theme.centerText(dc, yy, font, color, options[i]);
+                return;
+            }
+        }
+        Theme.centerText(dc, yy, font, color, Theme.fit(dc, options[options.size() - 1], font, w));
+    }
+
     function mmss(seconds as Number) as String {
         if (seconds < 0) {
             seconds = 0;

@@ -331,16 +331,33 @@ class SessionPlayerView extends WatchUi.View {
         _motion.renderer.draw(dc, sampler, Theme.cx(dc) + (mirror ? -slide : slide), Theme.px(dc, 150), pxScale,
             mirror, st != SessionEngine.PAUSED);
         Theme.centerText(dc, Theme.px(dc, 194), Theme.num(), heroColor, Hud.mmss(remainingStep));
-        var label = Tr.phase(sampler.label());
+        // phase · rep · side; on a small screen or with a long phase word the
+        // label drops its spaces, then the rep, so it stays inside the ring
+        var ph = Tr.phase(sampler.label());
         var type = sampler.type();
+        var rep as String? = null;
         if (type == PoseSampler.TYPE_REPETITION || type == PoseSampler.TYPE_BREATH_SYNC) {
-            label = label + " · " + (sampler.reps + 1).toString();
+            rep = (sampler.reps + 1).toString();
         }
         var side = _engine.currentSide();
+        var sd as String? = null;
         if (side != null) {
-            label = label + " · " + Tr.s(side.equals(Models.TAG_LEFT) ? Rez.Strings.LeftShort : Rez.Strings.RightShort);
+            sd = Tr.s(side.equals(Models.TAG_LEFT) ? Rez.Strings.LeftShort : Rez.Strings.RightShort);
         }
-        Theme.centerText(dc, Theme.px(dc, 236), Theme.label(), Theme.GREEN, label);
+        var full = ph;
+        var tight = ph;
+        if (rep != null) {
+            full = full + " · " + rep;
+            tight = tight + "·" + rep;
+        }
+        var noRep = ph;
+        if (sd != null) {
+            full = full + " · " + sd;
+            tight = tight + "·" + sd;
+            noRep = noRep + "·" + sd;
+        }
+        Hud.ringLabel(dc, Theme.px(dc, 236), Theme.label(), Theme.GREEN, Theme.px(dc, Hud.RING_CY),
+            [full, tight, noRep, ph]);
         stateRow(dc, st, remainingStep, animCue(sampler));
     }
 

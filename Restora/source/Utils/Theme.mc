@@ -171,6 +171,38 @@ module Theme {
         return lines;
     }
 
+    //! Word-wrap s with its own width for each line (widths[i] for line i);
+    //! null when the whole of s does not fit. No cutting.
+    function wrapWidths(dc as Graphics.Dc, s as String, font, widths as Array) as Array? {
+        var lines = [];
+        var rest = s;
+        for (var i = 0; i < widths.size() && rest.length() > 0; i++) {
+            if (dc.getTextWidthInPixels(rest, font) <= widths[i]) {
+                lines.add(rest);
+                return lines;
+            }
+            var cut = rest.length();
+            var best = -1;
+            while (cut > 0) {
+                var sp = lastSpace(rest, cut);
+                if (sp <= 0) {
+                    break;
+                }
+                if (dc.getTextWidthInPixels(rest.substring(0, sp), font) <= widths[i]) {
+                    best = sp;
+                    break;
+                }
+                cut = sp;
+            }
+            if (best <= 0) {
+                return null;
+            }
+            lines.add(rest.substring(0, best));
+            rest = rest.substring(best + 1, rest.length());
+        }
+        return (rest.length() == 0) ? lines : null;
+    }
+
     //! Index of the last space before `before`, or -1.
     function lastSpace(s as String, before as Number) as Number {
         var chars = s.toCharArray();
@@ -205,8 +237,11 @@ module Theme {
 
     //! Rounded action pill (e.g. "Start", "Done"), 120 x 30 at y (390-px units).
     function pill(dc as Graphics.Dc, y as Number, label as String) as Void {
-        var w = px(dc, 120);
         var h = px(dc, 30);
+        var w = dc.getTextWidthInPixels(label, title()) + px(dc, 24);
+        if (w < px(dc, 120)) {
+            w = px(dc, 120);
+        }
         var yy = px(dc, y);
         dc.setColor(SURFACE, Graphics.COLOR_TRANSPARENT);
         dc.fillRoundedRectangle(cx(dc) - w / 2, yy, w, h, h / 2);

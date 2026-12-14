@@ -45,6 +45,8 @@ class WorkoutPlayerView extends WatchUi.View {
     hidden var _single as Array = [1];
     hidden var _nextLines = null;          // cached wrap of the next move's name
     hidden var _nextKey = null;
+    hidden var _nextFont = null;           // font the cached lines fit in
+    const NEXT_R = 80;                     // safe radius for the next move's name
 
     function initialize(name as String, steps as Array) {
         View.initialize();
@@ -200,7 +202,7 @@ class WorkoutPlayerView extends WatchUi.View {
         var remainSec = (remain == null) ? 0 : (remain + 999) / 1000;
 
         if (phase == WorkoutEngine.WORK) {
-            titleLine(dc, WorkoutCatalog.name(s[WorkoutStore.S_CAT], s[WorkoutStore.S_IDX]));
+            titleLine(dc, s);
             Hud.segmentRing(dc, ringCy, _sets, _engine.setIndex, permille, Hud.RING_R, Hud.RING_PEN, ringColor);
             var timed = _engine.isTimed();
             var setTxt = (_engine.setIndex + 1).toString() + "/" + s[WorkoutStore.S_SETS].toString();
@@ -213,8 +215,9 @@ class WorkoutPlayerView extends WatchUi.View {
                     Theme.centerText(dc, Theme.px(dc, 198), Theme.body(), heroColor,
                         Tr.f(Rez.Strings.RepsN, [s[WorkoutStore.S_REPS]]));
                 }
-                Theme.centerText(dc, Theme.px(dc, 236), Theme.label(), Theme.GREEN,
-                    Tr.phase(_sampler.label()) + " · " + setTxt);
+                var ph = Tr.phase(_sampler.label());
+                Hud.ringLabel(dc, Theme.px(dc, 236), Theme.label(), Theme.GREEN, ringCy,
+                    [ph + " · " + setTxt, ph + "·" + setTxt, ph]);
             } else {
                 // animations off: the plain count in the ring
                 Theme.centerText(dc, Theme.px(dc, 128), Theme.label(), Theme.GREEN, Tr.f(Rez.Strings.SetOf,
@@ -261,32 +264,89 @@ class WorkoutPlayerView extends WatchUi.View {
         Hud.segmentBar(dc, Theme.px(dc, 336), Theme.px(dc, 56), _weights, _engine.stepIndex, done);
     }
 
-    //! Move name on one line: title font, then body, then small, then cut.
-    hidden function titleLine(dc as Graphics.Dc, name as String) as Void {
+    //! Move name: one line in title, body or small font (full name, then the
+    //! "DB"/"BB" short name), then two small lines, then cut.
+    hidden function titleLine(dc as Graphics.Dc, s as Array) as Void {
+        var cat = s[WorkoutStore.S_CAT];
+        var idx = s[WorkoutStore.S_IDX];
+        var names = [WorkoutCatalog.name(cat, idx), WorkoutCatalog.shortName(cat, idx)];
         var y = Theme.px(dc, 54);
         var w = Theme.lineWidth(dc, y, dc.getFontHeight(Theme.title()), Theme.SAFE_HUD) - Theme.px(dc, Theme.SP_M);
         var fonts = [Theme.title(), Theme.body(), Theme.small()];
-        for (var i = 0; i < fonts.size(); i++) {
-            if (dc.getTextWidthInPixels(name, fonts[i]) <= w) {
-                Theme.centerText(dc, y, fonts[i], Theme.GREEN, name);
+        for (var f = 0; f < fonts.size(); f++) {
+            for (var n = 0; n < names.size(); n++) {
+                if (dc.getTextWidthInPixels(names[n], fonts[f]) <= w) {
+                    Theme.centerText(dc, y, fonts[f], Theme.GREEN, names[n]);
+                    return;
+                }
+            }
+        }
+        // two small lines; the second sits lower, where the screen is wider
+        var top = Theme.px(dc, 48);
+        var fh = dc.getFontHeight(Theme.small());
+        var lh = fh - Theme.px(dc, 6);
+        var widths = [Theme.lineWidth(dc, top, fh, Theme.SAFE_HUD) - Theme.px(dc, Theme.SP_M),
+            Theme.lineWidth(dc, top + lh, fh, Theme.SAFE_HUD) - Theme.px(dc, Theme.SP_M)];
+        for (var k = 0; k < names.size(); k++) {
+            var lines = Theme.wrapWidths(dc, names[k], Theme.small(), widths);
+            if (lines != null) {
+                for (var i = 0; i < lines.size(); i++) {
+                    Theme.centerText(dc, top + i * lh, Theme.small(), Theme.GREEN, lines[i]);
+                }
                 return;
             }
         }
-        Theme.centerText(dc, y, Theme.small(), Theme.GREEN, Theme.fit(dc, name, Theme.small(), w));
+        Theme.centerText(dc, y, Theme.small(), Theme.GREEN, Theme.fit(dc, names[1], Theme.small(), w));
     }
 
-    //! Next move's full name, up to two lines inside the ring.
+    //! Next move's name inside the ring: one line, or two where the first
+    //! (higher, wider) line takes what it can; full name, then the short
+    //! name, in the body font and then the small one; cut as a last resort.
     hidden function nextName(dc as Graphics.Dc, si as Number, s as Array) as Void {
         var key = si;
         if (_nextLines == null || _nextKey != key) {
-            var w = Theme.lineWidth(dc, Theme.px(dc, 232), dc.getFontHeight(Theme.body()), 80) - Theme.px(dc, Theme.SP_M);
-            _nextLines = Theme.wrap(dc, WorkoutCatalog.name(s[WorkoutStore.S_CAT], s[WorkoutStore.S_IDX]), Theme.body(), w, 2);
+            var cat = s[WorkoutStore.S_CAT];
+            var idx = s[WorkoutStore.S_IDX];
+            var names = [WorkoutCatalog.name(cat, idx), WorkoutCatalog.shortName(cat, idx)];
+            var fonts = [Theme.body(), Theme.small()];
+            _nextLines = null;
+            for (var f = 0; f < fonts.size() && _nextLines == null; f++) {
+                var fh = dc.getFontHeight(fonts[f]);
+                var lh = fh - Theme.px(dc, 4);
+                var m = Theme.px(dc, Theme.SP_M);
+                var one = Theme.lineWidth(dc, Theme.px(dc, 214), fh, NEXT_R) - m;
+                var two = [Theme.lineWidth(dc, Theme.px(dc, 202), fh, NEXT_R) - m,
+                    Theme.lineWidth(dc, Theme.px(dc, 202) + lh, fh, NEXT_R) - m];
+                for (var n = 0; n < names.size() && _nextLines == null; n++) {
+                    if (dc.getTextWidthInPixels(names[n], fonts[f]) <= one) {
+                        _nextLines = [names[n]];
+                    } else {
+                        _nextLines = Theme.wrapWidths(dc, names[n], fonts[f], two);
+                    }
+                    _nextFont = fonts[f];
+                }
+            }
+            if (_nextLines == null) {
+                _nextFont = Theme.small();
+                var fh2 = dc.getFontHeight(_nextFont);
+                var lh2 = fh - Theme.px(dc, 4);
+                var m2 = Theme.px(dc, Theme.SP_M);
+                var w1 = Theme.lineWidth(dc, Theme.px(dc, 202), fh2, NEXT_R) - m2;
+                var w2 = Theme.lineWidth(dc, Theme.px(dc, 202) + lh2, fh2, NEXT_R) - m2;
+                var first = Theme.wrap(dc, names[1], _nextFont, w1, 2);
+                if (first.size() < 2) {
+                    _nextLines = first;
+                } else {
+                    var rest = names[1].substring(first[0].length() + 1, names[1].length());
+                    _nextLines = [first[0], Theme.fit(dc, rest, _nextFont, w2)];
+                }
+            }
             _nextKey = key;
         }
         var y = Theme.px(dc, (_nextLines.size() == 1) ? 214 : 202);
-        var lh = dc.getFontHeight(Theme.body()) - Theme.px(dc, 4);
+        var step = dc.getFontHeight(_nextFont) - Theme.px(dc, 4);
         for (var i = 0; i < _nextLines.size(); i++) {
-            Theme.centerText(dc, y + i * lh, Theme.body(), Theme.WHITE, _nextLines[i]);
+            Theme.centerText(dc, y + i * step, _nextFont, Theme.WHITE, _nextLines[i]);
         }
     }
 
