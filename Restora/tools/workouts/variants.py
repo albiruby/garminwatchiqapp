@@ -1158,3 +1158,84 @@ MOVE_MAP = {
     "seatedTrunkRotations": ("r_thoracic_rot", A), "toeTouch": ("yoga_fold", A),
 }
 CATEGORY_MAPS.update({"Cardio": CARDIO_MAP, "Plyo": PLYO_MAP, "Move": MOVE_MAP})
+
+import patterns_l as pl  # noqa: E402
+VARIANTS_L = {
+    "ext_rot": V(pl.rotation_anim, c="Elbow pinned, rotate out"),
+    "int_rot": V(pl.rotation_anim, internal=True, c="Elbow pinned, rotate in"),
+    "ext_rot_90": V(pl.rotation_anim, abducted=True, c="Elbow at shoulder height"),
+    "int_rot_90": V(pl.rotation_anim, abducted=True, internal=True, c="Elbow at shoulder height"),
+    "prone_y": V(pl.prone_raise_anim, c="Thumbs up, lift the arms"),
+    "prone_y_db": V(pl.prone_raise_anim, equip=DB_SIDES, c="Thumbs up, lift the arms"),
+    "donkey_kick": V(pl.quad_leg_anim, c="Sole to the ceiling"),
+    "quad_ext": V(pl.quad_leg_anim, straight=True, c="Leg long, hips level"),
+}
+VARIANTS.update(VARIANTS_L)
+
+SWING_SIDE = ("r_leg_swings_side", A)
+BANDED_MAP = {
+    "abTwist": ("russian_twist", A), "backExtension": ("superman", A), "bicycleCrunch": ("bicycle", A),
+    "calfRaises": ("calf_bw", A), "chestPress": ("cable_press", A), "clamShells": SWING_SIDE, "curl": ("curl_cable", A),
+    "deadbug": ("dead_bug", A), "deadlift": ("dl_db", A), "donkeyKick": ("donkey_kick", A),
+    "externalRotation": ("ext_rot", False), "externalRotationAt90DegreeAbduction": ("ext_rot_90", False),
+    "facePull": ("face_pull", False), "fireHydrant": ("donkey_kick", A), "fly": ("cable_press", A),
+    "frontRaise": ("front_raise_db", A), "gluteBridge": ("bridge", A), "hamstringCurls": ("leg_curl", A),
+    "highPlankLegLifts": ("plank_leg", A), "hipExtension": ("quad_ext", A), "internalRotation": ("int_rot", False),
+    "jumpingJack": ("jacks", A), "kneelingCrunch": ("kneel_crunch", A), "lateralBandWalks": ("sumo_bw", A),
+    "lateralRaise": ("front_raise_db", A), "latpull": ("pulldown_kneel", A), "legAbduction": SWING_SIDE,
+    "legAdduction": SWING_SIDE, "legExtension": ("leg_press", A), "lunge": ("lunge_fw", A), "plank": ("plank_hand", A),
+    "pullApart": ("r_chest_opener", A), "pushUps": ("pushup", A), "reverseCrunch": ("rev_crunch", A),
+    "row": ("row_seated", A), "shoulderAbduction": ("front_raise_db", A), "shoulderExtension": ("straight_pulldown", A),
+    "shoulderExternalRotation": ("ext_rot", False), "shoulderFlexionTo90Degrees": ("front_raise_db", A),
+    "sidePlankLegLifts": ("plank_elbow", A), "sideRaise": ("front_raise_db", A), "squat": ("sq_band", False),
+    "squatToPress": ("thruster_db", A), "tricepExtension": ("tri_oh_db", A), "tricepKickback": ("kickback", A),
+    "uprightRow": ("upright_row_db", A), "wallCrawlWithExternalRotation": ("ext_rot", A),
+    "lateralRaiseWheelchair": ("front_raise_seated", A), "tricepsExtensionWheelchair": ("tri_oh_seated", A),
+    "chestFlyInclineWheelchair": ("cable_press", A), "chestFlyDeclineWheelchair": ("cable_press", A),
+    "pullDownWheelchair": ("pulldown", A), "straightArmPullDownWheelchair": ("straight_pulldown", A),
+    "curlWheelchair": ("curl_seated", A), "overheadCurlWheelchair": ("curl_seated", A),
+    "facePullWheelchair": ("face_pull", A), "aroundTheWorldWheelchair": ("r_shoulder_rolls", A),
+    "pullApartWheelchair": ("r_chest_opener", A), "sideCurlWheelchair": ("curl_seated", A),
+    "overheadPressWheelchair": ("ohp_seated_db", A),
+}
+REAR = ("rear_raise_db", A)
+SHOULDER_STABILITY_MAP = _weighted({
+    "90DegreeCableExternalRotation": ("ext_rot_90", False), "bandExternalRotation": ("ext_rot", False),
+    "bandInternalRotation": ("int_rot", False), "bentArmLateralRaiseAndExternalRotation": ("ext_rot_90", A),
+    "cableExternalRotation": ("ext_rot", False), "dumbbellFacePullWithExternalRotation": ("face_pull", A),
+    "floorIRaise": ("prone_y", False), "floorTRaise": REAR, "floorYRaise": ("prone_y", False),
+    "inclineIRaise": ("prone_y", A), "inclineLRaise": REAR, "inclineTRaise": REAR, "inclineWRaise": REAR,
+    "inclineYRaise": ("prone_y", A), "lyingExternalRotation": ("ext_rot", A),
+    "seatedDumbbellExternalRotation": ("ext_rot", A), "standingLRaise": ("ext_rot_90", A),
+    "swissBallIRaise": ("prone_y", A), "swissBallTRaise": REAR, "swissBallWRaise": REAR,
+    "swissBallYRaise": ("prone_y", A), "cableInternalRotation": ("int_rot", False),
+    "lyingInternalRotation": ("int_rot", A), "seatedDumbbellInternalRotation": ("int_rot", A),
+})
+SHOULDER_STABILITY_MAP.update({"weightedFloorIRaise": ("prone_y_db", False),
+                               "weightedFloorYRaise": ("prone_y_db", False)})
+HIP_STABILITY_MAP = _weighted({
+    "bandSideLyingLegRaise": SWING_SIDE, "deadBug": ("dead_bug", False), "externalHipRaise": ("bridge", A),
+    "fireHydrantKicks": ("donkey_kick", A), "hipCircles": ("r_hip_circles", A), "innerThighLift": SWING_SIDE,
+    "lateralWalksWithBandAtAnkles": ("sumo_bw", A), "pretzelSideKick": ("r_hip_9090", A),
+    "proneHipInternalRotation": ("superman", A), "quadruped": ("yoga_table", A),
+    "quadrupedHipExtension": ("quad_ext", False), "quadrupedWithLegLift": ("quad_ext", A),
+    "sideLyingLegRaise": SWING_SIDE, "slidingHipAdduction": ("sumo_bw", A), "standingAdduction": SWING_SIDE,
+    "standingCableHipAbduction": SWING_SIDE, "standingHipAbduction": ("r_leg_swings_side", False),
+    "standingRearLegRaise": ("r_leg_swings", A), "supineHipInternalRotation": ("r_hip_mobility", A),
+    "lyingAbductionStretch": ("r_reclined_butterfly", A),
+})
+SUSPENSION_MAP = {
+    "chestFly": ("cable_press", A), "chestPress": ("pushup_incline", A), "crunch": ("plank_knee_elbow", A),
+    "curl": ("row_inverted", A), "dip": ("dip", A), "facePull": ("face_pull", A), "gluteBridge": ("bridge", A),
+    "hamstringCurl": ("bridge_ball", A), "hipDrop": ("plank_elbow", A), "invertedRow": ("row_inverted", A),
+    "kneeDriveJump": ("jump_lunge", A), "kneeToChest": ("plank_knee_elbow", A), "latPullover": ("row_inverted", A),
+    "lunge": ("bulgarian", A), "mountainClimber": ("climber", A), "pendulum": ("plank_hand", A), "pike": ("pike", A),
+    "plank": ("plank_hand", A), "powerPull": ("row_db1", A), "pullUp": ("row_inverted", A),
+    "pushUp": ("pushup_decline", A), "reverseMountainClimber": ("climber", A), "reversePlank": ("rev_plank", A),
+    "rollout": ("rollout", A), "row": ("row_inverted", A), "sideLunge": ("sumo_bw", A),
+    "sidePlank": ("plank_elbow", A), "singleLegDeadlift": ("sl_rdl_db", A), "singleLegSquat": ("pistol", A),
+    "sitUp": ("situp", A), "split": ("bulgarian", A), "squat": ("sq_bw", A), "squatJump": ("jump_sq", A),
+    "tricepPress": ("pushup_incline", A), "yFly": ("rear_raise_db", A),
+}
+CATEGORY_MAPS.update({"Banded Exercises": BANDED_MAP, "Shoulder Stability": SHOULDER_STABILITY_MAP,
+                      "Hip Stability": HIP_STABILITY_MAP, "Suspension": SUSPENSION_MAP})

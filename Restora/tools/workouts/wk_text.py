@@ -23,6 +23,13 @@ CAT_ID = {
 
 # animation cue (English) -> Indonesian
 CUE_ID = {
+    # stability (patterns_l.py)
+    "Elbow pinned, rotate out": "Siku diam, putar keluar",
+    "Elbow pinned, rotate in": "Siku diam, putar ke dalam",
+    "Elbow at shoulder height": "Siku setinggi bahu",
+    "Thumbs up, lift the arms": "Jempol atas, angkat lengan",
+    "Sole to the ceiling": "Telapak ke langit-langit",
+    "Leg long, hips level": "Kaki lurus, pinggul rata",
     # cardio and plyo (patterns_k.py)
     "Arms up, feet out": "Tangan naik, kaki buka",
     "Arms up and down": "Tangan naik turun",
@@ -235,6 +242,7 @@ PHASE_ID = {
     "PUSH": "DORONG", "READY": "SIAP", "ROW": "TARIK", "TAP": "SENTUH", "WALK": "JALAN",
     "ROCK": "AYUN", "DIP": "TEKUK", "ROLL": "GULIR", "ROUND": "BULATKAN", "ARCH": "LENGKUNG",
     "SIT BACK": "DUDUK", "SIT TALL": "DUDUK TEGAK",
+    "ROTATE OUT": "PUTAR KELUAR", "ROTATE IN": "PUTAR MASUK",
     "OUT": "BUKA", "IN": "TUTUP", "PUNCH": "PUKUL", "GUARD": "JAGA", "SLAM": "BANTING",
 }
 

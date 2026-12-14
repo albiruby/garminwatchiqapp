@@ -343,6 +343,8 @@
     <string id="PL_ROLL">GULIR</string>
     <string id="PL_ROLL_UP">GULUNG NAIK</string>
     <string id="PL_ROTATE">PUTAR</string>
+    <string id="PL_ROTATE_IN">PUTAR MASUK</string>
+    <string id="PL_ROTATE_OUT">PUTAR KELUAR</string>
     <string id="PL_ROUND">BULATKAN</string>
     <string id="PL_ROW">TARIK</string>
     <string id="PL_SET_UP">SIAP</string>
@@ -607,4 +609,10 @@
     <string id="WkQ178">Pukul, kembali jaga</string>
     <string id="WkQ179">Dua tinju mendorong</string>
     <string id="WkQ180">Raih tinggi, banting</string>
+    <string id="WkQ181">Siku diam, putar keluar</string>
+    <string id="WkQ182">Siku diam, putar ke dalam</string>
+    <string id="WkQ183">Siku setinggi bahu</string>
+    <string id="WkQ184">Jempol atas, angkat lengan</string>
+    <string id="WkQ185">Telapak ke langit-langit</string>
+    <string id="WkQ186">Kaki lurus, pinggul rata</string>
 </strings>

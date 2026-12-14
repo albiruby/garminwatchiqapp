@@ -235,6 +235,8 @@ module ContentText {
             "ROLL" => Rez.Strings.PL_ROLL,
             "ROLL UP" => Rez.Strings.PL_ROLL_UP,
             "ROTATE" => Rez.Strings.PL_ROTATE,
+            "ROTATE IN" => Rez.Strings.PL_ROTATE_IN,
+            "ROTATE OUT" => Rez.Strings.PL_ROTATE_OUT,
             "ROUND" => Rez.Strings.PL_ROUND,
             "ROW" => Rez.Strings.PL_ROW,
             "SET UP" => Rez.Strings.PL_SET_UP,

@@ -1110,6 +1110,36 @@
    180,
    "Reach high, slam hard",
    "Raih tinggi, banting"
+  ],
+  [
+   181,
+   "Elbow pinned, rotate out",
+   "Siku diam, putar keluar"
+  ],
+  [
+   182,
+   "Elbow pinned, rotate in",
+   "Siku diam, putar ke dalam"
+  ],
+  [
+   183,
+   "Elbow at shoulder height",
+   "Siku setinggi bahu"
+  ],
+  [
+   184,
+   "Thumbs up, lift the arms",
+   "Jempol atas, angkat lengan"
+  ],
+  [
+   185,
+   "Sole to the ceiling",
+   "Telapak ke langit-langit"
+  ],
+  [
+   186,
+   "Leg long, hips level",
+   "Kaki lurus, pinggul rata"
   ]
  ],
  "phases": {
@@ -1130,6 +1160,8 @@
   "ARCH": "LENGKUNG",
   "SIT BACK": "DUDUK",
   "SIT TALL": "DUDUK TEGAK",
+  "ROTATE OUT": "PUTAR KELUAR",
+  "ROTATE IN": "PUTAR MASUK",
   "OUT": "BUKA",
   "IN": "TUTUP",
   "PUNCH": "PUKUL",

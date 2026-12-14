@@ -343,6 +343,8 @@
     <string id="PL_ROLL">ROLL</string>
     <string id="PL_ROLL_UP">ROLL UP</string>
     <string id="PL_ROTATE">ROTATE</string>
+    <string id="PL_ROTATE_IN">ROTATE IN</string>
+    <string id="PL_ROTATE_OUT">ROTATE OUT</string>
     <string id="PL_ROUND">ROUND</string>
     <string id="PL_ROW">ROW</string>
     <string id="PL_SET_UP">SET UP</string>
@@ -607,4 +609,10 @@
     <string id="WkQ178">Snap out, back to guard</string>
     <string id="WkQ179">Both fists drive out</string>
     <string id="WkQ180">Reach high, slam hard</string>
+    <string id="WkQ181">Elbow pinned, rotate out</string>
+    <string id="WkQ182">Elbow pinned, rotate in</string>
+    <string id="WkQ183">Elbow at shoulder height</string>
+    <string id="WkQ184">Thumbs up, lift the arms</string>
+    <string id="WkQ185">Sole to the ceiling</string>
+    <string id="WkQ186">Leg long, hips level</string>
 </strings>
