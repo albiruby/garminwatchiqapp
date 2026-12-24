@@ -1,0 +1,897 @@
+# Pixel art source for Yuzu Onsen. Edit here, then run: python tools/make-sprites.py
+#
+# Characters: 24x24, drawn as a 12-column left half that is mirrored.
+#   .  empty    K  dark (outline colour)   B  body    S  shade    L  light
+#   A  accent   W  white                   X  extra   E  eye (dark, found by the blink code)
+# The dark outline around the silhouette is added by the generator.
+
+HALF = {
+"capybara": """
+............
+...BB.......
+..BAAB......
+..BAABBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BEEEBBBSSS
+..BBEBBBSLLL
+..BBBBBSLLLL
+..BAABBSLKKL
+..BAABBSLLKL
+..BBBBBSLLLL
+..BBBBBSLLLK
+...BBBBSLKKL
+...BBBBBSLLL
+....SBBBBSSS
+...BBSSBBBBB
+..BBBBBSSSSS
+.BBBBBBBBBBB
+.BBBBBBBBBBB
+.BSBBBBBBBBB
+.BSBBBBBBBBB
+""",
+"frog": """
+............
+............
+............
+...BBBB.....
+..BBBBBB....
+..BWWWBB....
+..BWEEBBBBBB
+..BWEEBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+.BBBBBBBBBBB
+.BAABBBBBBBB
+.BAABBBBBBBB
+.BBKBBBBBBBB
+.BBBKKKKKKKK
+..BBBLLLLLLL
+...BBBLLLLLL
+...BBLLLLLLL
+..BBBLLLLLLL
+..BBLLLLLLLL
+.BBBLLLLLLLL
+.BBBLLLLLLLL
+.BSBLLLLLLLL
+.BSBLLLLLLLL
+""",
+"monkey": """
+............
+............
+.....BBBBBBB
+...BBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBAAABBB
+.BBBBAAAAAAB
+.BBBAAAAAAAA
+BAABAAAAAAAA
+BAABAAEEAAAA
+BAABAAEEAAAA
+.BBBAAAAAAAA
+.BBBSAAAAAAK
+..BBSSAAAAAA
+..BBBSAAKAAA
+..BBBBAAAKKK
+...BBBBAAAAA
+...BBBBBBBBB
+..BBBBBBBBLL
+.BBBBBBBBLLL
+.BBBBBBBBLLL
+.BSBBBBBLLLL
+.BSBBBBBLLLL
+""",
+"otter": """
+............
+............
+............
+......BBBBBB
+..BB.BBBBBBB
+..BABBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBEEBBBBB
+..BBBEEBBSLL
+..BBBBBBSLLK
+..BBBBBSLLLK
+..BBABBLLLLL
+..BBBBBLKLLK
+...BBBBLLKKL
+....BBBSLLLL
+.....BBBSSSS
+....BBBBLLLL
+...BBBBLLLLL
+..BBBBLLLLLL
+..BBBBLLLLLL
+..BSBBLLLLLL
+..BSBBLLLLLL
+""",
+"tanuki": """
+............
+..KK........
+..KBK.......
+..KBBKBBBBBB
+..KBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+.BBLLLLBBBBB
+.BLLKKKKLBBB
+.BLKKKKKKLBB
+.BLKKWEKKLLL
+.BLKKEEKKLLL
+.LLKKKKKLLLK
+.LLLKKKLLLKK
+..LLLLLLLLLK
+..BLLLLLKLLK
+...BBLLLLKKL
+....BBBLLLLL
+...SBBBBBBBB
+..SSBBBBLLLL
+.SSSBBBLLLLL
+.SSSBBBLLLLL
+.SSSBBBLLLLL
+.SSSBBBLLLLL
+""",
+"duck": """
+............
+............
+............
+......BBBBBB
+.....BBBBBBB
+....BBBBBBBB
+....BBBBBBBB
+...BBBBBBBBB
+...BBBWEBBBB
+...BBBEEBBBB
+...BBBEEBAAA
+...BAABBAAAA
+...BAABAAAAA
+...BBBBBSSSS
+....BBBBBAAA
+....BBBBBBBB
+..BBBBBBBBBB
+.BBBBBBBBBBB
+.BBBBBBBBBBB
+.BSBBBBBBBBB
+.BSSBBBBBBBB
+.BBSSBBBBBBB
+.BBBSSBBBBBB
+..BBBBBBBBBB
+""",
+"cat": """
+............
+..B.........
+..BB........
+..BAB.......
+..BAAB..BBBB
+..BAABBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+.BBBBBBBBBBB
+.BBBEEBBBBBB
+.BBBEEBBBBLL
+.BBBBBBBBLLA
+KBKKBBBBKLLK
+.BBBAABBLKKL
+KBKKBBBBLLLL
+..BBBBBBBLLL
+...BBBBBBBBB
+....BBBBBBBB
+...BBBBBBLLL
+..BBBBBBLLLL
+..BBBBBBLLLL
+..BSBBBBLLLL
+..BSBBBBLLLL
+""",
+"rabbit": """
+....BBB.....
+...BBABB....
+...BAABB....
+...BAAB.....
+...BAAB.....
+...BBABB....
+....BABB....
+....BBBBBBBB
+...BBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBEEBBBBBB
+..BBEEBBBBBB
+..BBBBBBBBBA
+..BAABBBKBBK
+..BAABBBBKKB
+...BBBBBBBBB
+....BBBBBBBB
+....SBBBBBBB
+...BBSSBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BSBBBBBBBB
+..BSBBBBBBBB
+""",
+"redpanda": """
+............
+.LL.........
+.LLLL.......
+.LKKLL......
+.LKKBBBBBBBB
+.LBBBBBBBBBB
+..BBBBBBBBBB
+..BLLLLBBBBB
+..LLLLLLBBBB
+..LLKEEKLBBB
+..LBBEEBLBBL
+.BLLBBBBLLLL
+.BLLLBBBLLKK
+.BBLLLBLLLLK
+..BBLLBLLKKL
+..BBBBBLLLLL
+...BBBBSLLLL
+....BBBBSSSS
+...KBBBBBBBB
+..KKKBBBKKKK
+..KKKKKKKKKK
+..KKKKKKKKKK
+..KKKKKKKKKK
+..KKKKKKKKKK
+""",
+"penguin": """
+............
+............
+............
+.....BBBBBBB
+....BBBBBBBB
+...BBBBBBBBB
+...BBBBBBBBB
+..BBBLLLLBBB
+..BBLLLLLLBB
+..BBLLEELLLB
+..BBLLEELLLA
+..BBLLLLLLAA
+..BBXXLLLAAA
+..BBXXLLLLAA
+..BBBLLLLLLL
+...BBBLLLLLL
+...BBBBBLLLL
+..BBBBBLLLLL
+.BBBBBLLLLLL
+.BBBBLLLLLLL
+BBBBBLLLLLLL
+BBSBLLLLLLLL
+BB.BLLLLLLLL
+B..BLLLLLLLL
+""",
+"bear": """
+............
+..BBB.......
+.BBBBB......
+.BAAABBBBBBB
+.BAABBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBEEBBBBB
+..BBBEEBBSLL
+..BBBBBBSLLK
+..BXXBBSLLKK
+..BXXBBSLLLK
+..BBBBBSLKLK
+...BBBBSLLKL
+....BBBBSLLL
+.....BBBBSSS
+...BBBBBBBBB
+..BBBBBBBBBB
+.BBBBBBBBLLL
+.BBBBBBBLLLL
+.BSBBBBBLLLL
+.BSBBBBBLLLL
+""",
+"fox": """
+............
+.B..........
+.BB.........
+.BKB........
+.BAKB..BBBBB
+.BAABBBBBBBB
+.BAABBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+..BBBBBBBBBB
+.BBBEEEBBBBB
+.LLBBEEBBBBB
+.LLLBBBBBBBB
+..LLLLBBBBLL
+...LLLLLBLLL
+....LLLLLLKK
+.....LLLLLLK
+......LLLLLL
+.....BBLLLLL
+....BBBLLLLL
+...BBBBLLLLL
+..BBBBBLLLLL
+..BSBBBLLLLL
+..BSBBBLLLLL
+""",
+}
+
+# Rows from the top of the 24x24 cell to the top of the head: overlays sit there.
+HEAD_TOP = {"capybara": 3, "frog": 6, "monkey": 2, "otter": 3, "tanuki": 3, "duck": 3,
+            "cat": 4, "rabbit": 7, "redpanda": 4, "penguin": 3, "bear": 3, "fox": 4}
+SPECIES = ["capybara", "frog", "monkey", "otter", "tanuki", "duck",
+           "cat", "rabbit", "redpanda", "penguin", "bear", "fox"]
+
+# The star: 32x26, 3/4 side view, drawn in full.
+CAPY_MAIN = """
+................................
+...............BBB..............
+..............BAABB..BB.........
+..............BAABBBBBBBBB......
+.............BBBBBBBBBBBBBBBB...
+............BBBBBBBBBBBBBBBBBBB.
+............BBBBBBBBBBBBBBBBBBB.
+...........BBBBBBBBBBBBBBBBKKBB.
+...........BBBBBBEEEEBBBBBBKKBB.
+....BBBBBBBBBBBBBBEEBBBBBBBBBBB.
+...BBBBBBBBBBBBBBBBBBBBBLLLLLLL.
+..BBBBBBBBBBBBBBAABBBBBLLLLLLLL.
+..BBBBBBBBBBBBBAAAABBBBLLLLLLLL.
+.BBBBBBBBBBBBBBBAABBBBBLLLLLLK..
+.BBBBBBBBBBBBBBBBBBBBBBLKKKKK...
+.BBBBBBBBBBBBBBBBBBBBBBSLLLL....
+.BBBBBBBBBBBBSBBBBBBBBBBSSS.....
+.BBBBBBBBBBBBSSBBBBBBBBBB.......
+.BBBBBBBBBBBBBSSSSSSSSSS........
+.BBBBBBBBBBBBBBBSSSSSBBB........
+.BBBSBBBBBBBBBBBBBBBBBBB........
+.BBSSBBBBBBBBBBBBBSBBBBB........
+.BBSBBBBBBBBBBBBBSSBBBBB........
+.BSSBBBBBBBBBBBBBSBBBBBB........
+.BSSBBBBBBBBBBBBBSBBBBBB........
+.BSSBBBBBBBBBBBBBSBBBBBB........
+"""
+
+# Overlays: digits index the overlay palette (1..5), centred on the head.
+# name: (art, rows that sink into the head, palette)
+OVERLAY = {
+"towel": ("""
+..4444444444..
+.422222222224.
+.233333333332.
+.422222222224.
+44444444444444
+""", 3, ["5A4A42", "FFFFFF", "7CC4D8", "D5E4E8"]),
+"yuzu": ("""
+....55....
+...1455...
+..122221..
+.12232221.
+.12222221.
+.12222241.
+..144441..
+""", 2, ["8A5A10", "FFC928", "FFF0A0", "E89A18", "4F9A3C"]),
+"sakura": ("""
+..11......
+.1221.11..
+1222211221
+1223322221
+.122332221
+..1221221.
+...11.11..
+""", 2, ["C45A82", "FFB7D0", "FFF3B0"]),
+"leaf": ("""
+.......11.
+.....1221.
+...112221.
+.11222321.
+1222232221
+1223322221
+.11221111.
+...11.....
+""", 2, ["2E6B2A", "5FB04A", "A5D977"]),
+"maple": ("""
+....1.....
+...121....
+.1.121.1..
+121222121.
+122232221.
+.1233321..
+..12321...
+.1221221..
+..1.4.1...
+""", 2, ["8E2A16", "E2562B", "FF9A4A", "6E4A2A"]),
+"kasa": ("""
+.........11...........
+........1331..........
+......11222211........
+....1122322322111.....
+..11223223223222211...
+122232232232232232221.
+.111111111111111111...
+""", 2, ["7A5426", "E2BC74", "F6DC9C"]),
+"hachimaki": ("""
+................44
+444444444444444444
+222222223322222224
+444444444444444444
+................42
+""", 1, ["5A4A42", "F4F4F4", "E0403A", "D8DCE4"]),
+"cap": ("""
+....11111111....
+..112222222211..
+.12222233222221.
+.12222233222221.
+.11111111111111.
+..444444444444..
+""", 2, ["24406E", "FFFFFF", "F2B83A", "16284A"]),
+"crown": ("""
+1..1..1..1
+11211.11.1
+1221221221
+1232232231
+1222222221
+1111111111
+""", 1, ["B87808", "FFD23E", "E0403A"]),
+"nightcap": ("""
+......111.......
+....112221......
+...12232221.....
+..1222222221....
+.122322223211...
+.1222222222121..
+144444444444141.
+1444444444441441
+.111111111111.1.
+""", 2, ["34386E", "6E78C8", "F4E08A", "F4F4F4"]),
+"straw": ("""
+....11111111....
+...1222222221...
+...1232232231...
+...1444444441...
+1111444444441111
+1232232232232231
+.11111111111111.
+""", 2, ["8A6224", "EBCB7E", "FFE9AE", "D8503C"]),
+}
+
+# Neck overlays, drawn over the character starting at row NECK_ROW.
+NECK_ROW = 17
+NECK = {
+"scarf": ("""
+.11111111111111.
+1222322232223221
+1222322232223221
+.11111111112221.
+..........12321.
+..........12221.
+...........111..
+""", ["6E1C22", "D8443E", "F6E6D8"]),
+"bell": ("""
+11111111111111
+22222211222222
+11111123321111
+......1332....
+.......11.....
+""", ["9A1E26", "D8343A", "FFD23E"]),
+}
+
+# Decor: up to 24x24, digits index the palette (1..7).
+DECOR = {
+"lantern": ("""
+......11......
+......11......
+....111111....
+....177771....
+...12222221...
+..1233333321..
+..1222222221..
+.123334433321.
+.122224422221.
+.123344443321.
+.122244442221.
+.123344443321.
+.122224422221.
+.123334433321.
+..1222222221..
+..1233333321..
+...12222221...
+....177771....
+....111111....
+......66......
+......66......
+.....6666.....
+""", ["5A3A22", "F0B048", "FFD988", "FFF6D8", "000000", "C8443A", "8A6238"]),
+"bucket": ("""
+....11111111....
+...1........1...
+..1..........1..
+..1..........1..
+.11111111111111.
+1444444444444441
+1455555555555541
+1222322232223221
+1222322232223221
+1666666666666661
+1222322232223221
+1222322232223221
+.12232223222321.
+.16666666666661.
+.12232223222321.
+..111111111111..
+""", ["5E3A1C", "D9A05C", "B87A3C", "EFC488", "8FD8E4", "8A8F98"]),
+"bonsai": ("""
+......1111......
+....11233211....
+..11233223311...
+.1233322233321..
+.12223332223321.
+1233222333222331
+1223332223333221
+.11222111222211.
+...111.5.1111...
+.......55.......
+..11..555.......
+.1331.55........
+.12331555.......
+..11..5555......
+.......555......
+....77777777....
+...7666666667...
+...7666666667...
+....76666667....
+....77777777....
+""", ["C45A82", "FF9DC0", "FFD3E2", "000000", "6E4628", "4C78A8", "2C4A70"]),
+"shishi": ("""
+11................
+121......11.......
+1221....1441......
+.1331..14421......
+..1221144421......
+...13344421.......
+....1244221.......
+....14421331......
+...144211.1221....
+..1442117..1331...
+.14421.17...1221..
+14421..17....111..
+1121...17.........
+.11....17..55.....
+.......17.5665....
+..5555.1755666555.
+.566665556666665..
+56666666666666665.
+.555555555555555..
+""", ["3C5A22", "8CBC4C", "B4DC6C", "A4CC5C", "4A5058", "8A929C", "6E8E3A"]),
+"lotus": ("""
+.......11.......
+......1331......
+..11..1331..11..
+.133113333113331
+.12331333313321.
+..123313313321..
+..122334433221..
+...1223443221...
+5555122222215555
+5666555555556665
+.55666666666655.
+7777777777777777
+.76666666666667.
+..777777777777..
+....77777777....
+""", ["B84878", "FF8FB8", "FFD0E0", "FFE27A", "2E6B2A", "5FB04A", "5C6470"]),
+"toro": ("""
+.......11.......
+......1221......
+.....122221.....
+...1122222211...
+.11222222222211.
+1222222222222221
+1111111111111111
+...1334444331...
+...1344554431...
+...1345555431...
+...1344554431...
+...1334444331...
+..111111111111..
+..122222222221..
+...1111111111...
+.....122231.....
+.....122231.....
+.....122231.....
+.....122231.....
+...1122223311...
+..122222223331..
+..111111111111..
+""", ["3E444C", "8A929C", "666E78", "F0A838", "FFE9A0"]),
+"torii": ("""
+1......................1
+11....................11
+.1111111111111111111111.
+..22222222222222222222..
+..33333333333333333333..
+.....222.......222......
+.....223....4..223......
+...222222222222222222...
+...333333333333333333...
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+.....223.......223......
+....11111.....11111.....
+....11111.....11111.....
+""", ["2C2A30", "E2482E", "B0301C", "F0C050"]),
+"teatable": ("""
+....7....7......
+...7....7.......
+....7....7......
+................
+..11111..1111...
+.1333331.14441..
+.1322231114441..
+.13222311.1441..
+..11111...11....
+1111111111111111
+1555555555555551
+1111111111111111
+.161........161.
+.161........161.
+.111........111.
+""", ["4A2E1A", "7FA83C", "E8F0E0", "C85A3C", "C88A4C", "9A6432", "D8E8EC"]),
+"chime": ("""
+......11......
+......11......
+....111111....
+...12222221...
+..1223322221..
+.122332224421.
+.122322244421.
+.122222444221.
+.125522222221.
+..1255222221..
+...11111111...
+......66......
+......66......
+.....7777.....
+.....7557.....
+.....7557.....
+.....7447.....
+.....7447.....
+.....7777.....
+""", ["3A6C8C", "A8DCEC", "F0FFFF", "FF7A6A", "5C9CD8", "8A8F98", "F6EEDC"]),
+"daruma": ("""
+.....111111.....
+...1122222211...
+..122222222221..
+.12222222222221.
+.12233333333221.
+1223444334443221
+1233433443343321
+1234355335534321
+1233355335533321
+1223333443333221
+1222333333332221
+1226222222226221
+1222622662262221
+.12266266266221.
+.12222222222221.
+..112222222211..
+....11111111....
+""", ["6E1414", "D8322C", "F6DCC0", "3A2A24", "101010", "F2C04A"]),
+}
+
+# Icons: up to 14x14 with their own palette.
+ICON = {
+"yuzu": ("""
+......55....
+.....455....
+...111111...
+..12222221..
+.1233222221.
+.1232222221.
+.1222222241.
+.1222222441.
+..12222441..
+...111111...
+""", ["8A5A10", "FFC928", "FFF0A0", "E89A18", "4F9A3C"]),
+"dango": ("""
+.........55.
+.....11..5..
+....13311...
+....133315..
+...1111331..
+..122211....
+..1222211...
+.1111221....
+144411......
+1444411.....
+.14441......
+..111.......
+""", ["6A4A3A", "FFF6E4", "FFA6C0", "8CBC5C", "C89A5C"]),
+"matcha": ("""
+....6..6....
+...6..6.....
+....6..6....
+.1111111111.
+143333333341
+124444444421
+122222222221
+.1222222221.
+.1255555521.
+..12222221..
+...111111...
+""", ["2E3A44", "5C7C94", "8CBC4C", "6A9A34", "7C9CB4", "C8D4D8"]),
+"petal": ("""
+....11......
+...1221.....
+...1221..11.
+.111221.1221
+122213112221
+122223322211
+.111333311..
+..12231221..
+.122211221..
+.12211.121..
+..11....1...
+""", ["C45A82", "FFB7D0", "FFE48A"]),
+"water": ("""
+..1...1...1.
+.1...1...1..
+.1...1...1..
+..1...1...1.
+..1...1...1.
+.1...1...1..
+............
+222222222222
+233323332332
+.2222222222.
+..22222222..
+""", ["FFD9C0", "2F8FA8", "8FE4EC"]),
+"breathe": ("""
+....1111....
+..11222211..
+.12......21.
+.1..1111..1.
+12.12..21.21
+12.1.11.1.21
+12.1.1221.21
+12.12.....21
+.1..1111.21.
+.12......1..
+..1122211...
+....111.....
+""", ["8FE4EC", "D8FBFF"]),
+"menu": ("""
+111111111111
+122222222221
+111111111111
+............
+111111111111
+122222222221
+111111111111
+............
+111111111111
+122222222221
+111111111111
+""", ["8A5A2C", "FFE3B0"]),
+"book": ("""
+.1111111111.
+122222222231
+122222222231
+122444422231
+122222222231
+122244222231
+122444422231
+122444422231
+122244222231
+122222222231
+122222222231
+.1111111111.
+""", ["5A2A1C", "D8604A", "FFF1D6", "FFD46A"]),
+"shop": ("""
+111111111111
+122332233221
+122332233221
+122332233221
+.1.11.11.1.1
+144444444441
+144444111141
+144444155141
+144444155141
+144444155141
+111111111111
+""", ["4A2E1A", "E2482E", "FFF1D6", "E2B878", "8FD8E4"]),
+"gear": ("""
+.....11.....
+.11.1221.11.
+.1221221221.
+..12222221..
+.1222112221.
+12221..12221
+12221..12221
+.1222112221.
+..12222221..
+.1221221221.
+.11.1221.11.
+.....11.....
+""", ["4A5058", "B4BCC8"]),
+"stamp": ("""
+.1111111..
+122222221.
+123222321.
+122222221.
+123222321.
+122333221.
+122222221.
+.1111111..
+""", ["7A1A1A", "E0503A", "FFE9D8"]),
+"theme": ("""
+............
+....1111....
+..11222211..
+.1223322221.
+.1222222241.
+.1222222441.
+1111222441..
+14421111111.
+142221144441
+122221422241
+111111111111
+""", ["2E3640", "8A929C", "C4CCD4", "5C6470"]),
+}
+
+# Colours: outline, body, shade, light, accent (then white and extra are added).
+MAIN_PAL = ["4A2E1E", "B07A4A", "8E5E36", "D9AC7C", "E08A6A"]
+WHITE = "FFFFFF"
+EXTRA = "F09A9A"
+
+# One entry per guest, three per species in SPECIES order. The rules (when each guest
+# visits) are in source/Data/GuestData.mc and use the same order.
+# (outline, body, shade, light, accent), overlay, neck
+GUESTS = [
+    (["4A2E1E", "C08A58", "9A6A40", "E4BC8E", "E89A7A"], "towel", None),
+    (["4A2A1E", "A86E48", "86522F", "D8A87C", "F09A8A"], "sakura", None),
+    (["453630", "9C7C64", "7A5E4A", "D2B8A0", "E08A7A"], None, "scarf"),
+    (["1E3A20", "6DBB4E", "4C9438", "D8EFA8", "F08C7C"], None, None),
+    (["1C3630", "4FAE8C", "36866A", "CFEFD8", "F2A08C"], "kasa", None),
+    (["6A4A08", "F2C53C", "D09A20", "FFF1B4", "F08A4A"], "crown", None),
+    (["3A2E34", "B9A79C", "94837A", "DCCFC6", "EE8E80"], None, None),
+    (["3A2A28", "A8846C", "846450", "D8C0AC", "F0917C"], "towel", None),
+    (["4A4652", "E4E0E4", "BEB8C2", "F8F6F8", "E88C84"], None, "scarf"),
+    (["33221C", "8A5E44", "6B4632", "E8D2B4", "B98668"], None, None),
+    (["3A2418", "A8703C", "845228", "F2DCB4", "D08C58"], "yuzu", None),
+    (["22242C", "5C6470", "444A56", "D8DCE0", "8C949E"], "hachimaki", None),
+    (["2A2220", "A88462", "6A5040", "F0E2CC", "D88A6A"], None, None),
+    (["2A2018", "9A7A4C", "624A30", "EEDDB8", "D88A5A"], "leaf", None),
+    (["28241E", "8E8478", "5C544C", "EDE6DA", "C88C78"], "kasa", None),
+    (["7A4A08", "FFD53A", "EDB21E", "FFF0A0", "F58A2A"], None, None),
+    (["6A4A18", "FFE27A", "EBC24A", "FFF6C8", "F58A2A"], "cap", None),
+    (["5A2E5A", "F7B4DC", "DE8CC2", "FFE4F4", "F5923A"], "crown", None),
+    (["3A2C2C", "F2C48E", "D69A5E", "FFF3E2", "F09A9A"], "towel", None),
+    (["3C2A24", "FFF6EA", "E8D8C4", "FFFFFF", "F0906A"], None, "bell"),
+    (["0E0E16", "3C3A4C", "2A2836", "8C88A4", "E87C96"], None, "bell"),
+    (["4A4458", "F6F4FA", "CFCBE0", "FFFFFF", "F5A6BA"], None, None),
+    (["3E3A5A", "D8DAF2", "AEB2DA", "F2F4FF", "F7C06A"], "nightcap", None),
+    (["5A3044", "FFD6E2", "F0AFC4", "FFF2F6", "F0779A"], "sakura", None),
+    (["2E1614", "C8582C", "9C3C1C", "FFEFDC", "E88A5C"], None, None),
+    (["341810", "D87A34", "A85A20", "FFF2DA", "F0A060"], "maple", None),
+    (["241820", "9A4A44", "743432", "F4E0D8", "D88880"], "nightcap", None),
+    (["141C2E", "3A4C70", "28365A", "F6FAFF", "F5A030"], None, "scarf"),
+    (["10303A", "2F8296", "226474", "F2FEFF", "F5A030"], "straw", None),
+    (["2C2A3E", "8C8CA8", "6E6E8C", "FFFFFF", "F5A030"], "sakura", None),
+    (["2E1E16", "8C5C3A", "6A4228", "E0BC90", "E89A7A"], None, None),
+    (["3A2810", "C8923C", "A06E24", "F6DEA4", "E89A5A"], "yuzu", None),
+    (["1E1E24", "54505C", "3C3944", "C8C2C8", "B08890"], "hachimaki", None),
+    (["3A1E12", "EE8A3A", "C8662A", "FFF6EA", "F0A890"], None, None),
+    (["4A4456", "F4F0F4", "D0C8D8", "FFFFFF", "E8607A"], None, "bell"),
+    (["4A2008", "F4B84A", "D6922A", "FFF6DC", "E8604A"], "crown", None),
+]

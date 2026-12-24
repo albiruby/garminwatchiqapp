@@ -1,0 +1,27 @@
+project.manifest = manifest.xml
+
+# Unit tests live in test/ and are only compiled with --unit-test (:test annotation).
+base.sourcePath = source;test
+base.resourcePath = resources
+base.lang.ind = resources-ind
+
+# Same layout on every screen (Ui.s scales from 390 px); fonts are baked per size.
+round-360x360.resourcePath = $(base.resourcePath);resources-round-360x360
+round-416x416.resourcePath = $(base.resourcePath);resources-round-416x416
+round-454x454.resourcePath = $(base.resourcePath);resources-round-454x454
+
+# Launcher icon at the exact size for the watches whose size is known from the other apps
+# in this repo; the rest use the 54 px icon, which the compiler scales with a warning.
+vivoactive5.resourcePath = $(vivoactive5.resourcePath);resources-icon56
+epix2.resourcePath = $(epix2.resourcePath);resources-icon60
+epix2pro42mm.resourcePath = $(epix2pro42mm.resourcePath);resources-icon60
+epix2pro47mm.resourcePath = $(epix2pro47mm.resourcePath);resources-icon60
+epix2pro51mm.resourcePath = $(epix2pro51mm.resourcePath);resources-icon60
+fenix843mm.resourcePath = $(fenix843mm.resourcePath);resources-icon60
+fr265.resourcePath = $(fr265.resourcePath);resources-icon60
+fr265s.resourcePath = $(fr265s.resourcePath);resources-icon60
+marq2.resourcePath = $(marq2.resourcePath);resources-icon60
+fenix847mm.resourcePath = $(fenix847mm.resourcePath);resources-icon65
+fr965.resourcePath = $(fr965.resourcePath);resources-icon65
+venu3.resourcePath = $(venu3.resourcePath);resources-icon70
+venu3s.resourcePath = $(venu3s.resourcePath);resources-icon70
