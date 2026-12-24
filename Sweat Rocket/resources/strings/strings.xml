@@ -1,0 +1,83 @@
+<strings>
+    <string id="AppName">Sweat Rocket</string>
+    <string id="Planet0" scope="glance">Moon</string>
+    <string id="Planet1" scope="glance">Mars</string>
+    <string id="Planet2" scope="glance">Asteroid Belt</string>
+    <string id="Planet3" scope="glance">Jupiter</string>
+    <string id="Planet4" scope="glance">Saturn</string>
+    <string id="Planet5" scope="glance">Uranus</string>
+    <string id="Planet6" scope="glance">Neptune</string>
+    <string id="Planet7" scope="glance">Pluto</string>
+    <string id="ToGo" scope="glance">$1$ to go</string>
+    <string id="ReadyToLand" scope="glance">Ready to land!</string>
+    <string id="Ignite">IGNITE!</string>
+    <string id="NoFuel">Move for fuel!</string>
+    <string id="SaveFailed">Storage full</string>
+    <string id="Menu">Menu</string>
+    <string id="Map">Solar Map</string>
+    <string id="Log">Space Log</string>
+    <string id="Hangar">Hangar</string>
+    <string id="MapSub">Pick a planet</string>
+    <string id="LogSub">Your souvenirs</string>
+    <string id="HangarSub">Upgrades, settings</string>
+    <string id="Planets">$1$/8 planets</string>
+    <string id="Souvenirs">$1$/24 souvenirs</string>
+    <string id="Coins">$1$ coins</string>
+    <string id="New">NEW!</string>
+    <string id="Duplicate">Duplicate</string>
+    <string id="NextMission">Next mission</string>
+    <string id="Unknown">???</string>
+    <string id="Active">Active</string>
+    <string id="Owned">Owned</string>
+    <string id="NeedCoins">Need $1$ more</string>
+    <string id="Crew0">Astro Cat</string>
+    <string id="Crew1">Astro Shiba</string>
+    <string id="CrewSub">Change crew</string>
+    <string id="Haptic">Haptics</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="Reset">Reset save</string>
+    <string id="ResetSub">Start over</string>
+    <string id="ResetConfirm">Delete all progress?</string>
+    <string id="Explorer1">SOLAR SYSTEM</string>
+    <string id="Explorer2">EXPLORER!</string>
+    <string id="Rocket0">Classic</string>
+    <string id="Rocket1">Ocean</string>
+    <string id="Rocket2">Mint</string>
+    <string id="Rocket3">Bumblebee</string>
+    <string id="Rocket4">Midnight</string>
+    <string id="Rocket5">Royal Gold</string>
+    <string id="Flame0">Orange Fire</string>
+    <string id="Flame1">Blue Plasma</string>
+    <string id="Flame2">Green Comet</string>
+    <string id="Flame3">Pink Nova</string>
+    <string id="Flame4">White Star</string>
+    <string id="Helmet0">Sky Helmet</string>
+    <string id="Helmet1">Gold Helmet</string>
+    <string id="Helmet2">Rose Helmet</string>
+    <string id="Helmet3">Violet Helmet</string>
+    <string id="Souvenir0">Moon Rock</string>
+    <string id="Souvenir1">Paw Print</string>
+    <string id="Souvenir2">Moon Cheese</string>
+    <string id="Souvenir3">Red Rock</string>
+    <string id="Souvenir4">Mini Rover</string>
+    <string id="Souvenir5">Mars Potato</string>
+    <string id="Souvenir6">Iron Nugget</string>
+    <string id="Souvenir7">Space Crystal</string>
+    <string id="Souvenir8">Stardust Jar</string>
+    <string id="Souvenir9">Storm Bottle</string>
+    <string id="Souvenir10">Red Spot Candy</string>
+    <string id="Souvenir11">Europa Ice</string>
+    <string id="Souvenir12">Ring Piece</string>
+    <string id="Souvenir13">Titan Pebble</string>
+    <string id="Souvenir14">Ring Donut</string>
+    <string id="Souvenir15">Ice Diamond</string>
+    <string id="Souvenir16">Tilted Globe</string>
+    <string id="Souvenir17">Mint Cloud</string>
+    <string id="Souvenir18">Blue Pearl</string>
+    <string id="Souvenir19">Wind Chime</string>
+    <string id="Souvenir20">Triton Geyser</string>
+    <string id="Souvenir21">Ice Heart</string>
+    <string id="Souvenir22">Tiny Flag</string>
+    <string id="Souvenir23">Snow Globe</string>
+</strings>
