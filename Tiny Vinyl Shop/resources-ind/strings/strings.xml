@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dibuat oleh tools/gen_assets.py -->
+<resources>
+    <string id="AppName" scope="glance">Tiny Vinyl Shop</string>
+    <string id="Crates">Peti</string>
+    <string id="Shelf">Rak</string>
+    <string id="Shop">Toko</string>
+    <string id="Settings">Setelan</string>
+    <string id="Menu">Menu</string>
+    <string id="DjTab">Hewan DJ</string>
+    <string id="Dig">Gali</string>
+    <string id="NoToken">Jalan dulu ya</string>
+    <string id="NewVinyl">Baru!</string>
+    <string id="ColoredVinyl">Berwarna!</string>
+    <string id="Duplicate">Duplikat</string>
+    <string id="SpinNow">Putar</string>
+    <string id="Close">Tutup</string>
+    <string id="Joined">gabung!</string>
+    <string id="Locked">Terkunci</string>
+    <string id="Active">Aktif</string>
+    <string id="Use">Select: pakai</string>
+    <string id="Owned">Dimiliki</string>
+    <string id="Buy">Select: beli</string>
+    <string id="Confirm">Yakin? Select</string>
+    <string id="NotEnough">Koin kurang</string>
+    <string id="Bought">Terbeli!</string>
+    <string id="SoldOut">Sudah lengkap</string>
+    <string id="Haptic">Haptic</string>
+    <string id="Speed">Putaran</string>
+    <string id="Tonearm">Tonearm</string>
+    <string id="Reset">Hapus Data</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="ArmSilver">Perak</string>
+    <string id="ArmGold">Emas</string>
+    <string id="ArmNeon">Neon</string>
+    <string id="ResetDone">Data dihapus</string>
+    <string id="Golden1">Golden</string>
+    <string id="Golden2">Record!</string>
+    <string id="Golden3">48/48 beres!</string>
+    <string id="Genre0">Jazz</string>
+    <string id="Dj0">Kucing</string>
+    <string id="Genre1">Lo-Fi</string>
+    <string id="Dj1">Kodok</string>
+    <string id="Genre2">Disko</string>
+    <string id="Dj2">Bebek</string>
+    <string id="Genre3">Synth</string>
+    <string id="Dj3">Hantu</string>
+    <string id="Genre4">City Pop</string>
+    <string id="Dj4">Rubah</string>
+    <string id="Genre5">Akustik</string>
+    <string id="Dj5">Kapibara</string>
+    <string id="V00" scope="glance">Meong Biru</string>
+    <string id="V01" scope="glance">Gang Sax</string>
+    <string id="V02" scope="glance">Cakar Bulan</string>
+    <string id="V03" scope="glance">Kucing Kalem</string>
+    <string id="V04" scope="glance">Purr Beludru</string>
+    <string id="V05" scope="glance">Bar Hujan</string>
+    <string id="V06" scope="glance">Trio Topi</string>
+    <string id="V07" scope="glance">Susu &amp; Swing</string>
+    <string id="V08" scope="glance">Daun Teratai</string>
+    <string id="V09" scope="glance">Uap Teh</string>
+    <string id="V10" scope="glance">Bus Malam</string>
+    <string id="V11" scope="glance">Hudi Hangat</string>
+    <string id="V12" scope="glance">Desis Kaset</string>
+    <string id="V13" scope="glance">Tidur Awan</string>
+    <string id="V14" scope="glance">Kaca Hujan</string>
+    <string id="V15" scope="glance">Irama Kolam</string>
+    <string id="V16" scope="glance">Bebek Cermin</string>
+    <string id="V17" scope="glance">Kwek Emas</string>
+    <string id="V18" scope="glance">Sepatu Roda</string>
+    <string id="V19" scope="glance">Bulu Funk</string>
+    <string id="V20" scope="glance">Lantai Nyala</string>
+    <string id="V21" scope="glance">Groove Pink</string>
+    <string id="V22" scope="glance">Kepak Demam</string>
+    <string id="V23" scope="glance">Telur Kilau</string>
+    <string id="V24" scope="glance">Boo Neon</string>
+    <string id="V25" scope="glance">Hantu Grid</string>
+    <string id="V26" scope="glance">Kabut Laser</string>
+    <string id="V27" scope="glance">Mesin Boo</string>
+    <string id="V28" scope="glance">Jiwa Piksel</string>
+    <string id="V29" scope="glance">Arp Hampa</string>
+    <string id="V30" scope="glance">Bulan Krom</string>
+    <string id="V31" scope="glance">Laju Hantu</string>
+    <string id="V32" scope="glance">Ekor Senja</string>
+    <string id="V33" scope="glance">Rubah Teluk</string>
+    <string id="V34" scope="glance">Jalan Palem</string>
+    <string id="V35" scope="glance">Taksi Malam</string>
+    <string id="V36" scope="glance">Musim Soda</string>
+    <string id="V37" scope="glance">Hujan Neon</string>
+    <string id="V38" scope="glance">Atap Senja</string>
+    <string id="V39" scope="glance">Tol Biru</string>
+    <string id="V40" scope="glance">Api Unggun</string>
+    <string id="V41" scope="glance">Mandi Jeruk</string>
+    <string id="V42" scope="glance">Kayu &amp; Angin</string>
+    <string id="V43" scope="glance">Petik Sungai</string>
+    <string id="V44" scope="glance">Rumput Hijau</string>
+    <string id="V45" scope="glance">Teras Santai</string>
+    <string id="V46" scope="glance">Surat Daun</string>
+    <string id="V47" scope="glance">Kemah Malam</string>
+</resources>
