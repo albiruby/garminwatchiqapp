@@ -1,0 +1,490 @@
+{
+ "AppName": [
+  "Kaiten Sushi",
+  "Kaiten Sushi"
+ ],
+ "GlanceSushi": [
+  "Sushi",
+  "Sushi"
+ ],
+ "S00": [
+  "Salmon Nigiri",
+  "Nigiri Salmon"
+ ],
+ "S01": [
+  "Tuna Nigiri",
+  "Nigiri Tuna"
+ ],
+ "S02": [
+  "Tamago Nigiri",
+  "Nigiri Tamago"
+ ],
+ "S03": [
+  "Ebi Nigiri",
+  "Nigiri Udang"
+ ],
+ "S04": [
+  "Squid Nigiri",
+  "Nigiri Cumi"
+ ],
+ "S05": [
+  "Scallop Nigiri",
+  "Nigiri Kerang"
+ ],
+ "S06": [
+  "Unagi Nigiri",
+  "Nigiri Unagi"
+ ],
+ "S07": [
+  "Otoro Nigiri",
+  "Nigiri Otoro"
+ ],
+ "S08": [
+  "Cucumber Maki",
+  "Maki Timun"
+ ],
+ "S09": [
+  "Tuna Maki",
+  "Maki Tuna"
+ ],
+ "S10": [
+  "Natto Maki",
+  "Maki Natto"
+ ],
+ "S11": [
+  "California Roll",
+  "Roll California"
+ ],
+ "S12": [
+  "Avocado Maki",
+  "Maki Alpukat"
+ ],
+ "S13": [
+  "Futomaki",
+  "Futomaki"
+ ],
+ "S14": [
+  "Ikura Gunkan",
+  "Gunkan Ikura"
+ ],
+ "S15": [
+  "Dragon Roll",
+  "Roll Naga"
+ ],
+ "S16": [
+  "Salmon Onigiri",
+  "Onigiri Salmon"
+ ],
+ "S17": [
+  "Ume Onigiri",
+  "Onigiri Ume"
+ ],
+ "S18": [
+  "Tuna Mayo",
+  "Tuna Mayo"
+ ],
+ "S19": [
+  "Kombu Onigiri",
+  "Onigiri Kombu"
+ ],
+ "S20": [
+  "Grilled Onigiri",
+  "Onigiri Bakar"
+ ],
+ "S21": [
+  "Mixed Onigiri",
+  "Onigiri Campur"
+ ],
+ "S22": [
+  "Tenmusu",
+  "Tenmusu"
+ ],
+ "S23": [
+  "Panda Onigiri",
+  "Onigiri Panda"
+ ],
+ "S24": [
+  "Ebi Tempura",
+  "Tempura Udang"
+ ],
+ "S25": [
+  "Yam Tempura",
+  "Tempura Ubi"
+ ],
+ "S26": [
+  "Kabocha Tempura",
+  "Tempura Labu"
+ ],
+ "S27": [
+  "Mushroom Tempura",
+  "Tempura Jamur"
+ ],
+ "S28": [
+  "Lotus Tempura",
+  "Tempura Teratai"
+ ],
+ "S29": [
+  "Eggplant Tempura",
+  "Tempura Terong"
+ ],
+ "S30": [
+  "Kakiage",
+  "Kakiage"
+ ],
+ "S31": [
+  "Crab Tempura",
+  "Tempura Kepiting"
+ ],
+ "S32": [
+  "Hanami Dango",
+  "Hanami Dango"
+ ],
+ "S33": [
+  "Dorayaki",
+  "Dorayaki"
+ ],
+ "S34": [
+  "Sakura Mochi",
+  "Mochi Sakura"
+ ],
+ "S35": [
+  "Purin",
+  "Puding Purin"
+ ],
+ "S36": [
+  "Ichigo Daifuku",
+  "Daifuku Stroberi"
+ ],
+ "S37": [
+  "Taiyaki",
+  "Taiyaki"
+ ],
+ "S38": [
+  "Matcha Ice",
+  "Es Matcha"
+ ],
+ "S39": [
+  "Anmitsu",
+  "Anmitsu"
+ ],
+ "S40": [
+  "Uni Gunkan",
+  "Gunkan Uni"
+ ],
+ "S41": [
+  "Temaki",
+  "Temaki"
+ ],
+ "S42": [
+  "Chirashi Bowl",
+  "Mangkuk Chirashi"
+ ],
+ "S43": [
+  "Seared Salmon",
+  "Salmon Bakar"
+ ],
+ "S44": [
+  "Rainbow Roll",
+  "Roll Pelangi"
+ ],
+ "S45": [
+  "Wagyu Nigiri",
+  "Nigiri Wagyu"
+ ],
+ "S46": [
+  "Salmon Rose",
+  "Mawar Salmon"
+ ],
+ "S47": [
+  "Golden Toro",
+  "Toro Emas"
+ ],
+ "G00": [
+  "Bear",
+  "Beruang"
+ ],
+ "G01": [
+  "Cat",
+  "Kucing"
+ ],
+ "G02": [
+  "Frog",
+  "Kodok"
+ ],
+ "G03": [
+  "Rabbit",
+  "Kelinci"
+ ],
+ "G04": [
+  "Fox",
+  "Rubah"
+ ],
+ "G05": [
+  "Tanuki",
+  "Tanuki"
+ ],
+ "G06": [
+  "Capybara",
+  "Kapibara"
+ ],
+ "G07": [
+  "Panda",
+  "Panda"
+ ],
+ "G08": [
+  "Shiba",
+  "Shiba"
+ ],
+ "G09": [
+  "Hamster",
+  "Hamster"
+ ],
+ "G10": [
+  "Otter",
+  "Berang-berang"
+ ],
+ "G11": [
+  "Red Panda",
+  "Panda Merah"
+ ],
+ "G12": [
+  "Owl",
+  "Burung Hantu"
+ ],
+ "G13": [
+  "Koala",
+  "Koala"
+ ],
+ "G14": [
+  "Penguin",
+  "Penguin"
+ ],
+ "G15": [
+  "Axolotl",
+  "Axolotl"
+ ],
+ "D0": [
+  "Noren Lantern",
+  "Lentera Noren"
+ ],
+ "D1": [
+  "Ocha Teapot",
+  "Teko Ocha"
+ ],
+ "D2": [
+  "Hinoki Counter",
+  "Meja Hinoki"
+ ],
+ "D3": [
+  "Maneki Neko",
+  "Maneki Neko"
+ ],
+ "D4": [
+  "Bonsai",
+  "Bonsai"
+ ],
+ "D5": [
+  "Koi Banner",
+  "Bendera Koi"
+ ],
+ "C0": [
+  "Nigiri",
+  "Nigiri"
+ ],
+ "C1": [
+  "Maki",
+  "Maki"
+ ],
+ "C2": [
+  "Onigiri",
+  "Onigiri"
+ ],
+ "C3": [
+  "Tempura",
+  "Tempura"
+ ],
+ "C4": [
+  "Dessert",
+  "Penutup"
+ ],
+ "C5": [
+  "Special",
+  "Spesial"
+ ],
+ "I0": [
+  "Rice",
+  "Beras"
+ ],
+ "I1": [
+  "Fish",
+  "Ikan"
+ ],
+ "I2": [
+  "Nori",
+  "Nori"
+ ],
+ "I3": [
+  "Topping",
+  "Topping"
+ ],
+ "Cook": [
+  "Cook",
+  "Masak"
+ ],
+ "Dex": [
+  "SushiDex",
+  "SushiDex"
+ ],
+ "Shop": [
+  "Market",
+  "Toko"
+ ],
+ "Settings": [
+  "Settings",
+  "Setelan"
+ ],
+ "Guests": [
+  "Guests",
+  "Tamu"
+ ],
+ "Kitchen": [
+  "Kitchen",
+  "Dapur"
+ ],
+ "Menu": [
+  "Menu",
+  "Menu"
+ ],
+ "PressCook": [
+  "SELECT: cook",
+  "SELECT: masak"
+ ],
+ "PressBuy": [
+  "SELECT: buy",
+  "SELECT: beli"
+ ],
+ "PressShow": [
+  "SELECT: display",
+  "SELECT: pasang"
+ ],
+ "PressHide": [
+  "SELECT: put away",
+  "SELECT: simpan"
+ ],
+ "NeedSteps": [
+  "$1$ more steps",
+  "Kurang $1$ langkah"
+ ],
+ "ToShop": [
+  "SELECT: Market",
+  "SELECT: ke Toko"
+ ],
+ "BeltFull": [
+  "Belt is full",
+  "Rel penuh"
+ ],
+ "Missing": [
+  "Not enough coins",
+  "Coins kurang"
+ ],
+ "EmptyBelt": [
+  "Cook a dish!",
+  "Ayo masak!"
+ ],
+ "ServeNow": [
+  "Serve now!",
+  "Sajikan!"
+ ],
+ "Waiting": [
+  "On its way...",
+  "Segera tiba..."
+ ],
+ "Perfect": [
+  "Perfect! +$1$",
+  "Pas! +$1$"
+ ],
+ "Yum": [
+  "Yum! +$1$",
+  "Enak! +$1$"
+ ],
+ "Packs": [
+  "+$1$ packs",
+  "+$1$ paket"
+ ],
+ "NewDish": [
+  "New dish!",
+  "Menu baru!"
+ ],
+ "NewGuest": [
+  "New guest!",
+  "Tamu baru!"
+ ],
+ "Master": [
+  "Grand Sushi Master",
+  "Grand Sushi Master"
+ ],
+ "MasterSub": [
+  "48/48 dishes!",
+  "48/48 menu!"
+ ],
+ "Served": [
+  "Served $1$x",
+  "Disajikan $1$x"
+ ],
+ "Locked": [
+  "Not served yet",
+  "Belum disajikan"
+ ],
+ "Favorite": [
+  "Favorite",
+  "Favorit"
+ ],
+ "Invited": [
+  "Invited by",
+  "Diundang oleh"
+ ],
+ "Owned": [
+  "Owned",
+  "Dimiliki"
+ ],
+ "Shown": [
+  "On display",
+  "Terpasang"
+ ],
+ "HapticOn": [
+  "Haptic: On",
+  "Getar: Aktif"
+ ],
+ "HapticOff": [
+  "Haptic: Off",
+  "Getar: Mati"
+ ],
+ "Reset": [
+  "Reset save",
+  "Hapus data"
+ ],
+ "ResetAsk": [
+  "Erase all?",
+  "Hapus semua?"
+ ],
+ "ResetSure": [
+  "Really sure?",
+  "Yakin sekali?"
+ ],
+ "Cancel": [
+  "Cancel",
+  "Batal"
+ ],
+ "Continue": [
+  "Continue",
+  "Lanjut"
+ ],
+ "Erase": [
+  "Erase",
+  "Hapus"
+ ],
+ "StepCoins": [
+  "+$1$ coins",
+  "+$1$ koin"
+ ]
+}

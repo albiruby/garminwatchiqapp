@@ -14,6 +14,7 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`PawTrail/`](PawTrail/) | **PAWTRAIL** | Cozy cat sanctuary: adopt, play, build, seasonal events |
 | [`Tiny Reef - Aquarium Watchface/`](Tiny%20Reef%20-%20Aquarium%20Watchface/) | **TINY REEF** | Pixel-art aquarium watch face with step-reactive reef |
 | [`Tiny Beehive/`](Tiny%20Beehive/) | **TINY BEEHIVE** | Pixel-art sarang lebah device app + Glance: langkah jadi Nektar untuk 36 madu dan 24 lebah |
+| [`Kaiten Sushi Mini/`](Kaiten%20Sushi%20Mini/) | **KAITEN SUSHI MINI** | Game sushi berputar FR165: langkah jadi bahan, 48 menu, 16 tamu hewan |
 
 > `API-Key-Data-Fetch/` dan `WorkoutMCP/` tetap ada di lokal tapi tidak ikut repo ini.
 
