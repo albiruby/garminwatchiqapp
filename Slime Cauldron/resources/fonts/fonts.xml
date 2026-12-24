@@ -1,0 +1,5 @@
+<fonts>
+    <font id="Micro" filename="micro.fnt" />
+    <font id="Body" filename="body.fnt" />
+    <font id="Title" filename="title.fnt" />
+</fonts>

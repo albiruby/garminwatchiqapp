@@ -1,0 +1,118 @@
+<strings>
+    <!-- Nama aplikasi -->
+    <string id="AppName" scope="glance">Slime Cauldron</string>
+    <!-- 12 elemen -->
+    <string id="El0">Air</string>
+    <string id="El1">Api</string>
+    <string id="El2">Matcha</string>
+    <string id="El3">Beri</string>
+    <string id="El4">Galaksi</string>
+    <string id="El5">Madu</string>
+    <string id="El6">Es</string>
+    <string id="El7">Kopi</string>
+    <string id="El8">Sakura</string>
+    <string id="El9">Hantu</string>
+    <string id="El10">Lava</string>
+    <string id="El11">Prisma</string>
+    <!-- 6 bentuk (cetakan) -->
+    <string id="Sh0">Gumpal Klasik</string>
+    <string id="Sh1">Mochi Pipih</string>
+    <string id="Sh2">Telinga Kucing</string>
+    <string id="Sh3">Gembul Tinggi</string>
+    <string id="Sh4">Kaki Bintang</string>
+    <string id="Sh5">Kubus Jeli</string>
+    <!-- 12 topping -->
+    <string id="Tp0">Polos</string>
+    <string id="Tp1">Kecambah</string>
+    <string id="Tp2">Jeruk Yuzu</string>
+    <string id="Tp3">Busa Latte</string>
+    <string id="Tp4">Mahkota Emas</string>
+    <string id="Tp5">Topi Penyihir</string>
+    <string id="Tp6">Bunga Sakura</string>
+    <string id="Tp7">Jamur Mini</string>
+    <string id="Tp8">Pita Merah</string>
+    <string id="Tp9">Kacamata Hitam</string>
+    <string id="Tp10">Sayap Kecil</string>
+    <string id="Tp11">Halo Malaikat</string>
+    <!-- 4 ekspresi -->
+    <string id="Ex0">Ceria</string>
+    <string id="Ex1">Mengantuk</string>
+    <string id="Ex2">Kedip</string>
+    <string id="Ex3">Kaget</string>
+    <!-- 6 rank -->
+    <string id="Rk0">Murid</string>
+    <string id="Rk1">Peracik</string>
+    <string id="Rk2">Alkemis</string>
+    <string id="Rk3">Petapa</string>
+    <string id="Rk4">Mahaguru</string>
+    <string id="Rk5">Penguasa Slime</string>
+    <!-- 3 tema bingkai kuali -->
+    <string id="Th0">Besi Klasik</string>
+    <string id="Th1">Emas Alkimia</string>
+    <string id="Th2">Kristal Malam</string>
+    <!-- Menu utama -->
+    <string id="Ac0">Racik</string>
+    <string id="Ac1">SlimeDex</string>
+    <string id="Ac2">Toko</string>
+    <string id="Ac3">Favorit</string>
+    <string id="Ac4">Setelan</string>
+    <!-- Kuali utama -->
+    <string id="GainItems">+$1$ bahan</string>
+    <string id="GainCoins">+$1$ koin</string>
+    <string id="GainCharm">Streak: +1 charm</string>
+    <string id="FirstBrew">Racik slime pertamamu!</string>
+    <string id="PickBuddy">Pilih Buddy di SlimeDex</string>
+    <!-- Mixer -->
+    <string id="BrewNow">RACIK</string>
+    <string id="NeedMore">Bahan kurang</string>
+    <string id="RecipeNew">Resep baru</string>
+    <string id="RecipeSome">$1$/4 ditemukan</string>
+    <string id="RecipeDone">Resep lengkap</string>
+    <string id="ShinyChance">Shiny $1$%</string>
+    <string id="ShinySure">Shiny terjamin!</string>
+    <string id="NextDrop">Drop: $1$ langkah lagi</string>
+    <string id="LuckyCharm">Lucky Charm</string>
+    <!-- Reveal -->
+    <string id="Brewing">Meracik...</string>
+    <string id="NewSlime">SLIME BARU!</string>
+    <string id="NewShiny">SHINY BARU!</string>
+    <string id="Duplicate">DUPLIKAT</string>
+    <string id="RankUp">Naik rank!</string>
+    <string id="PinBuddy">Pasang Buddy</string>
+    <string id="IsBuddy">Buddy aktif</string>
+    <string id="BrewAgain">Racik lagi</string>
+    <string id="Close">Tutup</string>
+    <!-- Nama slime: $1$ = elemen, $2$ = bentuk -->
+    <string id="SlimeName">$2$ $1$</string>
+    <!-- SlimeDex -->
+    <string id="FilterAll">Semua</string>
+    <string id="FilterFound">Ditemukan</string>
+    <string id="FilterShiny">Shiny</string>
+    <string id="NothingHere">Belum ada</string>
+    <string id="AddFavorite">+ Favorit</string>
+    <string id="DropFavorite">- Favorit</string>
+    <string id="ShelfFull">Rak penuh</string>
+    <!-- Shop -->
+    <string id="CatElement">Elemen</string>
+    <string id="CatShape">Cetakan</string>
+    <string id="CatTopping">Topping</string>
+    <string id="Owned">Stok: $1$</string>
+    <string id="Buy">Beli $1$</string>
+    <string id="Confirm">Yakin $1$?</string>
+    <string id="NoCoins">Butuh $1$ koin</string>
+    <string id="Bought">Masuk stok!</string>
+    <!-- Showcase dan rank -->
+    <string id="Ranks">Rank</string>
+    <string id="NoFavorite">Pin slime dari SlimeDex</string>
+    <!-- Setelan -->
+    <string id="Haptic">Getar</string>
+    <string id="On">Nyala</string>
+    <string id="Off">Mati</string>
+    <string id="Theme">Kuali</string>
+    <string id="Info">Info</string>
+    <string id="InfoValue">v0.2.0, Indonesia</string>
+    <string id="ResetSave">Hapus data</string>
+    <string id="ResetAsk">Hapus semua slime?</string>
+    <string id="ResetSure">Yakin? Permanen!</string>
+    <string id="ResetDone">Data terhapus</string>
+</strings>

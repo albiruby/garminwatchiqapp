@@ -1,0 +1,12 @@
+<!-- Dibuat oleh tools/build_sprites.py. Jangan edit file .json langsung. -->
+<jsonDataResources>
+    <jsonData id="Bodies" filename="bodies.json" />
+    <jsonData id="Anchors" filename="anchors.json" />
+    <jsonData id="Slots" filename="slots.json" />
+    <jsonData id="Stamps" filename="stamps.json" />
+    <jsonData id="Palettes" filename="palettes.json" />
+    <jsonData id="Toppings" filename="toppings.json" />
+    <jsonData id="Icons" filename="icons.json" />
+    <jsonData id="Faces" filename="faces.json" />
+    <jsonData id="FaceColors" filename="faceColors.json" />
+</jsonDataResources>

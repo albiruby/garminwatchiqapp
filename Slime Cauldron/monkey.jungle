@@ -1,0 +1,3 @@
+# Koordinat dihitung relatif terhadap lebar layar, jadi satu set source dan resource dipakai
+# semua jam di manifest.xml. resources-ind/ dipilih otomatis untuk Bahasa Indonesia.
+project.manifest = manifest.xml

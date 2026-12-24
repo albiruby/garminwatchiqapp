@@ -1,0 +1,118 @@
+<strings>
+    <!-- Nama aplikasi -->
+    <string id="AppName" scope="glance">Slime Cauldron</string>
+    <!-- 12 elemen -->
+    <string id="El0">Water</string>
+    <string id="El1">Fire</string>
+    <string id="El2">Matcha</string>
+    <string id="El3">Berry</string>
+    <string id="El4">Galaxy</string>
+    <string id="El5">Honey</string>
+    <string id="El6">Ice</string>
+    <string id="El7">Coffee</string>
+    <string id="El8">Sakura</string>
+    <string id="El9">Ghost</string>
+    <string id="El10">Lava</string>
+    <string id="El11">Prism</string>
+    <!-- 6 bentuk (cetakan) -->
+    <string id="Sh0">Classic Blob</string>
+    <string id="Sh1">Flat Mochi</string>
+    <string id="Sh2">Cat-Eared</string>
+    <string id="Sh3">Tall Pudgy</string>
+    <string id="Sh4">Star-Base</string>
+    <string id="Sh5">Jelly Cube</string>
+    <!-- 12 topping -->
+    <string id="Tp0">Plain</string>
+    <string id="Tp1">Sprout</string>
+    <string id="Tp2">Yuzu Orange</string>
+    <string id="Tp3">Latte Foam</string>
+    <string id="Tp4">Gold Crown</string>
+    <string id="Tp5">Witch Hat</string>
+    <string id="Tp6">Sakura Bloom</string>
+    <string id="Tp7">Mini Mushroom</string>
+    <string id="Tp8">Red Bow</string>
+    <string id="Tp9">Black Shades</string>
+    <string id="Tp10">Tiny Wings</string>
+    <string id="Tp11">Angel Halo</string>
+    <!-- 4 ekspresi -->
+    <string id="Ex0">Happy</string>
+    <string id="Ex1">Sleepy</string>
+    <string id="Ex2">Wink</string>
+    <string id="Ex3">Surprised</string>
+    <!-- 6 rank -->
+    <string id="Rk0">Apprentice</string>
+    <string id="Rk1">Brewer</string>
+    <string id="Rk2">Alchemist</string>
+    <string id="Rk3">Sage</string>
+    <string id="Rk4">Grandmaster</string>
+    <string id="Rk5">Slime Sovereign</string>
+    <!-- 3 tema bingkai kuali -->
+    <string id="Th0">Classic Iron</string>
+    <string id="Th1">Alchemy Gold</string>
+    <string id="Th2">Night Crystal</string>
+    <!-- Menu utama -->
+    <string id="Ac0">Brew</string>
+    <string id="Ac1">SlimeDex</string>
+    <string id="Ac2">Shop</string>
+    <string id="Ac3">Showcase</string>
+    <string id="Ac4">Settings</string>
+    <!-- Kuali utama -->
+    <string id="GainItems">+$1$ items</string>
+    <string id="GainCoins">+$1$ coins</string>
+    <string id="GainCharm">Streak: +1 charm</string>
+    <string id="FirstBrew">Brew your first slime!</string>
+    <string id="PickBuddy">Pick a Buddy in SlimeDex</string>
+    <!-- Mixer -->
+    <string id="BrewNow">BREW</string>
+    <string id="NeedMore">Need items</string>
+    <string id="RecipeNew">New recipe</string>
+    <string id="RecipeSome">$1$/4 found</string>
+    <string id="RecipeDone">Recipe complete</string>
+    <string id="ShinyChance">Shiny $1$%</string>
+    <string id="ShinySure">Shiny guaranteed!</string>
+    <string id="NextDrop">Next drop: $1$ steps</string>
+    <string id="LuckyCharm">Lucky Charm</string>
+    <!-- Reveal -->
+    <string id="Brewing">Brewing...</string>
+    <string id="NewSlime">NEW SLIME!</string>
+    <string id="NewShiny">NEW SHINY!</string>
+    <string id="Duplicate">DUPLICATE</string>
+    <string id="RankUp">Rank up!</string>
+    <string id="PinBuddy">Pin as Buddy</string>
+    <string id="IsBuddy">Buddy active</string>
+    <string id="BrewAgain">Brew again</string>
+    <string id="Close">Close</string>
+    <!-- Nama slime: $1$ = elemen, $2$ = bentuk -->
+    <string id="SlimeName">$1$ $2$</string>
+    <!-- SlimeDex -->
+    <string id="FilterAll">All</string>
+    <string id="FilterFound">Found</string>
+    <string id="FilterShiny">Shiny</string>
+    <string id="NothingHere">Nothing here yet</string>
+    <string id="AddFavorite">+ Favorite</string>
+    <string id="DropFavorite">- Favorite</string>
+    <string id="ShelfFull">Shelf full</string>
+    <!-- Shop -->
+    <string id="CatElement">Elements</string>
+    <string id="CatShape">Molds</string>
+    <string id="CatTopping">Toppings</string>
+    <string id="Owned">Owned: $1$</string>
+    <string id="Buy">Buy $1$</string>
+    <string id="Confirm">Confirm $1$?</string>
+    <string id="NoCoins">Need $1$ coins</string>
+    <string id="Bought">Added!</string>
+    <!-- Showcase dan rank -->
+    <string id="Ranks">Ranks</string>
+    <string id="NoFavorite">Pin slimes from SlimeDex</string>
+    <!-- Setelan -->
+    <string id="Haptic">Haptic</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="Theme">Cauldron</string>
+    <string id="Info">Info</string>
+    <string id="InfoValue">v0.2.0, English</string>
+    <string id="ResetSave">Reset save</string>
+    <string id="ResetAsk">Erase all slimes?</string>
+    <string id="ResetSure">Really? No undo!</string>
+    <string id="ResetDone">Save erased</string>
+</strings>
