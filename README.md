@@ -13,6 +13,7 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`Multisport FR165/`](Multisport%20FR165/) | **AQUATHLON 165** | Aquathlon watch app FR165: swim, T1, run, T2 |
 | [`PawTrail/`](PawTrail/) | **PAWTRAIL** | Cozy cat sanctuary: adopt, play, build, seasonal events |
 | [`Tiny Reef - Aquarium Watchface/`](Tiny%20Reef%20-%20Aquarium%20Watchface/) | **TINY REEF** | Pixel-art aquarium watch face with step-reactive reef |
+| [`Kaiten Sushi Mini/`](Kaiten%20Sushi%20Mini/) | **KAITEN SUSHI MINI** | Game sushi berputar FR165: langkah jadi bahan, 48 menu, 16 tamu hewan |
 
 > `API-Key-Data-Fetch/` dan `WorkoutMCP/` tetap ada di lokal tapi tidak ikut repo ini.
 
