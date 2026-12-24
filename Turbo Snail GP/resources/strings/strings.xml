@@ -1,0 +1,64 @@
+<strings>
+    <string id="AppName">Turbo Snail GP</string>
+    <string id="Car00">Turbo Snail</string>
+    <string id="Car01">Helmet Turtle</string>
+    <string id="Car02">Banana Car</string>
+    <string id="Car03">Milk Carton</string>
+    <string id="Car04">Toast Racer</string>
+    <string id="Car05">Rubber Duck</string>
+    <string id="Car06">Donut Racer</string>
+    <string id="Car07">Watermelon</string>
+    <string id="Car08">Fried Egg</string>
+    <string id="Car09">Giant Running Shoe</string>
+    <string id="Car10">Cheese Wheels</string>
+    <string id="Car11">Ice Cream Cone</string>
+    <string id="Car12">Coffee Mug</string>
+    <string id="Car13">Sushi Roll</string>
+    <string id="Car14">Bathtub</string>
+    <string id="Car15">Potted Cactus</string>
+    <string id="Car16">Sardine Can</string>
+    <string id="Car17">Mini Rocket</string>
+    <string id="Car18">Mini UFO</string>
+    <string id="Car19">Ramen Bowl</string>
+    <string id="Car20">Submarine</string>
+    <string id="Car21">Shark on Wheels</string>
+    <string id="Car22">Robot Vacuum</string>
+    <string id="Car23">Golden Snail</string>
+    <string id="Track0">Asphalt</string>
+    <string id="Track1">Beach</string>
+    <string id="Track2">Snow</string>
+    <string id="Track3">Sakura</string>
+    <string id="Track4">Neon Night</string>
+    <string id="Track5">Lava</string>
+    <string id="Boost" scope="glance">BOOST</string>
+    <string id="BoostReady" scope="glance">BOOST +$1$</string>
+    <string id="Minutes">$1$/$2$ min</string>
+    <string id="Gap" scope="glance">+$1$ min to P$2$</string>
+    <string id="Leading" scope="glance">In the lead!</string>
+    <string id="Overtake">Passed! P$1$</string>
+    <string id="NoFuel">Go work out!</string>
+    <string id="Standings">Standings</string>
+    <string id="Rewards">Rewards</string>
+    <string id="Garage">Garage</string>
+    <string id="Tracks">Tracks</string>
+    <string id="Settings">Settings</string>
+    <string id="You">You</string>
+    <string id="Use">Use</string>
+    <string id="InUse">In use</string>
+    <string id="Buy">Buy $1$</string>
+    <string id="Short">$1$ more</string>
+    <string id="BuyAsk">Buy $1$?</string>
+    <string id="LastWeek">Last week: P$1$</string>
+    <string id="CoinReward">+$1$ Turbo Coins</string>
+    <string id="TrophyReward">P$1$ Trophy!</string>
+    <string id="NewRace">Start!</string>
+    <string id="Target">Weekly target</string>
+    <string id="TargetNow">$1$ min</string>
+    <string id="TargetNext">$1$ min next week</string>
+    <string id="Haptic">Vibration</string>
+    <string id="Reset">Reset save</string>
+    <string id="ResetAsk">Delete all progress?</string>
+    <string id="GlanceReward" scope="glance">Prize ready!</string>
+    <string id="GlanceStart" scope="glance">Race now!</string>
+    <string id="GlanceTitle" scope="glance">Snail GP</string>
+</strings>

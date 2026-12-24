@@ -1,0 +1,64 @@
+<strings>
+    <string id="AppName">Turbo Snail GP</string>
+    <string id="Car00">Siput Turbo</string>
+    <string id="Car01">Kura-Kura Helm</string>
+    <string id="Car02">Mobil Pisang</string>
+    <string id="Car03">Kotak Susu</string>
+    <string id="Car04">Roti Panggang</string>
+    <string id="Car05">Bebek Karet</string>
+    <string id="Car06">Donut Racer</string>
+    <string id="Car07">Semangka</string>
+    <string id="Car08">Telur Ceplok</string>
+    <string id="Car09">Sepatu Lari Raksasa</string>
+    <string id="Car10">Keju Beroda</string>
+    <string id="Car11">Es Krim Cone</string>
+    <string id="Car12">Cangkir Kopi</string>
+    <string id="Car13">Sushi Gulung</string>
+    <string id="Car14">Bak Mandi</string>
+    <string id="Car15">Kaktus Pot</string>
+    <string id="Car16">Kaleng Sarden</string>
+    <string id="Car17">Roket Mini</string>
+    <string id="Car18">UFO Mini</string>
+    <string id="Car19">Mangkuk Ramen</string>
+    <string id="Car20">Kapal Selam</string>
+    <string id="Car21">Hiu Beroda</string>
+    <string id="Car22">Robot Vakum</string>
+    <string id="Car23">Siput Emas</string>
+    <string id="Track0">Aspal</string>
+    <string id="Track1">Pantai</string>
+    <string id="Track2">Salju</string>
+    <string id="Track3">Sakura</string>
+    <string id="Track4">Neon Night</string>
+    <string id="Track5">Lava</string>
+    <string id="Boost" scope="glance">BOOST</string>
+    <string id="BoostReady" scope="glance">BOOST +$1$</string>
+    <string id="Minutes">$1$/$2$ mnt</string>
+    <string id="Gap" scope="glance">+$1$ mnt ke P$2$</string>
+    <string id="Leading" scope="glance">Memimpin!</string>
+    <string id="Overtake">Salip! P$1$</string>
+    <string id="NoFuel">Olahraga dulu!</string>
+    <string id="Standings">Klasemen</string>
+    <string id="Rewards">Hadiah</string>
+    <string id="Garage">Garasi</string>
+    <string id="Tracks">Sirkuit</string>
+    <string id="Settings">Setelan</string>
+    <string id="You">Kamu</string>
+    <string id="Use">Pakai</string>
+    <string id="InUse">Dipakai</string>
+    <string id="Buy">Beli $1$</string>
+    <string id="Short">Kurang $1$</string>
+    <string id="BuyAsk">Beli $1$?</string>
+    <string id="LastWeek">Minggu lalu: P$1$</string>
+    <string id="CoinReward">+$1$ Turbo Coins</string>
+    <string id="TrophyReward">Trofi P$1$!</string>
+    <string id="NewRace">Mulai!</string>
+    <string id="Target">Target mingguan</string>
+    <string id="TargetNow">$1$ mnt</string>
+    <string id="TargetNext">$1$ mnt minggu depan</string>
+    <string id="Haptic">Getaran</string>
+    <string id="Reset">Hapus data</string>
+    <string id="ResetAsk">Hapus semua progres?</string>
+    <string id="GlanceReward" scope="glance">Ada hadiah!</string>
+    <string id="GlanceStart" scope="glance">Ayo balapan!</string>
+    <string id="GlanceTitle" scope="glance">Snail GP</string>
+</strings>
