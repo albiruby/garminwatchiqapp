@@ -1,0 +1,117 @@
+<resources>
+    <strings>
+        <string id="AppName" scope="glance">Hamster Knight</string>
+        <string id="GlanceChest" scope="glance">1 Chest Ready!</string>
+        <string id="GlanceChests" scope="glance">$1$ Chests Ready!</string>
+        <string id="GlanceSteps" scope="glance">$1$ steps left</string>
+        <string id="OpenChest">Open Chest</string>
+        <string id="StepsToChest">$1$ steps left</string>
+        <string id="Boss">BOSS!</string>
+        <string id="Armory">Armory</string>
+        <string id="MapShop">Map &amp; Shop</string>
+        <string id="Settings">Settings</string>
+        <string id="Weapon">Weapon</string>
+        <string id="Shield">Shield</string>
+        <string id="Helm">Helm</string>
+        <string id="TierCommon">Common</string>
+        <string id="TierRare">Rare</string>
+        <string id="TierEpic">Epic</string>
+        <string id="PowerOf">$1$ - Power $2$</string>
+        <string id="Equip">Equip</string>
+        <string id="Keep">Keep</string>
+        <string id="Equipped">Equipped</string>
+        <string id="Next">Next $1$</string>
+        <string id="Done">Done</string>
+        <string id="NewGear">NEW GEAR!</string>
+        <string id="Duplicate">Duplicate</string>
+        <string id="Coins">+$1$ Acorn Coins</string>
+        <string id="Locked">Not found</string>
+        <string id="Victory">VICTORY!</string>
+        <string id="TryAgain">TRY AGAIN!</string>
+        <string id="BonusChests">+$1$ chests</string>
+        <string id="BiomeOpen">$1$ is open!</string>
+        <string id="NeedPower">Need $1$ more Power</string>
+        <string id="HintEquip">Wear a better $1$</string>
+        <string id="HintFind">Find a better $1$</string>
+        <string id="Claim">Claim</string>
+        <string id="Ok">OK</string>
+        <string id="Map">Map</string>
+        <string id="Shop">Shop</string>
+        <string id="BiomeLocked">Locked</string>
+        <string id="BiomeHere">You are here</string>
+        <string id="BiomeCleared">Cleared</string>
+        <string id="BossReady">Boss is waiting!</string>
+        <string id="SpecialChest">Special Chest</string>
+        <string id="NoCoins">Not enough coins</string>
+        <string id="AllOwned">All 45 found!</string>
+        <string id="Haptic">Haptic</string>
+        <string id="On">On</string>
+        <string id="Off">Off</string>
+        <string id="ResetSave">Reset Save</string>
+        <string id="ResetHint">Start over</string>
+        <string id="ResetAsk1">Erase all progress?</string>
+        <string id="ResetAsk2">Really sure? No undo!</string>
+        <string id="Yes">Yes</string>
+        <string id="No">No</string>
+        <string id="HeroTitle1">Hero of</string>
+        <string id="HeroTitle2">the Pantry!</string>
+        <string id="HeroBody">All 5 bosses beaten</string>
+        <string id="HeroGear">$1$/45 Gear</string>
+        <string id="Continue">Continue</string>
+        <string id="Biome0" scope="glance">Pantry Woods</string>
+        <string id="Biome1" scope="glance">Cheese Cavern</string>
+        <string id="Biome2" scope="glance">Pillow Fort</string>
+        <string id="Biome3" scope="glance">Tea Swamp</string>
+        <string id="Biome4" scope="glance">Starry Castle</string>
+        <string id="Boss0">Broccoli Brute</string>
+        <string id="Boss1">Baron Gouda</string>
+        <string id="Boss2">Count Pillow</string>
+        <string id="Boss3">Teapot Toad</string>
+        <string id="Boss4">Star Dragon</string>
+        <string id="Gear00">Carrot Sword</string>
+        <string id="Gear01">Baguette Staff</string>
+        <string id="Gear02">Soup Spoon</string>
+        <string id="Gear03">Wooden Fork</string>
+        <string id="Gear04">Celery Club</string>
+        <string id="Gear05">Candy Cane</string>
+        <string id="Gear06">Rolling Pin</string>
+        <string id="Gear07">Corn Mace</string>
+        <string id="Gear08">Spatula Blade</string>
+        <string id="Gear09">Fish Sword</string>
+        <string id="Gear10">Lolly Hammer</string>
+        <string id="Gear11">Chili Dagger</string>
+        <string id="Gear12">Pineapple Mace</string>
+        <string id="Gear13">Star Whisk</string>
+        <string id="Gear14">Carrotcalibur</string>
+        <string id="Gear15">Waffle Shield</string>
+        <string id="Gear16">Pot Lid</string>
+        <string id="Gear17">Biscuit Buckler</string>
+        <string id="Gear18">Toast Guard</string>
+        <string id="Gear19">Lettuce Leaf</string>
+        <string id="Gear20">Paper Plate</string>
+        <string id="Gear21">Pancake Shield</string>
+        <string id="Gear22">Donut Shield</string>
+        <string id="Gear23">Pizza Shield</string>
+        <string id="Gear24">Cheese Wheel</string>
+        <string id="Gear25">Melon Shield</string>
+        <string id="Gear26">Sunny Egg</string>
+        <string id="Gear27">Acorn Aegis</string>
+        <string id="Gear28">Honey Guard</string>
+        <string id="Gear29">Starlight Pie</string>
+        <string id="Gear30">Bucket Helm</string>
+        <string id="Gear31">Mushroom Hat</string>
+        <string id="Gear32">Saucepan Helm</string>
+        <string id="Gear33">Walnut Cap</string>
+        <string id="Gear34">Party Hat</string>
+        <string id="Gear35">Leaf Cap</string>
+        <string id="Gear36">Chef Hat</string>
+        <string id="Gear37">Strawberry Hat</string>
+        <string id="Gear38">Teacup Helm</string>
+        <string id="Gear39">Cupcake Helm</string>
+        <string id="Gear40">Pumpkin Helm</string>
+        <string id="Gear41">Croissant Helm</string>
+        <string id="Gear42">Cheese Crown</string>
+        <string id="Gear43">Wizard Hat</string>
+        <string id="Gear44">Acorn Crown</string>
+    </strings>
+</resources>

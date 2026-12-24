@@ -1,0 +1,7 @@
+<resources>
+    <fonts>
+        <font id="PixelS" filename="PixelS.fnt" antialias="true"/>
+        <font id="PixelM" filename="PixelM.fnt" antialias="true"/>
+        <font id="PixelL" filename="PixelL.fnt" antialias="true"/>
+    </fonts>
+</resources>

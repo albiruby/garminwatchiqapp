@@ -1,0 +1,117 @@
+<resources>
+    <strings>
+        <string id="AppName" scope="glance">Hamster Knight</string>
+        <string id="GlanceChest" scope="glance">1 Peti Siap!</string>
+        <string id="GlanceChests" scope="glance">$1$ Peti Siap!</string>
+        <string id="GlanceSteps" scope="glance">$1$ langkah lagi</string>
+        <string id="OpenChest">Buka Peti</string>
+        <string id="StepsToChest">$1$ langkah lagi</string>
+        <string id="Boss">BOSS!</string>
+        <string id="Armory">Koleksi</string>
+        <string id="MapShop">Peta &amp; Toko</string>
+        <string id="Settings">Pengaturan</string>
+        <string id="Weapon">Senjata</string>
+        <string id="Shield">Perisai</string>
+        <string id="Helm">Helm</string>
+        <string id="TierCommon">Biasa</string>
+        <string id="TierRare">Langka</string>
+        <string id="TierEpic">Epik</string>
+        <string id="PowerOf">$1$ - Power $2$</string>
+        <string id="Equip">Pakai</string>
+        <string id="Keep">Simpan</string>
+        <string id="Equipped">Dipakai</string>
+        <string id="Next">Lagi $1$</string>
+        <string id="Done">Selesai</string>
+        <string id="NewGear">GEAR BARU!</string>
+        <string id="Duplicate">Duplikat</string>
+        <string id="Coins">+$1$ Acorn Coins</string>
+        <string id="Locked">Belum ada</string>
+        <string id="Victory">MENANG!</string>
+        <string id="TryAgain">COBA LAGI!</string>
+        <string id="BonusChests">+$1$ peti</string>
+        <string id="BiomeOpen">$1$ terbuka!</string>
+        <string id="NeedPower">Kurang $1$ Power</string>
+        <string id="HintEquip">Pakai $1$ terkuat</string>
+        <string id="HintFind">Cari $1$ baru</string>
+        <string id="Claim">Ambil</string>
+        <string id="Ok">OK</string>
+        <string id="Map">Peta</string>
+        <string id="Shop">Toko</string>
+        <string id="BiomeLocked">Terkunci</string>
+        <string id="BiomeHere">Kamu di sini</string>
+        <string id="BiomeCleared">Tuntas</string>
+        <string id="BossReady">Bos menunggu!</string>
+        <string id="SpecialChest">Peti Khusus</string>
+        <string id="NoCoins">Koin belum cukup</string>
+        <string id="AllOwned">45 gear lengkap!</string>
+        <string id="Haptic">Getaran</string>
+        <string id="On">Nyala</string>
+        <string id="Off">Mati</string>
+        <string id="ResetSave">Hapus Data</string>
+        <string id="ResetHint">Mulai dari awal</string>
+        <string id="ResetAsk1">Hapus semua progres?</string>
+        <string id="ResetAsk2">Yakin? Tak bisa batal!</string>
+        <string id="Yes">Ya</string>
+        <string id="No">Tidak</string>
+        <string id="HeroTitle1">Pahlawan</string>
+        <string id="HeroTitle2">Pantry!</string>
+        <string id="HeroBody">5 bos sudah takluk</string>
+        <string id="HeroGear">$1$/45 Gear</string>
+        <string id="Continue">Lanjut</string>
+        <string id="Biome0" scope="glance">Hutan Pantry</string>
+        <string id="Biome1" scope="glance">Gua Keju</string>
+        <string id="Biome2" scope="glance">Benteng Bantal</string>
+        <string id="Biome3" scope="glance">Rawa Teh</string>
+        <string id="Biome4" scope="glance">Kastil Bintang</string>
+        <string id="Boss0">Brokoli Galak</string>
+        <string id="Boss1">Baron Gouda</string>
+        <string id="Boss2">Raja Bantal</string>
+        <string id="Boss3">Kodok Teko</string>
+        <string id="Boss4">Naga Bintang</string>
+        <string id="Gear00">Pedang Wortel</string>
+        <string id="Gear01">Tongkat Roti</string>
+        <string id="Gear02">Sendok Sup</string>
+        <string id="Gear03">Garpu Kayu</string>
+        <string id="Gear04">Pentung Seledri</string>
+        <string id="Gear05">Tongkat Permen</string>
+        <string id="Gear06">Penggilas Roti</string>
+        <string id="Gear07">Gada Jagung</string>
+        <string id="Gear08">Pedang Spatula</string>
+        <string id="Gear09">Pedang Ikan</string>
+        <string id="Gear10">Palu Lolipop</string>
+        <string id="Gear11">Belati Cabai</string>
+        <string id="Gear12">Gada Nanas</string>
+        <string id="Gear13">Kocokan Bintang</string>
+        <string id="Gear14">Wortelkalibur</string>
+        <string id="Gear15">Perisai Wafel</string>
+        <string id="Gear16">Tutup Panci</string>
+        <string id="Gear17">Tameng Biskuit</string>
+        <string id="Gear18">Tameng Roti</string>
+        <string id="Gear19">Daun Selada</string>
+        <string id="Gear20">Piring Kertas</string>
+        <string id="Gear21">Perisai Panekuk</string>
+        <string id="Gear22">Perisai Donat</string>
+        <string id="Gear23">Perisai Pizza</string>
+        <string id="Gear24">Roda Keju</string>
+        <string id="Gear25">Perisai Semangka</string>
+        <string id="Gear26">Telur Ceplok</string>
+        <string id="Gear27">Aegis Biji Ek</string>
+        <string id="Gear28">Tameng Madu</string>
+        <string id="Gear29">Pai Bintang</string>
+        <string id="Gear30">Helm Ember</string>
+        <string id="Gear31">Topi Jamur</string>
+        <string id="Gear32">Helm Panci</string>
+        <string id="Gear33">Topi Kenari</string>
+        <string id="Gear34">Topi Pesta</string>
+        <string id="Gear35">Topi Daun</string>
+        <string id="Gear36">Topi Koki</string>
+        <string id="Gear37">Topi Stroberi</string>
+        <string id="Gear38">Helm Cangkir</string>
+        <string id="Gear39">Helm Cupcake</string>
+        <string id="Gear40">Helm Labu</string>
+        <string id="Gear41">Helm Kroisan</string>
+        <string id="Gear42">Mahkota Keju</string>
+        <string id="Gear43">Topi Penyihir</string>
+        <string id="Gear44">Mahkota Ek</string>
+    </strings>
+</resources>
