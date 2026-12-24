@@ -1,0 +1,5 @@
+<fonts>
+    <font id="PixelSmall" filename="pixel_small.fnt" />
+    <font id="PixelMedium" filename="pixel_medium.fnt" />
+    <font id="PixelLarge" filename="pixel_large.fnt" />
+</fonts>
