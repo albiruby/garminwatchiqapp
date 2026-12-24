@@ -1,0 +1,99 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none" />
+    <bitmap id="O01" filename="sprites/o01.png" dithering="none" scope="glance" />
+    <bitmap id="S01" filename="sprites/s01.png" dithering="none" />
+    <bitmap id="O02" filename="sprites/o02.png" dithering="none" scope="glance" />
+    <bitmap id="S02" filename="sprites/s02.png" dithering="none" />
+    <bitmap id="O03" filename="sprites/o03.png" dithering="none" scope="glance" />
+    <bitmap id="S03" filename="sprites/s03.png" dithering="none" />
+    <bitmap id="O04" filename="sprites/o04.png" dithering="none" scope="glance" />
+    <bitmap id="S04" filename="sprites/s04.png" dithering="none" />
+    <bitmap id="O05" filename="sprites/o05.png" dithering="none" scope="glance" />
+    <bitmap id="S05" filename="sprites/s05.png" dithering="none" />
+    <bitmap id="O06" filename="sprites/o06.png" dithering="none" scope="glance" />
+    <bitmap id="S06" filename="sprites/s06.png" dithering="none" />
+    <bitmap id="O07" filename="sprites/o07.png" dithering="none" scope="glance" />
+    <bitmap id="S07" filename="sprites/s07.png" dithering="none" />
+    <bitmap id="O08" filename="sprites/o08.png" dithering="none" scope="glance" />
+    <bitmap id="S08" filename="sprites/s08.png" dithering="none" />
+    <bitmap id="O09" filename="sprites/o09.png" dithering="none" scope="glance" />
+    <bitmap id="S09" filename="sprites/s09.png" dithering="none" />
+    <bitmap id="O10" filename="sprites/o10.png" dithering="none" scope="glance" />
+    <bitmap id="S10" filename="sprites/s10.png" dithering="none" />
+    <bitmap id="O11" filename="sprites/o11.png" dithering="none" scope="glance" />
+    <bitmap id="S11" filename="sprites/s11.png" dithering="none" />
+    <bitmap id="O12" filename="sprites/o12.png" dithering="none" scope="glance" />
+    <bitmap id="S12" filename="sprites/s12.png" dithering="none" />
+    <bitmap id="O13" filename="sprites/o13.png" dithering="none" scope="glance" />
+    <bitmap id="S13" filename="sprites/s13.png" dithering="none" />
+    <bitmap id="O14" filename="sprites/o14.png" dithering="none" scope="glance" />
+    <bitmap id="S14" filename="sprites/s14.png" dithering="none" />
+    <bitmap id="O15" filename="sprites/o15.png" dithering="none" scope="glance" />
+    <bitmap id="S15" filename="sprites/s15.png" dithering="none" />
+    <bitmap id="O16" filename="sprites/o16.png" dithering="none" scope="glance" />
+    <bitmap id="S16" filename="sprites/s16.png" dithering="none" />
+    <bitmap id="O17" filename="sprites/o17.png" dithering="none" scope="glance" />
+    <bitmap id="S17" filename="sprites/s17.png" dithering="none" />
+    <bitmap id="O18" filename="sprites/o18.png" dithering="none" scope="glance" />
+    <bitmap id="S18" filename="sprites/s18.png" dithering="none" />
+    <bitmap id="O19" filename="sprites/o19.png" dithering="none" scope="glance" />
+    <bitmap id="S19" filename="sprites/s19.png" dithering="none" />
+    <bitmap id="O20" filename="sprites/o20.png" dithering="none" scope="glance" />
+    <bitmap id="S20" filename="sprites/s20.png" dithering="none" />
+    <bitmap id="O21" filename="sprites/o21.png" dithering="none" scope="glance" />
+    <bitmap id="S21" filename="sprites/s21.png" dithering="none" />
+    <bitmap id="O22" filename="sprites/o22.png" dithering="none" scope="glance" />
+    <bitmap id="S22" filename="sprites/s22.png" dithering="none" />
+    <bitmap id="O23" filename="sprites/o23.png" dithering="none" scope="glance" />
+    <bitmap id="S23" filename="sprites/s23.png" dithering="none" />
+    <bitmap id="O24" filename="sprites/o24.png" dithering="none" scope="glance" />
+    <bitmap id="S24" filename="sprites/s24.png" dithering="none" />
+    <bitmap id="O25" filename="sprites/o25.png" dithering="none" scope="glance" />
+    <bitmap id="S25" filename="sprites/s25.png" dithering="none" />
+    <bitmap id="O26" filename="sprites/o26.png" dithering="none" scope="glance" />
+    <bitmap id="S26" filename="sprites/s26.png" dithering="none" />
+    <bitmap id="O27" filename="sprites/o27.png" dithering="none" scope="glance" />
+    <bitmap id="S27" filename="sprites/s27.png" dithering="none" />
+    <bitmap id="O28" filename="sprites/o28.png" dithering="none" scope="glance" />
+    <bitmap id="S28" filename="sprites/s28.png" dithering="none" />
+    <bitmap id="O29" filename="sprites/o29.png" dithering="none" scope="glance" />
+    <bitmap id="S29" filename="sprites/s29.png" dithering="none" />
+    <bitmap id="O30" filename="sprites/o30.png" dithering="none" scope="glance" />
+    <bitmap id="S30" filename="sprites/s30.png" dithering="none" />
+    <bitmap id="O31" filename="sprites/o31.png" dithering="none" scope="glance" />
+    <bitmap id="S31" filename="sprites/s31.png" dithering="none" />
+    <bitmap id="O32" filename="sprites/o32.png" dithering="none" scope="glance" />
+    <bitmap id="S32" filename="sprites/s32.png" dithering="none" />
+    <bitmap id="O33" filename="sprites/o33.png" dithering="none" scope="glance" />
+    <bitmap id="S33" filename="sprites/s33.png" dithering="none" />
+    <bitmap id="O34" filename="sprites/o34.png" dithering="none" scope="glance" />
+    <bitmap id="S34" filename="sprites/s34.png" dithering="none" />
+    <bitmap id="O35" filename="sprites/o35.png" dithering="none" scope="glance" />
+    <bitmap id="S35" filename="sprites/s35.png" dithering="none" />
+    <bitmap id="O36" filename="sprites/o36.png" dithering="none" scope="glance" />
+    <bitmap id="S36" filename="sprites/s36.png" dithering="none" />
+    <bitmap id="O37" filename="sprites/o37.png" dithering="none" scope="glance" />
+    <bitmap id="S37" filename="sprites/s37.png" dithering="none" />
+    <bitmap id="O38" filename="sprites/o38.png" dithering="none" scope="glance" />
+    <bitmap id="S38" filename="sprites/s38.png" dithering="none" />
+    <bitmap id="O39" filename="sprites/o39.png" dithering="none" scope="glance" />
+    <bitmap id="S39" filename="sprites/s39.png" dithering="none" />
+    <bitmap id="O40" filename="sprites/o40.png" dithering="none" scope="glance" />
+    <bitmap id="S40" filename="sprites/s40.png" dithering="none" />
+    <bitmap id="O41" filename="sprites/o41.png" dithering="none" scope="glance" />
+    <bitmap id="S41" filename="sprites/s41.png" dithering="none" />
+    <bitmap id="O42" filename="sprites/o42.png" dithering="none" scope="glance" />
+    <bitmap id="S42" filename="sprites/s42.png" dithering="none" />
+    <bitmap id="O43" filename="sprites/o43.png" dithering="none" scope="glance" />
+    <bitmap id="S43" filename="sprites/s43.png" dithering="none" />
+    <bitmap id="O44" filename="sprites/o44.png" dithering="none" scope="glance" />
+    <bitmap id="S44" filename="sprites/s44.png" dithering="none" />
+    <bitmap id="O45" filename="sprites/o45.png" dithering="none" scope="glance" />
+    <bitmap id="S45" filename="sprites/s45.png" dithering="none" />
+    <bitmap id="O46" filename="sprites/o46.png" dithering="none" scope="glance" />
+    <bitmap id="S46" filename="sprites/s46.png" dithering="none" />
+    <bitmap id="O47" filename="sprites/o47.png" dithering="none" scope="glance" />
+    <bitmap id="S47" filename="sprites/s47.png" dithering="none" />
+    <bitmap id="O48" filename="sprites/o48.png" dithering="none" scope="glance" />
+    <bitmap id="S48" filename="sprites/s48.png" dithering="none" />
+</drawables>
