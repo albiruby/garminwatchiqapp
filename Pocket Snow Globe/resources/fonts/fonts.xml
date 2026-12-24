@@ -1,0 +1,4 @@
+<resources>
+    <font id="PixelSmall" filename="PixelSmall.fnt" antialias="false"/>
+    <font id="PixelLarge" filename="PixelLarge.fnt" antialias="false"/>
+</resources>
