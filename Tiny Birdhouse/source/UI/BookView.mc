@@ -73,7 +73,9 @@ class BookDelegate extends WatchUi.BehaviorDelegate {
         return true;
     }
 
-    function onSelect() as Boolean {
+    // START only. onSelect would also swallow screen taps before onTap sees them.
+    function onKey(evt as WatchUi.KeyEvent) as Boolean {
+        if (evt.getKey() != WatchUi.KEY_ENTER) { return false; }
         _v.move(1);
         return true;
     }

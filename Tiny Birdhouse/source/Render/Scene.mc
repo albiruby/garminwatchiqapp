@@ -48,7 +48,7 @@ module Scene {
         dc.fillCircle(90, 330, 120);
         dc.fillCircle(300, 340, 126);
         dc.setColor(HILL2[p], Graphics.COLOR_TRANSPARENT);
-        dc.fillCircle(200, 370, 130);
+        dc.fillCircle(196, 350, 130);
     }
 
     function cloud(dc, c, x, y) {
