@@ -18,6 +18,7 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`Tiny Observatory/`](Tiny%20Observatory/) | **TINY OBSERVATORY** | Game koleksi langit malam pixel art FR165: geser lensa, jepret 48 objek |
 | [`Tiny Vinyl Shop/`](Tiny%20Vinyl%20Shop/) | **TINY VINYL SHOP** | Pixel-art turntable: langkah harian jadi token untuk koleksi 48 vinyl |
 | [`Pixel Summit/`](Pixel%20Summit/) | **PIXEL SUMMIT** | Watch app FR165: langkah dan lantai jadi pendakian 12 gunung pixel |
+| [`Sweat Rocket/`](Sweat%20Rocket/) | **SWEAT ROCKET** | Pixel-art space game FR165: jarak dan kalori jadi bahan bakar roket |
 
 > `API-Key-Data-Fetch/` dan `WorkoutMCP/` tetap ada di lokal tapi tidak ikut repo ini.
 
