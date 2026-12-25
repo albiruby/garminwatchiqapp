@@ -1,0 +1,110 @@
+"""Locked catalog: 48 sky objects (12 per lens layer) and the UI text, EN + ID.
+The last three objects of every layer are the rare ones."""
+
+LAYERS = [("Night Sky", "Langit Malam"), ("Solar Neighborhood", "Tetangga Surya"),
+          ("Deep Nebula", "Nebula Dalam"), ("Cosmic Secrets", "Rahasia Kosmik")]
+
+# (EN name, ID name, EN note, ID note)
+OBJECTS = [
+    # Lens Lv.1 - Night Sky
+    ("Sleepy Moon", "Bulan Tidur", "Snores in moonbeams. Please whisper.", "Mendengkur pakai sinar bulan. Ssst!"),
+    ("Shooting Star", "Bintang Jatuh", "Not falling. Just late for a wish.", "Bukan jatuh, cuma telat ke janji harapan."),
+    ("Cat Constellation", "Rasi Kucing", "Knocks smaller stars off the shelf.", "Suka menjatuhkan bintang kecil dari rak."),
+    ("Firefly Cloud", "Awan Kunang-Kunang", "A cloud that brought its own lamps.", "Awan yang membawa lampu sendiri."),
+    ("Evening Star", "Bintang Kejora", "Always first to arrive at the party.", "Selalu datang paling awal ke pesta."),
+    ("Bunny Constellation", "Rasi Kelinci", "Hops one degree west every night.", "Melompat satu derajat tiap malam."),
+    ("Owl Cloud", "Awan Burung Hantu", "Knows who you are. Asks anyway.", "Sudah tahu kamu siapa, tetap bertanya."),
+    ("Twin Stars", "Bintang Kembar", "They finish each other's twinkles.", "Saling melengkapi kedipan."),
+    ("Paper Lantern", "Lampion Terbang", "Drifted up and decided to stay.", "Terbang tinggi, lalu betah di sana."),
+    ("Moon Moth", "Ngengat Bulan", "Thinks the moon is a very big lamp.", "Mengira bulan itu lampu raksasa."),
+    ("Little Dipper", "Gayung Kecil", "Serves one tiny scoop of night.", "Menyajikan seciduk malam."),
+    ("Night Rainbow", "Pelangi Malam", "Works the late shift, in full color.", "Ambil sif malam, tetap warna-warni."),
+    # Lens Lv.2 - Solar Neighborhood
+    ("Mini Ringed Planet", "Planet Cincin Mini", "Practices hula hoop all year long.", "Latihan hula hoop sepanjang tahun."),
+    ("Ice Comet", "Komet Es", "Brr! Leaves a trail of cold sneezes.", "Brr! Jejaknya penuh bersin dingin."),
+    ("Duck Satellite", "Satelit Bebek", "Beeps in quacks. Signal is great.", "Sinyalnya kuat, bunyinya kwek-kwek."),
+    ("Cheese Asteroid", "Asteroid Keju", "Aged four billion years. Smells it.", "Umur empat miliar tahun. Baunya juga."),
+    ("Smiling Planet", "Planet Tersenyum", "It heard a good joke in the Jurassic.", "Masih ingat lelucon zaman Jurassic."),
+    ("Sunny Sun", "Matahari Ceria", "A morning person. Obviously.", "Jelas tipe yang suka bangun pagi."),
+    ("Red Planet Sprout", "Planet Merah Bertunas", "Its first leaf! It is very proud.", "Daun pertamanya! Bangga sekali."),
+    ("Storm Giant", "Raksasa Badai", "Big spot, big feelings, big heart.", "Bintiknya besar, hatinya juga besar."),
+    ("Rover Snail", "Siput Penjelajah", "Top speed: eventually.", "Kecepatan maksimum: nanti juga sampai."),
+    ("Sock Meteor", "Meteor Kaus Kaki", "So this is where the lost ones go.", "Ternyata di sini kaus kaki yang hilang."),
+    ("Toy Rocket", "Roket Mainan", "Batteries included. Brakes are not.", "Baterai ada, rem tidak ada."),
+    ("Eclipse Donut", "Donat Gerhana", "Never look directly at the frosting.", "Jangan tatap gulanya langsung."),
+    # Lens Lv.3 - Deep Nebula
+    ("Cotton Nebula", "Nebula Kapas", "Softest place in the known universe.", "Tempat terempuk di alam semesta."),
+    ("Sleepy Black Hole", "Lubang Hitam Ngantuk", "Even its yawns cannot escape.", "Kuapnya pun tidak bisa lolos."),
+    ("Whale Constellation", "Rasi Paus", "Sings low songs between the stars.", "Bernyanyi pelan di antara bintang."),
+    ("Candy Cluster", "Gugus Permen", "Five stars. Would taste again.", "Bintang lima. Mau coba lagi."),
+    ("Jellyfish Nebula", "Nebula Ubur-Ubur", "Floats along. No plans today.", "Mengapung saja. Hari ini tanpa rencana."),
+    ("Heart Nebula", "Nebula Hati", "Sends love at the speed of light.", "Kirim sayang secepat cahaya."),
+    ("Baby Star", "Bintang Bayi", "Only a million years old. Aww.", "Baru sejuta tahun. Gemas!"),
+    ("Turtle Constellation", "Rasi Kura-Kura", "Orbits slowly and enjoys the view.", "Mengorbit pelan, menikmati pemandangan."),
+    ("Butterfly Nebula", "Nebula Kupu-Kupu", "One flap makes a cosmic breeze.", "Sekali kepak jadi angin kosmik."),
+    ("Blinking Pulsar", "Pulsar Berkedip", "Winks at everyone. Do not blush.", "Berkedip ke semua orang. Jangan ge-er."),
+    ("Mushroom Nebula", "Nebula Jamur", "Grew overnight, a long night ago.", "Tumbuh semalam, di malam yang lama."),
+    ("Fox Constellation", "Rasi Rubah", "Hid its own star map. Sneaky.", "Menyembunyikan petanya sendiri. Licik!"),
+    # Lens Lv.4 - Cosmic Secrets
+    ("Cat UFO", "UFO Kucing", "Comes in peace. And for tuna.", "Datang dengan damai. Dan demi tuna."),
+    ("Space Tea Station", "Stasiun Teh Antariksa", "Next stop: a warm cup. Mind the gap.", "Perhentian berikutnya: teh hangat."),
+    ("Golden Spiral Galaxy", "Galaksi Spiral Emas", "Dizzy, but in a very elegant way.", "Pusing, tapi tetap anggun."),
+    ("Star Dragon", "Naga Bintang", "Hoards starlight. Shares on Fridays.", "Menimbun cahaya, berbagi tiap Jumat."),
+    ("Cosmic Egg", "Telur Kosmik", "Something inside is humming.", "Ada yang bersenandung di dalamnya."),
+    ("Wormhole Door", "Pintu Lubang Cacing", "Knock twice. Arrive yesterday.", "Ketuk dua kali, tiba kemarin."),
+    ("Space Octopus", "Gurita Antariksa", "Gives eight hugs at once.", "Bisa memberi delapan pelukan sekaligus."),
+    ("Message Bottle", "Botol Pesan", "It just says: hello, tiny observer!", "Isinya: halo, pengamat mungil!"),
+    ("Crystal Planet", "Planet Kristal", "Rings like a bell when you wave.", "Berdenting saat kamu melambai."),
+    ("Tiny Robot", "Robot Mungil", "Counted all the stars. Lost count.", "Menghitung semua bintang, lalu lupa."),
+    ("Cosmic Lighthouse", "Mercusuar Kosmik", "Guides lost comets safely home.", "Memandu komet tersesat pulang."),
+    ("Crown of the Cosmos", "Mahkota Semesta", "Fits anyone who keeps looking up.", "Pas untuk yang rajin menatap langit."),
+]
+
+# id: (EN, ID)
+UI = {
+    "Snap": ("Snap!", "Jepret!"),
+    "StepsGain": ("+$1$ from steps", "+$1$ dari langkah"),
+    "ClearNight": ("Clear Night", "Malam Cerah"),
+    "Menu": ("Observatory", "Observatorium"),
+    "Atlas": ("Star Atlas", "Atlas Bintang"),
+    "Shop": ("Shop", "Toko"),
+    "Settings": ("Settings", "Pengaturan"),
+    "LensRow": ("Lens Lv.$1$", "Lensa Lv.$1$"),
+    "InUse": ("In use", "Sedang dipakai"),
+    "UseLens": ("Owned: use it", "Dimiliki: pakai"),
+    "Price": ("$1$ Stardust", "$1$ Stardust"),
+    "NeedLens": ("Needs Lv.$1$ first", "Butuh Lv.$1$ dulu"),
+    "NeedMore": ("$1$ more to go", "Kurang $1$ lagi"),
+    "Radar": ("Star Radar", "Star Radar"),
+    "RadarRow": ("$1$ Stardust, have $2$", "$1$ Stardust, ada $2$"),
+    "Bought": ("Got it!", "Berhasil!"),
+    "Haptic": ("Haptic", "Getaran"),
+    "On": ("On", "Nyala"),
+    "Off": ("Off", "Mati"),
+    "Reset": ("Reset save", "Hapus data"),
+    "ResetSub": ("Start over", "Mulai dari awal"),
+    "Reset1": ("Erase progress?", "Hapus progres?"),
+    "Reset2": ("Really sure?", "Yakin sekali?"),
+    "Cancel": ("Cancel", "Batal"),
+    "CancelSub": ("Keep my stars", "Simpan bintangku"),
+    "Erase": ("Erase", "Hapus"),
+    "EraseSub": ("One more check", "Ditanya sekali lagi"),
+    "EraseAll": ("Erase all", "Hapus semua"),
+    "EraseAllSub": ("Cannot be undone", "Tidak bisa dibatalkan"),
+    "New": ("New!", "Baru!"),
+    "Seen": ("Seen before", "Pernah difoto"),
+    "Reward": ("+$1$ Stardust", "+$1$ Stardust"),
+    "BonusDone": ("Daily bonus used", "Bonus kembali besok"),
+    "Unknown": ("Not found yet", "Belum ditemukan"),
+    "LockedLens": ("Needs Lens Lv.$1$", "Butuh Lensa Lv.$1$"),
+    "Pin": ("Pin to Glance", "Pasang di Glance"),
+    "Pinned": ("On your Glance", "Tampil di Glance"),
+    "Master": ("Master Astronomer!", "Astronom Ulung!"),
+    "MasterBody": ("All 48 wonders found. The whole sky knows your name.", "48 keajaiban ditemukan. Seluruh langit mengenalmu."),
+}
+GLANCE_UI = {"GlanceTitle": ("Star Atlas", "Atlas")}
+
+# Palette per layer: sky, dust, dim star, bright star, accent
+SKY = {"background": "05070E", "tube": "12182B", "rim": "2A3557", "text": "E6EBFF", "muted": "8E9BC6", "gold": "FFD34D", "radar": "5CF2E3"}
+LAYER_PALETTES = [("12182F", "5A6B9A", "F4F7FF", "9BB4FF"), ("2B1A12", "9A7550", "FFF0D6", "FFB866"),
+                  ("2A1238", "8A5F9E", "FFE4F6", "FF9DC9"), ("0C2A2C", "4A8F8A", "E4FFF9", "6FFFE0")]
