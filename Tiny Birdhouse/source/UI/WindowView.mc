@@ -1,3 +1,4 @@
+import Toybox.Application.Storage;
 import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.System;
@@ -15,7 +16,7 @@ class WindowView extends WatchUi.View {
     var _timer = null;
     var _tick = 0;
     var _art = [];                 // art of the birds on the branch, 2 at most
-    var _artIds = [];
+    var _artIds = null;         // null until the first refresh
     var _book = 0;
     var _news = [];                // new birds waiting for their banner
     var _toast = null;
@@ -44,7 +45,7 @@ class WindowView extends WatchUi.View {
         var fresh = BirdSpawnEngine.update();
         if (fresh != null) { _news.addAll(fresh); }
         var ids = StorageManager.d["activeBirdIds"];
-        var same = ids.size() == _artIds.size();
+        var same = _artIds != null && ids.size() == _artIds.size();
         for (var i = 0; same && i < ids.size(); i++) {
             if (ids[i] != _artIds[i]) { same = false; }
         }
@@ -55,6 +56,9 @@ class WindowView extends WatchUi.View {
                 _art.add(BirdArt.load(ids[i]));
                 _artIds.add(ids[i]);
             }
+            var g = [];
+            for (var i = 0; i < _art.size(); i++) { g.add([_art[i]["p"], _art[i]["i"]]); }
+            Storage.setValue("glanceArt", g);
             _noteSlot = -1;
         }
         _book = StorageManager.bookCount();
