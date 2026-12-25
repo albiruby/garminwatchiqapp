@@ -1,0 +1,5 @@
+<fonts>
+    <font id="BarkS" filename="BarkS.fnt" antialias="true" />
+    <font id="BarkM" filename="BarkM.fnt" antialias="true" />
+    <font id="BarkL" filename="BarkL.fnt" antialias="true" />
+</fonts>

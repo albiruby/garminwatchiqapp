@@ -22,6 +22,7 @@ Koleksi project Garmin Connect IQ + tooling data aktivitas. Satu folder per proj
 | [`Sweat Rocket/`](Sweat%20Rocket/) | **SWEAT ROCKET** | Pixel-art space game FR165: jarak dan kalori jadi bahan bakar roket |
 | [`Pocket Bento/`](Pocket%20Bento/) | **POCKET BENTO** | Pixel-art bento box watch app: langkah jadi koin untuk memasak 48 lauk |
 | [`Swole Duck Gym/`](Swole%20Duck%20Gym/) | **SWOLE DUCK GYM** | Game atlet bebek cross-training FR165: workout jadi stat (baru logika inti, belum ada layar) |
+| [`Barkwood/`](Barkwood/) | **BARKWOOD** | Game koleksi 555 anjing ras asli: langkah jadi jejak, Zoomies, lawan raksasa, petualangan tim (belum dites di jam) |
 
 > `API-Key-Data-Fetch/` dan `WorkoutMCP/` tetap ada di lokal tapi tidak ikut repo ini.
 

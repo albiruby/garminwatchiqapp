@@ -1,0 +1,556 @@
+id,name,original_name,fci_no,fci_group,source
+0,Affenpinscher,Affenpinscher,186,2,FCI
+1,Afghan Hound,Afghan Hound,228,10,FCI
+2,Africanis,Africanis,,,Wikipedia
+3,Aidi,Aidi,247,2,FCI
+4,Airedale Terrier,Airedale Terrier,7,3,FCI
+5,Akbash,Akbash,,,Wikipedia
+6,Akita,Akita,255,5,FCI
+7,Aksaray Malaklisi,Aksaray Malaklisi,,,Wikipedia
+8,Alano Espanol,Alano Español,,,Wikipedia
+9,Alapaha Blue Blood Bulldog,Alapaha Blue Blood Bulldog,,,Wikipedia
+10,Alaskan Klee Kai,Alaskan Klee Kai,,,Wikipedia
+11,Alaskan Malamute,Alaskan Malamute,243,5,FCI
+12,Alopekis,Alopekis,,,Wikipedia
+13,Alpine Dachsbracke,Alpine Dachsbracke,254,6,FCI
+14,American Akita,American Akita,344,5,FCI
+15,American Bulldog,American Bulldog,,,Wikipedia
+16,American Bully,American Bully,,,Wikipedia
+17,American Cocker Spaniel,American Cocker Spaniel,167,8,FCI
+18,American English Coonhound,American English Coonhound,,,Wikipedia
+19,American Eskimo Dog,American Eskimo Dog,,,Wikipedia
+20,American Foxhound,American Foxhound,303,6,FCI
+21,American Hairless Terrier,American Hairless Terrier,,,Wikipedia
+22,American Leopard Hound,American Leopard Hound,,,Wikipedia
+23,American Pit Bull Terrier,American Pit Bull Terrier,,,Wikipedia
+24,American Staffordshire Terrier,American Staffordshire Terrier,286,3,FCI
+25,American Water Spaniel,American Water Spaniel,301,8,FCI
+26,Andalusian Terrier,Andalusian Terrier,371,,FCI provisional
+27,Anglo-Francais de Petite Venerie,Anglo-Français de Petite Vénerie,325,6,FCI
+28,Appenzeller Sennenhund,Appenzeller Sennenhund,46,2,FCI
+29,Argentine Pila,Argentine Pila,,,Wikipedia
+30,Ariege Pointer,Ariège Pointer,177,7,FCI
+31,Ariegeois,Ariégeois,20,6,FCI
+32,Armant,Armant,,,Wikipedia
+33,Armenian Gampr,Armenian Gampr,,,Wikipedia
+34,Artois Hound,Artois Hound,28,6,FCI
+35,Australian Cattle Dog,Australian Cattle Dog,287,1,FCI
+36,Australian Kelpie,Australian Kelpie,293,1,FCI
+37,Australian Shepherd,Australian Shepherd,342,1,FCI
+38,Australian Silky Terrier,Australian Silky Terrier,236,3,FCI
+39,Australian Stumpy Tail Cattle Dog,Australian Stumpy Tail Cattle Dog,351,,FCI provisional
+40,Australian Terrier,Australian Terrier,8,3,FCI
+41,Austrian Black and Tan Hound,Austrian Black and Tan Hound,63,6,FCI
+42,Austrian Pinscher,Austrian Pinscher,64,2,FCI
+43,Azawakh,Azawakh,307,10,FCI
+44,Bac Ha,Bắc Hà,,,Wikipedia
+45,Bakharwal,Bakharwal,,,Wikipedia
+46,Banjara Hound,Banjara Hound,,,Wikipedia
+47,Bankhar Dog,Bankhar Dog,,,Wikipedia
+48,Barbado da Terceira,Barbado da Terceira,,,Wikipedia
+49,Barbet,Barbet,105,8,FCI
+50,Basenji,Basenji,43,5,FCI
+51,Basque Shepherd Dog,Basque Shepherd Dog,,,Wikipedia
+52,Basset Artesien Normand,Basset Artésien Normand,34,6,FCI
+53,Basset Bleu de Gascogne,Basset Bleu de Gascogne,35,6,FCI
+54,Basset Fauve de Bretagne,Basset Fauve de Bretagne,36,6,FCI
+55,Basset Hound,Basset Hound,163,6,FCI
+56,Bavarian Mountain Hound,Bavarian Mountain Hound,217,6,FCI
+57,Beagle,Beagle,161,6,FCI
+58,Beagle-Harrier,Beagle-Harrier,290,6,FCI
+59,Bearded Collie,Bearded Collie,271,1,FCI
+60,Beauceron,Beauceron,44,1,FCI
+61,Bedlington Terrier,Bedlington Terrier,9,3,FCI
+62,Bergamasco Shepherd Dog,Bergamasco Shepherd Dog,194,1,FCI
+63,Berger Picard,Berger Picard,176,1,FCI
+64,Bernese Mountain Dog,Bernese Mountain Dog,45,2,FCI
+65,Bichon Frise,Bichon Frisé,215,9,FCI
+66,Biewer Terrier,Biewer Terrier,,,Wikipedia
+67,Billy,Billy,25,6,FCI
+68,Black and Tan Coonhound,Black and Tan Coonhound,300,6,FCI
+69,Black Mouth Cur,Black Mouth Cur,,,Wikipedia
+70,Black Norwegian Elkhound,Black Norwegian Elkhound,268,5,FCI
+71,Black Russian Terrier,Black Russian Terrier,327,2,FCI
+72,Bloodhound,Bloodhound,84,6,FCI
+73,Blue Lacy,Blue Lacy,,,Wikipedia
+74,Blue Picardy Spaniel,Blue Picardy Spaniel,106,7,FCI
+75,Bluetick Coonhound,Bluetick Coonhound,,,Wikipedia
+76,Boerboel,Boerboel,,,Wikipedia
+77,Bohemian Shepherd,Bohemian Shepherd,364,,FCI provisional
+78,Bohemian Spotted Dog,Bohemian Spotted Dog,,,Wikipedia
+79,Bolognese,Bolognese,196,9,FCI
+80,Bolonka,Bolonka,,,Wikipedia
+81,Border Collie,Border Collie,297,1,FCI
+82,Border Terrier,Border Terrier,10,3,FCI
+83,Borzoi,Borzoi,193,10,FCI
+84,Bosnian Barak Hound,Barak hound,155,6,FCI
+85,Boston Terrier,Boston Terrier,140,9,FCI
+86,Bouvier des Ardennes,Bouvier des Ardennes,171,1,FCI
+87,Bouvier des Flandres,Bouvier des Flandres,191,1,FCI
+88,Boxer,Boxer,144,2,FCI
+89,Boykin Spaniel,Boykin Spaniel,,,Wikipedia
+90,Bracco Italiano,Bracco Italiano,202,7,FCI
+91,Braque d'Auvergne,Braque d'Auvergne,180,7,FCI
+92,Braque du Bourbonnais,Braque du Bourbonnais,179,7,FCI
+93,Braque Francais,Braque Français,133,7,FCI
+94,Braque Francais Pyrenees,Braque Francais Pyrenees,134,7,FCI
+95,Braque Saint-Germain,Braque Saint-Germain,115,7,FCI
+96,Brazilian Terrier,Brazilian Terrier,341,3,FCI
+97,Briard,Briard,113,1,FCI
+98,Briquet de Provence,Briquet de Provence,,,Wikipedia
+99,Briquet Griffon Vendeen,Briquet Griffon Vendéen,19,6,FCI
+100,Brittany,Brittany,95,7,FCI
+101,Broholmer,Broholmer,315,2,FCI
+102,Bruno Jura Hound,Bruno Jura Hound,,,Wikipedia
+103,Bucovina Shepherd Dog,Bucovina Shepherd Dog,357,2,FCI
+104,Bulgarian Hound,Bulgarian Hound,,,Wikipedia
+105,Bull Arab,Bull Arab,,,Wikipedia
+106,Bull Terrier,Bull Terrier,11,3,FCI
+107,Bulldog,Bulldog,149,2,FCI
+108,Bullmastiff,Bullmastiff,157,2,FCI
+109,Bully Kutta,Bully Kutta,,,Wikipedia
+110,Burgos Pointer,Burgos Pointer,90,7,FCI
+111,Ca de Bou,Ca de Bou,249,2,FCI
+112,Ca de Conills,Ca de Conills,,,Wikipedia
+113,Ca Me Mallorqui,Ca Mè Mallorquí,,,Wikipedia
+114,Ca Rater Mallorqui,Ca Rater Mallorquí,,,Wikipedia
+115,Cairn Terrier,Cairn Terrier,4,3,FCI
+116,Calupoh,Calupoh,,,Wikipedia
+117,Campeiro Bulldog,Campeiro Bulldog,374,,FCI provisional
+118,Can de Chira,Can de Chira,,,Wikipedia
+119,Can de Palleiro,Can de Palleiro,,,Wikipedia
+120,Canaan Dog,Canaan Dog,273,5,FCI
+121,Canadian Eskimo Dog,Canadian Eskimo Dog,211,5,FCI
+122,Cane Corso,Cane Corso,343,2,FCI
+123,Cane di Oropa,Cane di Oropa,,,Wikipedia
+124,Cane Fonnese,Cane Fonnese,,,Wikipedia
+125,Cane Paratore,Cane Paratore,,,Wikipedia
+126,Cantabrian Water Dog,Cantabrian Water Dog,,,Wikipedia
+127,Cao de Gado Transmontano,Cão de Gado Transmontano,368,,FCI provisional
+128,Cardigan Welsh Corgi,Cardigan Welsh Corgi,38,1,FCI
+129,Carea Leones,Carea Leonés,,,Wikipedia
+130,Carolina Dog,Carolina Dog,,,Wikipedia
+131,Carpathian Shepherd Dog,Carpathian Shepherd Dog,350,1,FCI
+132,Castro Laboreiro Dog,Castro Laboreiro Dog,170,2,FCI
+133,Catahoula Leopard Dog,Catahoula Leopard Dog,,,Wikipedia
+134,Catalan Sheepdog,Catalan Sheepdog,87,1,FCI
+135,Caucasian Shepherd Dog,Caucasian Shepherd Dog,328,2,FCI
+136,Cavalier King Charles Spaniel,Cavalier King Charles Spaniel,136,9,FCI
+137,Central Asian Shepherd Dog,Central Asian Shepherd Dog,335,2,FCI
+138,Cesky Fousek,Český Fousek,245,7,FCI
+139,Cesky Terrier,Cesky Terrier,246,3,FCI
+140,Chesapeake Bay Retriever,Chesapeake Bay Retriever,263,8,FCI
+141,Chien Francais Blanc et Noir,Chien Français Blanc et Noir,220,6,FCI
+142,Chien Francais Blanc et Orange,Chien Français Blanc et Orange,316,6,FCI
+143,Chien Francais Tricolore,Chien Français Tricolore,219,6,FCI
+144,Chihuahua,Chihuahua,218,9,FCI
+145,Chilean Terrier,Chilean Terrier,,,Wikipedia
+146,Chinese Crested Dog,Chinese Crested Dog,288,9,FCI
+147,Chinook,Chinook,,,Wikipedia
+148,Chippiparai,Chippiparai,,,Wikipedia
+149,Chongqing,Chongqing,,,Wikipedia
+150,Chortai,Chortai,,,Wikipedia
+151,Chow Chow,Chow Chow,205,5,FCI
+152,Chukotka sled dog,Chukotka sled dog,,,Wikipedia
+153,Cimarron Uruguayo,Cimarrón Uruguayo,353,2,FCI
+154,Cirneco dell'Etna,Cirneco dell'Etna,199,5,FCI
+155,Clumber Spaniel,Clumber Spaniel,109,8,FCI
+156,Colombian Fino Hound,Colombian Fino Hound,376,,FCI provisional
+157,Continental bulldog,Continental bulldog,369,,FCI provisional
+158,Continental Toy Spaniel,Continental Toy Spaniel,77,9,FCI
+159,Corsican Dog,Corsican Dog,,,Wikipedia
+160,Coton de Tulear,Coton de Tulear,283,9,FCI
+161,Cretan Hound,Cretan Hound,,,Wikipedia
+162,Croatian Shepherd Dog,Croatian Shepherd Dog,277,1,FCI
+163,Curly-coated Retriever,Curly-coated Retriever,110,8,FCI
+164,Czechoslovakian Wolfdog,Czechoslovakian Wolfdog,332,1,FCI
+165,Dachshund,Dachshund,148,4,FCI
+166,Dalmatian,Dalmatian,153,6,FCI
+167,Dandie Dinmont Terrier,Dandie Dinmont Terrier,168,3,FCI
+168,Danish Spitz,Danish Spitz,,,Wikipedia
+169,Danish-Swedish Farmdog,Danish–Swedish Farmdog,356,2,FCI
+170,Denmark Feist,Denmark Feist,,,Wikipedia
+171,Dikkulak,Dikkulak,,,Wikipedia
+172,Dobermann,Dobermann,143,2,FCI
+173,Dogo Argentino,Dogo Argentino,292,2,FCI
+174,Dogo Sardesco,Dogo Sardesco,,,Wikipedia
+175,Dogue Brasileiro,Dogue Brasileiro,,,Wikipedia
+176,Dogue de Bordeaux,Dogue de Bordeaux,116,2,FCI
+177,Donggyeongi,Donggyeongi,,,Wikipedia
+178,Drentse Patrijshond,Drentse Patrijshond,224,7,FCI
+179,Drever,Drever,130,6,FCI
+180,Dunker,Dunker,203,6,FCI
+181,Dutch Shepherd,Dutch Shepherd,223,1,FCI
+182,Dutch Smoushond,Dutch Smoushond,308,2,FCI
+183,East European Shepherd,East European Shepherd,,,Wikipedia
+184,East Siberian Laika,East Siberian Laika,305,5,FCI
+185,Ecuadorian Hairless Dog,Ecuadorian Hairless Dog,,,Wikipedia
+186,English Cocker Spaniel,English Cocker Spaniel,5,8,FCI
+187,English Foxhound,English Foxhound,159,6,FCI
+188,English Mastiff,English Mastiff,264,2,FCI
+189,English Setter,English Setter,2,7,FCI
+190,English Shepherd,English Shepherd,,,Wikipedia
+191,English Springer Spaniel,English Springer Spaniel,125,8,FCI
+192,English Toy Terrier,English Toy Terrier (Black & Tan),13,3,FCI
+193,Entlebucher Mountain Dog,Entlebucher Mountain Dog,47,2,FCI
+194,Erbi Txakur,Erbi Txakur,,,Wikipedia
+195,Estonian Hound,Estonian Hound,366,,FCI provisional
+196,Estrela Mountain Dog,Estrela Mountain Dog,173,2,FCI
+197,Eurasier,Eurasier,291,5,FCI
+198,Field Spaniel,Field Spaniel,123,8,FCI
+199,Fila Brasileiro,Fila Brasileiro,225,2,FCI
+200,Finnish Hound,Finnish Hound,51,6,FCI
+201,Finnish Lapphund,Finnish Lapphund,189,5,FCI
+202,Finnish Spitz,Finnish Spitz,49,5,FCI
+203,Flat-coated Retriever,Flat-coated Retriever,121,8,FCI
+204,Florida Brown Dog,Florida Brown Dog a/k/a Florida Cracker Cur,,,Wikipedia
+205,French Bulldog,French Bulldog,101,9,FCI
+206,French Spaniel,French Spaniel,175,7,FCI
+207,Galgo Espanol,Galgo Español,285,10,FCI
+208,Gascon Saintongeois,Gascon Saintongeois,21,6,FCI
+209,Gaucho sheepdog,Gaucho sheepdog,,,Wikipedia
+210,Georgian Shepherd,Georgian Shepherd,,,Wikipedia
+211,German Hound,German Hound,299,6,FCI
+212,German Longhaired Pointer,German Longhaired Pointer,117,7,FCI
+213,German Pinscher,German Pinscher,184,2,FCI
+214,German Roughhaired Pointer,German Roughhaired Pointer,232,7,FCI
+215,German Shepherd,German Shepherd,166,1,FCI
+216,German Shorthaired Pointer,German Shorthaired Pointer,119,7,FCI
+217,German Spaniel,German Spaniel,104,8,FCI
+218,German Spitz,German Spitz,97,5,FCI
+219,German Wirehaired Pointer,German Wirehaired Pointer,98,7,FCI
+220,Giant Schnauzer,Giant Schnauzer,181,2,FCI
+221,Glen of Imaal Terrier,Glen of Imaal Terrier,302,3,FCI
+222,Golden Retriever,Golden Retriever,111,8,FCI
+223,Gonczy Polski,Gończy Polski,354,6,FCI
+224,Gordon Setter,Gordon Setter,6,7,FCI
+225,Grand Anglo-Francais Blanc et Noir,Grand Anglo-Français Blanc et Noir,323,6,FCI
+226,Grand Anglo-Francais Blanc et Orange,Grand Anglo-Français Blanc et Orange,324,6,FCI
+227,Grand Anglo-Francais Tricolore,Grand Anglo-Français Tricolore,322,6,FCI
+228,Grand Basset Griffon Vendeen,Grand Basset Griffon Vendéen,33,6,FCI
+229,Grand Bleu de Gascogne,Grand Bleu de Gascogne,22,6,FCI
+230,Grand Griffon Vendeen,Grand Griffon Vendéen,282,6,FCI
+231,Great Dane,Great Dane,235,2,FCI
+232,Greater Swiss Mountain Dog,Greater Swiss Mountain Dog,58,2,FCI
+233,Greek Harehound,Greek Harehound,214,6,FCI
+234,Greek Shepherd,Greek Shepherd,,,Wikipedia
+235,Greenland Dog,Greenland Dog,274,5,FCI
+236,Greyhound,Greyhound,158,10,FCI
+237,Griffon Belge,Griffon Belge,81,9,FCI
+238,Griffon Bleu de Gascogne,Griffon Bleu de Gascogne,32,6,FCI
+239,Griffon Bruxellois,Griffon Bruxellois,80,9,FCI
+240,Griffon Fauve de Bretagne,Griffon Fauve de Bretagne,66,6,FCI
+241,Griffon Nivernais,Griffon Nivernais,17,6,FCI
+242,Groenendael,Groenendael,15,1,FCI
+243,Gull Dong,Gull Dong,,,Wikipedia
+244,Gull Terrier,Gull Terrier,,,Wikipedia
+245,Halden Hound,Halden Hound,267,6,FCI
+246,Hallefors Elkhound,Hällefors Elkhound,,,Wikipedia
+247,Hamiltonstovare,Hamiltonstövare,132,6,FCI
+248,Hanover Hound,Hanover Hound,213,6,FCI
+249,Harrier,Harrier,295,6,FCI
+250,Havanese,Havanese,250,9,FCI
+251,Himalayan Sheepdog,Himalayan Sheepdog,,,Wikipedia
+252,Hmong bobtail dog,Hmong bobtail dog,,,Wikipedia
+253,Hokkaido,Hokkaido,261,5,FCI
+254,Hovawart,Hovawart,190,2,FCI
+255,Huntaway,Huntaway,,,Wikipedia
+256,Hygen Hound,Hygen Hound,266,6,FCI
+257,Ibizan Hound,Ibizan Hound,89,5,FCI
+258,Icelandic Sheepdog,Icelandic Sheepdog,289,5,FCI
+259,Indian pariah dog,Indian pariah dog,,,Wikipedia
+260,Indian Spitz,Indian Spitz,,,Wikipedia
+261,Irish Red and White Setter,Irish Red and White Setter,330,7,FCI
+262,Irish Setter,Irish Setter,120,7,FCI
+263,Irish Terrier,Irish Terrier,139,3,FCI
+264,Irish Water Spaniel,Irish Water Spaniel,124,8,FCI
+265,Irish Wolfhound,Irish Wolfhound,160,10,FCI
+266,Istrian Coarse-haired Hound,Istrian Coarse-haired Hound,152,6,FCI
+267,Istrian Short-haired Hound,Istrian Short-haired Hound,151,6,FCI
+268,Italian Greyhound,Italian Greyhound,200,10,FCI
+269,Jack Russell Terrier,Jack Russell Terrier,345,3,FCI
+270,Jagdterrier,Jagdterrier,103,3,FCI
+271,Jamthund,Jämthund,42,5,FCI
+272,Japanese Chin,Japanese Chin,206,9,FCI
+273,Japanese Spitz,Japanese Spitz,262,5,FCI
+274,Japanese Terrier,Japanese Terrier,259,3,FCI
+275,Jeju,Jeju,,,Wikipedia
+276,Jindo,Jindo,334,5,FCI
+277,Jonangi,Jonangi,,,Wikipedia
+278,Kai Ken,Kai Ken,317,5,FCI
+279,Kaikadi,Kaikadi,,,Wikipedia
+280,Kamchatka Sled Dog,Kamchatka Sled Dog,,,Wikipedia
+281,Kangal Shepherd Dog,Kangal Shepherd Dog,331,2,FCI
+282,Kanni,Kanni,,,Wikipedia
+283,Karakachan,Karakachan,,,Wikipedia
+284,Karelian Bear Dog,Karelian Bear Dog,48,5,FCI
+285,Karelo-Finnish Laika,Karelo-Finnish Laika,,,Wikipedia
+286,Kars,Kars,,,Wikipedia
+287,Karst Shepherd,Karst Shepherd,278,2,FCI
+288,Kazakh Tazy,Kazakh Tazy,372,,FCI provisional
+289,Keeshond,Keeshond,,,Wikipedia
+290,Kerry Beagle,Kerry Beagle,,,Wikipedia
+291,Kerry Blue Terrier,Kerry Blue Terrier,3,3,FCI
+292,Khala,Khala,,,Wikipedia
+293,King Charles Spaniel,King Charles Spaniel,128,9,FCI
+294,King Shepherd,King Shepherd,,,Wikipedia
+295,Kintamani,Kintamani,362,,FCI provisional
+296,Kishu,Kishu,318,5,FCI
+297,Kokoni,Kokoni,,,Wikipedia
+298,Kombai,Kombai,,,Wikipedia
+299,Komondor,Komondor,53,1,FCI
+300,Kooikerhondje,Kooikerhondje,314,8,FCI
+301,Koolie,Koolie,,,Wikipedia
+302,Kromfohrlander,Kromfohrländer,192,9,FCI
+303,Kuchi,Kuchi,,,Wikipedia
+304,Kunma,Kunma,,,Wikipedia
+305,Kunming,Kunming,,,Wikipedia
+306,Kurdish Mastiff,Kurdish Mastiff,,,Wikipedia
+307,Kuvasz,Kuvasz,54,1,FCI
+308,Labrador Retriever,Labrador Retriever,122,8,FCI
+309,Laekenois,Laekenois,15,1,FCI
+310,Lagotto Romagnolo,Lagotto Romagnolo,298,8,FCI
+311,Lai,Lài,,,Wikipedia
+312,Laizhou Hong,Laizhou Hong,,,Wikipedia
+313,Lakeland Terrier,Lakeland Terrier,70,3,FCI
+314,Lancashire Heeler,Lancashire Heeler,360,,FCI provisional
+315,Landseer,Landseer,226,2,FCI
+316,Langqing,Langqing,,,Wikipedia
+317,Lapponian Herder,Lapponian Herder,284,5,FCI
+318,Large Munsterlander,Large Münsterländer,118,7,FCI
+319,Leonberger,Leonberger,145,2,FCI
+320,Levriero Sardo,Levriero Sardo,,,Wikipedia
+321,Lhasa Apso,Lhasa Apso,227,9,FCI
+322,Liangshan Dog,Liangshan Dog,,,Wikipedia
+323,Lithuanian Hound,Lithuanian Hound,,,Wikipedia
+324,Lobito Herreno,Lobito Herreño,,,Wikipedia
+325,Lowchen,Löwchen,233,9,FCI
+326,Lucas Terrier,Lucas Terrier,,,Wikipedia
+327,Lupo Italiano,Lupo Italiano,,,Wikipedia
+328,Macedonian Shepherd Dog,Macedonian Shepherd Dog,378,,FCI provisional
+329,Magyar Agar,Magyar Agár,240,10,FCI
+330,Mahratta Hound,Mahratta Hound,,,Wikipedia
+331,Majorca Shepherd Dog,Majorca Shepherd Dog,321,1,FCI
+332,Malinois,Malinois,15,1,FCI
+333,Maltese,Maltese,65,9,FCI
+334,Manchester Terrier,Manchester Terrier,71,3,FCI
+335,Maneto,Maneto,,,Wikipedia
+336,Mantiqueira Shepherd,Mantiqueira Shepherd,,,Wikipedia
+337,Maremmano-Abruzzese Sheepdog,Maremmano-Abruzzese Sheepdog,201,1,FCI
+338,Markiesje,Markiesje,,,Wikipedia
+339,McNab,McNab,,,Wikipedia
+340,Mi-Ki,Mi-Ki,,,Wikipedia
+341,Miniature American Shepherd,Miniature American Shepherd,367,,FCI provisional
+342,Miniature Bull Terrier,Miniature Bull Terrier,359,3,FCI
+343,Miniature Fox Terrier,Miniature Fox Terrier,,,Wikipedia
+344,Miniature Pinscher,Miniature Pinscher,185,2,FCI
+345,Miniature Schnauzer,Miniature Schnauzer,183,2,FCI
+346,Mojee,Mojee,,,Wikipedia
+347,Molossus of Epirus,Molossus of Epirus,,,Wikipedia
+348,Montenegrin Mountain Hound,Montenegrin Mountain Hound,279,6,FCI
+349,Moscow Watchdog,Moscow Watchdog,,,Wikipedia
+350,Mountain Cur,Mountain Cur,,,Wikipedia
+351,Mountain Feist,Mountain Feist,,,Wikipedia
+352,Mudhol Hound,Mudhol Hound,,,Wikipedia
+353,Mudi,Mudi,238,1,FCI
+354,Neapolitan Mastiff,Neapolitan Mastiff,197,2,FCI
+355,Nenets Herding Laika,Nenets Herding Laika,,,Wikipedia
+356,New Zealand Heading Dog,New Zealand Heading Dog,,,Wikipedia
+357,Newfoundland,Newfoundland,50,2,FCI
+358,Norfolk Terrier,Norfolk Terrier,272,3,FCI
+359,Norrbottenspets,Norrbottenspets,276,5,FCI
+360,Northern Inuit Dog,Northern Inuit Dog,,,Wikipedia
+361,Norwegian Buhund,Norwegian Buhund,237,5,FCI
+362,Norwegian Elkhound,Norwegian Elkhound,242,5,FCI
+363,Norwegian Lundehund,Norwegian Lundehund,265,5,FCI
+364,Norwich Terrier,Norwich Terrier,72,3,FCI
+365,Nova Scotia Duck Tolling Retriever,Nova Scotia Duck Tolling Retriever,312,8,FCI
+366,Old Danish Pointer,Old Danish Pointer,281,7,FCI
+367,Old English Sheepdog,Old English Sheepdog,16,1,FCI
+368,Olde English Bulldogge,Olde English Bulldogge,,,Wikipedia
+369,Otterhound,Otterhound,294,6,FCI
+370,Pachon Navarro,Pachón Navarro,,,Wikipedia
+371,Parson Russell Terrier,Parson Russell Terrier,339,3,FCI
+372,Pastor Garafiano,Pastor Garafiano,,,Wikipedia
+373,Pastore della Lessinia e del Lagorai,Pastore della Lessinia e del Lagorai,,,Wikipedia
+374,Patagonian Sheepdog,Patagonian Sheepdog,,,Wikipedia
+375,Patterdale Terrier,Patterdale Terrier,,,Wikipedia
+376,Pekingese,Pekingese,207,9,FCI
+377,Pembroke Welsh Corgi,Pembroke Welsh Corgi,39,1,FCI
+378,Perdigueiro Galego,Perdigueiro Galego,,,Wikipedia
+379,Perro Majorero,Perro Majorero,,,Wikipedia
+380,Peruvian Hairless Dog,Peruvian Hairless Dog,310,5,FCI
+381,Petit Basset Griffon Vendeen,Petit Basset Griffon Vendéen,67,6,FCI
+382,Petit Bleu de Gascogne,Petit Bleu de Gascogne,31,6,FCI
+383,Petit Brabancon,Petit Brabancon,82,9,FCI
+384,Pharaoh Hound,Pharaoh Hound,248,5,FCI
+385,Phu Quoc Ridgeback,Phu Quoc Ridgeback,,,Wikipedia
+386,Picardy Spaniel,Picardy Spaniel,108,7,FCI
+387,Plott Hound,Plott Hound,,,Wikipedia
+388,Plummer Terrier,Plummer Terrier,,,Wikipedia
+389,Podenco Andaluz,Podenco Andaluz,,,Wikipedia
+390,Podenco Canario,Podenco Canario,329,5,FCI
+391,Podenco Valenciano,Podenco Valenciano,,,Wikipedia
+392,Pointer,Pointer,1,7,FCI
+393,Poitevin,Poitevin,24,6,FCI
+394,Polish Greyhound,Polish Greyhound,333,10,FCI
+395,Polish Hound,Polish Hound,52,6,FCI
+396,Polish Lowland Sheepdog,Polish Lowland Sheepdog,251,1,FCI
+397,Pomeranian,Pomeranian,,,Wikipedia
+398,Pont-Audemer Spaniel,Pont-Audemer Spaniel,114,7,FCI
+399,Poodle,Poodle,172,9,FCI
+400,Porcelaine,Porcelaine,30,6,FCI
+401,Portuguese Podengo,Portuguese Podengo,94,5,FCI
+402,Portuguese Pointer,Portuguese Pointer,187,7,FCI
+403,Portuguese Sheepdog,Portuguese Sheepdog,93,1,FCI
+404,Portuguese Water Dog,Portuguese Water Dog,37,8,FCI
+405,Posavac Hound,Posavac Hound,154,6,FCI
+406,Prazsky Krysarik,Pražský Krysařík,363,,FCI provisional
+407,Presa Canario,Presa Canario,346,2,FCI
+408,Pudelpointer,Pudelpointer,216,7,FCI
+409,Pug,Pug,253,9,FCI
+410,Puli,Puli,55,1,FCI
+411,Pumi,Pumi,56,1,FCI
+412,Pungsan,Pungsan,,,Wikipedia
+413,Pyrenean Mastiff,Pyrenean Mastiff,92,2,FCI
+414,Pyrenean Mountain Dog,Pyrenean Mountain Dog,137,2,FCI
+415,Pyrenean Sheepdog,Pyrenean Sheepdog,141,1,FCI
+416,Rafeiro do Alentejo,Rafeiro do Alentejo,96,2,FCI
+417,Rajapalayam,Rajapalayam,,,Wikipedia
+418,Rampur Greyhound,Rampur Greyhound,,,Wikipedia
+419,Rastreador Brasileiro,Rastreador Brasileiro,275,6,FCI
+420,Rat Terrier,Rat Terrier,,,Wikipedia
+421,Ratonero Murciano,Ratonero Murciano,,,Wikipedia
+422,Redbone Coonhound,Redbone Coonhound,,,Wikipedia
+423,Rhodesian Ridgeback,Rhodesian Ridgeback,146,6,FCI
+424,Rize Koyun,Rize Koyun,,,Wikipedia
+425,Romanian Mioritic Shepherd Dog,Romanian Mioritic Shepherd Dog,349,1,FCI
+426,Romanian Raven Shepherd Dog,Romanian Raven Shepherd Dog,373,,FCI provisional
+427,Rottweiler,Rottweiler,147,2,FCI
+428,Rough Collie,Rough Collie,156,1,FCI
+429,Russian Spaniel,Russian Spaniel,,,Wikipedia
+430,Russkiy Toy,Russkiy Toy,352,9,FCI
+431,Russo-European Laika,Russo-European Laika,304,5,FCI
+432,Ryukyu,Ryukyu,,,Wikipedia
+433,Saarloos Wolfdog,Saarloos Wolfdog,311,1,FCI
+434,Sabueso Espanol,Sabueso Español,204,6,FCI
+435,Saint Miguel Cattle Dog,Saint Miguel Cattle Dog,340,2,FCI
+436,Saint-Usuge Spaniel,Saint-Usuge Spaniel,,,Wikipedia
+437,Saluki,Saluki,269,10,FCI
+438,Samoyed,Samoyed,212,5,FCI
+439,Sapsali,Sapsali,,,Wikipedia
+440,Sarabi,Sarabi,,,Wikipedia
+441,Sarail Hound,Sarail Hound,,,Wikipedia
+442,Sarplaninac,Šarplaninac,41,2,FCI
+443,Schapendoes,Schapendoes,313,1,FCI
+444,Schillerstovare,Schillerstövare,131,6,FCI
+445,Schipperke,Schipperke,83,1,FCI
+446,Schweizer Laufhund,Schweizer Laufhund,59,6,FCI
+447,Schweizerischer Niederlaufhund,Schweizerischer Niederlaufhund,60,6,FCI
+448,Scottish Deerhound,Scottish Deerhound,164,10,FCI
+449,Scottish Terrier,Scottish Terrier,73,3,FCI
+450,Sealyham Terrier,Sealyham Terrier,74,3,FCI
+451,Segugio dell'Appennino,Segugio dell'Appennino,375,,FCI provisional
+452,Segugio Italiano a Pelo Forte,Segugio Italiano a Pelo Forte,198,6,FCI
+453,Segugio Italiano a Pelo Raso,Segugio Italiano a Pelo Raso,337,6,FCI
+454,Segugio Maremmano,Segugio Maremmano,361,,FCI provisional
+455,Serbian Hound,Serbian Hound,150,6,FCI
+456,Serbian Tricolour Hound,Serbian Tricolour Hound,229,6,FCI
+457,Serrano Bulldog,Serrano Bulldog,,,Wikipedia
+458,Shar Pei,Shar Pei,309,2,FCI
+459,Shetland Sheepdog,Shetland Sheepdog,88,1,FCI
+460,Shiba Inu,Shiba Inu,257,5,FCI
+461,Shih Tzu,Shih Tzu,208,9,FCI
+462,Shikoku,Shikoku,319,5,FCI
+463,Shiloh Shepherd,Shiloh Shepherd,,,Wikipedia
+464,Siberian Husky,Siberian Husky,270,5,FCI
+465,Silken Windhound,Silken Windhound,,,Wikipedia
+466,Sinhala Hound,Sinhala Hound,,,Wikipedia
+467,Skye Terrier,Skye Terrier,75,3,FCI
+468,Sloughi,Sloughi,188,10,FCI
+469,Slovak Cuvac,Slovak Cuvac,142,1,FCI
+470,Slovak Rough-haired Pointer,Slovak Rough-haired Pointer,320,7,FCI
+471,Slovensky kopov,Slovenský kopov,244,6,FCI
+472,Smaland Hound,Smaland Hound,129,6,FCI
+473,Small Medimurje Dog,Small Međimurje Dog,,,Wikipedia
+474,Small Munsterlander,Small Münsterländer,102,7,FCI
+475,Smithfield,Smithfield,,,Wikipedia
+476,Smooth Collie,Smooth Collie,296,1,FCI
+477,Smooth Fox Terrier,Smooth Fox Terrier,12,3,FCI
+478,Smooth-faced Pyrenean Sheepdog,Smooth-faced Pyrenean Sheepdog,138,1,FCI
+479,Soft-coated Wheaten Terrier,Soft-coated Wheaten Terrier,40,3,FCI
+480,South Russian Ovcharka,South Russian Ovcharka,326,1,FCI
+481,Spanish Mastiff,Spanish Mastiff,91,2,FCI
+482,Spanish Water Dog,Spanish Water Dog,336,8,FCI
+483,Spino degli Iblei,Spino degli Iblei,,,Wikipedia
+484,Spinone Italiano,Spinone Italiano,165,7,FCI
+485,Sporting Lucas Terrier,Sporting Lucas Terrier,,,Wikipedia
+486,St. Bernard,St. Bernard,61,2,FCI
+487,St. Hubert Jura Hound,St. Hubert Jura Hound,,,Wikipedia
+488,Stabyhoun,Stabyhoun,222,7,FCI
+489,Staffordshire Bull Terrier,Staffordshire Bull Terrier,76,3,FCI
+490,Standard Schnauzer,Standard Schnauzer,182,2,FCI
+491,Stephens Stock,Stephens Stock,,,Wikipedia
+492,Styrian Coarse-haired Hound,Styrian Coarse-haired Hound,62,6,FCI
+493,Sussex Spaniel,Sussex Spaniel,127,8,FCI
+494,Swedish Lapphund,Swedish Lapphund,135,5,FCI
+495,Swedish Vallhund,Swedish Vallhund,14,5,FCI
+496,Taigan,Taigan,,,Wikipedia
+497,Taiwan Dog,Taiwan Dog,348,5,FCI
+498,Tamaskan Dog,Tamaskan Dog,,,Wikipedia
+499,Tang Dog,Tang Dog,,,Wikipedia
+500,Tarsus catalburun,Tarsus çatalburun,,,Wikipedia
+501,Tatra Shepherd Dog,Tatra Shepherd Dog,252,1,FCI
+502,Tatransky duric,Tatranský durič,377,,FCI provisional
+503,Teddy Roosevelt Terrier,Teddy Roosevelt Terrier,,,Wikipedia
+504,Telomian,Telomian,,,Wikipedia
+505,Tenterfield Terrier,Tenterfield Terrier,,,Wikipedia
+506,Tervuren,Tervuren,15,1,FCI
+507,Thai Bangkaew Dog,Thai Bangkaew Dog,358,5,FCI
+508,Thai Ridgeback,Thai Ridgeback,338,5,FCI
+509,Tibetan Kyi Apso,Tibetan Kyi Apso,,,Wikipedia
+510,Tibetan Mastiff,Tibetan Mastiff,230,2,FCI
+511,Tibetan spaniel,Tibetan spaniel,231,9,FCI
+512,Tibetan Terrier,Tibetan Terrier,209,9,FCI
+513,Tonya Finosu,Tonya Finosu,,,Wikipedia
+514,Tornjak,Tornjak,355,2,FCI
+515,Tosa,Tosa,260,2,FCI
+516,Toy Fox Terrier,Toy Fox Terrier,,,Wikipedia
+517,Toy Manchester Terrier,Toy Manchester Terrier,,,Wikipedia
+518,Transylvanian Hound,Transylvanian Hound,241,6,FCI
+519,Treeing Cur,Treeing Cur,,,Wikipedia
+520,Treeing Tennessee Brindle,Treeing Tennessee Brindle,,,Wikipedia
+521,Treeing Walker Coonhound,Treeing Walker Coonhound,,,Wikipedia
+522,Trigg Hound,Trigg Hound,,,Wikipedia
+523,Tyrolean Hound,Tyrolean Hound,68,6,FCI
+524,Valdueza,Valdueza,,,Wikipedia
+525,Valencian Terrier,Valencian Terrier,370,,FCI provisional
+526,Veadeiro Pampeano,Veadeiro Pampeano,,,Wikipedia
+527,Vikhan,Vikhan,,,Wikipedia
+528,Villano de Las Encartaciones,Villano de Las Encartaciones,,,Wikipedia
+529,Villanuco de Las Encartaciones,Villanuco de Las Encartaciones,,,Wikipedia
+530,Vizsla,Vizsla,57,7,FCI
+531,Volkosob,Volkosob,,,Wikipedia
+532,Volpino Italiano,Volpino Italiano,195,5,FCI
+533,Weimaraner,Weimaraner,99,7,FCI
+534,Welsh Hound,Welsh Hound,,,Wikipedia
+535,Welsh Sheepdog,Welsh Sheepdog,,,Wikipedia
+536,Welsh Springer Spaniel,Welsh Springer Spaniel,126,8,FCI
+537,Welsh Terrier,Welsh Terrier,78,3,FCI
+538,West Country Harrier,West Country Harrier,,,Wikipedia
+539,West Highland White Terrier,West Highland White Terrier,85,3,FCI
+540,West Siberian Laika,West Siberian Laika,306,5,FCI
+541,Westphalian Dachsbracke,Westphalian Dachsbracke,100,6,FCI
+542,Wetterhoun,Wetterhoun,221,8,FCI
+543,Whippet,Whippet,162,10,FCI
+544,White Shepherd,White Shepherd,,,Wikipedia
+545,White Swiss Shepherd Dog,White Swiss Shepherd Dog,347,1,FCI
+546,Wire Fox Terrier,Wire Fox Terrier,169,3,FCI
+547,Wirehaired Pointing Griffon,Wirehaired Pointing Griffon,107,7,FCI
+548,Wirehaired Vizsla,Wirehaired Vizsla,239,7,FCI
+549,Xiasi Dog,Xiasi Dog,,,Wikipedia
+550,Xigou,Xigou,,,Wikipedia
+551,Xoloitzcuintle,Xoloitzcuintle,234,5,FCI
+552,Yakutian Laika,Yakutian Laika,365,,FCI provisional
+553,Yorkshire Terrier,Yorkshire Terrier,86,3,FCI
+554,Zerdava,Zerdava,,,Wikipedia

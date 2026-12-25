@@ -1,0 +1,16 @@
+<resources>
+    <jsonData id="R00" filename="r00.json" />
+    <jsonData id="R01" filename="r01.json" />
+    <jsonData id="R02" filename="r02.json" />
+    <jsonData id="R03" filename="r03.json" />
+    <jsonData id="R04" filename="r04.json" />
+    <jsonData id="R05" filename="r05.json" />
+    <jsonData id="R06" filename="r06.json" />
+    <jsonData id="R07" filename="r07.json" />
+    <jsonData id="R08" filename="r08.json" />
+    <jsonData id="R09" filename="r09.json" />
+    <jsonData id="R10" filename="r10.json" />
+    <jsonData id="R11" filename="r11.json" />
+    <jsonData id="R12" filename="r12.json" />
+    <jsonData id="R13" filename="r13.json" />
+</resources>

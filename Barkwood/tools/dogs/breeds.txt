@@ -1,0 +1,570 @@
+# One line per breed: name; archetype; changes; colours. See dogs.py for the vocabulary.
+@BI
+Airedale Terrier;terr;large saddle;tan,black
+Beagle;hound;small
+Bearded Collie;shag;w:blaze,muzzle,bib,paws;grey
+Bedlington Terrier;water;terrier s:long t:whip +topknot;paleblue
+Border Collie;collie;;black
+Border Terrier;terr;small t:sabre m:ears;tan,brown
+Bull Terrier;apbt;s:long e:prick t:sabre w:;white
+Bulldog;bull;patch w:blaze,muzzle,bib;white,fawn
+Bullmastiff;mast;m:muzzle,ears;fawn
+Cairn Terrier;terr;small e:small m:ears;wheat,brown
+Cardigan Welsh Corgi;collie;corgi f:short e:bat t:brush;brindlebrown
+Cavalier King Charles Spaniel;span;small s:short w:blaze,muzzle;white,chestnut
+Clumber Spaniel;span;low s:short;white,cream
+Curly-coated Retriever;water;large t:otter;black
+Dandie Dinmont Terrier;terr;low e:drop t:sabre +topknot;pepper
+English Cocker Spaniel;span;solid;gold
+English Foxhound;hound;large e:drop
+English Mastiff;mast;giant m:muzzle,ears;fawn
+English Setter;setter;roan;white,black,white
+English Springer Spaniel;span;w:blaze,muzzle;white,liver
+English Toy Terrier;pinsch;;black,tan
+Field Spaniel;span;solid;liver
+Flat-coated Retriever;setter;large e:drop;black
+Glen of Imaal Terrier;terr;low e:rose;wheat
+Golden Retriever;setter;large e:drop +tongue;gold
+Gordon Setter;setter;tan;black,chestnut
+Greyhound;sight;w:bib;paleblue
+Harrier;hound
+Irish Red and White Setter;setter;patch w:blaze,muzzle;white,red
+Irish Setter;setter;;mahogany
+Irish Terrier;terr;medium;red
+Irish Water Spaniel;water;large t:whip +topknot;liver
+Irish Wolfhound;sight;giant f:wire e:rose +beard;grey
+Jack Russell Terrier;rat;small w:blaze,muzzle;white,tan
+Kerry Beagle;scent;e:drop
+Kerry Blue Terrier;water;terrier e:button t:up +beard;slate
+King Charles Spaniel;span;small s:flat tan;black,chestnut
+Labrador Retriever;point;solid +tongue;yellow
+Lakeland Terrier;terr;saddle;tan,black
+Lancashire Heeler;scent;corgi e:prick t:curlthin
+Lucas Terrier;terr;low e:drop;tan
+Manchester Terrier;rat;medium tan t:whip;black,tan
+Miniature Bull Terrier;apbt;small s:long e:prick patch w:blaze;white,black
+Miniature Fox Terrier;rat;toy e:prick w:blaze;white,black
+Norfolk Terrier;terr;small e:button;red
+Norwich Terrier;terr;small e:small;wheat
+Old English Sheepdog;shag;giant t:bob w:muzzle,bib,paws,socks +tongue;paleblue
+Otterhound;griff;large;tan
+Parson Russell Terrier;terr;small patch;white,tan
+Patterdale Terrier;rat;small solid;black
+Pembroke Welsh Corgi;corgi
+Plummer Terrier;rat;small w:blaze,collar;chestnut,chestnut
+Pointer;point;patch t:whip w:blaze,muzzle;white,liver
+Rough Collie;collie;large s:long sable;gold,brown
+Scottish Deerhound;sight;f:wire +beard;slate
+Scottish Terrier;terr;low e:prick;black
+Sealyham Terrier;terr;low e:drop;white
+Shetland Sheepdog;collie;small s:long sable;red,brown
+Skye Terrier;shag;low e:wing;silver
+Smooth Collie;collie;large f:short s:long t:sabre saddle;tan,black
+Smooth Fox Terrier;rat;t:up w:blaze,muzzle;white,black
+Soft-coated Wheaten Terrier;terr;medium f:long;wheat
+Sporting Lucas Terrier;terr;small;silver
+Staffordshire Bull Terrier;apbt;heavy brindle;brindlebrown
+Sussex Spaniel;span;low solid;goldliver
+Welsh Hound;griff;large patch;white,tan
+Welsh Sheepdog;collie;e:drop;red
+Welsh Springer Spaniel;span;w:blaze,muzzle;white,red
+Welsh Terrier;terr;small saddle;tan,black
+West Country Harrier;hound;patch;white,lemon
+West Highland White Terrier;terr;small e:small;white
+Whippet;sight;medium w:blaze,bib,socks;fawn
+Wire Fox Terrier;terr;patch;white,chestnut
+Yorkshire Terrier;toy;e:small saddle t:up;tan,slate
+Smithfield;shag;e:drop t:bob;grey
+@FR
+Anglo-Francais de Petite Venerie;hound;s:long
+Ariege Pointer;point;patch;white,orange
+Ariegeois;hound;s:long patch;white,black
+Artois Hound;hound;s:short
+Barbet;water;f:curly +beard;brown
+Basset Artesien Normand;basset;;tan,black
+Basset Bleu de Gascogne;basset;roan;blueroan,black,black
+Basset Fauve de Bretagne;basset;f:wire solid w: +beard;red
+Beagle-Harrier;hound;small s:long
+Beauceron;gsd;tan e:button m: ;black,rust
+Berger Picard;gsd;f:wire solid m: +beard;wheat
+Biewer Terrier;toy;e:small patch;white,slate
+Billy;hound;large solid w:;cream
+Blue Picardy Spaniel;setter;roan;blueroan,black,black
+Bouvier des Ardennes;shag;large f:wire e:prick t:bob;slate
+Bouvier des Flandres;shag;large f:wire e:button t:bob +beard;charcoal
+Braque Francais;point;large;white,liver,liver
+Braque Francais Pyrenees;point;medium;white,liver,liver
+Braque Saint-Germain;point;patch;white,orange
+Braque d'Auvergne;point;;white,black,black
+Braque du Bourbonnais;point;t:bob;white,fawn,fawn
+Briard;shag;giant;wheat
+Briquet Griffon Vendeen;griff;patch;white,orange
+Briquet de Provence;hound;solid;chestnut
+Brittany;span;t:bob w:blaze;white,orange
+Chien Francais Blanc et Noir;hound;large s:long patch;white,black
+Chien Francais Blanc et Orange;hound;large s:long patch;white,orange
+Chien Francais Tricolore;hound;large s:long
+Continental Toy Spaniel;toy;e:wing s:mid patch w:blaze;white,chestnut
+Dogue de Bordeaux;mast;m: ;mahogany
+French Bulldog;bull;e:bat t:none brindle w:bib;brindlebrown
+French Spaniel;setter;patch;white,brown
+Gascon Saintongeois;hound;large roan;white,black,black
+Grand Anglo-Francais Blanc et Noir;hound;giant patch;white,black
+Grand Anglo-Francais Blanc et Orange;hound;giant patch;white,orange
+Grand Anglo-Francais Tricolore;hound;giant
+Grand Basset Griffon Vendeen;griff;low patch;white,orange
+Grand Bleu de Gascogne;hound;giant roan;blueroan,black,black
+Grand Griffon Vendeen;griff;large patch;white,lemon
+Griffon Bleu de Gascogne;griff;roan;blueroan,black,black
+Griffon Fauve de Bretagne;griff;;red
+Griffon Nivernais;griff;large;charcoal
+Lowchen;toy;small w:bib;cream
+Petit Basset Griffon Vendeen;griff;low small patch;white,grey
+Petit Bleu de Gascogne;hound;small roan;blueroan,black,black
+Picardy Spaniel;setter;roan;grey,brown,brown
+Poitevin;hound;large s:long;red,black
+Pont-Audemer Spaniel;span;f:curly roan +topknot;grey,brown,brown
+Poodle;water;s:long t:up +topknot;cream
+Porcelaine;hound;solid w:;white
+Pyrenean Mastiff;lgd;patch w:blaze;white,grey
+Pyrenean Mountain Dog;lgd;;white
+Pyrenean Sheepdog;shag;small;fawn
+Smooth-faced Pyrenean Sheepdog;collie;small e:semi w:bib;fawn
+Saint-Usuge Spaniel;span;roan;grey,brown,brown
+Corsican Dog;cur;brindle;brindlebrown
+Dutch Shepherd;gsd;brindle m: ;brindlebrown
+Dutch Smoushond;terr;small;yellow
+Drentse Patrijshond;setter;patch w:blaze;white,brown
+Groenendael;gsd;f:long solid;black
+Malinois;gsd;solid m:muzzle,ears;fawn
+Tervuren;gsd;f:long sable m:muzzle,ears;red,black
+Laekenois;gsd;f:wire solid +beard;fawn
+Griffon Belge;terr;toy s:flat;charcoal
+Griffon Bruxellois;terr;toy s:flat;red
+Petit Brabancon;bull;toy e:button t:up m:muzzle;red
+Keeshond;spitz;sable;silver,charcoal
+Kooikerhondje;span;small w:blaze,muzzle;white,orange
+Markiesje;span;small solid w:bib;black
+Saarloos Wolfdog;gsd;sable m: w:muzzle,belly;wolf,charcoal
+Schapendoes;shag;+tongue;grey
+Schipperke;spitz;small t:none;black
+Stabyhoun;setter;patch w:blaze,tailtip;white,black
+Wetterhoun;water;t:curl;black
+Wirehaired Pointing Griffon;point;f:wire +beard;grey,liver,liver
+Bichon Frise;toy;small f:curly;white
+@IB
+Alano Espanol;mast;large brindle;brindlebrown
+Andalusian Terrier;rat;w:blaze,muzzle saddle;white,black
+Barbado da Terceira;shag;;fawn
+Basque Shepherd Dog;collie;e:drop w: ;red
+Burgos Pointer;point;large e:long;white,liver,liver
+Ca Me Mallorqui;point;;white,brown,brown
+Ca Rater Mallorqui;pinsch;t:bob;black,tan
+Ca de Bou;bull;mastiff t:whip s:short;fawn
+Ca de Conills;podenco;w:bib;tan
+Can de Chira;collie;f:wire w:bib;tan
+Can de Palleiro;gsd;solid m: ;wheat
+Cantabrian Water Dog;water;small w:bib;black
+Cao de Gado Transmontano;lgd;f:short patch;white,fawn
+Carea Leones;collie;merle w:bib;grey,black
+Castro Laboreiro Dog;cur;brindle t:brush;wolfbrown
+Catalan Sheepdog;shag;e:drop;fawn
+Erbi Txakur;hound;small solid;tan
+Estrela Mountain Dog;lgd;t:brush sable m:muzzle;fawn,black
+Galgo Espanol;sight;brindle;brindlebrown
+Ibizan Hound;podenco
+Lobito Herreno;pariah;s:long;wolf
+Majorca Shepherd Dog;cur;e:button;black
+Maneto;podenco;low;red
+Pachon Navarro;point;e:long;white,orange,orange
+Pastor Garafiano;gsd;f:long solid m: ;gold
+Perdigueiro Galego;point;medium solid;chestnut
+Perro Majorero;cur;brindle e:button w:bib;wolfbrown
+Podenco Andaluz;podenco;;chestnut
+Podenco Canario;podenco;w:bib,blaze;red
+Podenco Valenciano;podenco;f:wire;tan
+Portuguese Podengo;podenco;small t:sabre;fawn
+Portuguese Pointer;point;solid w:bib;yellow
+Portuguese Sheepdog;shag;t:brush;brown
+Portuguese Water Dog;water;t:plume w:bib,paws;black
+Presa Canario;mast;brindle;brindlebrown
+Rafeiro do Alentejo;lgd;f:short patch w:blaze;white,wolfbrown
+Ratonero Murciano;pinsch;;brown,tan
+Sabueso Espanol;hound;patch e:long;white,red
+Saint Miguel Cattle Dog;cur;brindle t:bob e:button;wolfbrown
+Serrano Bulldog;bull;large patch;white,black
+Spanish Mastiff;lgd;mastiff f:short e:drop m:muzzle;fawn
+Spanish Water Dog;water;f:corded +mop;brown
+Valdueza;griff;patch;white,brown
+Valencian Terrier;rat;toy tan e:prick;black,tan
+Villano de Las Encartaciones;cur;brindle e:rose;brindlebrown
+Villanuco de Las Encartaciones;rat;tan;black,rust
+@IT
+Alopekis;spitz;small f:short;fawn
+Bergamasco Shepherd Dog;shag;f:corded;grey
+Bolognese;toy;f:curly;white
+Bracco Italiano;point;e:long;white,orange,orange
+Cane Corso;mast;m: ;slate
+Cane Fonnese;shag;f:wire;ash
+Cane Paratore;lgd;large t:brush;grey
+Cane di Oropa;collie;merle;grey,black
+Cirneco dell'Etna;podenco;medium w: ;tan
+Cretan Hound;sight;t:curl w:bib;cream
+Dogo Sardesco;apbt;brindle;brindlebrown
+Greek Harehound;scent
+Greek Shepherd;lgd;;black
+Italian Greyhound;sight;toy;slate
+Kokoni;toy;s:mid patch w:blaze;white,tan
+Lagotto Romagnolo;water;t:sabre;goldliver
+Levriero Sardo;sight;;fawn
+Lupo Italiano;gsd;sable m: ;wolf,charcoal
+Maltese;toy;;white
+Maremmano-Abruzzese Sheepdog;lgd;;ivory
+Molossus of Epirus;mast;brindle t:brush;wolfbrown
+Neapolitan Mastiff;mast;giant e:drop m: ;slate
+Pastore della Lessinia e del Lagorai;collie;merle e:drop;slate,black
+Segugio Italiano a Pelo Forte;griff;s:long;wheat
+Segugio Italiano a Pelo Raso;scent;s:long solid;red
+Segugio Maremmano;scent;solid;tan
+Segugio dell'Appennino;scent;small
+Spino degli Iblei;griff;large;ivory
+Spinone Italiano;griff;large;white
+Volpino Italiano;spitz;toy;white
+@AL
+Affenpinscher;terr;toy s:flat t:up;black
+Alpine Dachsbracke;basset;solid w: ;mahogany
+Appenzeller Sennenhund;swiss;f:short t:curl
+Austrian Black and Tan Hound;scent;large
+Austrian Pinscher;rat;solid e:button t:sabre w:bib;tan
+Bavarian Mountain Hound;scent;solid m:muzzle,ears;red
+Bernese Mountain Dog;swiss;giant f:long t:brush
+Boxer;apbt;s:flat e:button w:blaze,bib,socks m:muzzle;fawn
+Bruno Jura Hound;scent;;tan,black
+Continental bulldog;bull;brindle w:blaze,bib;brindlebrown
+Dachshund;scent;low t:whip s:long;brown,tan
+Dobermann;gsd;tan e:button t:whip m: ;black,rust
+Entlebucher Mountain Dog;swiss;small f:short t:bob
+Eurasier;spitz;medium m:muzzle;red
+German Hound;hound;solid;tan
+German Longhaired Pointer;setter;;brown
+German Pinscher;rat;medium solid t:sabre;red
+German Roughhaired Pointer;point;f:wire +beard;grey,brown,brown
+German Shepherd;gsd
+German Shorthaired Pointer;point;;grey,liver,liver
+German Spaniel;span;solid;brown
+German Spitz;spitz;;charcoal
+German Wirehaired Pointer;point;f:wire +beard;liver,brown,brown
+Giant Schnauzer;terr;giant;black
+Great Dane;mast;giant s:mid e:drop;fawn
+Greater Swiss Mountain Dog;swiss;giant f:short
+Hanover Hound;scent;large brindle;chestnut,brown
+Hovawart;setter;large e:drop t:brush tan;black,tan
+Jagdterrier;terr;tan;black,rust
+Kromfohrlander;terr;patch t:sabre w:blaze;white,tan
+Landseer;lgd;patch w:blaze;white,black
+Large Munsterlander;setter;roan;white,black,black
+Leonberger;lgd;t:brush m:muzzle,ears;gold
+Miniature Pinscher;pinsch;solid t:up;red
+Miniature Schnauzer;terr;w:muzzle,brows,socks,bib;pepper
+Pomeranian;spitz;toy;orange
+Pudelpointer;point;f:wire solid +beard;brown
+Pug;bull;small e:button t:curlthin m:muzzle,ears;fawn
+Rottweiler;mast;tan m: ;black,rust
+Schweizer Laufhund;hound;s:long patch;white,orange
+Schweizerischer Niederlaufhund;basset;roan;blueroan,black,black
+Small Munsterlander;setter;medium roan;white,brown,brown
+St. Bernard;lgd;patch t:brush w:blaze,muzzle;white,chestnut
+St. Hubert Jura Hound;scent;large;black,rust
+Standard Schnauzer;terr;medium w:muzzle,brows;charcoal
+Styrian Coarse-haired Hound;griff;;chestnut
+Tyrolean Hound;scent;tan w:bib;black,chestnut
+Weimaraner;point;solid eye=8AB8D8;taupe
+Westphalian Dachsbracke;basset;s:short;red,brown
+White Swiss Shepherd Dog;gsd;f:long solid m: ;white
+@NO
+Broholmer;mast;large;yellow
+Danish Spitz;spitz;;white
+Danish-Swedish Farmdog;rat;w:blaze,muzzle;white,tan
+Denmark Feist;rat;solid t:bob;red
+Drever;basset;solid;tan
+Dunker;hound;merle;grey,black,tan
+Estonian Hound;hound;small e:drop
+Finnish Hound;hound;large
+Finnish Lapphund;spitz;tan;black,tan
+Finnish Spitz;laika;f:long;red
+Greenland Dog;sled;;grey
+Halden Hound;hound;patch;white,black
+Hallefors Elkhound;laika;f:long;yellow
+Hamiltonstovare;hound;large e:drop
+Hygen Hound;hound;solid w:bib,muzzle;chestnut
+Icelandic Sheepdog;spitz;w:blaze,bib,socks;tan
+Jamthund;laika;large w:muzzle,belly;wolf
+Karelian Bear Dog;laika;w:blaze,muzzle,collar,bib,belly,socks;black
+Lapponian Herder;cur;tan e:prick t:brush;black,tan
+Lithuanian Hound;scent;large;black,rust
+Norrbottenspets;laika;small patch;white,yellow
+Norwegian Buhund;laika;;wheat
+Black Norwegian Elkhound;laika;;black
+Norwegian Elkhound;spitz;t:curl sable;silver,charcoal
+Norwegian Lundehund;laika;small w:bib,socks,muzzle;chestnut
+Old Danish Pointer;point;patch;white,brown
+Schillerstovare;scent;saddle;tan,black
+Smaland Hound;scent;t:bob
+Swedish Lapphund;spitz;;black
+Swedish Vallhund;corgi;t:curl sable e:prick w:muzzle,belly;wolf,charcoal
+Newfoundland;lgd;t:brush;black
+@CE
+Bohemian Shepherd;gsd;f:long tan m: ;black,tan
+Bohemian Spotted Dog;hound;patch;white,black,tan
+Bosnian Barak Hound;griff;;wheat
+Bucovina Shepherd Dog;lgd;patch;white,charcoal
+Bulgarian Hound;scent
+Carpathian Shepherd Dog;lgd;t:brush sable;wolf,charcoal
+Cesky Fousek;point;f:wire +beard;grey,brown,brown
+Cesky Terrier;terr;low e:drop;silver
+Croatian Shepherd Dog;collie;f:curly e:prick t:plume w: ;black
+Czechoslovakian Wolfdog;gsd;sable m: w:muzzle,belly;silver,charcoal
+Dalmatian;dalm
+Gonczy Polski;scent;;black,rust
+Istrian Coarse-haired Hound;griff;patch;white,orange
+Istrian Short-haired Hound;hound;s:long patch;white,orange
+Karakachan;lgd;patch w:blaze;white,black
+Karst Shepherd;lgd;sable;grey,charcoal
+Komondor;shag;giant f:corded;ivory
+Kuvasz;lgd;;white
+Macedonian Shepherd Dog;lgd;sable;charcoal,black
+Magyar Agar;sight;t:sabre;brown
+Montenegrin Mountain Hound;scent;;black,tan
+Mudi;collie;f:curly e:prick w: ;black
+Polish Greyhound;sight;f:short t:flag;cream
+Polish Hound;scent;large saddle;tan,black
+Polish Lowland Sheepdog;shag;patch t:bob;white,grey
+Posavac Hound;hound;solid;chestnut
+Prazsky Krysarik;pinsch;;black,tan
+Puli;shag;f:corded t:plume +tongue;black
+Pumi;terr;f:curly e:semi t:curl;grey
+Romanian Mioritic Shepherd Dog;shag;giant patch t:plume;white,grey
+Romanian Raven Shepherd Dog;lgd;w:bib;black
+Sarplaninac;lgd;t:brush;iron
+Serbian Hound;scent;saddle;red,black
+Serbian Tricolour Hound;hound;;red,black
+Slovak Cuvac;lgd;large;white
+Slovak Rough-haired Pointer;point;f:wire solid +beard;taupe
+Slovensky kopov;scent;medium t:whip
+Small Medimurje Dog;rat;tan t:curlthin;black,tan
+Tatra Shepherd Dog;lgd;;white
+Tatransky duric;scent;small;red,black
+Tornjak;lgd;patch w:blaze,tailtip;white,black
+Transylvanian Hound;scent;large w:bib;black,tan
+Vizsla;point;solid;golden
+Wirehaired Vizsla;point;f:wire solid +beard;golden
+@RU
+Armenian Gampr;lgd;f:short m:muzzle;cream
+Bankhar Dog;lgd;tan;black,tan
+Black Russian Terrier;terr;giant e:drop t:sabre;black
+Bolonka;toy;f:curly;wheat
+Borzoi;sight;giant f:long t:flag patch;white,tan
+Caucasian Shepherd Dog;lgd;mastiff f:long sable m:muzzle;silver,charcoal
+Central Asian Shepherd Dog;lgd;mastiff f:short patch;white,black
+Chortai;sight;;red
+Chukotka sled dog;sled;;black
+Dikkulak;lgd;f:short;silver
+East European Shepherd;gsd;giant
+East Siberian Laika;laika;large tan;black,tan
+Georgian Shepherd;lgd;mastiff;wheat
+Kamchatka Sled Dog;sled;giant patch;white,grey
+Karelo-Finnish Laika;laika;small;red
+Kazakh Tazy;sight;e:feather t:sabre;fawn
+Moscow Watchdog;lgd;patch w:blaze;white,red
+Nenets Herding Laika;spitz;medium;ash
+Russian Spaniel;span;w:blaze;white,black
+Russkiy Toy;pinsch;e:bat;red
+Russo-European Laika;laika;w:bib,socks;black
+Samoyed;spitz;medium +tongue;white
+Siberian Husky;sled;medium eye=5AB4F0;slate
+South Russian Ovcharka;shag;giant;white
+Taigan;sight;f:long e:feather t:curl;black
+Volkosob;gsd;giant sable m: ;wolf,charcoal
+West Siberian Laika;laika;large;silver
+Yakutian Laika;sled;medium patch e:small;white,black
+@ME
+Africanis;pariah;e:semi t:sabre;tan
+Aidi;lgd;large;white
+Akbash;lgd;f:short;white
+Aksaray Malaklisi;mast;giant m:muzzle,ears;fawn
+Armant;shag;e:prick;grey
+Azawakh;sight;giant w:bib,socks;sand
+Basenji;pariah;small t:curlthin w:blaze,muzzle,bib,socks;red
+Boerboel;mast;;sand
+Canaan Dog;pariah;large w:bib,muzzle;cream
+Coton de Tulear;toy;small;white
+Kangal Shepherd Dog;lgd;f:short t:curl m:muzzle,ears;fawn
+Kars;lgd;;charcoal
+Khala;pariah;small t:whip e:rose;slate
+Kurdish Mastiff;lgd;mastiff f:short m:muzzle;yellow
+Pharaoh Hound;podenco;w:bib,tailtip;chestnut
+Rhodesian Ridgeback;cur;large m:muzzle;golden
+Rize Koyun;lgd;t:brush;brown
+Saluki;sight;e:feather t:flag;cream
+Sarabi;mast;giant m:muzzle;fawn
+Sloughi;sight;m:muzzle;sand
+Tarsus catalburun;point;s:short;white,brown,brown
+Tonya Finosu;rat;solid t:curl;red
+Zerdava;pariah;small w:blaze,bib;black
+@SA
+Sarail Hound;sight;e:semi t:sabre;brown
+Afghan Hound;sight;f:long e:feather t:curlthin m:muzzle +topknot;gold
+Bakharwal;lgd;t:brush w:bib;black
+Banjara Hound;sight;f:wire e:drop;charcoal
+Bully Kutta;mast;giant e:rose m: ;white
+Chippiparai;sight;;fawn
+Gull Dong;mast;large e:button m: patch;white,black
+Gull Terrier;apbt;e:prick w: ;white
+Himalayan Sheepdog;lgd;t:plume w:bib,socks;black
+Indian Spitz;spitz;small;white
+Indian pariah dog;pariah;;tan
+Jonangi;cur;t:curl e:semi;brown
+Kaikadi;sight;small e:prick;tan
+Kanni;sight;tan;black,tan
+Kombai;cur;e:drop t:curl m:muzzle;red
+Kuchi;lgd;f:long t:brush;sand
+Lhasa Apso;toy;small +beard;gold
+Mahratta Hound;sight;;brown
+Mudhol Hound;sight;e:drop;cream
+Rajapalayam;sight;giant e:drop;ivory
+Rampur Greyhound;sight;giant;slate
+Sinhala Hound;pariah;brindle;brindlebrown
+Tibetan Kyi Apso;lgd;+beard;brown
+Tibetan Mastiff;lgd;mastiff f:long tan;black,rust
+Tibetan Spaniel;toy;small e:drop;gold
+Tibetan Terrier;shag;small t:plume w:bib;cream
+Vikhan;sight;f:long e:drop;brown
+Shih Tzu;toy;small s:flat patch;white,gold
+@EA
+Akita;laika;giant w:muzzle,bib,belly,brows;red
+Bac Ha;lgd;large;charcoal
+Chinese Crested Dog;toy;f:short e:wing +topknot;pinkgrey
+Chongqing;bull;medium e:prick t:whip;mahogany
+Chow Chow;spitz;large s:short;red
+Donggyeongi;pariah;t:bob;yellow
+Hmong bobtail dog;cur;medium e:prick t:bob;black
+Hokkaido;laika;w:muzzle,bib;cream
+Japanese Chin;toy;s:flat patch w:blaze;white,black
+Japanese Spitz;spitz;small;white
+Japanese Terrier;rat;toy;white,black
+Jeju;pariah;t:brush;yellow
+Jindo;laika;medium;white
+Kai Ken;laika;brindle;brindlebrown
+Kintamani;spitz;medium e:prick m:ears;white
+Kishu;laika;medium e:small;ivory
+Kunma;lgd;mastiff f:long;red
+Kunming;gsd;saddle;yellow,black
+Lai;pariah;;brown
+Laizhou Hong;gsd;tan;brown,rust
+Langqing;sight;;black
+Liangshan Dog;laika;medium;black
+Mojee;toy;s:short e:drop t:plume;brown
+Pekingese;toy;s:flat e:feather m:muzzle;gold
+Phu Quoc Ridgeback;pariah;t:sabre;golden
+Pungsan;laika;large f:long;white
+Ryukyu;pariah;brindle t:sabre;brindlebrown
+Sapsali;shag;large;gold
+Shar Pei;bull;large t:curlthin e:button s:short;sand
+Shiba Inu;laika;small w:brows,muzzle,bib,belly;red
+Shikoku;laika;medium sable w:muzzle,belly;red,black
+Taiwan Dog;pariah;t:sabre;black
+Tang Dog;pariah;f:short e:semi;yellow
+Telomian;pariah;small w:bib;sable
+Thai Bangkaew Dog;spitz;medium patch;white,brown
+Thai Ridgeback;pariah;large t:sabre;slate
+Tosa;mast;giant e:drop;red
+Xiasi Dog;terr;medium e:prick;ivory
+Xigou;sight;e:feather;sand
+@NA
+Alapaha Blue Blood Bulldog;apbt;patch;white,slate
+Alaskan Klee Kai;sled;small eye=5AB4F0;grey
+Alaskan Malamute;sled;giant;charcoal
+American Akita;laika;giant patch m:muzzle;white,charcoal
+American Bulldog;apbt;mastiff patch;white,brown
+American Bully;bull;s:short e:button t:whip;paleblue
+American Cocker Spaniel;span;small solid s:short;yellow
+American English Coonhound;hound;large roan;white,red,red
+American Eskimo Dog;spitz;;white
+American Foxhound;hound;large s:long
+American Hairless Terrier;rat;small e:prick;pink,grey
+American Leopard Hound;cur;merle;grey,black
+American Pit Bull Terrier;apbt;w:bib;red
+American Staffordshire Terrier;apbt;w:bib,paws;slate
+American Water Spaniel;water;t:flag;liver
+Australian Shepherd;collie;merle t:bob w:blaze,collar,bib,paws eye=6AB0E0;paleblue,black,tan
+Basset Hound;basset
+Black Mouth Cur;cur;m:muzzle;yellow
+Black and Tan Coonhound;scent;large
+Bloodhound;scent;giant saddle;red,black
+Blue Lacy;cur;medium t:whip;slate
+Bluetick Coonhound;hound;large roan;blueroan,black,black
+Boston Terrier;bull;small e:prick t:none w:blaze,muzzle,bib;black
+Boykin Spaniel;span;solid f:curly t:bob;brown
+Canadian Eskimo Dog;sled;large patch;white,black
+Carolina Dog;pariah;t:sabre;golden
+Catahoula Leopard Dog;cur;merle eye=6AB0E0;paleblue,black,tan
+Chesapeake Bay Retriever;point;f:curly solid;goldliver
+Chinook;gsd;solid e:button;golden
+English Shepherd;collie;tan w:blaze,bib,collar,socks e:drop;black,tan
+Florida Brown Dog;cur;;brown
+King Shepherd;gsd;giant f:long
+McNab;collie;f:short t:sabre;black
+Mi-Ki;toy;e:wing;ivory
+Miniature American Shepherd;collie;small merle t:bob w:blaze,collar,bib;grey,black,tan
+Mountain Cur;cur;brindle t:bob;brindlebrown
+Mountain Feist;rat;small;white,brindlebrown
+Northern Inuit Dog;sled;giant sable;silver,charcoal
+Nova Scotia Duck Tolling Retriever;setter;medium e:drop w:blaze,bib,paws,tailtip;red
+Olde English Bulldogge;bull;mastiff s:short brindle w:bib;brindlebrown
+Plott Hound;scent;large brindle;brindlebrown
+Rat Terrier;rat;small e:prick w:blaze;white,brown
+Redbone Coonhound;scent;large solid;red
+Shiloh Shepherd;gsd;giant f:long sable;silver,charcoal
+Silken Windhound;sight;medium f:long t:flag patch;white,red
+Stephens Stock;cur;medium;black
+Tamaskan Dog;sled;large sable;wolf,charcoal
+Teddy Roosevelt Terrier;rat;low e:prick;white,chestnut
+Toy Fox Terrier;rat;toy e:bat;white,black
+Toy Manchester Terrier;pinsch;e:prick t:whip;black,rust
+Treeing Cur;cur;patch;white,tan
+Treeing Tennessee Brindle;cur;brindle w:bib,paws;brindlebrown
+Treeing Walker Coonhound;hound;large e:long;tan,black
+Trigg Hound;hound;solid;red
+White Shepherd;gsd;solid m: ;white
+@LA
+Argentine Pila;pariah;small e:prick t:whip;pinkgrey
+Brazilian Terrier;rat;w:blaze;white,tan
+Calupoh;gsd;giant m: solid;black
+Campeiro Bulldog;bull;large patch;white,red
+Chihuahua;toy;f:short e:bat t:sabre;fawn
+Chilean Terrier;rat;small w:blaze;white,black
+Cimarron Uruguayo;mast;brindle large;brindlebrown
+Colombian Fino Hound;hound;small e:long patch;white,tan
+Dogo Argentino;apbt;mastiff;white
+Dogue Brasileiro;apbt;mastiff;brown
+Ecuadorian Hairless Dog;pariah;medium e:prick t:whip;pinkgrey
+Fila Brasileiro;mast;giant e:long;golden
+Gaucho sheepdog;shag;t:brush;charcoal
+Havanese;toy;small patch;white,brown
+Mantiqueira Shepherd;gsd;solid m: ;golden
+Patagonian Sheepdog;shag;w:bib;black
+Peruvian Hairless Dog;sight;medium e:prick +topknot;pinkgrey
+Rastreador Brasileiro;hound;large roan;white,black,tan
+Veadeiro Pampeano;podenco;large e:prick;fawn
+Xoloitzcuintle;pariah;e:bat t:whip;charcoal
+@OC
+Australian Cattle Dog;pariah;t:brush roan m: ;blueroan,charcoal,charcoal
+Australian Kelpie;gsd;medium solid m: ;chestnut
+Australian Silky Terrier;toy;small e:small saddle;tan,slate
+Australian Stumpy Tail Cattle Dog;pariah;t:bob roan;paleblue,charcoal,charcoal
+Australian Terrier;terr;small e:small saddle;rust,slate
+Bull Arab;hound;large e:drop patch;white,brown
+Huntaway;cur;tan;black,tan
+Koolie;collie;merle f:short;grey,black
+New Zealand Heading Dog;collie;f:short t:sabre;black
+Tenterfield Terrier;rat;small e:small w:blaze;white,tan
