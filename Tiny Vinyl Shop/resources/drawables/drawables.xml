@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dibuat oleh tools/gen_assets.py -->
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="L00" filename="labels/00.png" dithering="none" />
+    <bitmap id="L01" filename="labels/01.png" dithering="none" />
+    <bitmap id="L02" filename="labels/02.png" dithering="none" />
+    <bitmap id="L03" filename="labels/03.png" dithering="none" />
+    <bitmap id="L04" filename="labels/04.png" dithering="none" />
+    <bitmap id="L05" filename="labels/05.png" dithering="none" />
+    <bitmap id="L06" filename="labels/06.png" dithering="none" />
+    <bitmap id="L07" filename="labels/07.png" dithering="none" />
+    <bitmap id="L08" filename="labels/08.png" dithering="none" />
+    <bitmap id="L09" filename="labels/09.png" dithering="none" />
+    <bitmap id="L10" filename="labels/10.png" dithering="none" />
+    <bitmap id="L11" filename="labels/11.png" dithering="none" />
+    <bitmap id="L12" filename="labels/12.png" dithering="none" />
+    <bitmap id="L13" filename="labels/13.png" dithering="none" />
+    <bitmap id="L14" filename="labels/14.png" dithering="none" />
+    <bitmap id="L15" filename="labels/15.png" dithering="none" />
+    <bitmap id="L16" filename="labels/16.png" dithering="none" />
+    <bitmap id="L17" filename="labels/17.png" dithering="none" />
+    <bitmap id="L18" filename="labels/18.png" dithering="none" />
+    <bitmap id="L19" filename="labels/19.png" dithering="none" />
+    <bitmap id="L20" filename="labels/20.png" dithering="none" />
+    <bitmap id="L21" filename="labels/21.png" dithering="none" />
+    <bitmap id="L22" filename="labels/22.png" dithering="none" />
+    <bitmap id="L23" filename="labels/23.png" dithering="none" />
+    <bitmap id="L24" filename="labels/24.png" dithering="none" />
+    <bitmap id="L25" filename="labels/25.png" dithering="none" />
+    <bitmap id="L26" filename="labels/26.png" dithering="none" />
+    <bitmap id="L27" filename="labels/27.png" dithering="none" />
+    <bitmap id="L28" filename="labels/28.png" dithering="none" />
+    <bitmap id="L29" filename="labels/29.png" dithering="none" />
+    <bitmap id="L30" filename="labels/30.png" dithering="none" />
+    <bitmap id="L31" filename="labels/31.png" dithering="none" />
+    <bitmap id="L32" filename="labels/32.png" dithering="none" />
+    <bitmap id="L33" filename="labels/33.png" dithering="none" />
+    <bitmap id="L34" filename="labels/34.png" dithering="none" />
+    <bitmap id="L35" filename="labels/35.png" dithering="none" />
+    <bitmap id="L36" filename="labels/36.png" dithering="none" />
+    <bitmap id="L37" filename="labels/37.png" dithering="none" />
+    <bitmap id="L38" filename="labels/38.png" dithering="none" />
+    <bitmap id="L39" filename="labels/39.png" dithering="none" />
+    <bitmap id="L40" filename="labels/40.png" dithering="none" />
+    <bitmap id="L41" filename="labels/41.png" dithering="none" />
+    <bitmap id="L42" filename="labels/42.png" dithering="none" />
+    <bitmap id="L43" filename="labels/43.png" dithering="none" />
+    <bitmap id="L44" filename="labels/44.png" dithering="none" />
+    <bitmap id="L45" filename="labels/45.png" dithering="none" />
+    <bitmap id="L46" filename="labels/46.png" dithering="none" />
+    <bitmap id="L47" filename="labels/47.png" dithering="none" />
+    <bitmap id="D0" filename="djs/0.png" dithering="none" scope="glance" />
+    <bitmap id="D1" filename="djs/1.png" dithering="none" scope="glance" />
+    <bitmap id="D2" filename="djs/2.png" dithering="none" scope="glance" />
+    <bitmap id="D3" filename="djs/3.png" dithering="none" scope="glance" />
+    <bitmap id="D4" filename="djs/4.png" dithering="none" scope="glance" />
+    <bitmap id="D5" filename="djs/5.png" dithering="none" scope="glance" />
+</drawables>

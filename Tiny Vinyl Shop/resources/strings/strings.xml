@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dibuat oleh tools/gen_assets.py -->
+<resources>
+    <string id="AppName" scope="glance">Tiny Vinyl Shop</string>
+    <string id="Crates">Crates</string>
+    <string id="Shelf">Shelf</string>
+    <string id="Shop">Shop</string>
+    <string id="Settings">Settings</string>
+    <string id="Menu">Menu</string>
+    <string id="DjTab">DJ Pets</string>
+    <string id="Dig">Dig</string>
+    <string id="NoToken">Walk for tokens</string>
+    <string id="NewVinyl">New!</string>
+    <string id="ColoredVinyl">Colored!</string>
+    <string id="Duplicate">Duplicate</string>
+    <string id="SpinNow">Spin Now</string>
+    <string id="Close">Close</string>
+    <string id="Joined">joined!</string>
+    <string id="Locked">Locked</string>
+    <string id="Active">Active</string>
+    <string id="Use">Select: use</string>
+    <string id="Owned">Owned</string>
+    <string id="Buy">Select: buy</string>
+    <string id="Confirm">Sure? Select</string>
+    <string id="NotEnough">Not enough</string>
+    <string id="Bought">Bought!</string>
+    <string id="SoldOut">All owned</string>
+    <string id="Haptic">Haptic</string>
+    <string id="Speed">Speed</string>
+    <string id="Tonearm">Tonearm</string>
+    <string id="Reset">Reset Save</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="ArmSilver">Silver</string>
+    <string id="ArmGold">Gold</string>
+    <string id="ArmNeon">Neon</string>
+    <string id="ResetDone">Save reset</string>
+    <string id="Golden1">Golden</string>
+    <string id="Golden2">Record!</string>
+    <string id="Golden3">48/48 done!</string>
+    <string id="Genre0">Jazz</string>
+    <string id="Dj0">Cat</string>
+    <string id="Genre1">Lo-Fi</string>
+    <string id="Dj1">Frog</string>
+    <string id="Genre2">Disco</string>
+    <string id="Dj2">Duck</string>
+    <string id="Genre3">Synth</string>
+    <string id="Dj3">Ghost</string>
+    <string id="Genre4">City Pop</string>
+    <string id="Dj4">Fox</string>
+    <string id="Genre5">Acoustic</string>
+    <string id="Dj5">Capybara</string>
+    <string id="V00" scope="glance">Blue Meow</string>
+    <string id="V01" scope="glance">Sax Alley</string>
+    <string id="V02" scope="glance">Moon Paws</string>
+    <string id="V03" scope="glance">Cool Cat</string>
+    <string id="V04" scope="glance">Velvet Purr</string>
+    <string id="V05" scope="glance">Rainy Bar</string>
+    <string id="V06" scope="glance">Top Hat Trio</string>
+    <string id="V07" scope="glance">Milk &amp; Swing</string>
+    <string id="V08" scope="glance">Lily Study</string>
+    <string id="V09" scope="glance">Tea Steam</string>
+    <string id="V10" scope="glance">Late Bus</string>
+    <string id="V11" scope="glance">Cozy Hoodie</string>
+    <string id="V12" scope="glance">Tape Hiss</string>
+    <string id="V13" scope="glance">Cloud Nap</string>
+    <string id="V14" scope="glance">Rain Window</string>
+    <string id="V15" scope="glance">Pond Beats</string>
+    <string id="V16" scope="glance">Mirror Duck</string>
+    <string id="V17" scope="glance">Gold Quack</string>
+    <string id="V18" scope="glance">Roller Pond</string>
+    <string id="V19" scope="glance">Funk Feather</string>
+    <string id="V20" scope="glance">Star Floor</string>
+    <string id="V21" scope="glance">Pink Groove</string>
+    <string id="V22" scope="glance">Fever Flap</string>
+    <string id="V23" scope="glance">Glitter Egg</string>
+    <string id="V24" scope="glance">Neon Boo</string>
+    <string id="V25" scope="glance">Grid Haunt</string>
+    <string id="V26" scope="glance">Laser Fog</string>
+    <string id="V27" scope="glance">Boo Machine</string>
+    <string id="V28" scope="glance">Pixel Soul</string>
+    <string id="V29" scope="glance">Void Arp</string>
+    <string id="V30" scope="glance">Chrome Moon</string>
+    <string id="V31" scope="glance">Ghost Drive</string>
+    <string id="V32" scope="glance">Sunset Tail</string>
+    <string id="V33" scope="glance">Harbor Fox</string>
+    <string id="V34" scope="glance">Palm Avenue</string>
+    <string id="V35" scope="glance">Night Taxi</string>
+    <string id="V36" scope="glance">Cola Summer</string>
+    <string id="V37" scope="glance">Neon Rain</string>
+    <string id="V38" scope="glance">Rooftop Dusk</string>
+    <string id="V39" scope="glance">Blue Highway</string>
+    <string id="V40" scope="glance">Campfire</string>
+    <string id="V41" scope="glance">Orange Bath</string>
+    <string id="V42" scope="glance">Wood &amp; Wind</string>
+    <string id="V43" scope="glance">River Strum</string>
+    <string id="V44" scope="glance">Meadow Hum</string>
+    <string id="V45" scope="glance">Slow Porch</string>
+    <string id="V46" scope="glance">Leaf Letter</string>
+    <string id="V47" scope="glance">Star Blanket</string>
+</resources>
