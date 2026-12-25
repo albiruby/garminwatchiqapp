@@ -1,0 +1,83 @@
+<strings>
+    <string id="AppName">Sweat Rocket</string>
+    <string id="Planet0" scope="glance">Bulan</string>
+    <string id="Planet1" scope="glance">Mars</string>
+    <string id="Planet2" scope="glance">Sabuk Asteroid</string>
+    <string id="Planet3" scope="glance">Jupiter</string>
+    <string id="Planet4" scope="glance">Saturnus</string>
+    <string id="Planet5" scope="glance">Uranus</string>
+    <string id="Planet6" scope="glance">Neptunus</string>
+    <string id="Planet7" scope="glance">Pluto</string>
+    <string id="ToGo" scope="glance">$1$ lagi</string>
+    <string id="ReadyToLand" scope="glance">Siap mendarat!</string>
+    <string id="Ignite">IGNITE!</string>
+    <string id="NoFuel">Ayo gerak!</string>
+    <string id="SaveFailed">Memori penuh</string>
+    <string id="Menu">Menu</string>
+    <string id="Map">Peta Planet</string>
+    <string id="Log">Log Antariksa</string>
+    <string id="Hangar">Hangar</string>
+    <string id="MapSub">Pilih planet</string>
+    <string id="LogSub">Suvenirmu</string>
+    <string id="HangarSub">Upgrade, setelan</string>
+    <string id="Planets">$1$/8 planet</string>
+    <string id="Souvenirs">$1$/24 suvenir</string>
+    <string id="Coins">$1$ koin</string>
+    <string id="New">BARU!</string>
+    <string id="Duplicate">Duplikat</string>
+    <string id="NextMission">Misi berikutnya</string>
+    <string id="Unknown">???</string>
+    <string id="Active">Dipakai</string>
+    <string id="Owned">Dimiliki</string>
+    <string id="NeedCoins">Kurang $1$ koin</string>
+    <string id="Crew0">Kucing Astronot</string>
+    <string id="Crew1">Shiba Astronot</string>
+    <string id="CrewSub">Ganti kru</string>
+    <string id="Haptic">Getar</string>
+    <string id="On">Nyala</string>
+    <string id="Off">Mati</string>
+    <string id="Reset">Hapus progres</string>
+    <string id="ResetSub">Mulai dari awal</string>
+    <string id="ResetConfirm">Hapus semua progres?</string>
+    <string id="Explorer1">PENJELAJAH</string>
+    <string id="Explorer2">TATA SURYA!</string>
+    <string id="Rocket0">Klasik</string>
+    <string id="Rocket1">Samudra</string>
+    <string id="Rocket2">Mint</string>
+    <string id="Rocket3">Lebah</string>
+    <string id="Rocket4">Tengah Malam</string>
+    <string id="Rocket5">Emas Raja</string>
+    <string id="Flame0">Api Oranye</string>
+    <string id="Flame1">Plasma Biru</string>
+    <string id="Flame2">Komet Hijau</string>
+    <string id="Flame3">Nova Pink</string>
+    <string id="Flame4">Bintang Putih</string>
+    <string id="Helmet0">Helm Langit</string>
+    <string id="Helmet1">Helm Emas</string>
+    <string id="Helmet2">Helm Mawar</string>
+    <string id="Helmet3">Helm Ungu</string>
+    <string id="Souvenir0">Batu Bulan</string>
+    <string id="Souvenir1">Jejak Cakar</string>
+    <string id="Souvenir2">Keju Bulan</string>
+    <string id="Souvenir3">Batu Merah</string>
+    <string id="Souvenir4">Rover Mini</string>
+    <string id="Souvenir5">Kentang Mars</string>
+    <string id="Souvenir6">Bongkah Besi</string>
+    <string id="Souvenir7">Kristal Angkasa</string>
+    <string id="Souvenir8">Toples Bintang</string>
+    <string id="Souvenir9">Botol Badai</string>
+    <string id="Souvenir10">Permen Badai</string>
+    <string id="Souvenir11">Es Europa</string>
+    <string id="Souvenir12">Keping Cincin</string>
+    <string id="Souvenir13">Kerikil Titan</string>
+    <string id="Souvenir14">Donat Cincin</string>
+    <string id="Souvenir15">Berlian Es</string>
+    <string id="Souvenir16">Globe Miring</string>
+    <string id="Souvenir17">Awan Mint</string>
+    <string id="Souvenir18">Mutiara Biru</string>
+    <string id="Souvenir19">Lonceng Angin</string>
+    <string id="Souvenir20">Geiser Triton</string>
+    <string id="Souvenir21">Hati Es</string>
+    <string id="Souvenir22">Bendera Mini</string>
+    <string id="Souvenir23">Bola Salju</string>
+</strings>

@@ -1,0 +1,88 @@
+<strings>
+    <string id="AppName" scope="glance">Pixel Summit</string>
+
+    <string id="Peak00">Bukit Kelinci</string>
+    <string id="Peak01">Bukit Jamur</string>
+    <string id="Peak02">Gunung Madu</string>
+    <string id="Peak03">Gunung Semangka</string>
+    <string id="Peak04">Puncak Kucing</string>
+    <string id="Peak05">Gunung Donat</string>
+    <string id="Peak06">Puncak Berang-berang</string>
+    <string id="Peak07">Gunung Es Krim</string>
+    <string id="Peak08">Puncak Pinguin</string>
+    <string id="Peak09">Gunung Paus</string>
+    <string id="Peak10">Puncak Bintang</string>
+    <string id="Peak11">Puncak Awan</string>
+
+    <string id="Gear00">Jas Hujan Daun</string>
+    <string id="Gear01">Jaket Angin Merah</string>
+    <string id="Gear02">Jaket Denim</string>
+    <string id="Gear03">Rompi Madu</string>
+    <string id="Gear04">Sweter Rajut</string>
+    <string id="Gear05">Jaket Tebal Biru</string>
+    <string id="Gear06">Parka Salju</string>
+    <string id="Gear07">Baju Bintang</string>
+    <string id="Gear08">Topi Daun</string>
+    <string id="Gear09">Topi Merah</string>
+    <string id="Gear10">Topi Jerami</string>
+    <string id="Gear11">Topi Jamur</string>
+    <string id="Gear12">Kupluk Pompom</string>
+    <string id="Gear13">Penutup Telinga</string>
+    <string id="Gear14">Helm Pendaki</string>
+    <string id="Gear15">Mahkota Bintang</string>
+    <string id="Gear16">Tongkat Ranting</string>
+    <string id="Gear17">Tongkat Bambu</string>
+    <string id="Gear18">Tongkat Wortel</string>
+    <string id="Gear19">Tongkat Permen</string>
+    <string id="Gear20">Tongkat Trekking</string>
+    <string id="Gear21">Kapak Es</string>
+    <string id="Gear22">Tongkat Lentera</string>
+    <string id="Gear23">Tongkat Bintang</string>
+
+    <string id="Animal00">Rubah</string>
+    <string id="Animal01">Kapibara</string>
+    <string id="Animal02">Kambing Gunung</string>
+    <string id="Animal03">Panda</string>
+
+    <string id="Camp" scope="glance">Camp $1$</string>
+    <string id="Summit" scope="glance">Puncak</string>
+    <string id="ToGo" scope="glance">$1$ m lagi</string>
+    <string id="AtSummit">Puncak tercapai!</string>
+    <string id="Grand">Grand Mountaineer!</string>
+
+    <string id="PickPeak">Pilih gunung baru</string>
+    <string id="MenuPeaks">Peta Puncak</string>
+    <string id="MenuLog">Log &amp; Gear</string>
+    <string id="MenuShop">Camp Shop</string>
+
+    <string id="CampReached">Sampai Camp $1$!</string>
+    <string id="WarmDrink">Saatnya minuman hangat</string>
+    <string id="PlusCoins">+$1$ koin</string>
+    <string id="AllPeaks">12 bendera tertancap</string>
+    <string id="Continue">START: lanjut</string>
+    <string id="NextPeak">START: gunung baru</string>
+
+    <string id="PeakLocked">Terkunci</string>
+    <string id="PeakActive">Sedang didaki</string>
+    <string id="PeakReady">Siap didaki</string>
+    <string id="PeakDone">Selesai</string>
+
+    <string id="Flags">Bendera Puncak</string>
+    <string id="Climber">Pendaki</string>
+    <string id="Jackets">Jaket</string>
+    <string id="Hats">Topi</string>
+    <string id="Poles">Tongkat</string>
+    <string id="Worn">Dipakai</string>
+    <string id="Owned">Dimiliki</string>
+    <string id="InShop">Ada di Camp Shop</string>
+
+    <string id="Coins">$1$ koin</string>
+    <string id="NoCoins">Koin belum cukup</string>
+    <string id="BuyAsk">Beli $1$ seharga $2$ koin?</string>
+    <string id="Haptic">Getaran</string>
+    <string id="On">Nyala</string>
+    <string id="Off">Mati</string>
+    <string id="Reset">Reset Save</string>
+    <string id="ResetSub">Mulai dari awal</string>
+    <string id="ResetAsk">Hapus semua progres, koin, dan gear?</string>
+</strings>

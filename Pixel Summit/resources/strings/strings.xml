@@ -1,0 +1,88 @@
+<strings>
+    <string id="AppName" scope="glance">Pixel Summit</string>
+
+    <string id="Peak00">Bunny Hill</string>
+    <string id="Peak01">Mushroom Hill</string>
+    <string id="Peak02">Honey Mountain</string>
+    <string id="Peak03">Watermelon Mountain</string>
+    <string id="Peak04">Cat Peak</string>
+    <string id="Peak05">Donut Mountain</string>
+    <string id="Peak06">Otter Peak</string>
+    <string id="Peak07">Ice Cream Mountain</string>
+    <string id="Peak08">Penguin Peak</string>
+    <string id="Peak09">Whale Mountain</string>
+    <string id="Peak10">Star Peak</string>
+    <string id="Peak11">Cloud Peak</string>
+
+    <string id="Gear00">Leaf Raincoat</string>
+    <string id="Gear01">Red Windbreaker</string>
+    <string id="Gear02">Denim Jacket</string>
+    <string id="Gear03">Honey Vest</string>
+    <string id="Gear04">Knit Sweater</string>
+    <string id="Gear05">Blue Puffer</string>
+    <string id="Gear06">Snow Parka</string>
+    <string id="Gear07">Starlight Suit</string>
+    <string id="Gear08">Leaf Hat</string>
+    <string id="Gear09">Red Cap</string>
+    <string id="Gear10">Straw Hat</string>
+    <string id="Gear11">Mushroom Hat</string>
+    <string id="Gear12">Pompom Beanie</string>
+    <string id="Gear13">Fluffy Earmuffs</string>
+    <string id="Gear14">Climbing Helmet</string>
+    <string id="Gear15">Star Crown</string>
+    <string id="Gear16">Twig Stick</string>
+    <string id="Gear17">Bamboo Pole</string>
+    <string id="Gear18">Carrot Pole</string>
+    <string id="Gear19">Candy Cane</string>
+    <string id="Gear20">Trekking Pole</string>
+    <string id="Gear21">Ice Axe</string>
+    <string id="Gear22">Lantern Staff</string>
+    <string id="Gear23">Star Staff</string>
+
+    <string id="Animal00">Fox</string>
+    <string id="Animal01">Capybara</string>
+    <string id="Animal02">Mountain Goat</string>
+    <string id="Animal03">Panda</string>
+
+    <string id="Camp" scope="glance">Camp $1$</string>
+    <string id="Summit" scope="glance">Summit</string>
+    <string id="ToGo" scope="glance">$1$ m to go</string>
+    <string id="AtSummit">Summit reached!</string>
+    <string id="Grand">Grand Mountaineer!</string>
+
+    <string id="PickPeak">Pick a new peak</string>
+    <string id="MenuPeaks">Peak Map</string>
+    <string id="MenuLog">Log &amp; Gear</string>
+    <string id="MenuShop">Camp Shop</string>
+
+    <string id="CampReached">Camp $1$ reached!</string>
+    <string id="WarmDrink">Time for a warm drink</string>
+    <string id="PlusCoins">+$1$ coins</string>
+    <string id="AllPeaks">All 12 flags planted</string>
+    <string id="Continue">START: continue</string>
+    <string id="NextPeak">START: next peak</string>
+
+    <string id="PeakLocked">Locked</string>
+    <string id="PeakActive">Climbing</string>
+    <string id="PeakReady">Ready to climb</string>
+    <string id="PeakDone">Done</string>
+
+    <string id="Flags">Summit Flags</string>
+    <string id="Climber">Climber</string>
+    <string id="Jackets">Jackets</string>
+    <string id="Hats">Hats</string>
+    <string id="Poles">Poles</string>
+    <string id="Worn">Wearing</string>
+    <string id="Owned">Owned</string>
+    <string id="InShop">In the Camp Shop</string>
+
+    <string id="Coins">$1$ coins</string>
+    <string id="NoCoins">Not enough coins</string>
+    <string id="BuyAsk">Buy $1$ for $2$ coins?</string>
+    <string id="Haptic">Vibration</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="Reset">Reset Save</string>
+    <string id="ResetSub">Start over</string>
+    <string id="ResetAsk">Delete all progress, coins and gear?</string>
+</strings>
